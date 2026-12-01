@@ -1,0 +1,922 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Casey,A101,Straight Party,,REP,Republican Party,193,32,158,2,1
+Casey,A101,Straight Party,,DEM,Democratic Party,12,0,8,2,2
+Casey,A101,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Casey,A101,Straight Party,,,Under Votes,128,21,101,4,2
+Casey,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,A101,U.S. Senate,,REP,Andy BARR,295,47,242,4,2
+Casey,A101,U.S. Senate,,DEM,Charles BOOKER,34,3,24,4,3
+Casey,A101,U.S. Senate,,KY,Christopher CAMPBELL,2,0,2,0,0
+Casey,A101,U.S. Senate,,,Under Votes,5,3,2,0,0
+Casey,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,A101,Ballots Cast,,,,336,,,,
+Casey,A101,U.S. House,1,REP,James R. COMER,297,49,241,4,3
+Casey,A101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",37,4,27,4,2
+Casey,A101,U.S. House,1,,Under Votes,2,0,2,0,0
+Casey,A101,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,A101,State Representative,54,REP,Daniel B. ELLIOTT,289,45,239,4,1
+Casey,A101,State Representative,54,,Under Votes,47,8,31,4,4
+Casey,A101,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,A101,Property Valuation Administrator,,REP,Brad JOHNSON,298,49,242,4,3
+Casey,A101,Property Valuation Administrator,,,Under Votes,38,4,28,4,2
+Casey,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,A101,County Judge/Executive,,REP,Don CRAVENS,295,49,239,4,3
+Casey,A101,County Judge/Executive,,,Under Votes,41,4,31,4,2
+Casey,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,A101,County Attorney,,REP,McKinzee FRAZIER,300,49,243,5,3
+Casey,A101,County Attorney,,,Under Votes,36,4,27,3,2
+Casey,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,A101,County Clerk,,REP,Bart WOODRUM,301,50,244,4,3
+Casey,A101,County Clerk,,,Under Votes,35,3,26,4,2
+Casey,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,A101,Sheriff,,REP,Chad COMBS,287,44,238,4,1
+Casey,A101,Sheriff,,,Under Votes,49,9,32,4,4
+Casey,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,A101,Jailer,,REP,Mike WOODRUM,292,48,237,4,3
+Casey,A101,Jailer,,,Under Votes,44,5,33,4,2
+Casey,A101,Jailer,,,Over Votes,0,0,0,0,0
+Casey,A101,Coroner,,REP,Michael W. BROWN,290,46,237,4,3
+Casey,A101,Coroner,,,Under Votes,46,7,33,4,2
+Casey,A101,Coroner,,,Over Votes,0,0,0,0,0
+Casey,A101,County Surveyor,,REP,Brandon BROWN,285,45,235,4,1
+Casey,A101,County Surveyor,,,Under Votes,51,8,35,4,4
+Casey,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,A101,Magistrate,,REP,Rickie PATTEN,290,44,239,4,3
+Casey,A101,Magistrate,,,Under Votes,46,9,31,4,2
+Casey,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,A101,Constable,,REP,Roger GARRETT,281,45,230,4,2
+Casey,A101,Constable,,,Under Votes,55,8,40,4,3
+Casey,A101,Constable,,,Over Votes,0,0,0,0,0
+Casey,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,168,24,139,4,1
+Casey,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,168,29,131,4,4
+Casey,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,158,22,133,3,0
+Casey,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,178,31,137,5,5
+Casey,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,A101,District Judge 29th Judicial District,,,Michael LOY,171,25,142,3,1
+Casey,A101,District Judge 29th Judicial District,,,Under Votes,165,28,128,5,4
+Casey,A101,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,A102,Straight Party,,REP,Republican Party,98,34,63,1,0
+Casey,A102,Straight Party,,DEM,Democratic Party,15,3,10,2,0
+Casey,A102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Casey,A102,Straight Party,,,Under Votes,77,34,40,0,3
+Casey,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,A102,U.S. Senate,,REP,Andy BARR,160,62,95,1,2
+Casey,A102,U.S. Senate,,DEM,Charles BOOKER,25,9,14,2,0
+Casey,A102,U.S. Senate,,KY,Christopher CAMPBELL,4,0,3,0,1
+Casey,A102,U.S. Senate,,,Under Votes,1,0,1,0,0
+Casey,A102,U.S. Senate,,,Over Votes,1,0,1,0,0
+Casey,A102,Ballots Cast,,,,191,,,,
+Casey,A102,U.S. House,1,REP,James R. COMER,166,64,98,1,3
+Casey,A102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",23,7,14,2,0
+Casey,A102,U.S. House,1,,Under Votes,1,0,1,0,0
+Casey,A102,U.S. House,1,,Over Votes,1,0,1,0,0
+Casey,A102,State Representative,54,REP,Daniel B. ELLIOTT,161,57,102,1,1
+Casey,A102,State Representative,54,,Under Votes,30,14,12,2,2
+Casey,A102,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,A102,Property Valuation Administrator,,REP,Brad JOHNSON,165,59,104,1,1
+Casey,A102,Property Valuation Administrator,,,Under Votes,26,12,10,2,2
+Casey,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,A102,County Judge/Executive,,REP,Don CRAVENS,160,57,101,1,1
+Casey,A102,County Judge/Executive,,,Under Votes,30,14,12,2,2
+Casey,A102,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Casey,A102,County Attorney,,REP,McKinzee FRAZIER,162,56,104,1,1
+Casey,A102,County Attorney,,,Under Votes,29,15,10,2,2
+Casey,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,A102,County Clerk,,REP,Bart WOODRUM,164,57,105,1,1
+Casey,A102,County Clerk,,,Under Votes,27,14,9,2,2
+Casey,A102,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,A102,Sheriff,,REP,Chad COMBS,160,59,100,1,0
+Casey,A102,Sheriff,,,Under Votes,31,12,14,2,3
+Casey,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,A102,Jailer,,REP,Mike WOODRUM,159,55,102,1,1
+Casey,A102,Jailer,,,Under Votes,31,16,11,2,2
+Casey,A102,Jailer,,,Over Votes,1,0,1,0,0
+Casey,A102,Coroner,,REP,Michael W. BROWN,157,55,100,1,1
+Casey,A102,Coroner,,,Under Votes,34,16,14,2,2
+Casey,A102,Coroner,,,Over Votes,0,0,0,0,0
+Casey,A102,County Surveyor,,REP,Brandon BROWN,156,56,98,1,1
+Casey,A102,County Surveyor,,,Under Votes,35,15,16,2,2
+Casey,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,A102,Magistrate,,REP,Rickie PATTEN,159,53,103,1,2
+Casey,A102,Magistrate,,,Under Votes,32,18,11,2,1
+Casey,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,A102,Constable,,REP,Roger GARRETT,158,53,103,1,1
+Casey,A102,Constable,,,Under Votes,33,18,11,2,2
+Casey,A102,Constable,,,Over Votes,0,0,0,0,0
+Casey,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,112,45,67,0,0
+Casey,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,79,26,47,3,3
+Casey,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,111,45,66,0,0
+Casey,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,80,26,48,3,3
+Casey,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,A102,District Judge 29th Judicial District,,,Michael LOY,111,45,66,0,0
+Casey,A102,District Judge 29th Judicial District,,,Under Votes,80,26,48,3,3
+Casey,A102,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,A103,Straight Party,,REP,Republican Party,200,58,137,5,0
+Casey,A103,Straight Party,,DEM,Democratic Party,28,9,16,3,0
+Casey,A103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Casey,A103,Straight Party,,,Under Votes,99,28,69,1,1
+Casey,A103,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,A103,U.S. Senate,,REP,Andy BARR,271,77,187,6,1
+Casey,A103,U.S. Senate,,DEM,Charles BOOKER,49,14,32,3,0
+Casey,A103,U.S. Senate,,KY,Christopher CAMPBELL,8,4,4,0,0
+Casey,A103,U.S. Senate,,,Under Votes,0,0,0,0,0
+Casey,A103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,A103,Ballots Cast,,,,328,,,,
+Casey,A103,U.S. House,1,REP,James R. COMER,279,81,191,6,1
+Casey,A103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",46,14,29,3,0
+Casey,A103,U.S. House,1,,Under Votes,3,0,3,0,0
+Casey,A103,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,A103,State Representative,54,REP,Daniel B. ELLIOTT,287,82,198,6,1
+Casey,A103,State Representative,54,,Under Votes,41,13,25,3,0
+Casey,A103,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,A103,Property Valuation Administrator,,REP,Brad JOHNSON,287,84,196,6,1
+Casey,A103,Property Valuation Administrator,,,Under Votes,41,11,27,3,0
+Casey,A103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,A103,County Judge/Executive,,REP,Don CRAVENS,288,85,196,6,1
+Casey,A103,County Judge/Executive,,,Under Votes,40,10,27,3,0
+Casey,A103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,A103,County Attorney,,REP,McKinzee FRAZIER,285,85,193,6,1
+Casey,A103,County Attorney,,,Under Votes,43,10,30,3,0
+Casey,A103,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,A103,County Clerk,,REP,Bart WOODRUM,288,85,196,6,1
+Casey,A103,County Clerk,,,Under Votes,40,10,27,3,0
+Casey,A103,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,A103,Sheriff,,REP,Chad COMBS,287,84,196,6,1
+Casey,A103,Sheriff,,,Under Votes,41,11,27,3,0
+Casey,A103,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,A103,Jailer,,REP,Mike WOODRUM,283,85,191,6,1
+Casey,A103,Jailer,,,Under Votes,45,10,32,3,0
+Casey,A103,Jailer,,,Over Votes,0,0,0,0,0
+Casey,A103,Coroner,,REP,Michael W. BROWN,285,84,194,6,1
+Casey,A103,Coroner,,,Under Votes,43,11,29,3,0
+Casey,A103,Coroner,,,Over Votes,0,0,0,0,0
+Casey,A103,County Surveyor,,REP,Brandon BROWN,286,84,195,6,1
+Casey,A103,County Surveyor,,,Under Votes,42,11,28,3,0
+Casey,A103,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,A103,Magistrate,,REP,Rickie PATTEN,287,84,196,6,1
+Casey,A103,Magistrate,,,Under Votes,41,11,27,3,0
+Casey,A103,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,A103,Constable,,REP,Roger GARRETT,284,84,193,6,1
+Casey,A103,Constable,,,Under Votes,44,11,30,3,0
+Casey,A103,Constable,,,Over Votes,0,0,0,0,0
+Casey,A103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,174,48,119,6,1
+Casey,A103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,154,47,104,3,0
+Casey,A103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,A103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,166,45,114,6,1
+Casey,A103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,162,50,109,3,0
+Casey,A103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,A103,District Judge 29th Judicial District,,,Michael LOY,175,45,123,6,1
+Casey,A103,District Judge 29th Judicial District,,,Under Votes,153,50,100,3,0
+Casey,A103,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,A103,Member Board OF Education 3rd Educational District,,,Terry PRICE,166,44,115,6,1
+Casey,A103,Member Board OF Education 3rd Educational District,,,Under Votes,162,51,108,3,0
+Casey,A103,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Casey,A104,Straight Party,,REP,Republican Party,88,33,51,3,1
+Casey,A104,Straight Party,,DEM,Democratic Party,9,0,9,0,0
+Casey,A104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Casey,A104,Straight Party,,,Under Votes,63,20,41,2,0
+Casey,A104,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,A104,U.S. Senate,,REP,Andy BARR,135,52,79,3,1
+Casey,A104,U.S. Senate,,DEM,Charles BOOKER,20,1,19,0,0
+Casey,A104,U.S. Senate,,KY,Christopher CAMPBELL,3,0,2,1,0
+Casey,A104,U.S. Senate,,,Under Votes,2,0,1,1,0
+Casey,A104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,A104,Ballots Cast,,,,160,,,,
+Casey,A104,U.S. House,1,REP,James R. COMER,140,52,83,4,1
+Casey,A104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",16,1,15,0,0
+Casey,A104,U.S. House,1,,Under Votes,4,0,3,1,0
+Casey,A104,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,A104,State Representative,54,REP,Daniel B. ELLIOTT,142,50,87,4,1
+Casey,A104,State Representative,54,,Under Votes,18,3,14,1,0
+Casey,A104,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,A104,Property Valuation Administrator,,REP,Brad JOHNSON,141,50,86,4,1
+Casey,A104,Property Valuation Administrator,,,Under Votes,19,3,15,1,0
+Casey,A104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,A104,County Judge/Executive,,REP,Don CRAVENS,139,49,85,4,1
+Casey,A104,County Judge/Executive,,,Under Votes,21,4,16,1,0
+Casey,A104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,A104,County Attorney,,REP,McKinzee FRAZIER,144,51,88,4,1
+Casey,A104,County Attorney,,,Under Votes,16,2,13,1,0
+Casey,A104,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,A104,County Clerk,,REP,Bart WOODRUM,140,50,85,4,1
+Casey,A104,County Clerk,,,Under Votes,20,3,16,1,0
+Casey,A104,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,A104,Sheriff,,REP,Chad COMBS,137,49,83,4,1
+Casey,A104,Sheriff,,,Under Votes,23,4,18,1,0
+Casey,A104,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,A104,Jailer,,REP,Mike WOODRUM,140,51,84,4,1
+Casey,A104,Jailer,,,Under Votes,20,2,17,1,0
+Casey,A104,Jailer,,,Over Votes,0,0,0,0,0
+Casey,A104,Coroner,,REP,Michael W. BROWN,138,49,84,4,1
+Casey,A104,Coroner,,,Under Votes,22,4,17,1,0
+Casey,A104,Coroner,,,Over Votes,0,0,0,0,0
+Casey,A104,County Surveyor,,REP,Brandon BROWN,135,46,84,4,1
+Casey,A104,County Surveyor,,,Under Votes,25,7,17,1,0
+Casey,A104,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,A104,Magistrate,,REP,Rickie PATTEN,140,49,85,5,1
+Casey,A104,Magistrate,,,Under Votes,20,4,16,0,0
+Casey,A104,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,A104,Constable,,REP,Roger GARRETT,129,47,77,4,1
+Casey,A104,Constable,,,Under Votes,31,6,24,1,0
+Casey,A104,Constable,,,Over Votes,0,0,0,0,0
+Casey,A104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,83,27,53,3,0
+Casey,A104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,77,26,48,2,1
+Casey,A104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,A104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,82,27,52,3,0
+Casey,A104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,78,26,49,2,1
+Casey,A104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,A104,District Judge 29th Judicial District,,,Michael LOY,86,29,54,3,0
+Casey,A104,District Judge 29th Judicial District,,,Under Votes,74,24,47,2,1
+Casey,A104,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,A104,Member Board OF Education 2nd Educational District,,,Darrell BARLOW,92,31,58,3,0
+Casey,A104,Member Board OF Education 2nd Educational District,,,Under Votes,68,22,43,2,1
+Casey,A104,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Casey,A104,Mayor City OF Liberty,,,Sam HADDAD,100,34,62,4,0
+Casey,A104,Mayor City OF Liberty,,,Under Votes,60,19,39,1,1
+Casey,A104,Mayor City OF Liberty,,,Over Votes,0,0,0,0,0
+Casey,A104,City Council City OF Liberty,,,Ben BARLOW,94,32,59,3,0
+Casey,A104,City Council City OF Liberty,,,Larry F. BOWMER,62,22,36,4,0
+Casey,A104,City Council City OF Liberty,,,Robert Lewis ALLEN,82,37,44,1,0
+Casey,A104,City Council City OF Liberty,,,Bill BARLOW,78,32,43,3,0
+Casey,A104,City Council City OF Liberty,,,Brian K. BEELER,66,24,40,2,0
+Casey,A104,City Council City OF Liberty,,,Nicholas TURNER,74,30,44,0,0
+Casey,A104,City Council City OF Liberty,,,Adam ELMORE,81,25,54,2,0
+Casey,A104,City Council City OF Liberty,,,Under Votes,423,116,286,15,6
+Casey,A104,City Council City OF Liberty,,,Over Votes,0,0,0,0,0
+Casey,B101,Straight Party,,REP,Republican Party,144,38,104,0,2
+Casey,B101,Straight Party,,DEM,Democratic Party,22,10,10,2,0
+Casey,B101,Straight Party,,KY,Kentucky Party,4,1,2,1,0
+Casey,B101,Straight Party,,,Under Votes,121,36,82,3,0
+Casey,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,B101,U.S. Senate,,REP,Andy BARR,234,61,169,2,2
+Casey,B101,U.S. Senate,,DEM,Charles BOOKER,48,21,24,3,0
+Casey,B101,U.S. Senate,,KY,Christopher CAMPBELL,8,2,5,1,0
+Casey,B101,U.S. Senate,,,Under Votes,1,1,0,0,0
+Casey,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,B101,Ballots Cast,,,,291,,,,
+Casey,B101,U.S. House,1,REP,James R. COMER,242,64,174,2,2
+Casey,B101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",47,20,23,4,0
+Casey,B101,U.S. House,1,,Under Votes,2,1,1,0,0
+Casey,B101,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,B101,State Representative,54,REP,Daniel B. ELLIOTT,253,68,179,4,2
+Casey,B101,State Representative,54,,Under Votes,38,17,19,2,0
+Casey,B101,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,B101,Property Valuation Administrator,,REP,Brad JOHNSON,257,68,183,4,2
+Casey,B101,Property Valuation Administrator,,,Under Votes,34,17,15,2,0
+Casey,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,B101,County Judge/Executive,,REP,Don CRAVENS,252,69,177,4,2
+Casey,B101,County Judge/Executive,,,Under Votes,39,16,21,2,0
+Casey,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,B101,County Attorney,,REP,McKinzee FRAZIER,249,69,174,4,2
+Casey,B101,County Attorney,,,Under Votes,42,16,24,2,0
+Casey,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,B101,County Clerk,,REP,Bart WOODRUM,253,68,179,4,2
+Casey,B101,County Clerk,,,Under Votes,38,17,19,2,0
+Casey,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,B101,Sheriff,,REP,Chad COMBS,240,67,167,4,2
+Casey,B101,Sheriff,,,Under Votes,51,18,31,2,0
+Casey,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,B101,Jailer,,REP,Mike WOODRUM,252,68,178,4,2
+Casey,B101,Jailer,,,Under Votes,39,17,20,2,0
+Casey,B101,Jailer,,,Over Votes,0,0,0,0,0
+Casey,B101,Coroner,,REP,Michael W. BROWN,248,66,176,4,2
+Casey,B101,Coroner,,,Under Votes,43,19,22,2,0
+Casey,B101,Coroner,,,Over Votes,0,0,0,0,0
+Casey,B101,County Surveyor,,REP,Brandon BROWN,245,66,173,4,2
+Casey,B101,County Surveyor,,,Under Votes,46,19,25,2,0
+Casey,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,B101,Magistrate,,REP,Joey DANIEL,214,60,152,0,2
+Casey,B101,Magistrate,,DEM,John ELLIS,75,24,45,6,0
+Casey,B101,Magistrate,,,Under Votes,2,1,1,0,0
+Casey,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,B101,Constable,,REP,Ralph MONDIE,238,64,168,4,2
+Casey,B101,Constable,,,Under Votes,53,21,30,2,0
+Casey,B101,Constable,,,Over Votes,0,0,0,0,0
+Casey,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,164,40,120,4,0
+Casey,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,127,45,78,2,2
+Casey,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,164,41,119,4,0
+Casey,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,127,44,79,2,2
+Casey,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,B101,District Judge 29th Judicial District,,,Michael LOY,179,45,130,4,0
+Casey,B101,District Judge 29th Judicial District,,,Under Votes,112,40,68,2,2
+Casey,B101,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,B102,Straight Party,,REP,Republican Party,304,94,204,4,2
+Casey,B102,Straight Party,,DEM,Democratic Party,40,22,17,1,0
+Casey,B102,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Casey,B102,Straight Party,,,Under Votes,256,101,149,4,2
+Casey,B102,Straight Party,,,Over Votes,1,0,1,0,0
+Casey,B102,U.S. Senate,,REP,Andy BARR,498,173,317,5,3
+Casey,B102,U.S. Senate,,DEM,Charles BOOKER,86,36,47,2,1
+Casey,B102,U.S. Senate,,KY,Christopher CAMPBELL,8,2,4,2,0
+Casey,B102,U.S. Senate,,,Under Votes,7,6,1,0,0
+Casey,B102,U.S. Senate,,,Over Votes,2,0,2,0,0
+Casey,B102,Ballots Cast,,,,601,,,,
+Casey,B102,U.S. House,1,REP,James R. COMER,514,179,327,5,3
+Casey,B102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",82,34,43,4,1
+Casey,B102,U.S. House,1,,Under Votes,4,4,0,0,0
+Casey,B102,U.S. House,1,,Over Votes,1,0,1,0,0
+Casey,B102,State Representative,54,REP,Daniel B. ELLIOTT,520,182,327,7,4
+Casey,B102,State Representative,54,,Under Votes,81,35,44,2,0
+Casey,B102,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,B102,Property Valuation Administrator,,REP,Brad JOHNSON,519,179,329,7,4
+Casey,B102,Property Valuation Administrator,,,Under Votes,82,38,42,2,0
+Casey,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,B102,County Judge/Executive,,REP,Don CRAVENS,502,174,317,7,4
+Casey,B102,County Judge/Executive,,,Under Votes,97,43,52,2,0
+Casey,B102,County Judge/Executive,,,Over Votes,2,0,2,0,0
+Casey,B102,County Attorney,,REP,McKinzee FRAZIER,503,176,316,7,4
+Casey,B102,County Attorney,,,Under Votes,98,41,55,2,0
+Casey,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,B102,County Clerk,,REP,Bart WOODRUM,511,175,325,7,4
+Casey,B102,County Clerk,,,Under Votes,90,42,46,2,0
+Casey,B102,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,B102,Sheriff,,REP,Chad COMBS,512,179,322,7,4
+Casey,B102,Sheriff,,,Under Votes,89,38,49,2,0
+Casey,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,B102,Jailer,,REP,Mike WOODRUM,498,173,314,7,4
+Casey,B102,Jailer,,,Under Votes,103,44,57,2,0
+Casey,B102,Jailer,,,Over Votes,0,0,0,0,0
+Casey,B102,Coroner,,REP,Michael W. BROWN,494,171,312,7,4
+Casey,B102,Coroner,,,Under Votes,107,46,59,2,0
+Casey,B102,Coroner,,,Over Votes,0,0,0,0,0
+Casey,B102,County Surveyor,,REP,Brandon BROWN,500,177,312,7,4
+Casey,B102,County Surveyor,,,Under Votes,101,40,59,2,0
+Casey,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,B102,Magistrate,,REP,Joey DANIEL,440,145,288,4,3
+Casey,B102,Magistrate,,DEM,John ELLIS,153,70,77,5,1
+Casey,B102,Magistrate,,,Under Votes,8,2,6,0,0
+Casey,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,B102,Constable,,REP,Ralph MONDIE,492,170,311,7,4
+Casey,B102,Constable,,,Under Votes,109,47,60,2,0
+Casey,B102,Constable,,,Over Votes,0,0,0,0,0
+Casey,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,322,116,198,7,1
+Casey,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,278,101,172,2,3
+Casey,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,1,0,1,0,0
+Casey,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,321,114,200,6,1
+Casey,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,280,103,171,3,3
+Casey,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,B102,District Judge 29th Judicial District,,,Michael LOY,342,123,212,6,1
+Casey,B102,District Judge 29th Judicial District,,,Under Votes,259,94,159,3,3
+Casey,B102,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,B102,Member Board OF Education 2nd Educational District,,,Darrell BARLOW,377,139,231,6,1
+Casey,B102,Member Board OF Education 2nd Educational District,,,Under Votes,224,78,140,3,3
+Casey,B102,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Casey,B103,Straight Party,,REP,Republican Party,98,33,62,1,2
+Casey,B103,Straight Party,,DEM,Democratic Party,31,11,14,6,0
+Casey,B103,Straight Party,,KY,Kentucky Party,1,1,0,0,0
+Casey,B103,Straight Party,,,Under Votes,118,51,60,7,0
+Casey,B103,Straight Party,,,Over Votes,1,0,1,0,0
+Casey,B103,U.S. Senate,,REP,Andy BARR,165,57,104,2,2
+Casey,B103,U.S. Senate,,DEM,Charles BOOKER,77,37,28,12,0
+Casey,B103,U.S. Senate,,KY,Christopher CAMPBELL,5,2,3,0,0
+Casey,B103,U.S. Senate,,,Under Votes,2,0,2,0,0
+Casey,B103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,B103,Ballots Cast,,,,249,,,,
+Casey,B103,U.S. House,1,REP,James R. COMER,174,60,110,2,2
+Casey,B103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",72,35,25,12,0
+Casey,B103,U.S. House,1,,Under Votes,3,1,2,0,0
+Casey,B103,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,B103,State Representative,54,REP,Daniel B. ELLIOTT,188,63,116,7,2
+Casey,B103,State Representative,54,,Under Votes,61,33,21,7,0
+Casey,B103,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,B103,Property Valuation Administrator,,REP,Brad JOHNSON,182,62,111,7,2
+Casey,B103,Property Valuation Administrator,,,Under Votes,67,34,26,7,0
+Casey,B103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,B103,County Judge/Executive,,REP,Don CRAVENS,183,64,111,6,2
+Casey,B103,County Judge/Executive,,,Under Votes,66,32,26,8,0
+Casey,B103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,B103,County Attorney,,REP,McKinzee FRAZIER,188,65,114,7,2
+Casey,B103,County Attorney,,,Under Votes,61,31,23,7,0
+Casey,B103,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,B103,County Clerk,,REP,Bart WOODRUM,188,68,112,6,2
+Casey,B103,County Clerk,,,Under Votes,61,28,25,8,0
+Casey,B103,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,B103,Sheriff,,REP,Chad COMBS,182,63,111,6,2
+Casey,B103,Sheriff,,,Under Votes,67,33,26,8,0
+Casey,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,B103,Jailer,,REP,Mike WOODRUM,189,64,116,7,2
+Casey,B103,Jailer,,,Under Votes,60,32,21,7,0
+Casey,B103,Jailer,,,Over Votes,0,0,0,0,0
+Casey,B103,Coroner,,REP,Michael W. BROWN,186,61,116,7,2
+Casey,B103,Coroner,,,Under Votes,63,35,21,7,0
+Casey,B103,Coroner,,,Over Votes,0,0,0,0,0
+Casey,B103,County Surveyor,,REP,Brandon BROWN,183,60,114,7,2
+Casey,B103,County Surveyor,,,Under Votes,66,36,23,7,0
+Casey,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,B103,Magistrate,,REP,Joey DANIEL,108,34,72,0,2
+Casey,B103,Magistrate,,DEM,John ELLIS,139,61,64,14,0
+Casey,B103,Magistrate,,,Under Votes,2,1,1,0,0
+Casey,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,B103,Constable,,REP,Ralph MONDIE,183,60,114,7,2
+Casey,B103,Constable,,,Under Votes,66,36,23,7,0
+Casey,B103,Constable,,,Over Votes,0,0,0,0,0
+Casey,B103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,132,44,75,11,2
+Casey,B103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,117,52,62,3,0
+Casey,B103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,B103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,130,40,77,11,2
+Casey,B103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,119,56,60,3,0
+Casey,B103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,B103,District Judge 29th Judicial District,,,Michael LOY,132,42,77,11,2
+Casey,B103,District Judge 29th Judicial District,,,Under Votes,117,54,60,3,0
+Casey,B103,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,C101,Straight Party,,REP,Republican Party,130,41,87,2,0
+Casey,C101,Straight Party,,DEM,Democratic Party,32,10,22,0,0
+Casey,C101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Casey,C101,Straight Party,,,Under Votes,122,31,88,2,1
+Casey,C101,Straight Party,,,Over Votes,1,0,1,0,0
+Casey,C101,U.S. Senate,,REP,Andy BARR,200,55,143,2,0
+Casey,C101,U.S. Senate,,DEM,Charles BOOKER,78,26,49,2,1
+Casey,C101,U.S. Senate,,KY,Christopher CAMPBELL,4,1,3,0,0
+Casey,C101,U.S. Senate,,,Under Votes,3,0,3,0,0
+Casey,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,C101,Ballots Cast,,,,285,,,,
+Casey,C101,U.S. House,1,REP,James R. COMER,212,57,153,2,0
+Casey,C101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",69,24,42,2,1
+Casey,C101,U.S. House,1,,Under Votes,4,1,3,0,0
+Casey,C101,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,C101,State Representative,54,REP,Daniel B. ELLIOTT,224,58,163,3,0
+Casey,C101,State Representative,54,,Under Votes,61,24,35,1,1
+Casey,C101,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,C101,Property Valuation Administrator,,REP,Brad JOHNSON,235,64,167,4,0
+Casey,C101,Property Valuation Administrator,,,Under Votes,50,18,31,0,1
+Casey,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,C101,County Judge/Executive,,REP,Don CRAVENS,227,59,164,4,0
+Casey,C101,County Judge/Executive,,,Under Votes,58,23,34,0,1
+Casey,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,C101,County Attorney,,REP,McKinzee FRAZIER,235,63,168,4,0
+Casey,C101,County Attorney,,,Under Votes,50,19,30,0,1
+Casey,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,C101,County Clerk,,REP,Bart WOODRUM,230,64,162,4,0
+Casey,C101,County Clerk,,,Under Votes,55,18,36,0,1
+Casey,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,C101,Sheriff,,REP,Chad COMBS,229,64,162,3,0
+Casey,C101,Sheriff,,,Under Votes,56,18,36,1,1
+Casey,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,C101,Jailer,,REP,Mike WOODRUM,227,61,162,4,0
+Casey,C101,Jailer,,,Under Votes,58,21,36,0,1
+Casey,C101,Jailer,,,Over Votes,0,0,0,0,0
+Casey,C101,Coroner,,REP,Michael W. BROWN,225,60,161,4,0
+Casey,C101,Coroner,,,Under Votes,60,22,37,0,1
+Casey,C101,Coroner,,,Over Votes,0,0,0,0,0
+Casey,C101,County Surveyor,,REP,Brandon BROWN,217,58,156,3,0
+Casey,C101,County Surveyor,,,Under Votes,68,24,42,1,1
+Casey,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,C101,Magistrate,,REP,Brent WARE,228,61,163,4,0
+Casey,C101,Magistrate,,,Under Votes,57,21,35,0,1
+Casey,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,C101,Constable,,REP,Mike COOLEY,210,54,153,3,0
+Casey,C101,Constable,,,Under Votes,75,28,45,1,1
+Casey,C101,Constable,,,Over Votes,0,0,0,0,0
+Casey,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,141,30,106,4,1
+Casey,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,144,52,92,0,0
+Casey,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,130,23,103,3,1
+Casey,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,155,59,95,1,0
+Casey,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,C101,District Judge 29th Judicial District,,,Michael LOY,148,30,114,3,1
+Casey,C101,District Judge 29th Judicial District,,,Under Votes,137,52,84,1,0
+Casey,C101,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,C102,Straight Party,,REP,Republican Party,268,84,178,3,3
+Casey,C102,Straight Party,,DEM,Democratic Party,21,6,13,1,1
+Casey,C102,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Casey,C102,Straight Party,,,Under Votes,149,50,95,3,1
+Casey,C102,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,C102,U.S. Senate,,REP,Andy BARR,370,112,251,3,4
+Casey,C102,U.S. Senate,,DEM,Charles BOOKER,62,26,31,4,1
+Casey,C102,U.S. Senate,,KY,Christopher CAMPBELL,5,2,3,0,0
+Casey,C102,U.S. Senate,,,Under Votes,1,0,1,0,0
+Casey,C102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,C102,Ballots Cast,,,,438,,,,
+Casey,C102,U.S. House,1,REP,James R. COMER,379,116,257,4,2
+Casey,C102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",57,23,28,3,3
+Casey,C102,U.S. House,1,,Under Votes,2,1,1,0,0
+Casey,C102,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,C102,State Representative,54,REP,Daniel B. ELLIOTT,394,121,265,4,4
+Casey,C102,State Representative,54,,Under Votes,44,19,21,3,1
+Casey,C102,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,C102,Property Valuation Administrator,,REP,Brad JOHNSON,397,120,268,5,4
+Casey,C102,Property Valuation Administrator,,,Under Votes,41,20,18,2,1
+Casey,C102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,C102,County Judge/Executive,,REP,Don CRAVENS,392,122,261,5,4
+Casey,C102,County Judge/Executive,,,Under Votes,46,18,25,2,1
+Casey,C102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,C102,County Attorney,,REP,McKinzee FRAZIER,398,124,265,5,4
+Casey,C102,County Attorney,,,Under Votes,40,16,21,2,1
+Casey,C102,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,C102,County Clerk,,REP,Bart WOODRUM,399,124,266,5,4
+Casey,C102,County Clerk,,,Under Votes,39,16,20,2,1
+Casey,C102,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,C102,Sheriff,,REP,Chad COMBS,388,122,257,5,4
+Casey,C102,Sheriff,,,Under Votes,50,18,29,2,1
+Casey,C102,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,C102,Jailer,,REP,Mike WOODRUM,391,120,262,5,4
+Casey,C102,Jailer,,,Under Votes,47,20,24,2,1
+Casey,C102,Jailer,,,Over Votes,0,0,0,0,0
+Casey,C102,Coroner,,REP,Michael W. BROWN,394,122,263,5,4
+Casey,C102,Coroner,,,Under Votes,44,18,23,2,1
+Casey,C102,Coroner,,,Over Votes,0,0,0,0,0
+Casey,C102,County Surveyor,,REP,Brandon BROWN,390,119,262,5,4
+Casey,C102,County Surveyor,,,Under Votes,48,21,24,2,1
+Casey,C102,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,C102,Magistrate,,REP,Brent WARE,400,124,267,5,4
+Casey,C102,Magistrate,,,Under Votes,38,16,19,2,1
+Casey,C102,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,C102,Constable,,REP,Mike COOLEY,374,111,254,5,4
+Casey,C102,Constable,,,Under Votes,63,29,31,2,1
+Casey,C102,Constable,,,Over Votes,1,0,1,0,0
+Casey,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,237,69,161,4,3
+Casey,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,201,71,125,3,2
+Casey,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,233,65,161,4,3
+Casey,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,205,75,125,3,2
+Casey,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,C102,District Judge 29th Judicial District,,,Michael LOY,237,68,162,4,3
+Casey,C102,District Judge 29th Judicial District,,,Under Votes,201,72,124,3,2
+Casey,C102,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,C102,Member Board OF Education 4th Educational District (unexpired Term),,,Tim CHILDERS,263,72,184,4,3
+Casey,C102,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,174,68,101,3,2
+Casey,C102,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,1,0,1,0,0
+Casey,C103,Straight Party,,REP,Republican Party,140,35,103,2,0
+Casey,C103,Straight Party,,DEM,Democratic Party,16,3,12,1,0
+Casey,C103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Casey,C103,Straight Party,,,Under Votes,86,15,70,1,0
+Casey,C103,Straight Party,,,Over Votes,1,0,1,0,0
+Casey,C103,U.S. Senate,,REP,Andy BARR,216,50,163,3,0
+Casey,C103,U.S. Senate,,DEM,Charles BOOKER,23,3,19,1,0
+Casey,C103,U.S. Senate,,KY,Christopher CAMPBELL,3,0,3,0,0
+Casey,C103,U.S. Senate,,,Under Votes,1,0,1,0,0
+Casey,C103,U.S. Senate,,,Over Votes,1,0,1,0,0
+Casey,C103,Ballots Cast,,,,244,,,,
+Casey,C103,U.S. House,1,REP,James R. COMER,222,50,169,3,0
+Casey,C103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",22,3,18,1,0
+Casey,C103,U.S. House,1,,Under Votes,0,0,0,0,0
+Casey,C103,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,C103,State Representative,54,REP,Daniel B. ELLIOTT,225,48,174,3,0
+Casey,C103,State Representative,54,,Under Votes,19,5,13,1,0
+Casey,C103,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,C103,Property Valuation Administrator,,REP,Brad JOHNSON,223,48,172,3,0
+Casey,C103,Property Valuation Administrator,,,Under Votes,21,5,15,1,0
+Casey,C103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,C103,County Judge/Executive,,REP,Don CRAVENS,224,48,173,3,0
+Casey,C103,County Judge/Executive,,,Under Votes,20,5,14,1,0
+Casey,C103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,C103,County Attorney,,REP,McKinzee FRAZIER,222,48,171,3,0
+Casey,C103,County Attorney,,,Under Votes,22,5,16,1,0
+Casey,C103,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,C103,County Clerk,,REP,Bart WOODRUM,224,48,173,3,0
+Casey,C103,County Clerk,,,Under Votes,20,5,14,1,0
+Casey,C103,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,C103,Sheriff,,REP,Chad COMBS,222,47,172,3,0
+Casey,C103,Sheriff,,,Under Votes,21,6,14,1,0
+Casey,C103,Sheriff,,,Over Votes,1,0,1,0,0
+Casey,C103,Jailer,,REP,Mike WOODRUM,219,46,170,3,0
+Casey,C103,Jailer,,,Under Votes,25,7,17,1,0
+Casey,C103,Jailer,,,Over Votes,0,0,0,0,0
+Casey,C103,Coroner,,REP,Michael W. BROWN,222,46,173,3,0
+Casey,C103,Coroner,,,Under Votes,22,7,14,1,0
+Casey,C103,Coroner,,,Over Votes,0,0,0,0,0
+Casey,C103,County Surveyor,,REP,Brandon BROWN,220,46,171,3,0
+Casey,C103,County Surveyor,,,Under Votes,24,7,16,1,0
+Casey,C103,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,C103,Magistrate,,REP,Brent WARE,225,48,174,3,0
+Casey,C103,Magistrate,,,Under Votes,19,5,13,1,0
+Casey,C103,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,C103,Constable,,REP,Mike COOLEY,211,46,162,3,0
+Casey,C103,Constable,,,Under Votes,33,7,25,1,0
+Casey,C103,Constable,,,Over Votes,0,0,0,0,0
+Casey,C103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,123,25,97,1,0
+Casey,C103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,121,28,90,3,0
+Casey,C103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,C103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,123,25,97,1,0
+Casey,C103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,121,28,90,3,0
+Casey,C103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,C103,District Judge 29th Judicial District,,,Michael LOY,128,26,101,1,0
+Casey,C103,District Judge 29th Judicial District,,,Under Votes,116,27,86,3,0
+Casey,C103,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,C103,Member Board OF Education 4th Educational District (unexpired Term),,,Tim CHILDERS,140,31,108,1,0
+Casey,C103,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,104,22,79,3,0
+Casey,C103,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Casey,C104,Straight Party,,REP,Republican Party,75,21,52,1,1
+Casey,C104,Straight Party,,DEM,Democratic Party,19,6,13,0,0
+Casey,C104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Casey,C104,Straight Party,,,Under Votes,103,41,61,1,0
+Casey,C104,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,C104,U.S. Senate,,REP,Andy BARR,143,48,93,1,1
+Casey,C104,U.S. Senate,,DEM,Charles BOOKER,45,19,25,1,0
+Casey,C104,U.S. Senate,,KY,Christopher CAMPBELL,5,1,4,0,0
+Casey,C104,U.S. Senate,,,Under Votes,4,0,4,0,0
+Casey,C104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,C104,Ballots Cast,,,,197,,,,
+Casey,C104,U.S. House,1,REP,James R. COMER,150,49,99,1,1
+Casey,C104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",42,18,23,1,0
+Casey,C104,U.S. House,1,,Under Votes,5,1,4,0,0
+Casey,C104,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,C104,State Representative,54,REP,Daniel B. ELLIOTT,151,49,100,1,1
+Casey,C104,State Representative,54,,Under Votes,46,19,26,1,0
+Casey,C104,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,C104,Property Valuation Administrator,,REP,Brad JOHNSON,154,49,103,1,1
+Casey,C104,Property Valuation Administrator,,,Under Votes,43,19,23,1,0
+Casey,C104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,C104,County Judge/Executive,,REP,Don CRAVENS,153,49,102,1,1
+Casey,C104,County Judge/Executive,,,Under Votes,43,18,24,1,0
+Casey,C104,County Judge/Executive,,,Over Votes,1,1,0,0,0
+Casey,C104,County Attorney,,REP,McKinzee FRAZIER,159,52,105,1,1
+Casey,C104,County Attorney,,,Under Votes,38,16,21,1,0
+Casey,C104,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,C104,County Clerk,,REP,Bart WOODRUM,150,47,101,1,1
+Casey,C104,County Clerk,,,Under Votes,47,21,25,1,0
+Casey,C104,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,C104,Sheriff,,REP,Chad COMBS,144,49,93,1,1
+Casey,C104,Sheriff,,,Under Votes,53,19,33,1,0
+Casey,C104,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,C104,Jailer,,REP,Mike WOODRUM,147,47,98,1,1
+Casey,C104,Jailer,,,Under Votes,50,21,28,1,0
+Casey,C104,Jailer,,,Over Votes,0,0,0,0,0
+Casey,C104,Coroner,,REP,Michael W. BROWN,151,49,100,1,1
+Casey,C104,Coroner,,,Under Votes,46,19,26,1,0
+Casey,C104,Coroner,,,Over Votes,0,0,0,0,0
+Casey,C104,County Surveyor,,REP,Brandon BROWN,148,49,97,1,1
+Casey,C104,County Surveyor,,,Under Votes,49,19,29,1,0
+Casey,C104,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,C104,Magistrate,,REP,Brent WARE,157,54,101,1,1
+Casey,C104,Magistrate,,,Under Votes,40,14,25,1,0
+Casey,C104,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,C104,Constable,,REP,Mike COOLEY,142,49,91,1,1
+Casey,C104,Constable,,,Under Votes,55,19,35,1,0
+Casey,C104,Constable,,,Over Votes,0,0,0,0,0
+Casey,C104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,102,32,68,1,1
+Casey,C104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,95,36,58,1,0
+Casey,C104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,C104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,96,31,63,1,1
+Casey,C104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,101,37,63,1,0
+Casey,C104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,C104,District Judge 29th Judicial District,,,Michael LOY,111,37,72,1,1
+Casey,C104,District Judge 29th Judicial District,,,Under Votes,86,31,54,1,0
+Casey,C104,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,C104,Member Board OF Education 3rd Educational District,,,Terry PRICE,106,36,68,1,1
+Casey,C104,Member Board OF Education 3rd Educational District,,,Under Votes,91,32,58,1,0
+Casey,C104,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Casey,C104,Mayor City OF Liberty,,,Sam HADDAD,128,41,84,2,1
+Casey,C104,Mayor City OF Liberty,,,Under Votes,69,27,42,0,0
+Casey,C104,Mayor City OF Liberty,,,Over Votes,0,0,0,0,0
+Casey,C104,City Council City OF Liberty,,,Ben BARLOW,113,40,72,1,0
+Casey,C104,City Council City OF Liberty,,,Larry F. BOWMER,73,27,45,1,0
+Casey,C104,City Council City OF Liberty,,,Robert Lewis ALLEN,70,28,42,0,0
+Casey,C104,City Council City OF Liberty,,,Bill BARLOW,86,34,50,1,1
+Casey,C104,City Council City OF Liberty,,,Brian K. BEELER,89,32,55,2,0
+Casey,C104,City Council City OF Liberty,,,Nicholas TURNER,83,27,55,1,0
+Casey,C104,City Council City OF Liberty,,,Adam ELMORE,106,37,67,2,0
+Casey,C104,City Council City OF Liberty,,,Under Votes,562,183,370,4,5
+Casey,C104,City Council City OF Liberty,,,Over Votes,0,0,0,0,0
+Casey,D101,Straight Party,,REP,Republican Party,200,62,137,1,0
+Casey,D101,Straight Party,,DEM,Democratic Party,27,7,19,1,0
+Casey,D101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Casey,D101,Straight Party,,,Under Votes,179,30,143,5,1
+Casey,D101,Straight Party,,,Over Votes,1,0,1,0,0
+Casey,D101,U.S. Senate,,REP,Andy BARR,342,82,255,4,1
+Casey,D101,U.S. Senate,,DEM,Charles BOOKER,55,16,36,3,0
+Casey,D101,U.S. Senate,,KY,Christopher CAMPBELL,7,1,6,0,0
+Casey,D101,U.S. Senate,,,Under Votes,3,0,3,0,0
+Casey,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,D101,Ballots Cast,,,,407,,,,
+Casey,D101,U.S. House,1,REP,James R. COMER,350,82,263,4,1
+Casey,D101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",52,16,33,3,0
+Casey,D101,U.S. House,1,,Under Votes,4,1,3,0,0
+Casey,D101,U.S. House,1,,Over Votes,1,0,1,0,0
+Casey,D101,State Representative,54,REP,Daniel B. ELLIOTT,341,84,250,6,1
+Casey,D101,State Representative,54,,Under Votes,66,15,50,1,0
+Casey,D101,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,D101,Property Valuation Administrator,,REP,Brad JOHNSON,338,82,249,6,1
+Casey,D101,Property Valuation Administrator,,,Under Votes,68,17,50,1,0
+Casey,D101,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Casey,D101,County Judge/Executive,,REP,Don CRAVENS,332,80,245,6,1
+Casey,D101,County Judge/Executive,,,Under Votes,75,19,55,1,0
+Casey,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,D101,County Attorney,,REP,McKinzee FRAZIER,339,82,250,6,1
+Casey,D101,County Attorney,,,Under Votes,68,17,50,1,0
+Casey,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,D101,County Clerk,,REP,Bart WOODRUM,338,80,251,6,1
+Casey,D101,County Clerk,,,Under Votes,69,19,49,1,0
+Casey,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,D101,Sheriff,,REP,Chad COMBS,335,82,246,6,1
+Casey,D101,Sheriff,,,Under Votes,72,17,54,1,0
+Casey,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,D101,Jailer,,REP,Mike WOODRUM,339,82,250,6,1
+Casey,D101,Jailer,,,Under Votes,68,17,50,1,0
+Casey,D101,Jailer,,,Over Votes,0,0,0,0,0
+Casey,D101,Coroner,,REP,Michael W. BROWN,336,81,248,6,1
+Casey,D101,Coroner,,,Under Votes,71,18,52,1,0
+Casey,D101,Coroner,,,Over Votes,0,0,0,0,0
+Casey,D101,County Surveyor,,REP,Brandon BROWN,332,81,244,6,1
+Casey,D101,County Surveyor,,,Under Votes,75,18,56,1,0
+Casey,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,D101,Magistrate,,REP,Troy SANDERS,325,79,239,6,1
+Casey,D101,Magistrate,,,Under Votes,82,20,61,1,0
+Casey,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,D101,Constable,,REP,James Earl LYNN JR.,317,78,233,5,1
+Casey,D101,Constable,,,Under Votes,90,21,67,2,0
+Casey,D101,Constable,,,Over Votes,0,0,0,0,0
+Casey,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,197,35,156,5,1
+Casey,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,210,64,144,2,0
+Casey,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,186,32,148,5,1
+Casey,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,221,67,152,2,0
+Casey,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,D101,District Judge 29th Judicial District,,,Michael LOY,208,39,163,5,1
+Casey,D101,District Judge 29th Judicial District,,,Under Votes,199,60,137,2,0
+Casey,D101,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Tim CHILDERS,210,34,170,5,1
+Casey,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,197,65,130,2,0
+Casey,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Casey,D102,Straight Party,,REP,Republican Party,104,18,82,1,3
+Casey,D102,Straight Party,,DEM,Democratic Party,14,5,9,0,0
+Casey,D102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Casey,D102,Straight Party,,,Under Votes,75,22,51,2,0
+Casey,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,D102,U.S. Senate,,REP,Andy BARR,151,35,110,3,3
+Casey,D102,U.S. Senate,,DEM,Charles BOOKER,36,10,26,0,0
+Casey,D102,U.S. Senate,,KY,Christopher CAMPBELL,6,0,6,0,0
+Casey,D102,U.S. Senate,,,Under Votes,1,0,1,0,0
+Casey,D102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,D102,Ballots Cast,,,,194,,,,
+Casey,D102,U.S. House,1,REP,James R. COMER,155,35,114,3,3
+Casey,D102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",37,10,27,0,0
+Casey,D102,U.S. House,1,,Under Votes,2,0,2,0,0
+Casey,D102,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,D102,State Representative,54,REP,Daniel B. ELLIOTT,158,33,119,3,3
+Casey,D102,State Representative,54,,Under Votes,36,12,24,0,0
+Casey,D102,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,D102,Property Valuation Administrator,,REP,Brad JOHNSON,162,35,121,3,3
+Casey,D102,Property Valuation Administrator,,,Under Votes,32,10,22,0,0
+Casey,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,D102,County Judge/Executive,,REP,Don CRAVENS,166,36,124,3,3
+Casey,D102,County Judge/Executive,,,Under Votes,28,9,19,0,0
+Casey,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,D102,County Attorney,,REP,McKinzee FRAZIER,166,37,123,3,3
+Casey,D102,County Attorney,,,Under Votes,28,8,20,0,0
+Casey,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,D102,County Clerk,,REP,Bart WOODRUM,164,37,121,3,3
+Casey,D102,County Clerk,,,Under Votes,30,8,22,0,0
+Casey,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,D102,Sheriff,,REP,Chad COMBS,156,33,117,3,3
+Casey,D102,Sheriff,,,Under Votes,38,12,26,0,0
+Casey,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,D102,Jailer,,REP,Mike WOODRUM,161,37,118,3,3
+Casey,D102,Jailer,,,Under Votes,33,8,25,0,0
+Casey,D102,Jailer,,,Over Votes,0,0,0,0,0
+Casey,D102,Coroner,,REP,Michael W. BROWN,162,36,120,3,3
+Casey,D102,Coroner,,,Under Votes,32,9,23,0,0
+Casey,D102,Coroner,,,Over Votes,0,0,0,0,0
+Casey,D102,County Surveyor,,REP,Brandon BROWN,156,35,115,3,3
+Casey,D102,County Surveyor,,,Under Votes,38,10,28,0,0
+Casey,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,D102,Magistrate,,REP,Troy SANDERS,157,34,117,3,3
+Casey,D102,Magistrate,,,Under Votes,37,11,26,0,0
+Casey,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,D102,Constable,,REP,James Earl LYNN JR.,156,34,116,3,3
+Casey,D102,Constable,,,Under Votes,38,11,27,0,0
+Casey,D102,Constable,,,Over Votes,0,0,0,0,0
+Casey,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,104,26,75,2,1
+Casey,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,90,19,68,1,2
+Casey,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,104,26,75,2,1
+Casey,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,90,19,68,1,2
+Casey,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,D102,District Judge 29th Judicial District,,,Michael LOY,116,31,82,2,1
+Casey,D102,District Judge 29th Judicial District,,,Under Votes,77,14,60,1,2
+Casey,D102,District Judge 29th Judicial District,,,Over Votes,1,0,1,0,0
+Casey,D103,Straight Party,,REP,Republican Party,182,58,120,4,0
+Casey,D103,Straight Party,,DEM,Democratic Party,17,1,16,0,0
+Casey,D103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Casey,D103,Straight Party,,,Under Votes,109,36,67,5,1
+Casey,D103,Straight Party,,,Over Votes,0,0,0,0,0
+Casey,D103,U.S. Senate,,REP,Andy BARR,260,82,170,7,1
+Casey,D103,U.S. Senate,,DEM,Charles BOOKER,43,12,29,2,0
+Casey,D103,U.S. Senate,,KY,Christopher CAMPBELL,4,1,3,0,0
+Casey,D103,U.S. Senate,,,Under Votes,2,0,2,0,0
+Casey,D103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Casey,D103,Ballots Cast,,,,309,,,,
+Casey,D103,U.S. House,1,REP,James R. COMER,268,86,174,7,1
+Casey,D103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",38,8,28,2,0
+Casey,D103,U.S. House,1,,Under Votes,3,1,2,0,0
+Casey,D103,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,D103,State Representative,54,REP,Daniel B. ELLIOTT,271,84,178,9,0
+Casey,D103,State Representative,54,,Under Votes,38,11,26,0,1
+Casey,D103,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,D103,Property Valuation Administrator,,REP,Brad JOHNSON,276,82,184,9,1
+Casey,D103,Property Valuation Administrator,,,Under Votes,33,13,20,0,0
+Casey,D103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,D103,County Judge/Executive,,REP,Don CRAVENS,270,82,179,9,0
+Casey,D103,County Judge/Executive,,,Under Votes,39,13,25,0,1
+Casey,D103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,D103,County Attorney,,REP,McKinzee FRAZIER,276,85,182,9,0
+Casey,D103,County Attorney,,,Under Votes,33,10,22,0,1
+Casey,D103,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,D103,County Clerk,,REP,Bart WOODRUM,266,80,177,9,0
+Casey,D103,County Clerk,,,Under Votes,43,15,27,0,1
+Casey,D103,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,D103,Sheriff,,REP,Chad COMBS,262,82,170,9,1
+Casey,D103,Sheriff,,,Under Votes,47,13,34,0,0
+Casey,D103,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,D103,Jailer,,REP,Mike WOODRUM,256,79,168,9,0
+Casey,D103,Jailer,,,Under Votes,53,16,36,0,1
+Casey,D103,Jailer,,,Over Votes,0,0,0,0,0
+Casey,D103,Coroner,,REP,Michael W. BROWN,269,80,179,9,1
+Casey,D103,Coroner,,,Under Votes,40,15,25,0,0
+Casey,D103,Coroner,,,Over Votes,0,0,0,0,0
+Casey,D103,County Surveyor,,REP,Brandon BROWN,265,79,177,9,0
+Casey,D103,County Surveyor,,,Under Votes,44,16,27,0,1
+Casey,D103,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,D103,Magistrate,,REP,Troy SANDERS,265,82,174,9,0
+Casey,D103,Magistrate,,,Under Votes,44,13,30,0,1
+Casey,D103,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,D103,Constable,,REP,James Earl LYNN JR.,259,78,171,9,1
+Casey,D103,Constable,,,Under Votes,50,17,33,0,0
+Casey,D103,Constable,,,Over Votes,0,0,0,0,0
+Casey,D103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,142,40,97,5,0
+Casey,D103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,167,55,107,4,1
+Casey,D103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,D103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,142,42,95,5,0
+Casey,D103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,167,53,109,4,1
+Casey,D103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,D103,District Judge 29th Judicial District,,,Michael LOY,155,43,106,6,0
+Casey,D103,District Judge 29th Judicial District,,,Under Votes,154,52,98,3,1
+Casey,D103,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,D103,Member Board OF Education 3rd Educational District,,,Terry PRICE,147,43,99,5,0
+Casey,D103,Member Board OF Education 3rd Educational District,,,Under Votes,162,52,105,4,1
+Casey,D103,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Casey,D104,Straight Party,,REP,Republican Party,39,17,19,1,2
+Casey,D104,Straight Party,,DEM,Democratic Party,10,4,4,2,0
+Casey,D104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Casey,D104,Straight Party,,,Under Votes,65,30,32,2,1
+Casey,D104,Straight Party,,,Over Votes,1,0,1,0,0
+Casey,D104,U.S. Senate,,REP,Andy BARR,84,39,39,3,3
+Casey,D104,U.S. Senate,,DEM,Charles BOOKER,25,8,15,2,0
+Casey,D104,U.S. Senate,,KY,Christopher CAMPBELL,3,3,0,0,0
+Casey,D104,U.S. Senate,,,Under Votes,2,1,1,0,0
+Casey,D104,U.S. Senate,,,Over Votes,1,0,1,0,0
+Casey,D104,Ballots Cast,,,,115,,,,
+Casey,D104,U.S. House,1,REP,James R. COMER,91,39,46,3,3
+Casey,D104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",22,10,10,2,0
+Casey,D104,U.S. House,1,,Under Votes,2,2,0,0,0
+Casey,D104,U.S. House,1,,Over Votes,0,0,0,0,0
+Casey,D104,State Representative,54,REP,Daniel B. ELLIOTT,83,33,45,2,3
+Casey,D104,State Representative,54,,Under Votes,32,18,11,3,0
+Casey,D104,State Representative,54,,Over Votes,0,0,0,0,0
+Casey,D104,Property Valuation Administrator,,REP,Brad JOHNSON,94,38,50,3,3
+Casey,D104,Property Valuation Administrator,,,Under Votes,21,13,6,2,0
+Casey,D104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Casey,D104,County Judge/Executive,,REP,Don CRAVENS,92,40,46,3,3
+Casey,D104,County Judge/Executive,,,Under Votes,23,11,10,2,0
+Casey,D104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Casey,D104,County Attorney,,REP,McKinzee FRAZIER,94,41,48,2,3
+Casey,D104,County Attorney,,,Under Votes,21,10,8,3,0
+Casey,D104,County Attorney,,,Over Votes,0,0,0,0,0
+Casey,D104,County Clerk,,REP,Bart WOODRUM,90,37,47,3,3
+Casey,D104,County Clerk,,,Under Votes,25,14,9,2,0
+Casey,D104,County Clerk,,,Over Votes,0,0,0,0,0
+Casey,D104,Sheriff,,REP,Chad COMBS,87,37,45,3,2
+Casey,D104,Sheriff,,,Under Votes,28,14,11,2,1
+Casey,D104,Sheriff,,,Over Votes,0,0,0,0,0
+Casey,D104,Jailer,,REP,Mike WOODRUM,90,39,46,2,3
+Casey,D104,Jailer,,,Under Votes,25,12,10,3,0
+Casey,D104,Jailer,,,Over Votes,0,0,0,0,0
+Casey,D104,Coroner,,REP,Michael W. BROWN,88,36,47,2,3
+Casey,D104,Coroner,,,Under Votes,27,15,9,3,0
+Casey,D104,Coroner,,,Over Votes,0,0,0,0,0
+Casey,D104,County Surveyor,,REP,Brandon BROWN,85,34,46,2,3
+Casey,D104,County Surveyor,,,Under Votes,30,17,10,3,0
+Casey,D104,County Surveyor,,,Over Votes,0,0,0,0,0
+Casey,D104,Magistrate,,REP,Troy SANDERS,84,33,46,2,3
+Casey,D104,Magistrate,,,Under Votes,31,18,10,3,0
+Casey,D104,Magistrate,,,Over Votes,0,0,0,0,0
+Casey,D104,Constable,,REP,James Earl LYNN JR.,74,28,41,2,3
+Casey,D104,Constable,,,Under Votes,41,23,15,3,0
+Casey,D104,Constable,,,Over Votes,0,0,0,0,0
+Casey,D104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,56,22,31,2,1
+Casey,D104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,59,29,25,3,2
+Casey,D104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Casey,D104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,46,16,27,2,1
+Casey,D104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,69,35,29,3,2
+Casey,D104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Casey,D104,District Judge 29th Judicial District,,,Michael LOY,59,23,33,2,1
+Casey,D104,District Judge 29th Judicial District,,,Under Votes,56,28,23,3,2
+Casey,D104,District Judge 29th Judicial District,,,Over Votes,0,0,0,0,0
+Casey,D104,Member Board OF Education 3rd Educational District,,,Terry PRICE,56,22,31,2,1
+Casey,D104,Member Board OF Education 3rd Educational District,,,Under Votes,59,29,25,3,2
+Casey,D104,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Casey,D104,Mayor City OF Liberty,,,Sam HADDAD,71,28,36,4,3
+Casey,D104,Mayor City OF Liberty,,,Under Votes,44,23,20,1,0
+Casey,D104,Mayor City OF Liberty,,,Over Votes,0,0,0,0,0
+Casey,D104,City Council City OF Liberty,,,Ben BARLOW,70,32,35,2,1
+Casey,D104,City Council City OF Liberty,,,Larry F. BOWMER,45,22,21,1,1
+Casey,D104,City Council City OF Liberty,,,Robert Lewis ALLEN,64,29,29,3,3
+Casey,D104,City Council City OF Liberty,,,Bill BARLOW,53,24,23,4,2
+Casey,D104,City Council City OF Liberty,,,Brian K. BEELER,56,27,26,2,1
+Casey,D104,City Council City OF Liberty,,,Nicholas TURNER,48,22,23,2,1
+Casey,D104,City Council City OF Liberty,,,Adam ELMORE,44,15,25,3,1
+Casey,D104,City Council City OF Liberty,,,Under Votes,304,129,154,13,8
+Casey,D104,City Council City OF Liberty,,,Over Votes,1,1,0,0,0

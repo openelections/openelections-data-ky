@@ -1,0 +1,884 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Pendleton,A101,Straight Party,,REP,Republican Party,106,21,76,6,3
+Pendleton,A101,Straight Party,,DEM,Democratic Party,24,10,12,2,0
+Pendleton,A101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Pendleton,A101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Pendleton,A101,Straight Party,,,Under Votes,97,25,67,1,4
+Pendleton,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Pendleton,A101,U.S. Senate,,REP,Andy BARR,175,40,121,7,7
+Pendleton,A101,U.S. Senate,,DEM,Charles BOOKER,47,15,30,2,0
+Pendleton,A101,U.S. Senate,,KY,Christopher CAMPBELL,4,1,3,0,0
+Pendleton,A101,U.S. Senate,,,Under Votes,1,0,1,0,0
+Pendleton,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,A101,Ballots Cast,,,,227,,,,
+Pendleton,A101,U.S. House,4,REP,Ed GALLREIN,159,35,112,6,6
+Pendleton,A101,U.S. House,4,DEM,Melissa Claire STRANGE,47,15,30,2,0
+Pendleton,A101,U.S. House,4,LIB,Jeremy TODD,13,4,9,0,0
+Pendleton,A101,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,A101,U.S. House,4,,Under Votes,8,2,4,1,1
+Pendleton,A101,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,A101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",181,42,126,7,6
+Pendleton,A101,State Senate,24,DEM,Joshua BAKER,41,14,25,2,0
+Pendleton,A101,State Senate,24,,Under Votes,5,0,4,0,1
+Pendleton,A101,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,A101,State Representative,78,REP,Mark HART,196,44,138,7,7
+Pendleton,A101,State Representative,78,,Under Votes,31,12,17,2,0
+Pendleton,A101,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,A101,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,166,39,116,6,5
+Pendleton,A101,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),30,6,23,1,0
+Pendleton,A101,Circuit Clerk (unexpired Term),,,Under Votes,31,11,16,2,2
+Pendleton,A101,Circuit Clerk (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,A101,Property Valuation Administrator,,REP,John E. STEELE,190,42,135,7,6
+Pendleton,A101,Property Valuation Administrator,,,Under Votes,37,14,20,2,1
+Pendleton,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,A101,County Judge/Executive,,REP,Anthony STRONG,180,43,126,6,5
+Pendleton,A101,County Judge/Executive,,,Under Votes,47,13,29,3,2
+Pendleton,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,A101,County Attorney,,REP,Stacey S. SANNING,187,43,133,6,5
+Pendleton,A101,County Attorney,,,Under Votes,40,13,22,3,2
+Pendleton,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,A101,County Clerk,,REP,Kinley Glahn SCOTT,194,43,137,7,7
+Pendleton,A101,County Clerk,,,Under Votes,33,13,18,2,0
+Pendleton,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,A101,Sheriff,,REP,Jared M. BREWER,194,46,136,7,5
+Pendleton,A101,Sheriff,,,Under Votes,33,10,19,2,2
+Pendleton,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,A101,Jailer,,REP,Tony GILLESPIE,193,44,136,7,6
+Pendleton,A101,Jailer,,,Under Votes,34,12,19,2,1
+Pendleton,A101,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,A101,Coroner,,REP,Jonathon PEOPLES,196,44,138,7,7
+Pendleton,A101,Coroner,,,Under Votes,31,12,17,2,0
+Pendleton,A101,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,A101,County Surveyor,,REP,Derrick DAILY,191,45,134,6,6
+Pendleton,A101,County Surveyor,,,Under Votes,36,11,21,3,1
+Pendleton,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,A101,Magistrate,,REP,"Charles ""Craig"" PEOPLES",196,45,137,7,7
+Pendleton,A101,Magistrate,,,Under Votes,31,11,18,2,0
+Pendleton,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,A101,Constable,,REP,Gregory A. LITTLETON,188,41,135,6,6
+Pendleton,A101,Constable,,,Under Votes,39,15,20,3,1
+Pendleton,A101,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,A101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",137,31,97,5,4
+Pendleton,A101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,90,25,58,4,3
+Pendleton,A101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,A101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,97,22,71,3,1
+Pendleton,A101,District Judge 18th Judicial District,,,Brian T. CANUPP,48,12,31,2,3
+Pendleton,A101,District Judge 18th Judicial District,,,Under Votes,82,22,53,4,3
+Pendleton,A101,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Pendleton,A102,Straight Party,,REP,Republican Party,138,15,113,10,0
+Pendleton,A102,Straight Party,,DEM,Democratic Party,49,8,34,7,0
+Pendleton,A102,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Pendleton,A102,Straight Party,,LIB,Libertarian Party,2,0,2,0,0
+Pendleton,A102,Straight Party,,,Under Votes,220,23,180,13,4
+Pendleton,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Pendleton,A102,U.S. Senate,,REP,Andy BARR,273,29,226,17,1
+Pendleton,A102,U.S. Senate,,DEM,Charles BOOKER,110,16,80,11,3
+Pendleton,A102,U.S. Senate,,KY,Christopher CAMPBELL,17,0,15,2,0
+Pendleton,A102,U.S. Senate,,,Under Votes,10,1,9,0,0
+Pendleton,A102,U.S. Senate,,,Over Votes,1,0,1,0,0
+Pendleton,A102,Ballots Cast,,,,411,,,,
+Pendleton,A102,U.S. House,4,REP,Ed GALLREIN,262,28,218,15,1
+Pendleton,A102,U.S. House,4,DEM,Melissa Claire STRANGE,132,17,98,14,3
+Pendleton,A102,U.S. House,4,LIB,Jeremy TODD,10,0,9,1,0
+Pendleton,A102,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,A102,U.S. House,4,,Under Votes,7,1,6,0,0
+Pendleton,A102,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,A102,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",289,28,244,16,1
+Pendleton,A102,State Senate,24,DEM,Joshua BAKER,112,17,78,14,3
+Pendleton,A102,State Senate,24,,Under Votes,10,1,9,0,0
+Pendleton,A102,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,A102,State Representative,78,REP,Mark HART,320,31,268,19,2
+Pendleton,A102,State Representative,78,,Under Votes,89,15,61,11,2
+Pendleton,A102,State Representative,78,,Over Votes,2,0,2,0,0
+Pendleton,A102,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,191,17,161,12,1
+Pendleton,A102,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),152,19,120,11,2
+Pendleton,A102,Circuit Clerk (unexpired Term),,,Under Votes,68,10,50,7,1
+Pendleton,A102,Circuit Clerk (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,A102,Property Valuation Administrator,,REP,John E. STEELE,343,35,286,19,3
+Pendleton,A102,Property Valuation Administrator,,,Under Votes,68,11,45,11,1
+Pendleton,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,A102,County Judge/Executive,,REP,Anthony STRONG,327,29,277,20,1
+Pendleton,A102,County Judge/Executive,,,Under Votes,84,17,54,10,3
+Pendleton,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,A102,County Attorney,,REP,Stacey S. SANNING,317,34,263,18,2
+Pendleton,A102,County Attorney,,,Under Votes,94,12,68,12,2
+Pendleton,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,A102,County Clerk,,REP,Kinley Glahn SCOTT,331,35,273,20,3
+Pendleton,A102,County Clerk,,,Under Votes,79,11,57,10,1
+Pendleton,A102,County Clerk,,,Over Votes,1,0,1,0,0
+Pendleton,A102,Sheriff,,REP,Jared M. BREWER,337,33,281,20,3
+Pendleton,A102,Sheriff,,,Under Votes,74,13,50,10,1
+Pendleton,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,A102,Jailer,,REP,Tony GILLESPIE,335,35,278,19,3
+Pendleton,A102,Jailer,,,Under Votes,76,11,53,11,1
+Pendleton,A102,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,A102,Coroner,,REP,Jonathon PEOPLES,347,36,288,20,3
+Pendleton,A102,Coroner,,,Under Votes,64,10,43,10,1
+Pendleton,A102,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,A102,County Surveyor,,REP,Derrick DAILY,318,32,264,19,3
+Pendleton,A102,County Surveyor,,,Under Votes,93,14,67,11,1
+Pendleton,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,A102,Magistrate,,REP,"Charles ""Craig"" PEOPLES",334,32,280,19,3
+Pendleton,A102,Magistrate,,,Under Votes,77,14,51,11,1
+Pendleton,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,A102,Constable,,REP,Gregory A. LITTLETON,318,31,266,18,3
+Pendleton,A102,Constable,,,Under Votes,93,15,65,12,1
+Pendleton,A102,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,A102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",278,29,234,12,3
+Pendleton,A102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,133,17,97,18,1
+Pendleton,A102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,A102,District Judge 18th Judicial District,,,Gregory E. J. COULSON,193,20,162,9,2
+Pendleton,A102,District Judge 18th Judicial District,,,Brian T. CANUPP,112,13,93,6,0
+Pendleton,A102,District Judge 18th Judicial District,,,Under Votes,106,13,76,15,2
+Pendleton,A102,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Pendleton,A102,Member Board OF Education 5th Educational District,,,Laura S. SCHACK,290,27,242,18,3
+Pendleton,A102,Member Board OF Education 5th Educational District,,,Under Votes,121,19,89,12,1
+Pendleton,A102,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Pendleton,A102,Mayor City OF Butler,,,Alice SMITH,46,4,40,2,0
+Pendleton,A102,Mayor City OF Butler,,,"Dennis ""Greg"" McELFRESH",63,7,46,10,0
+Pendleton,A102,Mayor City OF Butler,,,Under Votes,8,1,5,2,0
+Pendleton,A102,Mayor City OF Butler,,,Over Votes,0,0,0,0,0
+Pendleton,A102,City Council City OF Butler,,,Loren Glenn SHELL,58,7,46,5,0
+Pendleton,A102,City Council City OF Butler,,,Pat TAYLOR,61,7,50,4,0
+Pendleton,A102,City Council City OF Butler,,,Terry Murrell BUSH,55,5,44,6,0
+Pendleton,A102,City Council City OF Butler,,,Teresa ANTROBUS,58,6,46,6,0
+Pendleton,A102,City Council City OF Butler,,,Gerald McELFRESH,70,8,49,13,0
+Pendleton,A102,City Council City OF Butler,,,E-S Bonita BONAR,68,4,56,8,0
+Pendleton,A102,City Council City OF Butler,,,Jeff BUSH,57,6,44,7,0
+Pendleton,A102,City Council City OF Butler,,,Under Votes,275,29,211,35,0
+Pendleton,A102,City Council City OF Butler,,,Over Votes,0,0,0,0,0
+Pendleton,A103,Straight Party,,REP,Republican Party,134,34,95,3,2
+Pendleton,A103,Straight Party,,DEM,Democratic Party,26,9,14,3,0
+Pendleton,A103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Pendleton,A103,Straight Party,,LIB,Libertarian Party,1,1,0,0,0
+Pendleton,A103,Straight Party,,,Under Votes,165,34,128,0,3
+Pendleton,A103,Straight Party,,,Over Votes,1,0,1,0,0
+Pendleton,A103,U.S. Senate,,REP,Andy BARR,253,57,189,3,4
+Pendleton,A103,U.S. Senate,,DEM,Charles BOOKER,63,21,38,3,1
+Pendleton,A103,U.S. Senate,,KY,Christopher CAMPBELL,10,0,10,0,0
+Pendleton,A103,U.S. Senate,,,Under Votes,2,0,2,0,0
+Pendleton,A103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,A103,Ballots Cast,,,,328,,,,
+Pendleton,A103,U.S. House,4,REP,Ed GALLREIN,233,57,171,3,2
+Pendleton,A103,U.S. House,4,DEM,Melissa Claire STRANGE,73,21,47,3,2
+Pendleton,A103,U.S. House,4,LIB,Jeremy TODD,18,0,17,0,1
+Pendleton,A103,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,A103,U.S. House,4,,Under Votes,4,0,4,0,0
+Pendleton,A103,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,A103,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",260,58,195,3,4
+Pendleton,A103,State Senate,24,DEM,Joshua BAKER,63,20,39,3,1
+Pendleton,A103,State Senate,24,,Under Votes,5,0,5,0,0
+Pendleton,A103,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,A103,State Representative,78,REP,Mark HART,275,63,205,3,4
+Pendleton,A103,State Representative,78,,Under Votes,53,15,34,3,1
+Pendleton,A103,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,A103,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,192,40,148,3,1
+Pendleton,A103,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),95,27,65,0,3
+Pendleton,A103,Circuit Clerk (unexpired Term),,,Under Votes,41,11,26,3,1
+Pendleton,A103,Circuit Clerk (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,A103,Property Valuation Administrator,,REP,John E. STEELE,283,65,211,3,4
+Pendleton,A103,Property Valuation Administrator,,,Under Votes,45,13,28,3,1
+Pendleton,A103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,A103,County Judge/Executive,,REP,Anthony STRONG,267,64,196,3,4
+Pendleton,A103,County Judge/Executive,,,Under Votes,61,14,43,3,1
+Pendleton,A103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,A103,County Attorney,,REP,Stacey S. SANNING,275,62,206,3,4
+Pendleton,A103,County Attorney,,,Under Votes,53,16,33,3,1
+Pendleton,A103,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,A103,County Clerk,,REP,Kinley Glahn SCOTT,280,66,207,3,4
+Pendleton,A103,County Clerk,,,Under Votes,48,12,32,3,1
+Pendleton,A103,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,A103,Sheriff,,REP,Jared M. BREWER,285,64,214,3,4
+Pendleton,A103,Sheriff,,,Under Votes,43,14,25,3,1
+Pendleton,A103,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,A103,Jailer,,REP,Tony GILLESPIE,280,65,208,3,4
+Pendleton,A103,Jailer,,,Under Votes,48,13,31,3,1
+Pendleton,A103,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,A103,Coroner,,REP,Jonathon PEOPLES,284,63,214,3,4
+Pendleton,A103,Coroner,,,Under Votes,44,15,25,3,1
+Pendleton,A103,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,A103,County Surveyor,,REP,Derrick DAILY,276,64,205,3,4
+Pendleton,A103,County Surveyor,,,Under Votes,52,14,34,3,1
+Pendleton,A103,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,A103,Magistrate,,REP,"Charles ""Craig"" PEOPLES",282,65,209,3,5
+Pendleton,A103,Magistrate,,,Under Votes,46,13,30,3,0
+Pendleton,A103,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,A103,Constable,,REP,Gregory A. LITTLETON,273,63,204,3,3
+Pendleton,A103,Constable,,,Under Votes,55,15,35,3,2
+Pendleton,A103,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,A103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",211,45,160,3,3
+Pendleton,A103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,117,33,79,3,2
+Pendleton,A103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,A103,District Judge 18th Judicial District,,,Gregory E. J. COULSON,166,38,126,1,1
+Pendleton,A103,District Judge 18th Judicial District,,,Brian T. CANUPP,64,14,46,2,2
+Pendleton,A103,District Judge 18th Judicial District,,,Under Votes,97,26,66,3,2
+Pendleton,A103,District Judge 18th Judicial District,,,Over Votes,1,0,1,0,0
+Pendleton,A103,Mayor City OF Williamstown,,,David A. HENSON,0,0,0,0,0
+Pendleton,A103,Mayor City OF Williamstown,,,Under Votes,0,0,0,0,0
+Pendleton,A103,Mayor City OF Williamstown,,,Over Votes,0,0,0,0,0
+Pendleton,A103,City Council City OF Williamstown,,,Ronnie MAINES,0,0,0,0,0
+Pendleton,A103,City Council City OF Williamstown,,,Kim A. CRUPPER,0,0,0,0,0
+Pendleton,A103,City Council City OF Williamstown,,,April FABELA,0,0,0,0,0
+Pendleton,A103,City Council City OF Williamstown,,,Gina Austin SMITH,0,0,0,0,0
+Pendleton,A103,City Council City OF Williamstown,,,Robert W. PERRY,0,0,0,0,0
+Pendleton,A103,City Council City OF Williamstown,,,Under Votes,0,0,0,0,0
+Pendleton,A103,City Council City OF Williamstown,,,Over Votes,0,0,0,0,0
+Pendleton,B101,Straight Party,,REP,Republican Party,135,15,107,6,7
+Pendleton,B101,Straight Party,,DEM,Democratic Party,44,7,37,0,0
+Pendleton,B101,Straight Party,,KY,Kentucky Party,2,1,1,0,0
+Pendleton,B101,Straight Party,,LIB,Libertarian Party,2,1,1,0,0
+Pendleton,B101,Straight Party,,,Under Votes,313,52,249,4,8
+Pendleton,B101,Straight Party,,,Over Votes,1,0,1,0,0
+Pendleton,B101,U.S. Senate,,REP,Andy BARR,335,45,269,7,14
+Pendleton,B101,U.S. Senate,,DEM,Charles BOOKER,133,26,104,3,0
+Pendleton,B101,U.S. Senate,,KY,Christopher CAMPBELL,20,1,18,0,1
+Pendleton,B101,U.S. Senate,,,Under Votes,8,3,5,0,0
+Pendleton,B101,U.S. Senate,,,Over Votes,1,1,0,0,0
+Pendleton,B101,Ballots Cast,,,,497,,,,
+Pendleton,B101,U.S. House,4,REP,Ed GALLREIN,311,45,244,7,15
+Pendleton,B101,U.S. House,4,DEM,Melissa Claire STRANGE,147,27,117,3,0
+Pendleton,B101,U.S. House,4,LIB,Jeremy TODD,23,1,22,0,0
+Pendleton,B101,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,B101,U.S. House,4,,Under Votes,16,3,13,0,0
+Pendleton,B101,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,B101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",349,45,282,7,15
+Pendleton,B101,State Senate,24,DEM,Joshua BAKER,132,28,101,3,0
+Pendleton,B101,State Senate,24,,Under Votes,16,3,13,0,0
+Pendleton,B101,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,B101,State Representative,78,REP,Mark HART,394,57,316,6,15
+Pendleton,B101,State Representative,78,,Under Votes,103,19,80,4,0
+Pendleton,B101,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,B101,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,187,23,152,6,6
+Pendleton,B101,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),238,40,185,4,9
+Pendleton,B101,Circuit Clerk (unexpired Term),,,Under Votes,71,13,58,0,0
+Pendleton,B101,Circuit Clerk (unexpired Term),,,Over Votes,1,0,1,0,0
+Pendleton,B101,Property Valuation Administrator,,REP,John E. STEELE,427,63,340,9,15
+Pendleton,B101,Property Valuation Administrator,,,Under Votes,70,13,56,1,0
+Pendleton,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,B101,County Judge/Executive,,REP,Anthony STRONG,399,58,320,7,14
+Pendleton,B101,County Judge/Executive,,,Under Votes,98,18,76,3,1
+Pendleton,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,B101,County Attorney,,REP,Stacey S. SANNING,397,58,316,8,15
+Pendleton,B101,County Attorney,,,Under Votes,99,18,79,2,0
+Pendleton,B101,County Attorney,,,Over Votes,1,0,1,0,0
+Pendleton,B101,County Clerk,,REP,Kinley Glahn SCOTT,418,66,329,8,15
+Pendleton,B101,County Clerk,,,Under Votes,79,10,67,2,0
+Pendleton,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,B101,Sheriff,,REP,Jared M. BREWER,423,61,338,9,15
+Pendleton,B101,Sheriff,,,Under Votes,74,15,58,1,0
+Pendleton,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,B101,Jailer,,REP,Tony GILLESPIE,416,62,331,8,15
+Pendleton,B101,Jailer,,,Under Votes,81,14,65,2,0
+Pendleton,B101,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,B101,Coroner,,REP,Jonathon PEOPLES,435,64,347,9,15
+Pendleton,B101,Coroner,,,Under Votes,62,12,49,1,0
+Pendleton,B101,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,B101,County Surveyor,,REP,Derrick DAILY,403,58,322,8,15
+Pendleton,B101,County Surveyor,,,Under Votes,94,18,74,2,0
+Pendleton,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,B101,Magistrate,,REP,Joshua Keith PLUMMER,409,60,326,8,15
+Pendleton,B101,Magistrate,,,Under Votes,88,16,70,2,0
+Pendleton,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,B101,Constable,,REP,Michael R. FLEHARTY,391,56,312,8,15
+Pendleton,B101,Constable,,,Under Votes,106,20,84,2,0
+Pendleton,B101,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,B101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",356,52,289,5,10
+Pendleton,B101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,140,24,106,5,5
+Pendleton,B101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,1,0,1,0,0
+Pendleton,B101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,288,44,228,7,9
+Pendleton,B101,District Judge 18th Judicial District,,,Brian T. CANUPP,102,13,84,2,3
+Pendleton,B101,District Judge 18th Judicial District,,,Under Votes,107,19,84,1,3
+Pendleton,B101,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Pendleton,B101,Member Board OF Education 5th Educational District,,,Laura S. SCHACK,373,50,307,6,10
+Pendleton,B101,Member Board OF Education 5th Educational District,,,Under Votes,124,26,89,4,5
+Pendleton,B101,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Pendleton,B102,Straight Party,,REP,Republican Party,172,21,143,3,5
+Pendleton,B102,Straight Party,,DEM,Democratic Party,47,10,34,2,1
+Pendleton,B102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Pendleton,B102,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Pendleton,B102,Straight Party,,,Under Votes,263,44,207,9,3
+Pendleton,B102,Straight Party,,,Over Votes,1,1,0,0,0
+Pendleton,B102,U.S. Senate,,REP,Andy BARR,355,49,294,7,5
+Pendleton,B102,U.S. Senate,,DEM,Charles BOOKER,113,24,79,7,3
+Pendleton,B102,U.S. Senate,,KY,Christopher CAMPBELL,9,0,8,0,1
+Pendleton,B102,U.S. Senate,,,Under Votes,8,3,5,0,0
+Pendleton,B102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,B102,Ballots Cast,,,,485,,,,
+Pendleton,B102,U.S. House,4,REP,Ed GALLREIN,332,47,274,6,5
+Pendleton,B102,U.S. House,4,DEM,Melissa Claire STRANGE,120,25,85,7,3
+Pendleton,B102,U.S. House,4,LIB,Jeremy TODD,23,0,23,0,0
+Pendleton,B102,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,B102,U.S. House,4,,Under Votes,10,4,4,1,1
+Pendleton,B102,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,B102,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",362,50,297,8,7
+Pendleton,B102,State Senate,24,DEM,Joshua BAKER,111,23,82,5,1
+Pendleton,B102,State Senate,24,,Under Votes,10,3,6,0,1
+Pendleton,B102,State Senate,24,,Over Votes,2,0,1,1,0
+Pendleton,B102,State Representative,78,REP,Mark HART,398,52,327,11,8
+Pendleton,B102,State Representative,78,,Under Votes,87,24,59,3,1
+Pendleton,B102,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,B102,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,253,35,205,5,8
+Pendleton,B102,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),158,24,128,6,0
+Pendleton,B102,Circuit Clerk (unexpired Term),,,Under Votes,74,17,53,3,1
+Pendleton,B102,Circuit Clerk (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,B102,Property Valuation Administrator,,REP,John E. STEELE,400,53,328,11,8
+Pendleton,B102,Property Valuation Administrator,,,Under Votes,85,23,58,3,1
+Pendleton,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,B102,County Judge/Executive,,REP,Anthony STRONG,380,49,315,10,6
+Pendleton,B102,County Judge/Executive,,,Under Votes,105,27,71,4,3
+Pendleton,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,B102,County Attorney,,REP,Stacey S. SANNING,384,49,316,11,8
+Pendleton,B102,County Attorney,,,Under Votes,101,27,70,3,1
+Pendleton,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,B102,County Clerk,,REP,Kinley Glahn SCOTT,402,57,327,11,7
+Pendleton,B102,County Clerk,,,Under Votes,83,19,59,3,2
+Pendleton,B102,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,B102,Sheriff,,REP,Jared M. BREWER,400,55,327,11,7
+Pendleton,B102,Sheriff,,,Under Votes,85,21,59,3,2
+Pendleton,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,B102,Jailer,,REP,Tony GILLESPIE,396,53,324,11,8
+Pendleton,B102,Jailer,,,Under Votes,89,23,62,3,1
+Pendleton,B102,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,B102,Coroner,,REP,Jonathon PEOPLES,409,54,335,12,8
+Pendleton,B102,Coroner,,,Under Votes,76,22,51,2,1
+Pendleton,B102,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,B102,County Surveyor,,REP,Derrick DAILY,387,50,318,11,8
+Pendleton,B102,County Surveyor,,,Under Votes,98,26,68,3,1
+Pendleton,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,B102,Magistrate,,REP,Joshua Keith PLUMMER,390,49,323,10,8
+Pendleton,B102,Magistrate,,,Under Votes,95,27,63,4,1
+Pendleton,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,B102,Constable,,REP,Michael R. FLEHARTY,374,45,310,11,8
+Pendleton,B102,Constable,,,Under Votes,111,31,76,3,1
+Pendleton,B102,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,B102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",287,37,234,11,5
+Pendleton,B102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,198,39,152,3,4
+Pendleton,B102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,B102,District Judge 18th Judicial District,,,Gregory E. J. COULSON,184,33,145,5,1
+Pendleton,B102,District Judge 18th Judicial District,,,Brian T. CANUPP,144,20,116,5,3
+Pendleton,B102,District Judge 18th Judicial District,,,Under Votes,157,23,125,4,5
+Pendleton,B102,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Pendleton,B103,Straight Party,,REP,Republican Party,120,31,83,3,3
+Pendleton,B103,Straight Party,,DEM,Democratic Party,28,5,21,2,0
+Pendleton,B103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Pendleton,B103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Pendleton,B103,Straight Party,,,Under Votes,237,69,156,6,6
+Pendleton,B103,Straight Party,,,Over Votes,0,0,0,0,0
+Pendleton,B103,U.S. Senate,,REP,Andy BARR,278,75,189,6,8
+Pendleton,B103,U.S. Senate,,DEM,Charles BOOKER,89,25,60,3,1
+Pendleton,B103,U.S. Senate,,KY,Christopher CAMPBELL,11,3,8,0,0
+Pendleton,B103,U.S. Senate,,,Under Votes,8,2,4,2,0
+Pendleton,B103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,B103,Ballots Cast,,,,386,,,,
+Pendleton,B103,U.S. House,4,REP,Ed GALLREIN,269,73,183,6,7
+Pendleton,B103,U.S. House,4,DEM,Melissa Claire STRANGE,90,23,63,3,1
+Pendleton,B103,U.S. House,4,LIB,Jeremy TODD,16,6,10,0,0
+Pendleton,B103,U.S. House,4,,Peter Williams (W),1,0,1,0,0
+Pendleton,B103,U.S. House,4,,Under Votes,10,3,4,2,1
+Pendleton,B103,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,B103,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",293,77,202,6,8
+Pendleton,B103,State Senate,24,DEM,Joshua BAKER,81,23,54,3,1
+Pendleton,B103,State Senate,24,,Under Votes,12,5,5,2,0
+Pendleton,B103,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,B103,State Representative,78,REP,Mark HART,302,83,202,8,9
+Pendleton,B103,State Representative,78,,Under Votes,84,22,59,3,0
+Pendleton,B103,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,B103,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,176,46,121,3,6
+Pendleton,B103,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),172,50,113,7,2
+Pendleton,B103,Circuit Clerk (unexpired Term),,,Under Votes,38,9,27,1,1
+Pendleton,B103,Circuit Clerk (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,B103,Property Valuation Administrator,,REP,John E. STEELE,328,92,220,8,8
+Pendleton,B103,Property Valuation Administrator,,,Under Votes,57,13,41,2,1
+Pendleton,B103,Property Valuation Administrator,,,Over Votes,1,0,0,1,0
+Pendleton,B103,County Judge/Executive,,REP,Anthony STRONG,321,88,215,10,8
+Pendleton,B103,County Judge/Executive,,,Under Votes,64,17,45,1,1
+Pendleton,B103,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Pendleton,B103,County Attorney,,REP,Stacey S. SANNING,305,85,205,8,7
+Pendleton,B103,County Attorney,,,Under Votes,81,20,56,3,2
+Pendleton,B103,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,B103,County Clerk,,REP,Kinley Glahn SCOTT,332,94,220,10,8
+Pendleton,B103,County Clerk,,,Under Votes,53,11,40,1,1
+Pendleton,B103,County Clerk,,,Over Votes,1,0,1,0,0
+Pendleton,B103,Sheriff,,REP,Jared M. BREWER,336,94,223,10,9
+Pendleton,B103,Sheriff,,,Under Votes,50,11,38,1,0
+Pendleton,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,B103,Jailer,,REP,Tony GILLESPIE,329,94,216,10,9
+Pendleton,B103,Jailer,,,Under Votes,57,11,45,1,0
+Pendleton,B103,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,B103,Coroner,,REP,Jonathon PEOPLES,336,94,223,10,9
+Pendleton,B103,Coroner,,,Under Votes,50,11,38,1,0
+Pendleton,B103,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,B103,County Surveyor,,REP,Derrick DAILY,309,86,208,8,7
+Pendleton,B103,County Surveyor,,,Under Votes,77,19,53,3,2
+Pendleton,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,B103,Magistrate,,REP,Joshua Keith PLUMMER,305,85,204,8,8
+Pendleton,B103,Magistrate,,,Under Votes,81,20,57,3,1
+Pendleton,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,B103,Constable,,REP,Michael R. FLEHARTY,300,82,203,8,7
+Pendleton,B103,Constable,,,Under Votes,86,23,58,3,2
+Pendleton,B103,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,B103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",268,78,173,10,7
+Pendleton,B103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,118,27,88,1,2
+Pendleton,B103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,B103,District Judge 18th Judicial District,,,Gregory E. J. COULSON,197,49,138,5,5
+Pendleton,B103,District Judge 18th Judicial District,,,Brian T. CANUPP,114,35,74,2,3
+Pendleton,B103,District Judge 18th Judicial District,,,Under Votes,74,21,48,4,1
+Pendleton,B103,District Judge 18th Judicial District,,,Over Votes,1,0,1,0,0
+Pendleton,C101,Straight Party,,REP,Republican Party,112,16,91,1,4
+Pendleton,C101,Straight Party,,DEM,Democratic Party,33,9,21,3,0
+Pendleton,C101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Pendleton,C101,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Pendleton,C101,Straight Party,,,Under Votes,194,44,138,6,6
+Pendleton,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Pendleton,C101,U.S. Senate,,REP,Andy BARR,240,41,185,4,10
+Pendleton,C101,U.S. Senate,,DEM,Charles BOOKER,81,25,52,4,0
+Pendleton,C101,U.S. Senate,,KY,Christopher CAMPBELL,15,2,11,2,0
+Pendleton,C101,U.S. Senate,,,Under Votes,4,1,3,0,0
+Pendleton,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,C101,Ballots Cast,,,,340,,,,
+Pendleton,C101,U.S. House,4,REP,Ed GALLREIN,231,40,177,5,9
+Pendleton,C101,U.S. House,4,DEM,Melissa Claire STRANGE,85,27,53,5,0
+Pendleton,C101,U.S. House,4,LIB,Jeremy TODD,17,1,15,0,1
+Pendleton,C101,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,C101,U.S. House,4,,Under Votes,7,1,6,0,0
+Pendleton,C101,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,C101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",253,46,195,2,10
+Pendleton,C101,State Senate,24,DEM,Joshua BAKER,78,22,49,7,0
+Pendleton,C101,State Senate,24,,Under Votes,9,1,7,1,0
+Pendleton,C101,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,C101,State Representative,78,REP,Mark HART,278,50,214,4,10
+Pendleton,C101,State Representative,78,,Under Votes,62,19,37,6,0
+Pendleton,C101,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,C101,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,175,26,140,2,7
+Pendleton,C101,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),118,27,83,5,3
+Pendleton,C101,Circuit Clerk (unexpired Term),,,Under Votes,47,16,28,3,0
+Pendleton,C101,Circuit Clerk (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,C101,Property Valuation Administrator,,REP,John E. STEELE,285,49,221,5,10
+Pendleton,C101,Property Valuation Administrator,,,Under Votes,55,20,30,5,0
+Pendleton,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,C101,County Judge/Executive,,REP,Anthony STRONG,281,51,216,5,9
+Pendleton,C101,County Judge/Executive,,,Under Votes,59,18,35,5,1
+Pendleton,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,C101,County Attorney,,REP,Stacey S. SANNING,275,48,213,4,10
+Pendleton,C101,County Attorney,,,Under Votes,65,21,38,6,0
+Pendleton,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,C101,County Clerk,,REP,Kinley Glahn SCOTT,287,51,223,4,9
+Pendleton,C101,County Clerk,,,Under Votes,53,18,28,6,1
+Pendleton,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,C101,Sheriff,,REP,Jared M. BREWER,287,51,224,3,9
+Pendleton,C101,Sheriff,,,Under Votes,53,18,27,7,1
+Pendleton,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,C101,Jailer,,REP,Tony GILLESPIE,286,51,221,4,10
+Pendleton,C101,Jailer,,,Under Votes,54,18,30,6,0
+Pendleton,C101,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,C101,Coroner,,REP,Jonathon PEOPLES,292,53,225,4,10
+Pendleton,C101,Coroner,,,Under Votes,48,16,26,6,0
+Pendleton,C101,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,C101,County Surveyor,,REP,Derrick DAILY,277,46,218,3,10
+Pendleton,C101,County Surveyor,,,Under Votes,63,23,33,7,0
+Pendleton,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,C101,Magistrate,,REP,Darrin W. GREGG,272,47,210,5,10
+Pendleton,C101,Magistrate,,,Under Votes,68,22,41,5,0
+Pendleton,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,C101,Constable,,REP,Louis S. McCORD,271,45,212,4,10
+Pendleton,C101,Constable,,,Under Votes,69,24,39,6,0
+Pendleton,C101,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,C101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",233,39,183,6,5
+Pendleton,C101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,107,30,68,4,5
+Pendleton,C101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,C101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,153,38,108,4,3
+Pendleton,C101,District Judge 18th Judicial District,,,Brian T. CANUPP,92,9,80,1,2
+Pendleton,C101,District Judge 18th Judicial District,,,Under Votes,93,21,62,5,5
+Pendleton,C101,District Judge 18th Judicial District,,,Over Votes,2,1,1,0,0
+Pendleton,C102,Straight Party,,REP,Republican Party,92,20,65,4,3
+Pendleton,C102,Straight Party,,DEM,Democratic Party,31,9,21,1,0
+Pendleton,C102,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Pendleton,C102,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Pendleton,C102,Straight Party,,,Under Votes,270,56,196,13,5
+Pendleton,C102,Straight Party,,,Over Votes,2,0,2,0,0
+Pendleton,C102,U.S. Senate,,REP,Andy BARR,278,56,205,11,6
+Pendleton,C102,U.S. Senate,,DEM,Charles BOOKER,83,23,57,3,0
+Pendleton,C102,U.S. Senate,,KY,Christopher CAMPBELL,14,2,12,0,0
+Pendleton,C102,U.S. Senate,,,Under Votes,23,4,13,4,2
+Pendleton,C102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,C102,Ballots Cast,,,,398,,,,
+Pendleton,C102,U.S. House,4,REP,Ed GALLREIN,250,52,187,7,4
+Pendleton,C102,U.S. House,4,DEM,Melissa Claire STRANGE,89,24,61,3,1
+Pendleton,C102,U.S. House,4,LIB,Jeremy TODD,21,2,17,2,0
+Pendleton,C102,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,C102,U.S. House,4,,Under Votes,38,7,22,6,3
+Pendleton,C102,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,C102,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",291,59,219,7,6
+Pendleton,C102,State Senate,24,DEM,Joshua BAKER,76,20,50,6,0
+Pendleton,C102,State Senate,24,,Under Votes,31,6,18,5,2
+Pendleton,C102,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,C102,State Representative,78,REP,Mark HART,312,63,232,12,5
+Pendleton,C102,State Representative,78,,Under Votes,86,22,55,6,3
+Pendleton,C102,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,C102,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,133,23,101,6,3
+Pendleton,C102,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),226,52,161,9,4
+Pendleton,C102,Circuit Clerk (unexpired Term),,,Under Votes,39,10,25,3,1
+Pendleton,C102,Circuit Clerk (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,C102,Property Valuation Administrator,,REP,John E. STEELE,321,63,240,13,5
+Pendleton,C102,Property Valuation Administrator,,,Under Votes,76,21,47,5,3
+Pendleton,C102,Property Valuation Administrator,,,Over Votes,1,1,0,0,0
+Pendleton,C102,County Judge/Executive,,REP,Anthony STRONG,311,66,229,11,5
+Pendleton,C102,County Judge/Executive,,,Under Votes,87,19,58,7,3
+Pendleton,C102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,C102,County Attorney,,REP,Stacey S. SANNING,291,59,216,12,4
+Pendleton,C102,County Attorney,,,Under Votes,106,25,71,6,4
+Pendleton,C102,County Attorney,,,Over Votes,1,1,0,0,0
+Pendleton,C102,County Clerk,,REP,Kinley Glahn SCOTT,329,66,245,13,5
+Pendleton,C102,County Clerk,,,Under Votes,69,19,42,5,3
+Pendleton,C102,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,C102,Sheriff,,REP,Jared M. BREWER,322,68,237,12,5
+Pendleton,C102,Sheriff,,,Under Votes,76,17,50,6,3
+Pendleton,C102,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,C102,Jailer,,REP,Tony GILLESPIE,329,65,248,11,5
+Pendleton,C102,Jailer,,,Under Votes,69,20,39,7,3
+Pendleton,C102,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,C102,Coroner,,REP,Jonathon PEOPLES,342,69,254,14,5
+Pendleton,C102,Coroner,,,Under Votes,56,16,33,4,3
+Pendleton,C102,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,C102,County Surveyor,,REP,Derrick DAILY,301,60,226,10,5
+Pendleton,C102,County Surveyor,,,Under Votes,96,24,61,8,3
+Pendleton,C102,County Surveyor,,,Over Votes,1,1,0,0,0
+Pendleton,C102,Magistrate,,REP,Darrin W. GREGG,311,60,232,14,5
+Pendleton,C102,Magistrate,,,Under Votes,87,25,55,4,3
+Pendleton,C102,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,C102,Constable,,REP,Louis S. McCORD,288,57,215,11,5
+Pendleton,C102,Constable,,,Under Votes,110,28,72,7,3
+Pendleton,C102,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,C102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",289,57,220,8,4
+Pendleton,C102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,108,27,67,10,4
+Pendleton,C102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,1,1,0,0,0
+Pendleton,C102,District Judge 18th Judicial District,,,Gregory E. J. COULSON,210,40,158,7,5
+Pendleton,C102,District Judge 18th Judicial District,,,Brian T. CANUPP,119,25,89,4,1
+Pendleton,C102,District Judge 18th Judicial District,,,Under Votes,67,19,39,7,2
+Pendleton,C102,District Judge 18th Judicial District,,,Over Votes,2,1,1,0,0
+Pendleton,C102,Mayor City OF Falmouth,,,Rick MINEER,75,10,58,5,2
+Pendleton,C102,Mayor City OF Falmouth,,,Sebastian ERNST,86,13,66,3,4
+Pendleton,C102,Mayor City OF Falmouth,,,Under Votes,9,2,3,4,0
+Pendleton,C102,Mayor City OF Falmouth,,,Over Votes,0,0,0,0,0
+Pendleton,C102,City Council City OF Falmouth,,,Juanita Thornton HUGHES,97,17,70,6,4
+Pendleton,C102,City Council City OF Falmouth,,,Craig OWEN,91,16,69,2,4
+Pendleton,C102,City Council City OF Falmouth,,,Anthony COX,97,15,74,6,2
+Pendleton,C102,City Council City OF Falmouth,,,Amanda R. MOORE,92,14,70,5,3
+Pendleton,C102,City Council City OF Falmouth,,,Eric LOVE,84,11,65,5,3
+Pendleton,C102,City Council City OF Falmouth,,,Steven JENKINS,74,13,50,7,4
+Pendleton,C102,City Council City OF Falmouth,,,George SMITH,85,11,64,6,4
+Pendleton,C102,City Council City OF Falmouth,,,"Stephen ""Red"" GALES JR.",73,11,56,5,1
+Pendleton,C102,City Council City OF Falmouth,,,Under Votes,327,42,244,30,11
+Pendleton,C102,City Council City OF Falmouth,,,Over Votes,0,0,0,0,0
+Pendleton,C103,Straight Party,,REP,Republican Party,118,27,88,2,1
+Pendleton,C103,Straight Party,,DEM,Democratic Party,12,3,9,0,0
+Pendleton,C103,Straight Party,,KY,Kentucky Party,1,1,0,0,0
+Pendleton,C103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Pendleton,C103,Straight Party,,,Under Votes,113,27,72,6,8
+Pendleton,C103,Straight Party,,,Over Votes,0,0,0,0,0
+Pendleton,C103,U.S. Senate,,REP,Andy BARR,195,43,144,3,5
+Pendleton,C103,U.S. Senate,,DEM,Charles BOOKER,41,13,21,5,2
+Pendleton,C103,U.S. Senate,,KY,Christopher CAMPBELL,5,1,3,0,1
+Pendleton,C103,U.S. Senate,,,Under Votes,3,1,1,0,1
+Pendleton,C103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,C103,Ballots Cast,,,,244,,,,
+Pendleton,C103,U.S. House,4,REP,Ed GALLREIN,184,40,135,3,6
+Pendleton,C103,U.S. House,4,DEM,Melissa Claire STRANGE,42,11,23,5,3
+Pendleton,C103,U.S. House,4,LIB,Jeremy TODD,13,6,7,0,0
+Pendleton,C103,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,C103,U.S. House,4,,Under Votes,5,1,4,0,0
+Pendleton,C103,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,C103,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",199,45,144,4,6
+Pendleton,C103,State Senate,24,DEM,Joshua BAKER,43,13,24,4,2
+Pendleton,C103,State Senate,24,,Under Votes,2,0,1,0,1
+Pendleton,C103,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,C103,State Representative,78,REP,Mark HART,211,49,150,5,7
+Pendleton,C103,State Representative,78,,Under Votes,33,9,19,3,2
+Pendleton,C103,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,C103,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,159,37,115,3,4
+Pendleton,C103,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),52,11,36,1,4
+Pendleton,C103,Circuit Clerk (unexpired Term),,,Under Votes,33,10,18,4,1
+Pendleton,C103,Circuit Clerk (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,C103,Property Valuation Administrator,,REP,John E. STEELE,212,49,152,4,7
+Pendleton,C103,Property Valuation Administrator,,,Under Votes,32,9,17,4,2
+Pendleton,C103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,C103,County Judge/Executive,,REP,Anthony STRONG,209,49,149,2,9
+Pendleton,C103,County Judge/Executive,,,Under Votes,35,9,20,6,0
+Pendleton,C103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,C103,County Attorney,,REP,Stacey S. SANNING,207,48,149,4,6
+Pendleton,C103,County Attorney,,,Under Votes,37,10,20,4,3
+Pendleton,C103,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,C103,County Clerk,,REP,Kinley Glahn SCOTT,215,49,152,6,8
+Pendleton,C103,County Clerk,,,Under Votes,28,8,17,2,1
+Pendleton,C103,County Clerk,,,Over Votes,1,1,0,0,0
+Pendleton,C103,Sheriff,,REP,Jared M. BREWER,218,51,154,6,7
+Pendleton,C103,Sheriff,,,Under Votes,26,7,15,2,2
+Pendleton,C103,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,C103,Jailer,,REP,Tony GILLESPIE,214,50,151,5,8
+Pendleton,C103,Jailer,,,Under Votes,30,8,18,3,1
+Pendleton,C103,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,C103,Coroner,,REP,Jonathon PEOPLES,215,49,152,6,8
+Pendleton,C103,Coroner,,,Under Votes,29,9,17,2,1
+Pendleton,C103,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,C103,County Surveyor,,REP,Derrick DAILY,207,49,148,3,7
+Pendleton,C103,County Surveyor,,,Under Votes,37,9,21,5,2
+Pendleton,C103,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,C103,Magistrate,,REP,Darrin W. GREGG,214,49,150,7,8
+Pendleton,C103,Magistrate,,,Under Votes,30,9,19,1,1
+Pendleton,C103,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,C103,Constable,,REP,Louis S. McCORD,199,48,142,3,6
+Pendleton,C103,Constable,,,Under Votes,45,10,27,5,3
+Pendleton,C103,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,C103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",146,36,98,5,7
+Pendleton,C103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,98,22,71,3,2
+Pendleton,C103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,C103,District Judge 18th Judicial District,,,Gregory E. J. COULSON,126,26,91,3,6
+Pendleton,C103,District Judge 18th Judicial District,,,Brian T. CANUPP,42,12,29,0,1
+Pendleton,C103,District Judge 18th Judicial District,,,Under Votes,76,20,49,5,2
+Pendleton,C103,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Straight Party,,REP,Republican Party,126,28,88,5,5
+Pendleton,D101,Straight Party,,DEM,Democratic Party,45,9,32,1,3
+Pendleton,D101,Straight Party,,KY,Kentucky Party,6,0,5,0,1
+Pendleton,D101,Straight Party,,LIB,Libertarian Party,2,0,2,0,0
+Pendleton,D101,Straight Party,,,Under Votes,394,104,249,30,11
+Pendleton,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Pendleton,D101,U.S. Senate,,REP,Andy BARR,377,78,258,23,18
+Pendleton,D101,U.S. Senate,,DEM,Charles BOOKER,160,51,95,13,1
+Pendleton,D101,U.S. Senate,,KY,Christopher CAMPBELL,22,4,17,0,1
+Pendleton,D101,U.S. Senate,,,Under Votes,14,8,6,0,0
+Pendleton,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Ballots Cast,,,,573,,,,
+Pendleton,D101,U.S. House,4,REP,Ed GALLREIN,341,69,236,20,16
+Pendleton,D101,U.S. House,4,DEM,Melissa Claire STRANGE,179,58,105,14,2
+Pendleton,D101,U.S. House,4,LIB,Jeremy TODD,29,5,24,0,0
+Pendleton,D101,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,D101,U.S. House,4,,Under Votes,23,9,10,2,2
+Pendleton,D101,U.S. House,4,,Over Votes,1,0,1,0,0
+Pendleton,D101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",390,82,270,22,16
+Pendleton,D101,State Senate,24,DEM,Joshua BAKER,159,50,93,12,4
+Pendleton,D101,State Senate,24,,Under Votes,24,9,13,2,0
+Pendleton,D101,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,D101,State Representative,78,REP,Mark HART,438,97,294,30,17
+Pendleton,D101,State Representative,78,,Under Votes,135,44,82,6,3
+Pendleton,D101,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,D101,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,189,38,133,13,5
+Pendleton,D101,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),293,81,184,17,11
+Pendleton,D101,Circuit Clerk (unexpired Term),,,Under Votes,89,22,58,5,4
+Pendleton,D101,Circuit Clerk (unexpired Term),,,Over Votes,2,0,1,1,0
+Pendleton,D101,Property Valuation Administrator,,REP,John E. STEELE,473,113,312,30,18
+Pendleton,D101,Property Valuation Administrator,,,Under Votes,100,28,64,6,2
+Pendleton,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,D101,County Judge/Executive,,REP,Anthony STRONG,444,102,299,27,16
+Pendleton,D101,County Judge/Executive,,,Under Votes,129,39,77,9,4
+Pendleton,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,D101,County Attorney,,REP,Stacey S. SANNING,436,101,297,22,16
+Pendleton,D101,County Attorney,,,Under Votes,137,40,79,14,4
+Pendleton,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,D101,County Clerk,,REP,Kinley Glahn SCOTT,467,114,308,28,17
+Pendleton,D101,County Clerk,,,Under Votes,106,27,68,8,3
+Pendleton,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Sheriff,,REP,Jared M. BREWER,490,116,325,31,18
+Pendleton,D101,Sheriff,,,Under Votes,82,25,50,5,2
+Pendleton,D101,Sheriff,,,Over Votes,1,0,1,0,0
+Pendleton,D101,Jailer,,REP,Tony GILLESPIE,477,113,313,32,19
+Pendleton,D101,Jailer,,,Under Votes,96,28,63,4,1
+Pendleton,D101,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Coroner,,REP,Jonathon PEOPLES,486,117,322,30,17
+Pendleton,D101,Coroner,,,Under Votes,87,24,54,6,3
+Pendleton,D101,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,D101,County Surveyor,,REP,Derrick DAILY,425,96,293,21,15
+Pendleton,D101,County Surveyor,,,Under Votes,148,45,83,15,5
+Pendleton,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Magistrate,,REP,Jeff AULICK,463,107,314,26,16
+Pendleton,D101,Magistrate,,,Under Votes,110,34,62,10,4
+Pendleton,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Constable,,REP,Scott EDGLEY,406,88,280,22,16
+Pendleton,D101,Constable,,,Under Votes,167,53,96,14,4
+Pendleton,D101,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",414,101,274,25,14
+Pendleton,D101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,159,40,102,11,6
+Pendleton,D101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,D101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,310,70,210,18,12
+Pendleton,D101,District Judge 18th Judicial District,,,Brian T. CANUPP,147,35,100,7,5
+Pendleton,D101,District Judge 18th Judicial District,,,Under Votes,116,36,66,11,3
+Pendleton,D101,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Member Board OF Education 2nd Educational District,,,Kevin W. BARNARD,433,95,296,25,17
+Pendleton,D101,Member Board OF Education 2nd Educational District,,,Under Votes,140,46,80,11,3
+Pendleton,D101,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Pendleton,D101,Mayor City OF Falmouth,,,Rick MINEER,240,65,142,23,10
+Pendleton,D101,Mayor City OF Falmouth,,,Sebastian ERNST,132,20,106,3,3
+Pendleton,D101,Mayor City OF Falmouth,,,Under Votes,17,2,8,6,1
+Pendleton,D101,Mayor City OF Falmouth,,,Over Votes,0,0,0,0,0
+Pendleton,D101,City Council City OF Falmouth,,,Juanita Thornton HUGHES,195,42,131,15,7
+Pendleton,D101,City Council City OF Falmouth,,,Craig OWEN,164,31,116,11,6
+Pendleton,D101,City Council City OF Falmouth,,,Anthony COX,231,49,155,20,7
+Pendleton,D101,City Council City OF Falmouth,,,Amanda R. MOORE,233,53,148,22,10
+Pendleton,D101,City Council City OF Falmouth,,,Eric LOVE,150,26,114,8,2
+Pendleton,D101,City Council City OF Falmouth,,,Steven JENKINS,203,52,121,24,6
+Pendleton,D101,City Council City OF Falmouth,,,George SMITH,169,35,115,13,6
+Pendleton,D101,City Council City OF Falmouth,,,"Stephen ""Red"" GALES JR.",166,32,114,12,8
+Pendleton,D101,City Council City OF Falmouth,,,Under Votes,823,202,522,67,32
+Pendleton,D101,City Council City OF Falmouth,,,Over Votes,0,0,0,0,0
+Pendleton,D102,Straight Party,,REP,Republican Party,71,11,53,1,6
+Pendleton,D102,Straight Party,,DEM,Democratic Party,19,2,15,1,1
+Pendleton,D102,Straight Party,,KY,Kentucky Party,2,1,1,0,0
+Pendleton,D102,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Pendleton,D102,Straight Party,,,Under Votes,197,30,160,3,4
+Pendleton,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Pendleton,D102,U.S. Senate,,REP,Andy BARR,208,32,165,1,10
+Pendleton,D102,U.S. Senate,,DEM,Charles BOOKER,71,8,58,4,1
+Pendleton,D102,U.S. Senate,,KY,Christopher CAMPBELL,5,0,5,0,0
+Pendleton,D102,U.S. Senate,,,Under Votes,6,4,2,0,0
+Pendleton,D102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,D102,Ballots Cast,,,,290,,,,
+Pendleton,D102,U.S. House,4,REP,Ed GALLREIN,194,29,155,1,9
+Pendleton,D102,U.S. House,4,DEM,Melissa Claire STRANGE,74,11,57,4,2
+Pendleton,D102,U.S. House,4,LIB,Jeremy TODD,9,0,9,0,0
+Pendleton,D102,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,D102,U.S. House,4,,Under Votes,13,4,9,0,0
+Pendleton,D102,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,D102,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",221,32,177,2,10
+Pendleton,D102,State Senate,24,DEM,Joshua BAKER,60,9,47,3,1
+Pendleton,D102,State Senate,24,,Under Votes,9,3,6,0,0
+Pendleton,D102,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,D102,State Representative,78,REP,Mark HART,241,35,193,2,11
+Pendleton,D102,State Representative,78,,Under Votes,49,9,37,3,0
+Pendleton,D102,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,D102,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,115,17,92,1,5
+Pendleton,D102,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),136,21,107,3,5
+Pendleton,D102,Circuit Clerk (unexpired Term),,,Under Votes,38,6,30,1,1
+Pendleton,D102,Circuit Clerk (unexpired Term),,,Over Votes,1,0,1,0,0
+Pendleton,D102,Property Valuation Administrator,,REP,John E. STEELE,246,39,194,2,11
+Pendleton,D102,Property Valuation Administrator,,,Under Votes,44,5,36,3,0
+Pendleton,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,D102,County Judge/Executive,,REP,Anthony STRONG,237,39,185,2,11
+Pendleton,D102,County Judge/Executive,,,Under Votes,53,5,45,3,0
+Pendleton,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,D102,County Attorney,,REP,Stacey S. SANNING,226,34,179,2,11
+Pendleton,D102,County Attorney,,,Under Votes,64,10,51,3,0
+Pendleton,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,D102,County Clerk,,REP,Kinley Glahn SCOTT,241,37,191,2,11
+Pendleton,D102,County Clerk,,,Under Votes,49,7,39,3,0
+Pendleton,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,D102,Sheriff,,REP,Jared M. BREWER,250,37,200,2,11
+Pendleton,D102,Sheriff,,,Under Votes,40,7,30,3,0
+Pendleton,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,D102,Jailer,,REP,Tony GILLESPIE,251,39,199,2,11
+Pendleton,D102,Jailer,,,Under Votes,39,5,31,3,0
+Pendleton,D102,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,D102,Coroner,,REP,Jonathon PEOPLES,253,39,201,2,11
+Pendleton,D102,Coroner,,,Under Votes,37,5,29,3,0
+Pendleton,D102,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,D102,County Surveyor,,REP,Derrick DAILY,229,34,182,2,11
+Pendleton,D102,County Surveyor,,,Under Votes,61,10,48,3,0
+Pendleton,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,D102,Magistrate,,REP,Jeff AULICK,251,39,199,2,11
+Pendleton,D102,Magistrate,,,Under Votes,38,4,31,3,0
+Pendleton,D102,Magistrate,,,Over Votes,1,1,0,0,0
+Pendleton,D102,Constable,,REP,Scott EDGLEY,223,32,178,2,11
+Pendleton,D102,Constable,,,Under Votes,67,12,52,3,0
+Pendleton,D102,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,D102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",219,34,173,2,10
+Pendleton,D102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,71,10,57,3,1
+Pendleton,D102,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,D102,District Judge 18th Judicial District,,,Gregory E. J. COULSON,153,23,122,1,7
+Pendleton,D102,District Judge 18th Judicial District,,,Brian T. CANUPP,94,14,77,1,2
+Pendleton,D102,District Judge 18th Judicial District,,,Under Votes,43,7,31,3,2
+Pendleton,D102,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Pendleton,D102,Mayor City OF Falmouth,,,Rick MINEER,14,4,10,0,0
+Pendleton,D102,Mayor City OF Falmouth,,,Sebastian ERNST,11,0,10,0,1
+Pendleton,D102,Mayor City OF Falmouth,,,Under Votes,1,0,0,1,0
+Pendleton,D102,Mayor City OF Falmouth,,,Over Votes,0,0,0,0,0
+Pendleton,D102,City Council City OF Falmouth,,,Juanita Thornton HUGHES,12,2,9,0,1
+Pendleton,D102,City Council City OF Falmouth,,,Craig OWEN,10,0,9,0,1
+Pendleton,D102,City Council City OF Falmouth,,,Anthony COX,14,4,10,0,0
+Pendleton,D102,City Council City OF Falmouth,,,Amanda R. MOORE,16,4,12,0,0
+Pendleton,D102,City Council City OF Falmouth,,,Eric LOVE,9,0,8,0,1
+Pendleton,D102,City Council City OF Falmouth,,,Steven JENKINS,16,4,12,0,0
+Pendleton,D102,City Council City OF Falmouth,,,George SMITH,13,4,9,0,0
+Pendleton,D102,City Council City OF Falmouth,,,"Stephen ""Red"" GALES JR.",14,4,10,0,0
+Pendleton,D102,City Council City OF Falmouth,,,Under Votes,52,2,41,6,3
+Pendleton,D102,City Council City OF Falmouth,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Straight Party,,REP,Republican Party,70,10,55,2,3
+Pendleton,D103,Straight Party,,DEM,Democratic Party,27,3,22,1,1
+Pendleton,D103,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Pendleton,D103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Pendleton,D103,Straight Party,,,Under Votes,185,25,151,8,1
+Pendleton,D103,Straight Party,,,Over Votes,0,0,0,0,0
+Pendleton,D103,U.S. Senate,,REP,Andy BARR,197,25,162,6,4
+Pendleton,D103,U.S. Senate,,DEM,Charles BOOKER,69,10,55,3,1
+Pendleton,D103,U.S. Senate,,KY,Christopher CAMPBELL,11,1,10,0,0
+Pendleton,D103,U.S. Senate,,,Under Votes,7,2,3,2,0
+Pendleton,D103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Ballots Cast,,,,284,,,,
+Pendleton,D103,U.S. House,4,REP,Ed GALLREIN,181,21,148,8,4
+Pendleton,D103,U.S. House,4,DEM,Melissa Claire STRANGE,76,12,60,3,1
+Pendleton,D103,U.S. House,4,LIB,Jeremy TODD,17,2,15,0,0
+Pendleton,D103,U.S. House,4,,Peter Williams (W),0,0,0,0,0
+Pendleton,D103,U.S. House,4,,Under Votes,10,3,7,0,0
+Pendleton,D103,U.S. House,4,,Over Votes,0,0,0,0,0
+Pendleton,D103,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",208,26,170,8,4
+Pendleton,D103,State Senate,24,DEM,Joshua BAKER,68,9,55,3,1
+Pendleton,D103,State Senate,24,,Under Votes,8,3,5,0,0
+Pendleton,D103,State Senate,24,,Over Votes,0,0,0,0,0
+Pendleton,D103,State Representative,78,REP,Mark HART,232,29,193,6,4
+Pendleton,D103,State Representative,78,,Under Votes,52,9,37,5,1
+Pendleton,D103,State Representative,78,,Over Votes,0,0,0,0,0
+Pendleton,D103,Circuit Clerk (unexpired Term),,REP,Sabrina HAZEN,126,17,105,2,2
+Pendleton,D103,Circuit Clerk (unexpired Term),,,Melanie Hyden (W),126,15,103,6,2
+Pendleton,D103,Circuit Clerk (unexpired Term),,,Under Votes,31,6,21,3,1
+Pendleton,D103,Circuit Clerk (unexpired Term),,,Over Votes,1,0,1,0,0
+Pendleton,D103,Property Valuation Administrator,,REP,John E. STEELE,249,31,204,10,4
+Pendleton,D103,Property Valuation Administrator,,,Under Votes,35,7,26,1,1
+Pendleton,D103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Pendleton,D103,County Judge/Executive,,REP,Anthony STRONG,231,26,194,7,4
+Pendleton,D103,County Judge/Executive,,,Under Votes,53,12,36,4,1
+Pendleton,D103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Pendleton,D103,County Attorney,,REP,Stacey S. SANNING,226,27,187,8,4
+Pendleton,D103,County Attorney,,,Under Votes,58,11,43,3,1
+Pendleton,D103,County Attorney,,,Over Votes,0,0,0,0,0
+Pendleton,D103,County Clerk,,REP,Kinley Glahn SCOTT,246,33,200,9,4
+Pendleton,D103,County Clerk,,,Under Votes,38,5,30,2,1
+Pendleton,D103,County Clerk,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Sheriff,,REP,Jared M. BREWER,243,31,200,8,4
+Pendleton,D103,Sheriff,,,Under Votes,41,7,30,3,1
+Pendleton,D103,Sheriff,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Jailer,,REP,Tony GILLESPIE,246,30,204,8,4
+Pendleton,D103,Jailer,,,Under Votes,38,8,26,3,1
+Pendleton,D103,Jailer,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Coroner,,REP,Jonathon PEOPLES,251,32,207,8,4
+Pendleton,D103,Coroner,,,Under Votes,33,6,23,3,1
+Pendleton,D103,Coroner,,,Over Votes,0,0,0,0,0
+Pendleton,D103,County Surveyor,,REP,Derrick DAILY,230,29,190,7,4
+Pendleton,D103,County Surveyor,,,Under Votes,54,9,40,4,1
+Pendleton,D103,County Surveyor,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Magistrate,,REP,Jeff AULICK,252,30,210,8,4
+Pendleton,D103,Magistrate,,,Under Votes,32,8,20,3,1
+Pendleton,D103,Magistrate,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Constable,,REP,Scott EDGLEY,234,29,193,8,4
+Pendleton,D103,Constable,,,Under Votes,50,9,37,3,1
+Pendleton,D103,Constable,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",220,25,186,7,2
+Pendleton,D103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,64,13,44,4,3
+Pendleton,D103,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Pendleton,D103,District Judge 18th Judicial District,,,Gregory E. J. COULSON,139,17,113,8,1
+Pendleton,D103,District Judge 18th Judicial District,,,Brian T. CANUPP,101,14,85,1,1
+Pendleton,D103,District Judge 18th Judicial District,,,Under Votes,43,6,32,2,3
+Pendleton,D103,District Judge 18th Judicial District,,,Over Votes,1,1,0,0,0
+Pendleton,D103,Member Board OF Education 2nd Educational District,,,Kevin W. BARNARD,235,33,192,8,2
+Pendleton,D103,Member Board OF Education 2nd Educational District,,,Under Votes,49,5,38,3,3
+Pendleton,D103,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Pendleton,D103,Mayor City OF Falmouth,,,Rick MINEER,1,1,0,0,0
+Pendleton,D103,Mayor City OF Falmouth,,,Sebastian ERNST,3,0,3,0,0
+Pendleton,D103,Mayor City OF Falmouth,,,Under Votes,0,0,0,0,0
+Pendleton,D103,Mayor City OF Falmouth,,,Over Votes,0,0,0,0,0
+Pendleton,D103,City Council City OF Falmouth,,,Juanita Thornton HUGHES,2,0,2,0,0
+Pendleton,D103,City Council City OF Falmouth,,,Craig OWEN,3,0,3,0,0
+Pendleton,D103,City Council City OF Falmouth,,,Anthony COX,3,1,2,0,0
+Pendleton,D103,City Council City OF Falmouth,,,Amanda R. MOORE,2,1,1,0,0
+Pendleton,D103,City Council City OF Falmouth,,,Eric LOVE,3,0,3,0,0
+Pendleton,D103,City Council City OF Falmouth,,,Steven JENKINS,1,1,0,0,0
+Pendleton,D103,City Council City OF Falmouth,,,George SMITH,3,1,2,0,0
+Pendleton,D103,City Council City OF Falmouth,,,"Stephen ""Red"" GALES JR.",2,0,2,0,0
+Pendleton,D103,City Council City OF Falmouth,,,Under Votes,5,2,3,0,0
+Pendleton,D103,City Council City OF Falmouth,,,Over Votes,0,0,0,0,0

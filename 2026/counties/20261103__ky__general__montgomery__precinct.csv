@@ -1,0 +1,293 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Montgomery,A101,Straight Party,,REP,Republican Party,705,267,416,19,3
+Montgomery,A101,Straight Party,,DEM,Democratic Party,434,166,231,34,3
+Montgomery,A101,Straight Party,,KY,Kentucky Party,27,6,19,2,0
+Montgomery,A101,Straight Party,,,Under Votes,1867,824,965,73,5
+Montgomery,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Montgomery,A101,U.S. Senate,,REP,Andy BARR,1833,728,1043,57,5
+Montgomery,A101,U.S. Senate,,DEM,Charles BOOKER,1118,516,530,66,6
+Montgomery,A101,U.S. Senate,,KY,Christopher CAMPBELL,54,10,41,3,0
+Montgomery,A101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Montgomery,A101,U.S. Senate,,,Under Votes,28,9,17,2,0
+Montgomery,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Montgomery,A101,Ballots Cast,,,,3033,,,,
+Montgomery,A101,U.S. House,6,REP,Ralph ALVARADO,1680,669,963,43,5
+Montgomery,A101,U.S. House,6,DEM,Zach DEMBO,1229,559,585,81,4
+Montgomery,A101,U.S. House,6,IND,Jay J BOWMAN,63,23,35,3,2
+Montgomery,A101,U.S. House,6,KY,Pete LYNCH,31,5,25,1,0
+Montgomery,A101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Montgomery,A101,U.S. House,6,,Under Votes,28,7,21,0,0
+Montgomery,A101,U.S. House,6,,Over Votes,1,0,1,0,0
+Montgomery,A101,State Senate,28,REP,Greg ELKINS,2023,795,1151,72,5
+Montgomery,A101,State Senate,28,,Under Votes,1009,467,480,56,6
+Montgomery,A101,State Senate,28,,Over Votes,1,1,0,0,0
+Montgomery,A101,State Representative,74,REP,David F. CHARLES,2201,883,1236,77,5
+Montgomery,A101,State Representative,74,,Under Votes,832,380,395,51,6
+Montgomery,A101,State Representative,74,,Over Votes,0,0,0,0,0
+Montgomery,A101,Property Valuation Administrator,,REP,Steven TUTTLE,2111,851,1176,77,7
+Montgomery,A101,Property Valuation Administrator,,,Under Votes,922,412,455,51,4
+Montgomery,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Montgomery,A101,County Judge/Executive,,REP,Chris HADDIX,1989,836,1077,71,5
+Montgomery,A101,County Judge/Executive,,DEM,"Akeem ""Coach"" SCOTT",1000,408,530,56,6
+Montgomery,A101,County Judge/Executive,,,Under Votes,40,18,21,1,0
+Montgomery,A101,County Judge/Executive,,,Over Votes,4,1,3,0,0
+Montgomery,A101,County Attorney,,REP,Keith CRAYCRAFT,2202,888,1225,83,6
+Montgomery,A101,County Attorney,,,Under Votes,831,375,406,45,5
+Montgomery,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Montgomery,A101,County Clerk,,REP,Chris COCKRELL,2290,946,1248,89,7
+Montgomery,A101,County Clerk,,,Under Votes,743,317,383,39,4
+Montgomery,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Montgomery,A101,Sheriff,,REP,Tommy PARKER,2155,864,1206,80,5
+Montgomery,A101,Sheriff,,,Under Votes,878,399,425,48,6
+Montgomery,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Montgomery,A101,Jailer,,REP,Billy STULL,1890,761,1064,61,4
+Montgomery,A101,Jailer,,DEM,Randall BREWER,1010,442,501,62,5
+Montgomery,A101,Jailer,,,Under Votes,132,60,65,5,2
+Montgomery,A101,Jailer,,,Over Votes,1,0,1,0,0
+Montgomery,A101,County Commissioner 1st District,,REP,Jon Kelly JOHNSON,1563,616,898,44,5
+Montgomery,A101,County Commissioner 1st District,,DEM,Floyd ARNOLD,1396,613,694,83,6
+Montgomery,A101,County Commissioner 1st District,,,Under Votes,73,34,38,1,0
+Montgomery,A101,County Commissioner 1st District,,,Over Votes,1,0,1,0,0
+Montgomery,A101,County Commissioner 2nd District,,REP,Wm. Daniel CARMICHAEL,2030,809,1144,72,5
+Montgomery,A101,County Commissioner 2nd District,,,Under Votes,1003,454,487,56,6
+Montgomery,A101,County Commissioner 2nd District,,,Over Votes,0,0,0,0,0
+Montgomery,A101,County Commissioner 3rd District,,REP,Mark TERRY,1907,752,1083,67,5
+Montgomery,A101,County Commissioner 3rd District,,,Bruce E WITT (W),164,71,85,8,0
+Montgomery,A101,County Commissioner 3rd District,,,Under Votes,961,440,462,53,6
+Montgomery,A101,County Commissioner 3rd District,,,Over Votes,1,0,1,0,0
+Montgomery,A101,Coroner,,DEM,Jimmy A. ADAMS,2142,885,1145,108,4
+Montgomery,A101,Coroner,,,Under Votes,890,377,486,20,7
+Montgomery,A101,Coroner,,,Over Votes,1,1,0,0,0
+Montgomery,A101,County Surveyor,,REP,Jonathan BOWLING,1970,767,1127,72,4
+Montgomery,A101,County Surveyor,,,Under Votes,1062,496,504,56,6
+Montgomery,A101,County Surveyor,,,Over Votes,1,0,0,0,1
+Montgomery,A101,Justice OF THE Peace 1st Magisterial District,,REP,Mark A. FRAZIER JR.,1962,756,1128,73,5
+Montgomery,A101,Justice OF THE Peace 1st Magisterial District,,,Under Votes,1071,507,503,55,6
+Montgomery,A101,Justice OF THE Peace 1st Magisterial District,,,Over Votes,0,0,0,0,0
+Montgomery,A101,Constable,,DEM,Larry GOLDIE,1809,726,979,100,4
+Montgomery,A101,Constable,,,Under Votes,1223,537,651,28,7
+Montgomery,A101,Constable,,,Over Votes,1,0,1,0,0
+Montgomery,A101,"District Judge, 21st Judicial District",1,,"William ""Willie"" ROBERTS",1739,698,961,76,4
+Montgomery,A101,"District Judge, 21st Judicial District",1,,Under Votes,1294,565,670,52,7
+Montgomery,A101,"District Judge, 21st Judicial District",1,,Over Votes,0,0,0,0,0
+Montgomery,A101,"District Judge, 21st Judicial District",2,,Don BLAIR,1769,721,967,77,4
+Montgomery,A101,"District Judge, 21st Judicial District",2,,Under Votes,1263,541,664,51,7
+Montgomery,A101,"District Judge, 21st Judicial District",2,,Over Votes,1,1,0,0,0
+Montgomery,A101,Member Board OF Education 1st Educational District,,,Carmela FLETCHER-GREEN,1268,578,631,53,6
+Montgomery,A101,Member Board OF Education 1st Educational District,,,Evangel HERNANDEZ,466,190,258,16,2
+Montgomery,A101,Member Board OF Education 1st Educational District,,,Under Votes,385,161,211,13,0
+Montgomery,A101,Member Board OF Education 1st Educational District,,,Over Votes,2,0,2,0,0
+Montgomery,A101,Member Board OF Education 2nd Educational District,,,Emily SETTLE,147,51,85,10,1
+Montgomery,A101,Member Board OF Education 2nd Educational District,,,"Cartrec ""Trease"" GARRETT",92,37,47,7,1
+Montgomery,A101,Member Board OF Education 2nd Educational District,,,Under Votes,90,34,49,6,1
+Montgomery,A101,Member Board OF Education 2nd Educational District,,,Over Votes,1,0,1,0,0
+Montgomery,A101,Mayor City OF Mt. Sterling,,,Al BOTTS,660,271,351,34,4
+Montgomery,A101,Mayor City OF Mt. Sterling,,,Under Votes,267,92,162,11,2
+Montgomery,A101,Mayor City OF Mt. Sterling,,,Over Votes,0,0,0,0,0
+Montgomery,A101,City Council City OF Mt. Sterling,,,Steve TRIMBLE,451,182,242,24,3
+Montgomery,A101,City Council City OF Mt. Sterling,,,Laura GRAYSON,369,144,203,19,3
+Montgomery,A101,City Council City OF Mt. Sterling,,,Danielle KING,518,228,254,31,5
+Montgomery,A101,City Council City OF Mt. Sterling,,,Scott MURPHY,327,142,170,13,2
+Montgomery,A101,City Council City OF Mt. Sterling,,,Roger D. BARNES,445,202,212,28,3
+Montgomery,A101,City Council City OF Mt. Sterling,,,Crystal DEMPSEY-GILLUM,341,144,169,27,1
+Montgomery,A101,City Council City OF Mt. Sterling,,,Philip TARDIVO,171,54,105,9,3
+Montgomery,A101,City Council City OF Mt. Sterling,,,Under Votes,2928,1076,1717,119,16
+Montgomery,A101,City Council City OF Mt. Sterling,,,Over Votes,2,1,1,0,0
+Montgomery,B101,Straight Party,,REP,Republican Party,720,266,431,16,7
+Montgomery,B101,Straight Party,,DEM,Democratic Party,487,220,233,32,2
+Montgomery,B101,Straight Party,,KY,Kentucky Party,23,9,14,0,0
+Montgomery,B101,Straight Party,,,Under Votes,1580,611,899,69,1
+Montgomery,B101,Straight Party,,,Over Votes,6,0,6,0,0
+Montgomery,B101,U.S. Senate,,REP,Andy BARR,1714,639,1019,48,8
+Montgomery,B101,U.S. Senate,,DEM,Charles BOOKER,1016,443,506,65,2
+Montgomery,B101,U.S. Senate,,KY,Christopher CAMPBELL,53,15,36,2,0
+Montgomery,B101,U.S. Senate,,,Thomas Michael MURPHY (W),1,0,1,0,0
+Montgomery,B101,U.S. Senate,,,Under Votes,29,9,18,2,0
+Montgomery,B101,U.S. Senate,,,Over Votes,3,0,3,0,0
+Montgomery,B101,Ballots Cast,,,,2816,,,,
+Montgomery,B101,U.S. House,6,REP,Ralph ALVARADO,1562,583,934,38,7
+Montgomery,B101,U.S. House,6,DEM,Zach DEMBO,1122,481,563,75,3
+Montgomery,B101,U.S. House,6,IND,Jay J BOWMAN,58,19,37,2,0
+Montgomery,B101,U.S. House,6,KY,Pete LYNCH,40,11,28,1,0
+Montgomery,B101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Montgomery,B101,U.S. House,6,,Under Votes,32,12,19,1,0
+Montgomery,B101,U.S. House,6,,Over Votes,1,0,1,0,0
+Montgomery,B101,State Senate,28,REP,Greg ELKINS,1927,705,1155,59,8
+Montgomery,B101,State Senate,28,,Under Votes,889,401,428,58,2
+Montgomery,B101,State Senate,28,,Over Votes,0,0,0,0,0
+Montgomery,B101,State Representative,74,REP,David F. CHARLES,2058,759,1222,69,8
+Montgomery,B101,State Representative,74,,Under Votes,757,347,360,48,2
+Montgomery,B101,State Representative,74,,Over Votes,1,0,1,0,0
+Montgomery,B101,Property Valuation Administrator,,REP,Steven TUTTLE,1986,739,1173,66,8
+Montgomery,B101,Property Valuation Administrator,,,Under Votes,829,367,409,51,2
+Montgomery,B101,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Montgomery,B101,County Judge/Executive,,REP,Chris HADDIX,1771,703,1004,56,8
+Montgomery,B101,County Judge/Executive,,DEM,"Akeem ""Coach"" SCOTT",998,384,553,59,2
+Montgomery,B101,County Judge/Executive,,,Under Votes,44,19,23,2,0
+Montgomery,B101,County Judge/Executive,,,Over Votes,3,0,3,0,0
+Montgomery,B101,County Attorney,,REP,Keith CRAYCRAFT,2019,750,1195,66,8
+Montgomery,B101,County Attorney,,,Under Votes,796,356,387,51,2
+Montgomery,B101,County Attorney,,,Over Votes,1,0,1,0,0
+Montgomery,B101,County Clerk,,REP,Chris COCKRELL,2124,803,1233,80,8
+Montgomery,B101,County Clerk,,,Under Votes,691,303,349,37,2
+Montgomery,B101,County Clerk,,,Over Votes,1,0,1,0,0
+Montgomery,B101,Sheriff,,REP,Tommy PARKER,2031,750,1204,69,8
+Montgomery,B101,Sheriff,,,Under Votes,785,356,379,48,2
+Montgomery,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Montgomery,B101,Jailer,,REP,Billy STULL,1729,661,1013,47,8
+Montgomery,B101,Jailer,,DEM,Randall BREWER,957,397,492,66,2
+Montgomery,B101,Jailer,,,Under Votes,128,48,76,4,0
+Montgomery,B101,Jailer,,,Over Votes,2,0,2,0,0
+Montgomery,B101,County Commissioner 1st District,,REP,Jon Kelly JOHNSON,1492,549,895,41,7
+Montgomery,B101,County Commissioner 1st District,,DEM,Floyd ARNOLD,1226,515,634,74,3
+Montgomery,B101,County Commissioner 1st District,,,Under Votes,96,42,52,2,0
+Montgomery,B101,County Commissioner 1st District,,,Over Votes,2,0,2,0,0
+Montgomery,B101,County Commissioner 2nd District,,REP,Wm. Daniel CARMICHAEL,1878,677,1134,59,8
+Montgomery,B101,County Commissioner 2nd District,,,Under Votes,937,429,448,58,2
+Montgomery,B101,County Commissioner 2nd District,,,Over Votes,1,0,1,0,0
+Montgomery,B101,County Commissioner 3rd District,,REP,Mark TERRY,1793,623,1108,54,8
+Montgomery,B101,County Commissioner 3rd District,,,Bruce E WITT (W),119,65,46,8,0
+Montgomery,B101,County Commissioner 3rd District,,,Under Votes,904,418,429,55,2
+Montgomery,B101,County Commissioner 3rd District,,,Over Votes,0,0,0,0,0
+Montgomery,B101,Coroner,,DEM,Jimmy A. ADAMS,1927,748,1092,85,2
+Montgomery,B101,Coroner,,,Under Votes,885,357,488,32,8
+Montgomery,B101,Coroner,,,Over Votes,4,1,3,0,0
+Montgomery,B101,County Surveyor,,REP,Jonathan BOWLING,1832,645,1120,59,8
+Montgomery,B101,County Surveyor,,,Under Votes,984,461,463,58,2
+Montgomery,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Montgomery,B101,Justice OF THE Peace 2nd Magisterial District,,,Under Votes,2816,1106,1583,117,10
+Montgomery,B101,Justice OF THE Peace 2nd Magisterial District,,,Over Votes,0,0,0,0,0
+Montgomery,B101,Constable,,REP,James Dylan HIGHLEY,1794,628,1098,60,8
+Montgomery,B101,Constable,,,Under Votes,1022,478,485,57,2
+Montgomery,B101,Constable,,,Over Votes,0,0,0,0,0
+Montgomery,B101,"District Judge, 21st Judicial District",1,,"William ""Willie"" ROBERTS",1722,626,1030,62,4
+Montgomery,B101,"District Judge, 21st Judicial District",1,,Under Votes,1090,480,549,55,6
+Montgomery,B101,"District Judge, 21st Judicial District",1,,Over Votes,4,0,4,0,0
+Montgomery,B101,"District Judge, 21st Judicial District",2,,Don BLAIR,1717,619,1026,68,4
+Montgomery,B101,"District Judge, 21st Judicial District",2,,Under Votes,1097,486,556,49,6
+Montgomery,B101,"District Judge, 21st Judicial District",2,,Over Votes,2,1,1,0,0
+Montgomery,B101,Member Board OF Education 2nd Educational District,,,Emily SETTLE,570,247,292,29,2
+Montgomery,B101,Member Board OF Education 2nd Educational District,,,"Cartrec ""Trease"" GARRETT",357,143,190,24,0
+Montgomery,B101,Member Board OF Education 2nd Educational District,,,Under Votes,279,124,144,9,2
+Montgomery,B101,Member Board OF Education 2nd Educational District,,,Over Votes,2,0,2,0,0
+Montgomery,B101,Mayor City OF Mt. Sterling,,,Al BOTTS,792,336,408,46,2
+Montgomery,B101,Mayor City OF Mt. Sterling,,,Under Votes,348,162,171,14,1
+Montgomery,B101,Mayor City OF Mt. Sterling,,,Over Votes,1,0,1,0,0
+Montgomery,B101,City Council City OF Mt. Sterling,,,Steve TRIMBLE,537,226,281,29,1
+Montgomery,B101,City Council City OF Mt. Sterling,,,Laura GRAYSON,417,183,214,20,0
+Montgomery,B101,City Council City OF Mt. Sterling,,,Danielle KING,631,277,308,45,1
+Montgomery,B101,City Council City OF Mt. Sterling,,,Scott MURPHY,424,181,214,29,0
+Montgomery,B101,City Council City OF Mt. Sterling,,,Roger D. BARNES,492,216,245,31,0
+Montgomery,B101,City Council City OF Mt. Sterling,,,Crystal DEMPSEY-GILLUM,361,153,181,26,1
+Montgomery,B101,City Council City OF Mt. Sterling,,,Philip TARDIVO,230,96,116,18,0
+Montgomery,B101,City Council City OF Mt. Sterling,,,Under Votes,3724,1650,1897,162,15
+Montgomery,B101,City Council City OF Mt. Sterling,,,Over Votes,5,1,4,0,0
+Montgomery,C101,Straight Party,,REP,Republican Party,797,238,533,23,3
+Montgomery,C101,Straight Party,,DEM,Democratic Party,375,134,207,32,2
+Montgomery,C101,Straight Party,,KY,Kentucky Party,32,7,25,0,0
+Montgomery,C101,Straight Party,,,Under Votes,1681,626,999,51,5
+Montgomery,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Montgomery,C101,U.S. Senate,,REP,Andy BARR,1966,633,1282,44,7
+Montgomery,C101,U.S. Senate,,DEM,Charles BOOKER,800,341,398,58,3
+Montgomery,C101,U.S. Senate,,KY,Christopher CAMPBELL,81,17,61,3,0
+Montgomery,C101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Montgomery,C101,U.S. Senate,,,Under Votes,38,14,23,1,0
+Montgomery,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Montgomery,C101,Ballots Cast,,,,2885,,,,
+Montgomery,C101,U.S. House,6,REP,Ralph ALVARADO,1827,590,1194,36,7
+Montgomery,C101,U.S. House,6,DEM,Zach DEMBO,868,366,437,62,3
+Montgomery,C101,U.S. House,6,IND,Jay J BOWMAN,80,19,56,5,0
+Montgomery,C101,U.S. House,6,KY,Pete LYNCH,54,12,40,2,0
+Montgomery,C101,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Montgomery,C101,U.S. House,6,,Under Votes,55,17,37,1,0
+Montgomery,C101,U.S. House,6,,Over Votes,1,1,0,0,0
+Montgomery,C101,State Senate,28,REP,Greg ELKINS,2049,662,1332,50,5
+Montgomery,C101,State Senate,28,,Under Votes,836,343,432,56,5
+Montgomery,C101,State Senate,28,,Over Votes,0,0,0,0,0
+Montgomery,C101,State Representative,74,REP,David F. CHARLES,2176,726,1386,58,6
+Montgomery,C101,State Representative,74,,Under Votes,709,279,378,48,4
+Montgomery,C101,State Representative,74,,Over Votes,0,0,0,0,0
+Montgomery,C101,Property Valuation Administrator,,REP,Steven TUTTLE,2066,679,1323,56,8
+Montgomery,C101,Property Valuation Administrator,,,Under Votes,818,326,440,50,2
+Montgomery,C101,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Montgomery,C101,County Judge/Executive,,REP,Chris HADDIX,1881,633,1197,45,6
+Montgomery,C101,County Judge/Executive,,DEM,"Akeem ""Coach"" SCOTT",942,351,529,58,4
+Montgomery,C101,County Judge/Executive,,,Under Votes,60,20,37,3,0
+Montgomery,C101,County Judge/Executive,,,Over Votes,2,1,1,0,0
+Montgomery,C101,County Attorney,,REP,Keith CRAYCRAFT,2167,724,1381,56,6
+Montgomery,C101,County Attorney,,,Under Votes,718,281,383,50,4
+Montgomery,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Montgomery,C101,County Clerk,,REP,Chris COCKRELL,2294,779,1443,65,7
+Montgomery,C101,County Clerk,,,Under Votes,591,226,321,41,3
+Montgomery,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Montgomery,C101,Sheriff,,REP,Tommy PARKER,2219,730,1423,60,6
+Montgomery,C101,Sheriff,,,Under Votes,666,275,341,46,4
+Montgomery,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Montgomery,C101,Jailer,,REP,Billy STULL,2034,675,1305,47,7
+Montgomery,C101,Jailer,,DEM,Randall BREWER,748,298,392,55,3
+Montgomery,C101,Jailer,,,Under Votes,102,32,66,4,0
+Montgomery,C101,Jailer,,,Over Votes,1,0,1,0,0
+Montgomery,C101,County Commissioner 1st District,,REP,Jon Kelly JOHNSON,1647,519,1090,32,6
+Montgomery,C101,County Commissioner 1st District,,DEM,Floyd ARNOLD,1114,449,593,68,4
+Montgomery,C101,County Commissioner 1st District,,,Under Votes,124,37,81,6,0
+Montgomery,C101,County Commissioner 1st District,,,Over Votes,0,0,0,0,0
+Montgomery,C101,County Commissioner 2nd District,,REP,Wm. Daniel CARMICHAEL,2010,641,1310,53,6
+Montgomery,C101,County Commissioner 2nd District,,,Under Votes,874,364,453,53,4
+Montgomery,C101,County Commissioner 2nd District,,,Over Votes,1,0,1,0,0
+Montgomery,C101,County Commissioner 3rd District,,REP,Mark TERRY,1860,571,1238,46,5
+Montgomery,C101,County Commissioner 3rd District,,,Bruce E WITT (W),319,145,164,8,2
+Montgomery,C101,County Commissioner 3rd District,,,Under Votes,701,287,359,52,3
+Montgomery,C101,County Commissioner 3rd District,,,Over Votes,5,2,3,0,0
+Montgomery,C101,Coroner,,DEM,Jimmy A. ADAMS,1955,687,1179,83,6
+Montgomery,C101,Coroner,,,Under Votes,929,318,584,23,4
+Montgomery,C101,Coroner,,,Over Votes,1,0,1,0,0
+Montgomery,C101,County Surveyor,,REP,Jonathan BOWLING,2002,640,1306,50,6
+Montgomery,C101,County Surveyor,,,Under Votes,882,364,458,56,4
+Montgomery,C101,County Surveyor,,,Over Votes,1,1,0,0,0
+Montgomery,C101,Justice OF THE Peace 3rd Magisterial District,,,Under Votes,2885,1005,1764,106,10
+Montgomery,C101,Justice OF THE Peace 3rd Magisterial District,,,Over Votes,0,0,0,0,0
+Montgomery,C101,Constable,,REP,Tim STACY,1974,628,1291,49,6
+Montgomery,C101,Constable,,,Under Votes,911,377,473,57,4
+Montgomery,C101,Constable,,,Over Votes,0,0,0,0,0
+Montgomery,C101,"District Judge, 21st Judicial District",1,,"William ""Willie"" ROBERTS",1688,546,1092,47,3
+Montgomery,C101,"District Judge, 21st Judicial District",1,,Under Votes,1194,458,670,59,7
+Montgomery,C101,"District Judge, 21st Judicial District",1,,Over Votes,3,1,2,0,0
+Montgomery,C101,"District Judge, 21st Judicial District",2,,Don BLAIR,1663,542,1068,50,3
+Montgomery,C101,"District Judge, 21st Judicial District",2,,Under Votes,1222,463,696,56,7
+Montgomery,C101,"District Judge, 21st Judicial District",2,,Over Votes,0,0,0,0,0
+Montgomery,C101,Mayor City OF Camargo,,,Justin SHOEMAKER,193,54,135,3,1
+Montgomery,C101,Mayor City OF Camargo,,,Under Votes,124,55,64,4,1
+Montgomery,C101,Mayor City OF Camargo,,,Over Votes,1,0,1,0,0
+Montgomery,C101,City Commissioners City OF Camargo,,,Melissa ARNETT,158,47,107,4,0
+Montgomery,C101,City Commissioners City OF Camargo,,,Felicia SPENCER,128,39,86,3,0
+Montgomery,C101,City Commissioners City OF Camargo,,,Sherri BEAM,155,58,94,3,0
+Montgomery,C101,City Commissioners City OF Camargo,,,Rachel WILLIAMS,118,38,77,3,0
+Montgomery,C101,City Commissioners City OF Camargo,,,Under Votes,713,254,436,15,8
+Montgomery,C101,City Commissioners City OF Camargo,,,Over Votes,0,0,0,0,0
+Montgomery,C101,Mayor City OF Jeffersonville,,,Robbie ELLIOTT,289,112,173,4,0
+Montgomery,C101,Mayor City OF Jeffersonville,,,Anthony HENDERSON,120,25,89,6,0
+Montgomery,C101,Mayor City OF Jeffersonville,,,Brien TABOR,38,9,29,0,0
+Montgomery,C101,Mayor City OF Jeffersonville,,,Everett Dewayne MYERS,61,20,40,1,0
+Montgomery,C101,Mayor City OF Jeffersonville,,,Under Votes,59,18,41,0,0
+Montgomery,C101,Mayor City OF Jeffersonville,,,Over Votes,2,0,2,0,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,Timothy CAMPBELL,167,54,107,6,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,Scott FRIEND,117,34,83,0,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,Steven OSBORNE,102,31,69,2,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,Greg ARNETT,261,102,151,8,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,Robbie DAVIS,205,76,122,7,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,"Joshua ""Josh"" CENTERS",183,46,130,7,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,Ryan HURT,204,71,130,3,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,Under Votes,1033,322,700,11,0
+Montgomery,C101,City Commissioners City OF Jeffersonville,,,Over Votes,1,0,1,0,0
+Montgomery,C101,Mayor City OF Mt. Sterling,,,Al BOTTS,65,25,39,1,0
+Montgomery,C101,Mayor City OF Mt. Sterling,,,Under Votes,24,6,16,2,0
+Montgomery,C101,Mayor City OF Mt. Sterling,,,Over Votes,0,0,0,0,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Steve TRIMBLE,47,23,22,2,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Laura GRAYSON,31,11,19,1,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Danielle KING,47,21,25,1,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Scott MURPHY,33,14,18,1,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Roger D. BARNES,35,12,21,2,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Crystal DEMPSEY-GILLUM,25,10,15,0,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Philip TARDIVO,19,7,12,0,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Under Votes,297,88,198,11,0
+Montgomery,C101,City Council City OF Mt. Sterling,,,Over Votes,0,0,0,0,0

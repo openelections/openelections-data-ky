@@ -1,0 +1,344 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Ballard,A001,Straight Party,,REP,Republican Party,198,14,181,2,1
+Ballard,A001,Straight Party,,DEM,Democratic Party,69,15,51,2,1
+Ballard,A001,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Ballard,A001,Straight Party,,,Under Votes,300,19,276,4,1
+Ballard,A001,Straight Party,,,Over Votes,2,0,2,0,0
+Ballard,A001,U.S. Senate,,REP,Andy BARR,430,28,397,4,1
+Ballard,A001,U.S. Senate,,DEM,Charles BOOKER,125,18,101,4,2
+Ballard,A001,U.S. Senate,,KY,Christopher CAMPBELL,11,2,9,0,0
+Ballard,A001,U.S. Senate,,,THOMAS MICHAEL MURPHY (W),0,0,0,0,0
+Ballard,A001,U.S. Senate,,,Under Votes,5,0,5,0,0
+Ballard,A001,U.S. Senate,,,Over Votes,1,0,1,0,0
+Ballard,A001,Ballots Cast,,,,572,,,,
+Ballard,A001,U.S. House,1,REP,James R. COMER,456,30,421,4,1
+Ballard,A001,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",109,17,86,4,2
+Ballard,A001,U.S. House,1,,Under Votes,7,1,6,0,0
+Ballard,A001,U.S. House,1,,Over Votes,0,0,0,0,0
+Ballard,A001,State Senate,2,REP,Danny CARROLL,468,31,431,4,2
+Ballard,A001,State Senate,2,,Under Votes,104,17,82,4,1
+Ballard,A001,State Senate,2,,Over Votes,0,0,0,0,0
+Ballard,A001,State Representative,1,REP,Steven Jack RUDY,470,30,435,4,1
+Ballard,A001,State Representative,1,,Under Votes,102,18,78,4,2
+Ballard,A001,State Representative,1,,Over Votes,0,0,0,0,0
+Ballard,A001,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,459,31,422,4,2
+Ballard,A001,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,113,17,91,4,1
+Ballard,A001,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Ballard,A001,Property Valuation Administrator,,REP,Susan SULLIVAN,466,31,429,4,2
+Ballard,A001,Property Valuation Administrator,,,Under Votes,106,17,84,4,1
+Ballard,A001,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ballard,A001,County Judge/Executive,,REP,Todd COOPER,475,32,437,4,2
+Ballard,A001,County Judge/Executive,,,Under Votes,97,16,76,4,1
+Ballard,A001,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ballard,A001,County Attorney,,REP,Bethany Leonard DENTON,464,31,427,4,2
+Ballard,A001,County Attorney,,,Under Votes,108,17,86,4,1
+Ballard,A001,County Attorney,,,Over Votes,0,0,0,0,0
+Ballard,A001,County Clerk,,REP,Travis L. HOLDER,478,33,439,4,2
+Ballard,A001,County Clerk,,,Under Votes,94,15,74,4,1
+Ballard,A001,County Clerk,,,Over Votes,0,0,0,0,0
+Ballard,A001,Sheriff,,REP,Ronnie GILES,487,34,447,4,2
+Ballard,A001,Sheriff,,,Under Votes,85,14,66,4,1
+Ballard,A001,Sheriff,,,Over Votes,0,0,0,0,0
+Ballard,A001,Jailer,,REP,James CAMPBELL,439,31,402,4,2
+Ballard,A001,Jailer,,,CHRISTOPHER LOGAN REDFERN (W),35,3,31,0,1
+Ballard,A001,Jailer,,,Under Votes,98,14,80,4,0
+Ballard,A001,Jailer,,,Over Votes,0,0,0,0,0
+Ballard,A001,Coroner,,REP,Robert Tyler MORROW,477,31,440,4,2
+Ballard,A001,Coroner,,,Under Votes,94,17,72,4,1
+Ballard,A001,Coroner,,,Over Votes,1,0,1,0,0
+Ballard,A001,County Surveyor,,REP,Herb F. SIMMONS,458,32,420,4,2
+Ballard,A001,County Surveyor,,,Under Votes,114,16,93,4,1
+Ballard,A001,County Surveyor,,,Over Votes,0,0,0,0,0
+Ballard,A001,Magistrate,,REP,Ryan HEDRICK,355,27,324,3,1
+Ballard,A001,Magistrate,,DEM,Tracey Neal WIGGINS,203,19,178,4,2
+Ballard,A001,Magistrate,,,Under Votes,11,1,9,1,0
+Ballard,A001,Magistrate,,,Over Votes,3,1,2,0,0
+Ballard,A001,Constable,,,Under Votes,572,48,513,8,3
+Ballard,A001,Constable,,,Over Votes,0,0,0,0,0
+Ballard,A001,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,324,26,293,3,2
+Ballard,A001,District Judge 1st Judicial District,,,Under Votes,248,22,220,5,1
+Ballard,A001,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Ballard,A001,Member Board OF Education 1st Educational District,,,KIMBERLY MORRIS (W),5,0,5,0,0
+Ballard,A001,Member Board OF Education 1st Educational District,,,Under Votes,567,48,508,8,3
+Ballard,A001,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Ballard,A001,Mayor City OF Kevil,,,Ronnie RATHMAN,137,11,125,1,0
+Ballard,A001,Mayor City OF Kevil,,,Under Votes,80,3,75,1,1
+Ballard,A001,Mayor City OF Kevil,,,Over Votes,0,0,0,0,0
+Ballard,A001,City Commissioners City OF Kevil,,,Debbie BRIDGES,108,7,100,1,0
+Ballard,A001,City Commissioners City OF Kevil,,,Bruce ROMAINE,114,9,104,1,0
+Ballard,A001,City Commissioners City OF Kevil,,,Walt BURNLEY,118,5,112,1,0
+Ballard,A001,City Commissioners City OF Kevil,,,Under Votes,528,35,484,5,4
+Ballard,A001,City Commissioners City OF Kevil,,,Over Votes,0,0,0,0,0
+Ballard,B002,Straight Party,,REP,Republican Party,157,9,144,2,2
+Ballard,B002,Straight Party,,DEM,Democratic Party,71,6,62,3,0
+Ballard,B002,Straight Party,,KY,Kentucky Party,5,0,5,0,0
+Ballard,B002,Straight Party,,,Under Votes,290,37,246,5,2
+Ballard,B002,Straight Party,,,Over Votes,2,0,1,1,0
+Ballard,B002,U.S. Senate,,REP,Andy BARR,365,34,325,3,3
+Ballard,B002,U.S. Senate,,DEM,Charles BOOKER,133,15,112,6,0
+Ballard,B002,U.S. Senate,,KY,Christopher CAMPBELL,18,3,15,0,0
+Ballard,B002,U.S. Senate,,,THOMAS MICHAEL MURPHY (W),0,0,0,0,0
+Ballard,B002,U.S. Senate,,,Under Votes,7,0,5,1,1
+Ballard,B002,U.S. Senate,,,Over Votes,2,0,1,1,0
+Ballard,B002,Ballots Cast,,,,525,,,,
+Ballard,B002,U.S. House,1,REP,James R. COMER,388,36,346,3,3
+Ballard,B002,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",128,16,105,7,0
+Ballard,B002,U.S. House,1,,Under Votes,9,0,7,1,1
+Ballard,B002,U.S. House,1,,Over Votes,0,0,0,0,0
+Ballard,B002,State Senate,2,REP,Danny CARROLL,429,40,380,6,3
+Ballard,B002,State Senate,2,,Under Votes,96,12,78,5,1
+Ballard,B002,State Senate,2,,Over Votes,0,0,0,0,0
+Ballard,B002,State Representative,1,REP,Steven Jack RUDY,430,38,382,6,4
+Ballard,B002,State Representative,1,,Under Votes,94,13,76,5,0
+Ballard,B002,State Representative,1,,Over Votes,1,1,0,0,0
+Ballard,B002,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,422,42,372,5,3
+Ballard,B002,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,103,10,86,6,1
+Ballard,B002,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Ballard,B002,Property Valuation Administrator,,REP,Susan SULLIVAN,431,44,378,5,4
+Ballard,B002,Property Valuation Administrator,,,Under Votes,93,8,80,5,0
+Ballard,B002,Property Valuation Administrator,,,Over Votes,1,0,0,1,0
+Ballard,B002,County Judge/Executive,,REP,Todd COOPER,453,42,400,7,4
+Ballard,B002,County Judge/Executive,,,Under Votes,72,10,58,4,0
+Ballard,B002,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ballard,B002,County Attorney,,REP,Bethany Leonard DENTON,434,41,383,6,4
+Ballard,B002,County Attorney,,,Under Votes,90,11,74,5,0
+Ballard,B002,County Attorney,,,Over Votes,1,0,1,0,0
+Ballard,B002,County Clerk,,REP,Travis L. HOLDER,446,43,392,7,4
+Ballard,B002,County Clerk,,,Under Votes,79,9,66,4,0
+Ballard,B002,County Clerk,,,Over Votes,0,0,0,0,0
+Ballard,B002,Sheriff,,REP,Ronnie GILES,451,45,395,7,4
+Ballard,B002,Sheriff,,,Under Votes,74,7,63,4,0
+Ballard,B002,Sheriff,,,Over Votes,0,0,0,0,0
+Ballard,B002,Jailer,,REP,James CAMPBELL,386,37,340,5,4
+Ballard,B002,Jailer,,,CHRISTOPHER LOGAN REDFERN (W),51,4,47,0,0
+Ballard,B002,Jailer,,,Under Votes,88,11,71,6,0
+Ballard,B002,Jailer,,,Over Votes,0,0,0,0,0
+Ballard,B002,Coroner,,REP,Robert Tyler MORROW,447,44,392,7,4
+Ballard,B002,Coroner,,,Under Votes,78,8,66,4,0
+Ballard,B002,Coroner,,,Over Votes,0,0,0,0,0
+Ballard,B002,County Surveyor,,REP,Herb F. SIMMONS,429,41,378,7,3
+Ballard,B002,County Surveyor,,,Under Votes,96,11,80,4,1
+Ballard,B002,County Surveyor,,,Over Votes,0,0,0,0,0
+Ballard,B002,Magistrate,,REP,Matt THRESHER,268,21,242,2,3
+Ballard,B002,Magistrate,,DEM,David COOPER,238,29,201,8,0
+Ballard,B002,Magistrate,,,Under Votes,18,2,14,1,1
+Ballard,B002,Magistrate,,,Over Votes,1,0,1,0,0
+Ballard,B002,Constable,,REP,Darrell R. BUTLER II.,385,34,342,5,4
+Ballard,B002,Constable,,,Under Votes,140,18,116,6,0
+Ballard,B002,Constable,,,Over Votes,0,0,0,0,0
+Ballard,B002,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,353,36,309,4,4
+Ballard,B002,District Judge 1st Judicial District,,,Under Votes,172,16,149,7,0
+Ballard,B002,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Ballard,B002,Member Board OF Education 2nd Educational District,,,CATHY DRUMMOND (W),10,0,10,0,0
+Ballard,B002,Member Board OF Education 2nd Educational District,,,Under Votes,515,52,448,11,4
+Ballard,B002,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Ballard,B002,Mayor City OF Lacenter,,,Bob MORROW,216,21,189,3,3
+Ballard,B002,Mayor City OF Lacenter,,,Under Votes,53,3,49,0,1
+Ballard,B002,Mayor City OF Lacenter,,,Over Votes,0,0,0,0,0
+Ballard,B002,City Commissioners City OF Lacenter,,,Joe Brooks WHIPPLE,169,16,150,2,1
+Ballard,B002,City Commissioners City OF Lacenter,,,Karen STEWART-HARGROVE,150,17,127,3,3
+Ballard,B002,City Commissioners City OF Lacenter,,,Helen KARADIMAS,166,19,141,2,4
+Ballard,B002,City Commissioners City OF Lacenter,,,Lana CHANDLER,146,13,130,2,1
+Ballard,B002,City Commissioners City OF Lacenter,,,Under Votes,445,31,404,3,7
+Ballard,B002,City Commissioners City OF Lacenter,,,Over Votes,0,0,0,0,0
+Ballard,C003,Straight Party,,REP,Republican Party,210,23,176,8,3
+Ballard,C003,Straight Party,,DEM,Democratic Party,62,7,53,2,0
+Ballard,C003,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Ballard,C003,Straight Party,,,Under Votes,290,36,248,4,2
+Ballard,C003,Straight Party,,,Over Votes,0,0,0,0,0
+Ballard,C003,U.S. Senate,,REP,Andy BARR,432,53,364,11,4
+Ballard,C003,U.S. Senate,,DEM,Charles BOOKER,116,12,101,3,0
+Ballard,C003,U.S. Senate,,KY,Christopher CAMPBELL,12,1,10,0,1
+Ballard,C003,U.S. Senate,,,THOMAS MICHAEL MURPHY (W),1,0,1,0,0
+Ballard,C003,U.S. Senate,,,Under Votes,2,0,2,0,0
+Ballard,C003,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ballard,C003,Ballots Cast,,,,563,,,,
+Ballard,C003,U.S. House,1,REP,James R. COMER,445,53,376,11,5
+Ballard,C003,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",115,13,99,3,0
+Ballard,C003,U.S. House,1,,Under Votes,3,0,3,0,0
+Ballard,C003,U.S. House,1,,Over Votes,0,0,0,0,0
+Ballard,C003,State Senate,2,REP,Danny CARROLL,458,53,389,11,5
+Ballard,C003,State Senate,2,,Under Votes,105,13,89,3,0
+Ballard,C003,State Senate,2,,Over Votes,0,0,0,0,0
+Ballard,C003,State Representative,1,REP,Steven Jack RUDY,464,57,391,11,5
+Ballard,C003,State Representative,1,,Under Votes,99,9,87,3,0
+Ballard,C003,State Representative,1,,Over Votes,0,0,0,0,0
+Ballard,C003,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,462,54,392,11,5
+Ballard,C003,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,101,12,86,3,0
+Ballard,C003,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Ballard,C003,Property Valuation Administrator,,REP,Susan SULLIVAN,456,55,385,11,5
+Ballard,C003,Property Valuation Administrator,,,Under Votes,107,11,93,3,0
+Ballard,C003,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ballard,C003,County Judge/Executive,,REP,Todd COOPER,466,56,396,10,4
+Ballard,C003,County Judge/Executive,,,Under Votes,97,10,82,4,1
+Ballard,C003,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ballard,C003,County Attorney,,REP,Bethany Leonard DENTON,450,52,384,10,4
+Ballard,C003,County Attorney,,,Under Votes,113,14,94,4,1
+Ballard,C003,County Attorney,,,Over Votes,0,0,0,0,0
+Ballard,C003,County Clerk,,REP,Travis L. HOLDER,470,55,400,10,5
+Ballard,C003,County Clerk,,,Under Votes,93,11,78,4,0
+Ballard,C003,County Clerk,,,Over Votes,0,0,0,0,0
+Ballard,C003,Sheriff,,REP,Ronnie GILES,478,57,406,11,4
+Ballard,C003,Sheriff,,,Under Votes,85,9,72,3,1
+Ballard,C003,Sheriff,,,Over Votes,0,0,0,0,0
+Ballard,C003,Jailer,,REP,James CAMPBELL,435,52,368,11,4
+Ballard,C003,Jailer,,,CHRISTOPHER LOGAN REDFERN (W),30,6,24,0,0
+Ballard,C003,Jailer,,,Under Votes,98,8,86,3,1
+Ballard,C003,Jailer,,,Over Votes,0,0,0,0,0
+Ballard,C003,Coroner,,REP,Robert Tyler MORROW,464,53,396,11,4
+Ballard,C003,Coroner,,,Under Votes,99,13,82,3,1
+Ballard,C003,Coroner,,,Over Votes,0,0,0,0,0
+Ballard,C003,County Surveyor,,REP,Herb F. SIMMONS,457,52,391,9,5
+Ballard,C003,County Surveyor,,,Under Votes,106,14,87,5,0
+Ballard,C003,County Surveyor,,,Over Votes,0,0,0,0,0
+Ballard,C003,Magistrate,,REP,Sidney LOVELACE,479,56,407,12,4
+Ballard,C003,Magistrate,,,Under Votes,84,10,71,2,1
+Ballard,C003,Magistrate,,,Over Votes,0,0,0,0,0
+Ballard,C003,Constable,,,Under Votes,563,66,478,14,5
+Ballard,C003,Constable,,,Over Votes,0,0,0,0,0
+Ballard,C003,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,306,35,264,4,3
+Ballard,C003,District Judge 1st Judicial District,,,Under Votes,257,31,214,10,2
+Ballard,C003,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Ballard,C003,Member Board OF Education 3rd Educational District,,,Under Votes,563,66,478,14,5
+Ballard,C003,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Ballard,C003,Member Board OF Education 3rd Educational District (unexpired Term),,,Ben STEWART,297,35,255,5,2
+Ballard,C003,Member Board OF Education 3rd Educational District (unexpired Term),,,Under Votes,266,31,223,9,3
+Ballard,C003,Member Board OF Education 3rd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Ballard,D004,Straight Party,,REP,Republican Party,183,23,153,6,1
+Ballard,D004,Straight Party,,DEM,Democratic Party,48,6,38,4,0
+Ballard,D004,Straight Party,,KY,Kentucky Party,4,0,4,0,0
+Ballard,D004,Straight Party,,,Under Votes,333,41,282,9,1
+Ballard,D004,Straight Party,,,Over Votes,0,0,0,0,0
+Ballard,D004,U.S. Senate,,REP,Andy BARR,411,51,351,8,1
+Ballard,D004,U.S. Senate,,DEM,Charles BOOKER,135,16,107,11,1
+Ballard,D004,U.S. Senate,,KY,Christopher CAMPBELL,18,3,15,0,0
+Ballard,D004,U.S. Senate,,,THOMAS MICHAEL MURPHY (W),0,0,0,0,0
+Ballard,D004,U.S. Senate,,,Under Votes,4,0,4,0,0
+Ballard,D004,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ballard,D004,Ballots Cast,,,,568,,,,
+Ballard,D004,U.S. House,1,REP,James R. COMER,435,55,371,8,1
+Ballard,D004,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",129,14,103,11,1
+Ballard,D004,U.S. House,1,,Under Votes,4,1,3,0,0
+Ballard,D004,U.S. House,1,,Over Votes,0,0,0,0,0
+Ballard,D004,State Senate,2,REP,Danny CARROLL,468,53,400,14,1
+Ballard,D004,State Senate,2,,Under Votes,100,17,77,5,1
+Ballard,D004,State Senate,2,,Over Votes,0,0,0,0,0
+Ballard,D004,State Representative,1,REP,Steven Jack RUDY,464,55,393,15,1
+Ballard,D004,State Representative,1,,Under Votes,104,15,84,4,1
+Ballard,D004,State Representative,1,,Over Votes,0,0,0,0,0
+Ballard,D004,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,462,53,393,15,1
+Ballard,D004,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,106,17,84,4,1
+Ballard,D004,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Ballard,D004,Property Valuation Administrator,,REP,Susan SULLIVAN,482,57,407,16,2
+Ballard,D004,Property Valuation Administrator,,,Under Votes,86,13,70,3,0
+Ballard,D004,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ballard,D004,County Judge/Executive,,REP,Todd COOPER,483,58,408,16,1
+Ballard,D004,County Judge/Executive,,,Under Votes,85,12,69,3,1
+Ballard,D004,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ballard,D004,County Attorney,,REP,Bethany Leonard DENTON,472,56,401,14,1
+Ballard,D004,County Attorney,,,Under Votes,96,14,76,5,1
+Ballard,D004,County Attorney,,,Over Votes,0,0,0,0,0
+Ballard,D004,County Clerk,,REP,Travis L. HOLDER,481,59,406,15,1
+Ballard,D004,County Clerk,,,Under Votes,87,11,71,4,1
+Ballard,D004,County Clerk,,,Over Votes,0,0,0,0,0
+Ballard,D004,Sheriff,,REP,Ronnie GILES,489,58,414,16,1
+Ballard,D004,Sheriff,,,Under Votes,79,12,63,3,1
+Ballard,D004,Sheriff,,,Over Votes,0,0,0,0,0
+Ballard,D004,Jailer,,REP,James CAMPBELL,431,54,366,10,1
+Ballard,D004,Jailer,,,CHRISTOPHER LOGAN REDFERN (W),54,6,43,5,0
+Ballard,D004,Jailer,,,Under Votes,83,10,68,4,1
+Ballard,D004,Jailer,,,Over Votes,0,0,0,0,0
+Ballard,D004,Coroner,,REP,Robert Tyler MORROW,487,56,415,15,1
+Ballard,D004,Coroner,,,Under Votes,81,14,62,4,1
+Ballard,D004,Coroner,,,Over Votes,0,0,0,0,0
+Ballard,D004,County Surveyor,,REP,Herb F. SIMMONS,476,54,406,15,1
+Ballard,D004,County Surveyor,,,Under Votes,92,16,71,4,1
+Ballard,D004,County Surveyor,,,Over Votes,0,0,0,0,0
+Ballard,D004,Magistrate,,REP,Nathaniel Wyatt WHIPPLE,441,52,373,15,1
+Ballard,D004,Magistrate,,,Under Votes,127,18,104,4,1
+Ballard,D004,Magistrate,,,Over Votes,0,0,0,0,0
+Ballard,D004,Constable,,REP,Mark James SANDERS,374,49,315,9,1
+Ballard,D004,Constable,,DEM,Charlie BROWN,176,18,150,8,0
+Ballard,D004,Constable,,,Under Votes,17,3,11,2,1
+Ballard,D004,Constable,,,Over Votes,1,0,1,0,0
+Ballard,D004,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,393,45,337,11,0
+Ballard,D004,District Judge 1st Judicial District,,,Under Votes,175,25,140,8,2
+Ballard,D004,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Ballard,D004,Mayor City OF Barlow,,,Peggy MERIEDETH,120,12,104,3,1
+Ballard,D004,Mayor City OF Barlow,,,Under Votes,54,6,41,7,0
+Ballard,D004,Mayor City OF Barlow,,,Over Votes,0,0,0,0,0
+Ballard,D004,City Commissioners City OF Barlow,,,Heather BATTS,108,12,91,5,0
+Ballard,D004,City Commissioners City OF Barlow,,,Michael MAYOLO,81,12,63,6,0
+Ballard,D004,City Commissioners City OF Barlow,,,Under Votes,507,48,426,29,4
+Ballard,D004,City Commissioners City OF Barlow,,,Over Votes,0,0,0,0,0
+Ballard,E005,Straight Party,,REP,Republican Party,173,64,104,4,1
+Ballard,E005,Straight Party,,DEM,Democratic Party,37,11,24,1,1
+Ballard,E005,Straight Party,,KY,Kentucky Party,6,1,5,0,0
+Ballard,E005,Straight Party,,,Under Votes,269,86,180,3,0
+Ballard,E005,Straight Party,,,Over Votes,4,0,4,0,0
+Ballard,E005,U.S. Senate,,REP,Andy BARR,376,124,244,6,2
+Ballard,E005,U.S. Senate,,DEM,Charles BOOKER,90,29,59,2,0
+Ballard,E005,U.S. Senate,,KY,Christopher CAMPBELL,14,5,9,0,0
+Ballard,E005,U.S. Senate,,,THOMAS MICHAEL MURPHY (W),0,0,0,0,0
+Ballard,E005,U.S. Senate,,,Under Votes,6,4,2,0,0
+Ballard,E005,U.S. Senate,,,Over Votes,3,0,3,0,0
+Ballard,E005,Ballots Cast,,,,489,,,,
+Ballard,E005,U.S. House,1,REP,James R. COMER,391,134,249,6,2
+Ballard,E005,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",88,26,60,2,0
+Ballard,E005,U.S. House,1,,Under Votes,7,2,5,0,0
+Ballard,E005,U.S. House,1,,Over Votes,3,0,3,0,0
+Ballard,E005,State Senate,2,REP,Danny CARROLL,422,140,274,6,2
+Ballard,E005,State Senate,2,,Under Votes,64,22,40,2,0
+Ballard,E005,State Senate,2,,Over Votes,3,0,3,0,0
+Ballard,E005,State Representative,1,REP,Steven Jack RUDY,417,135,274,6,2
+Ballard,E005,State Representative,1,,Under Votes,69,27,40,2,0
+Ballard,E005,State Representative,1,,Over Votes,3,0,3,0,0
+Ballard,E005,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,417,140,269,6,2
+Ballard,E005,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,72,22,48,2,0
+Ballard,E005,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Ballard,E005,Property Valuation Administrator,,REP,Susan SULLIVAN,431,144,279,6,2
+Ballard,E005,Property Valuation Administrator,,,Under Votes,58,18,38,2,0
+Ballard,E005,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ballard,E005,County Judge/Executive,,REP,Todd COOPER,433,141,284,6,2
+Ballard,E005,County Judge/Executive,,,Under Votes,56,21,33,2,0
+Ballard,E005,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ballard,E005,County Attorney,,REP,Bethany Leonard DENTON,419,136,275,6,2
+Ballard,E005,County Attorney,,,Under Votes,70,26,42,2,0
+Ballard,E005,County Attorney,,,Over Votes,0,0,0,0,0
+Ballard,E005,County Clerk,,REP,Travis L. HOLDER,429,142,279,6,2
+Ballard,E005,County Clerk,,,Under Votes,60,20,38,2,0
+Ballard,E005,County Clerk,,,Over Votes,0,0,0,0,0
+Ballard,E005,Sheriff,,REP,Ronnie GILES,434,144,282,6,2
+Ballard,E005,Sheriff,,,Under Votes,55,18,35,2,0
+Ballard,E005,Sheriff,,,Over Votes,0,0,0,0,0
+Ballard,E005,Jailer,,REP,James CAMPBELL,384,125,251,6,2
+Ballard,E005,Jailer,,,CHRISTOPHER LOGAN REDFERN (W),55,20,35,0,0
+Ballard,E005,Jailer,,,Under Votes,50,17,31,2,0
+Ballard,E005,Jailer,,,Over Votes,0,0,0,0,0
+Ballard,E005,Coroner,,REP,Robert Tyler MORROW,436,142,286,6,2
+Ballard,E005,Coroner,,,Under Votes,53,20,31,2,0
+Ballard,E005,Coroner,,,Over Votes,0,0,0,0,0
+Ballard,E005,County Surveyor,,REP,Herb F. SIMMONS,425,142,275,6,2
+Ballard,E005,County Surveyor,,,Under Votes,64,20,42,2,0
+Ballard,E005,County Surveyor,,,Over Votes,0,0,0,0,0
+Ballard,E005,Magistrate,,REP,Stonnie DENNIS,308,104,196,6,2
+Ballard,E005,Magistrate,,DEM,Lindsay Tatum BOWLES,174,56,116,2,0
+Ballard,E005,Magistrate,,,Under Votes,5,2,3,0,0
+Ballard,E005,Magistrate,,,Over Votes,2,0,2,0,0
+Ballard,E005,Constable,,,Under Votes,489,162,317,8,2
+Ballard,E005,Constable,,,Over Votes,0,0,0,0,0
+Ballard,E005,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,326,98,224,3,1
+Ballard,E005,District Judge 1st Judicial District,,,Under Votes,163,64,93,5,1
+Ballard,E005,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Ballard,E005,Mayor City OF Wickliffe,,,Brad WOODS,68,24,44,0,0
+Ballard,E005,Mayor City OF Wickliffe,,,Lynn W. LANE,104,31,72,1,0
+Ballard,E005,Mayor City OF Wickliffe,,,Under Votes,6,3,3,0,0
+Ballard,E005,Mayor City OF Wickliffe,,,Over Votes,0,0,0,0,0
+Ballard,E005,City Council City OF Wickliffe,,,Michael DRAHEIM,91,33,57,1,0
+Ballard,E005,City Council City OF Wickliffe,,,Tony MEGGS,96,32,63,1,0
+Ballard,E005,City Council City OF Wickliffe,,,David KISSIAR,109,36,72,1,0
+Ballard,E005,City Council City OF Wickliffe,,,Jacque E. JONES,90,29,60,1,0
+Ballard,E005,City Council City OF Wickliffe,,,Karen LAWRENCE,103,34,68,1,0
+Ballard,E005,City Council City OF Wickliffe,,,Cathy PIGG,119,41,77,1,0
+Ballard,E005,City Council City OF Wickliffe,,,Under Votes,412,137,275,0,0
+Ballard,E005,City Council City OF Wickliffe,,,Over Votes,8,1,7,0,0

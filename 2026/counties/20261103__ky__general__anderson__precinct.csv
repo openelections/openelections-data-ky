@@ -1,0 +1,630 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Anderson,A101,Straight Party,,REP,Republican Party,344,164,175,4,1
+Anderson,A101,Straight Party,,DEM,Democratic Party,205,109,91,5,0
+Anderson,A101,Straight Party,,KY,Kentucky Party,8,3,5,0,0
+Anderson,A101,Straight Party,,,Under Votes,570,285,273,11,1
+Anderson,A101,Straight Party,,,Over Votes,1,0,1,0,0
+Anderson,A101,U.S. Senate,,REP,Andy BARR,662,324,328,8,2
+Anderson,A101,U.S. Senate,,DEM,Charles BOOKER,419,210,197,12,0
+Anderson,A101,U.S. Senate,,KY,Christopher CAMPBELL,33,20,13,0,0
+Anderson,A101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Anderson,A101,U.S. Senate,,,Under Votes,12,5,7,0,0
+Anderson,A101,U.S. Senate,,,Over Votes,2,2,0,0,0
+Anderson,A101,Ballots Cast,,,,1128,,,,
+Anderson,A101,U.S. House,6,REP,Ralph ALVARADO,590,281,301,6,2
+Anderson,A101,U.S. House,6,DEM,Zach DEMBO,452,232,207,13,0
+Anderson,A101,U.S. House,6,IND,Jay J BOWMAN,44,24,20,0,0
+Anderson,A101,U.S. House,6,KY,Pete LYNCH,21,8,12,1,0
+Anderson,A101,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Anderson,A101,U.S. House,6,,Under Votes,20,15,5,0,0
+Anderson,A101,U.S. House,6,,Over Votes,1,1,0,0,0
+Anderson,A101,State Representative,53,REP,James Allen TIPTON,796,378,407,9,2
+Anderson,A101,State Representative,53,,Under Votes,332,183,138,11,0
+Anderson,A101,State Representative,53,,Over Votes,0,0,0,0,0
+Anderson,A101,Property Valuation Administrator,,REP,Brian STIVERS,820,391,417,10,2
+Anderson,A101,Property Valuation Administrator,,,Under Votes,308,170,128,10,0
+Anderson,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Anderson,A101,County Judge/Executive,,REP,Orbrey GRITTON,835,401,419,13,2
+Anderson,A101,County Judge/Executive,,,Under Votes,293,160,126,7,0
+Anderson,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Anderson,A101,County Attorney,,REP,Dotty McCann WATTS,825,397,414,12,2
+Anderson,A101,County Attorney,,,Under Votes,303,164,131,8,0
+Anderson,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Anderson,A101,County Clerk,,REP,Jason Todd DENNY,861,420,425,14,2
+Anderson,A101,County Clerk,,,Under Votes,267,141,120,6,0
+Anderson,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Anderson,A101,Sheriff,,REP,Joe MILAM,845,412,419,12,2
+Anderson,A101,Sheriff,,,Under Votes,282,149,125,8,0
+Anderson,A101,Sheriff,,,Over Votes,1,0,1,0,0
+Anderson,A101,Jailer,,REP,Tasha HELLARD,815,394,408,11,2
+Anderson,A101,Jailer,,,Under Votes,313,167,137,9,0
+Anderson,A101,Jailer,,,Over Votes,0,0,0,0,0
+Anderson,A101,Coroner,,REP,Lora A. HARRISON,807,383,410,12,2
+Anderson,A101,Coroner,,,Under Votes,321,178,135,8,0
+Anderson,A101,Coroner,,,Over Votes,0,0,0,0,0
+Anderson,A101,County Surveyor,,IND,Dan PHILLIPS,599,287,298,13,1
+Anderson,A101,County Surveyor,,,Under Votes,529,274,247,7,1
+Anderson,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Anderson,A101,Magistrate,,REP,Rodney DURR,814,393,406,13,2
+Anderson,A101,Magistrate,,,Under Votes,314,168,139,7,0
+Anderson,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Anderson,A101,Constable,,REP,Casey TRUHETT,758,369,375,12,2
+Anderson,A101,Constable,,,Under Votes,370,192,170,8,0
+Anderson,A101,Constable,,,Over Votes,0,0,0,0,0
+Anderson,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,575,278,284,12,1
+Anderson,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,552,282,261,8,1
+Anderson,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,1,1,0,0,0
+Anderson,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,564,270,282,11,1
+Anderson,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,564,291,263,9,1
+Anderson,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Anderson,A101,"District Judge, 53rd Judicial District",1,,Laura WITT,592,278,302,11,1
+Anderson,A101,"District Judge, 53rd Judicial District",1,,Under Votes,536,283,243,9,1
+Anderson,A101,"District Judge, 53rd Judicial District",1,,Over Votes,0,0,0,0,0
+Anderson,A101,"District Judge, 53rd Judicial District",2,,Donna DUTTON,595,292,292,10,1
+Anderson,A101,"District Judge, 53rd Judicial District",2,,Under Votes,533,269,253,10,1
+Anderson,A101,"District Judge, 53rd Judicial District",2,,Over Votes,0,0,0,0,0
+Anderson,A101,Soil and Water Conservation District Supervisors,,,Don SAYRE,523,259,253,10,1
+Anderson,A101,Soil and Water Conservation District Supervisors,,,Tamela J. WILSON,398,193,196,9,0
+Anderson,A101,Soil and Water Conservation District Supervisors,,,Brittany DAVENPORT (W),2,1,1,0,0
+Anderson,A101,Soil and Water Conservation District Supervisors,,,Under Votes,2461,1230,1185,41,5
+Anderson,A101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Anderson,A101,Mayor City OF Lawrenceburg,,,"Lyjona A. ""Joani"" CLARK",323,164,156,2,1
+Anderson,A101,Mayor City OF Lawrenceburg,,,Steve VOTAW,420,190,220,10,0
+Anderson,A101,Mayor City OF Lawrenceburg,,,Under Votes,112,53,55,4,0
+Anderson,A101,Mayor City OF Lawrenceburg,,,Over Votes,2,1,1,0,0
+Anderson,A101,City Council City OF Lawrenceburg,,,Anthony Dale SEARCY,370,185,175,9,1
+Anderson,A101,City Council City OF Lawrenceburg,,,Aaron GRACE,153,61,89,3,0
+Anderson,A101,City Council City OF Lawrenceburg,,,Myles T. YOUNG,250,117,126,6,1
+Anderson,A101,City Council City OF Lawrenceburg,,,Mike WELLS,219,105,108,6,0
+Anderson,A101,City Council City OF Lawrenceburg,,,Steven RUCKER,229,106,117,6,0
+Anderson,A101,City Council City OF Lawrenceburg,,,Aaryn Gilbert HARVEY,243,121,115,6,1
+Anderson,A101,City Council City OF Lawrenceburg,,,Jason GRUBBS,184,80,97,6,1
+Anderson,A101,City Council City OF Lawrenceburg,,,Joe MARSHALL,380,201,171,7,1
+Anderson,A101,City Council City OF Lawrenceburg,,,Gary L. MORROW,216,108,102,5,1
+Anderson,A101,City Council City OF Lawrenceburg,,,Robbie HUME,321,163,149,9,0
+Anderson,A101,City Council City OF Lawrenceburg,,,Patricia ROSALES-PONCE,206,109,92,5,0
+Anderson,A101,City Council City OF Lawrenceburg,,,Under Votes,2365,1086,1251,28,0
+Anderson,A101,City Council City OF Lawrenceburg,,,Over Votes,1,1,0,0,0
+Anderson,B101,Straight Party,,REP,Republican Party,502,262,237,3,0
+Anderson,B101,Straight Party,,DEM,Democratic Party,254,128,123,3,0
+Anderson,B101,Straight Party,,KY,Kentucky Party,13,2,11,0,0
+Anderson,B101,Straight Party,,,Under Votes,911,466,427,12,6
+Anderson,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Anderson,B101,U.S. Senate,,REP,Andy BARR,1064,538,517,8,1
+Anderson,B101,U.S. Senate,,DEM,Charles BOOKER,554,293,246,10,5
+Anderson,B101,U.S. Senate,,KY,Christopher CAMPBELL,45,16,29,0,0
+Anderson,B101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Anderson,B101,U.S. Senate,,,Under Votes,16,11,5,0,0
+Anderson,B101,U.S. Senate,,,Over Votes,1,0,1,0,0
+Anderson,B101,Ballots Cast,,,,1680,,,,
+Anderson,B101,U.S. House,6,REP,Ralph ALVARADO,928,467,455,5,1
+Anderson,B101,U.S. House,6,DEM,Zach DEMBO,617,333,267,12,5
+Anderson,B101,U.S. House,6,IND,Jay J BOWMAN,68,30,37,1,0
+Anderson,B101,U.S. House,6,KY,Pete LYNCH,33,11,22,0,0
+Anderson,B101,U.S. House,6,,Robert QUIGLEY (W),1,1,0,0,0
+Anderson,B101,U.S. House,6,,Under Votes,33,16,17,0,0
+Anderson,B101,U.S. House,6,,Over Votes,0,0,0,0,0
+Anderson,B101,State Representative,53,REP,James Allen TIPTON,1230,609,607,11,3
+Anderson,B101,State Representative,53,,Under Votes,450,249,191,7,3
+Anderson,B101,State Representative,53,,Over Votes,0,0,0,0,0
+Anderson,B101,Property Valuation Administrator,,REP,Brian STIVERS,1256,616,621,14,5
+Anderson,B101,Property Valuation Administrator,,,Under Votes,424,242,177,4,1
+Anderson,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Anderson,B101,County Judge/Executive,,REP,Orbrey GRITTON,1262,621,622,14,5
+Anderson,B101,County Judge/Executive,,,Under Votes,417,236,176,4,1
+Anderson,B101,County Judge/Executive,,,Over Votes,1,1,0,0,0
+Anderson,B101,County Attorney,,REP,Dotty McCann WATTS,1244,614,611,14,5
+Anderson,B101,County Attorney,,,Under Votes,436,244,187,4,1
+Anderson,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Anderson,B101,County Clerk,,REP,Jason Todd DENNY,1311,654,635,17,5
+Anderson,B101,County Clerk,,,Under Votes,369,204,163,1,1
+Anderson,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Anderson,B101,Sheriff,,REP,Joe MILAM,1252,615,616,16,5
+Anderson,B101,Sheriff,,,Under Votes,428,243,182,2,1
+Anderson,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Anderson,B101,Jailer,,REP,Tasha HELLARD,1204,593,591,15,5
+Anderson,B101,Jailer,,,Under Votes,476,265,207,3,1
+Anderson,B101,Jailer,,,Over Votes,0,0,0,0,0
+Anderson,B101,Coroner,,REP,Lora A. HARRISON,1189,578,591,15,5
+Anderson,B101,Coroner,,,Under Votes,490,279,207,3,1
+Anderson,B101,Coroner,,,Over Votes,1,1,0,0,0
+Anderson,B101,County Surveyor,,IND,Dan PHILLIPS,865,421,426,14,4
+Anderson,B101,County Surveyor,,,Under Votes,815,437,372,4,2
+Anderson,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Anderson,B101,Magistrate,,REP,Mike RILEY,1246,619,606,16,5
+Anderson,B101,Magistrate,,,Under Votes,434,239,192,2,1
+Anderson,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Anderson,B101,Constable,,,Under Votes,1680,858,798,18,6
+Anderson,B101,Constable,,,Over Votes,0,0,0,0,0
+Anderson,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,807,388,403,12,4
+Anderson,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,873,470,395,6,2
+Anderson,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Anderson,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,775,366,394,12,3
+Anderson,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,905,492,404,6,3
+Anderson,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Anderson,B101,"District Judge, 53rd Judicial District",1,,Laura WITT,821,398,408,12,3
+Anderson,B101,"District Judge, 53rd Judicial District",1,,Under Votes,859,460,390,6,3
+Anderson,B101,"District Judge, 53rd Judicial District",1,,Over Votes,0,0,0,0,0
+Anderson,B101,"District Judge, 53rd Judicial District",2,,Donna DUTTON,851,421,413,13,4
+Anderson,B101,"District Judge, 53rd Judicial District",2,,Under Votes,829,437,385,5,2
+Anderson,B101,"District Judge, 53rd Judicial District",2,,Over Votes,0,0,0,0,0
+Anderson,B101,Soil and Water Conservation District Supervisors,,,Don SAYRE,772,387,372,10,3
+Anderson,B101,Soil and Water Conservation District Supervisors,,,Tamela J. WILSON,558,264,283,8,3
+Anderson,B101,Soil and Water Conservation District Supervisors,,,Brittany DAVENPORT (W),0,0,0,0,0
+Anderson,B101,Soil and Water Conservation District Supervisors,,,Under Votes,3710,1923,1739,36,12
+Anderson,B101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Anderson,B101,Mayor City OF Lawrenceburg,,,"Lyjona A. ""Joani"" CLARK",463,248,213,2,0
+Anderson,B101,Mayor City OF Lawrenceburg,,,Steve VOTAW,604,268,328,7,1
+Anderson,B101,Mayor City OF Lawrenceburg,,,Under Votes,169,81,87,1,0
+Anderson,B101,Mayor City OF Lawrenceburg,,,Over Votes,0,0,0,0,0
+Anderson,B101,City Council City OF Lawrenceburg,,,Anthony Dale SEARCY,523,239,276,7,1
+Anderson,B101,City Council City OF Lawrenceburg,,,Aaron GRACE,196,90,104,1,1
+Anderson,B101,City Council City OF Lawrenceburg,,,Myles T. YOUNG,404,197,206,1,0
+Anderson,B101,City Council City OF Lawrenceburg,,,Mike WELLS,325,154,166,4,1
+Anderson,B101,City Council City OF Lawrenceburg,,,Steven RUCKER,358,191,161,5,1
+Anderson,B101,City Council City OF Lawrenceburg,,,Aaryn Gilbert HARVEY,232,103,129,0,0
+Anderson,B101,City Council City OF Lawrenceburg,,,Jason GRUBBS,287,136,148,2,1
+Anderson,B101,City Council City OF Lawrenceburg,,,Joe MARSHALL,446,227,216,3,0
+Anderson,B101,City Council City OF Lawrenceburg,,,Gary L. MORROW,237,125,109,3,0
+Anderson,B101,City Council City OF Lawrenceburg,,,Robbie HUME,498,243,249,5,1
+Anderson,B101,City Council City OF Lawrenceburg,,,Patricia ROSALES-PONCE,245,109,134,2,0
+Anderson,B101,City Council City OF Lawrenceburg,,,Under Votes,3635,1738,1870,27,0
+Anderson,B101,City Council City OF Lawrenceburg,,,Over Votes,5,5,0,0,0
+Anderson,C101,Straight Party,,REP,Republican Party,408,199,197,9,3
+Anderson,C101,Straight Party,,DEM,Democratic Party,238,122,105,11,0
+Anderson,C101,Straight Party,,KY,Kentucky Party,10,3,7,0,0
+Anderson,C101,Straight Party,,,Under Votes,743,372,350,16,5
+Anderson,C101,Straight Party,,,Over Votes,2,2,0,0,0
+Anderson,C101,U.S. Senate,,REP,Andy BARR,784,400,363,17,4
+Anderson,C101,U.S. Senate,,DEM,Charles BOOKER,555,271,263,18,3
+Anderson,C101,U.S. Senate,,KY,Christopher CAMPBELL,47,21,25,0,1
+Anderson,C101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Anderson,C101,U.S. Senate,,,Under Votes,14,6,7,1,0
+Anderson,C101,U.S. Senate,,,Over Votes,1,0,1,0,0
+Anderson,C101,Ballots Cast,,,,1401,,,,
+Anderson,C101,U.S. House,6,REP,Ralph ALVARADO,689,350,318,17,4
+Anderson,C101,U.S. House,6,DEM,Zach DEMBO,609,304,282,19,4
+Anderson,C101,U.S. House,6,IND,Jay J BOWMAN,51,21,30,0,0
+Anderson,C101,U.S. House,6,KY,Pete LYNCH,30,11,19,0,0
+Anderson,C101,U.S. House,6,,Robert QUIGLEY (W),1,1,0,0,0
+Anderson,C101,U.S. House,6,,Under Votes,21,11,10,0,0
+Anderson,C101,U.S. House,6,,Over Votes,0,0,0,0,0
+Anderson,C101,State Representative,53,REP,James Allen TIPTON,966,470,470,20,6
+Anderson,C101,State Representative,53,,Under Votes,435,228,189,16,2
+Anderson,C101,State Representative,53,,Over Votes,0,0,0,0,0
+Anderson,C101,Property Valuation Administrator,,REP,Brian STIVERS,991,490,474,20,7
+Anderson,C101,Property Valuation Administrator,,,Under Votes,409,207,185,16,1
+Anderson,C101,Property Valuation Administrator,,,Over Votes,1,1,0,0,0
+Anderson,C101,County Judge/Executive,,REP,Orbrey GRITTON,1010,498,487,18,7
+Anderson,C101,County Judge/Executive,,,Under Votes,391,200,172,18,1
+Anderson,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Anderson,C101,County Attorney,,REP,Dotty McCann WATTS,996,488,481,21,6
+Anderson,C101,County Attorney,,,Under Votes,405,210,178,15,2
+Anderson,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Anderson,C101,County Clerk,,REP,Jason Todd DENNY,1050,528,494,21,7
+Anderson,C101,County Clerk,,,Under Votes,350,170,164,15,1
+Anderson,C101,County Clerk,,,Over Votes,1,0,1,0,0
+Anderson,C101,Sheriff,,REP,Joe MILAM,1013,501,485,20,7
+Anderson,C101,Sheriff,,,Under Votes,388,197,174,16,1
+Anderson,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Anderson,C101,Jailer,,REP,Tasha HELLARD,967,482,461,18,6
+Anderson,C101,Jailer,,,Under Votes,434,216,198,18,2
+Anderson,C101,Jailer,,,Over Votes,0,0,0,0,0
+Anderson,C101,Coroner,,REP,Lora A. HARRISON,954,470,459,19,6
+Anderson,C101,Coroner,,,Under Votes,447,228,200,17,2
+Anderson,C101,Coroner,,,Over Votes,0,0,0,0,0
+Anderson,C101,County Surveyor,,IND,Dan PHILLIPS,706,334,355,13,4
+Anderson,C101,County Surveyor,,,Under Votes,695,364,304,23,4
+Anderson,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Anderson,C101,Magistrate,,REP,Leslie EDMONDSON,941,460,456,19,6
+Anderson,C101,Magistrate,,,Under Votes,460,238,203,17,2
+Anderson,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Anderson,C101,Constable,,,Under Votes,1401,698,659,36,8
+Anderson,C101,Constable,,,Over Votes,0,0,0,0,0
+Anderson,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,681,313,352,11,5
+Anderson,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,720,385,307,25,3
+Anderson,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Anderson,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,655,301,340,10,4
+Anderson,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,746,397,319,26,4
+Anderson,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Anderson,C101,"District Judge, 53rd Judicial District",1,,Laura WITT,700,331,354,11,4
+Anderson,C101,"District Judge, 53rd Judicial District",1,,Under Votes,700,366,305,25,4
+Anderson,C101,"District Judge, 53rd Judicial District",1,,Over Votes,1,1,0,0,0
+Anderson,C101,"District Judge, 53rd Judicial District",2,,Donna DUTTON,732,352,365,11,4
+Anderson,C101,"District Judge, 53rd Judicial District",2,,Under Votes,669,346,294,25,4
+Anderson,C101,"District Judge, 53rd Judicial District",2,,Over Votes,0,0,0,0,0
+Anderson,C101,Soil and Water Conservation District Supervisors,,,Don SAYRE,639,302,321,13,3
+Anderson,C101,Soil and Water Conservation District Supervisors,,,Tamela J. WILSON,488,233,244,8,3
+Anderson,C101,Soil and Water Conservation District Supervisors,,,Brittany DAVENPORT (W),7,3,4,0,0
+Anderson,C101,Soil and Water Conservation District Supervisors,,,Under Votes,3069,1556,1408,87,18
+Anderson,C101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Anderson,C101,Member Board OF Education 4th Educational District,,,Steve CARMICHAEL,353,181,167,5,0
+Anderson,C101,Member Board OF Education 4th Educational District,,,Under Votes,335,181,137,14,3
+Anderson,C101,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Anderson,C101,Mayor City OF Lawrenceburg,,,"Lyjona A. ""Joani"" CLARK",561,289,257,13,2
+Anderson,C101,Mayor City OF Lawrenceburg,,,Steve VOTAW,667,327,320,16,4
+Anderson,C101,Mayor City OF Lawrenceburg,,,Under Votes,168,81,78,7,2
+Anderson,C101,Mayor City OF Lawrenceburg,,,Over Votes,3,0,3,0,0
+Anderson,C101,City Council City OF Lawrenceburg,,,Anthony Dale SEARCY,572,287,270,12,3
+Anderson,C101,City Council City OF Lawrenceburg,,,Aaron GRACE,223,104,113,6,0
+Anderson,C101,City Council City OF Lawrenceburg,,,Myles T. YOUNG,430,212,209,6,3
+Anderson,C101,City Council City OF Lawrenceburg,,,Mike WELLS,352,183,161,5,3
+Anderson,C101,City Council City OF Lawrenceburg,,,Steven RUCKER,436,240,183,10,3
+Anderson,C101,City Council City OF Lawrenceburg,,,Aaryn Gilbert HARVEY,307,145,154,5,3
+Anderson,C101,City Council City OF Lawrenceburg,,,Jason GRUBBS,340,172,164,2,2
+Anderson,C101,City Council City OF Lawrenceburg,,,Joe MARSHALL,533,271,245,14,3
+Anderson,C101,City Council City OF Lawrenceburg,,,Gary L. MORROW,315,158,149,7,1
+Anderson,C101,City Council City OF Lawrenceburg,,,Robbie HUME,606,343,247,11,5
+Anderson,C101,City Council City OF Lawrenceburg,,,Patricia ROSALES-PONCE,333,153,168,10,2
+Anderson,C101,City Council City OF Lawrenceburg,,,Under Votes,3929,1908,1873,128,20
+Anderson,C101,City Council City OF Lawrenceburg,,,Over Votes,3,1,2,0,0
+Anderson,D101,Straight Party,,REP,Republican Party,607,352,243,12,0
+Anderson,D101,Straight Party,,DEM,Democratic Party,222,111,104,7,0
+Anderson,D101,Straight Party,,KY,Kentucky Party,8,3,4,1,0
+Anderson,D101,Straight Party,,,Under Votes,756,400,338,13,5
+Anderson,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Anderson,D101,U.S. Senate,,REP,Andy BARR,1107,625,460,20,2
+Anderson,D101,U.S. Senate,,DEM,Charles BOOKER,437,224,198,13,2
+Anderson,D101,U.S. Senate,,KY,Christopher CAMPBELL,34,10,24,0,0
+Anderson,D101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Anderson,D101,U.S. Senate,,,Under Votes,15,7,7,0,1
+Anderson,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Anderson,D101,Ballots Cast,,,,1593,,,,
+Anderson,D101,U.S. House,6,REP,Ralph ALVARADO,1012,576,419,15,2
+Anderson,D101,U.S. House,6,DEM,Zach DEMBO,490,258,214,16,2
+Anderson,D101,U.S. House,6,IND,Jay J BOWMAN,48,16,30,2,0
+Anderson,D101,U.S. House,6,KY,Pete LYNCH,24,9,15,0,0
+Anderson,D101,U.S. House,6,,Robert QUIGLEY (W),2,0,2,0,0
+Anderson,D101,U.S. House,6,,Under Votes,17,7,9,0,1
+Anderson,D101,U.S. House,6,,Over Votes,0,0,0,0,0
+Anderson,D101,State Representative,53,REP,James Allen TIPTON,1229,672,533,21,3
+Anderson,D101,State Representative,53,,Under Votes,364,194,156,12,2
+Anderson,D101,State Representative,53,,Over Votes,0,0,0,0,0
+Anderson,D101,Property Valuation Administrator,,REP,Brian STIVERS,1233,674,535,21,3
+Anderson,D101,Property Valuation Administrator,,,Under Votes,360,192,154,12,2
+Anderson,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Anderson,D101,County Judge/Executive,,REP,Orbrey GRITTON,1227,670,532,21,4
+Anderson,D101,County Judge/Executive,,,Under Votes,366,196,157,12,1
+Anderson,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Anderson,D101,County Attorney,,REP,Dotty McCann WATTS,1208,655,528,21,4
+Anderson,D101,County Attorney,,,Under Votes,384,211,160,12,1
+Anderson,D101,County Attorney,,,Over Votes,1,0,1,0,0
+Anderson,D101,County Clerk,,REP,Jason Todd DENNY,1283,704,553,21,5
+Anderson,D101,County Clerk,,,Under Votes,310,162,136,12,0
+Anderson,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Anderson,D101,Sheriff,,REP,Joe MILAM,1233,669,539,21,4
+Anderson,D101,Sheriff,,,Under Votes,360,197,150,12,1
+Anderson,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Anderson,D101,Jailer,,REP,Tasha HELLARD,1189,645,519,21,4
+Anderson,D101,Jailer,,,Under Votes,404,221,170,12,1
+Anderson,D101,Jailer,,,Over Votes,0,0,0,0,0
+Anderson,D101,Coroner,,REP,Lora A. HARRISON,1189,648,516,21,4
+Anderson,D101,Coroner,,,Under Votes,404,218,173,12,1
+Anderson,D101,Coroner,,,Over Votes,0,0,0,0,0
+Anderson,D101,County Surveyor,,IND,Dan PHILLIPS,781,405,361,12,3
+Anderson,D101,County Surveyor,,,Under Votes,812,461,328,21,2
+Anderson,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Anderson,D101,Magistrate,,REP,Dean DURR,1174,641,510,21,2
+Anderson,D101,Magistrate,,,Under Votes,419,225,179,12,3
+Anderson,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Anderson,D101,Constable,,REP,Jerry C. BRISCOE,1155,628,505,19,3
+Anderson,D101,Constable,,,Under Votes,437,238,184,13,2
+Anderson,D101,Constable,,,Over Votes,1,0,0,1,0
+Anderson,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,746,378,352,14,2
+Anderson,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,846,487,337,19,3
+Anderson,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,1,1,0,0,0
+Anderson,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,722,361,346,14,1
+Anderson,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,870,505,342,19,4
+Anderson,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,1,0,1,0,0
+Anderson,D101,"District Judge, 53rd Judicial District",1,,Laura WITT,769,388,364,15,2
+Anderson,D101,"District Judge, 53rd Judicial District",1,,Under Votes,824,478,325,18,3
+Anderson,D101,"District Judge, 53rd Judicial District",1,,Over Votes,0,0,0,0,0
+Anderson,D101,"District Judge, 53rd Judicial District",2,,Donna DUTTON,772,396,359,15,2
+Anderson,D101,"District Judge, 53rd Judicial District",2,,Under Votes,821,470,330,18,3
+Anderson,D101,"District Judge, 53rd Judicial District",2,,Over Votes,0,0,0,0,0
+Anderson,D101,Soil and Water Conservation District Supervisors,,,Don SAYRE,715,396,305,12,2
+Anderson,D101,Soil and Water Conservation District Supervisors,,,Tamela J. WILSON,464,222,231,8,3
+Anderson,D101,Soil and Water Conservation District Supervisors,,,Brittany DAVENPORT (W),6,3,3,0,0
+Anderson,D101,Soil and Water Conservation District Supervisors,,,Under Votes,3594,1977,1528,79,10
+Anderson,D101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Anderson,D101,Member Board OF Education 4th Educational District,,,Steve CARMICHAEL,368,202,160,5,1
+Anderson,D101,Member Board OF Education 4th Educational District,,,Under Votes,392,245,140,4,3
+Anderson,D101,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Anderson,D101,Mayor City OF Lawrenceburg,,,"Lyjona A. ""Joani"" CLARK",187,84,98,5,0
+Anderson,D101,Mayor City OF Lawrenceburg,,,Steve VOTAW,255,125,125,4,1
+Anderson,D101,Mayor City OF Lawrenceburg,,,Under Votes,73,34,32,7,0
+Anderson,D101,Mayor City OF Lawrenceburg,,,Over Votes,1,1,0,0,0
+Anderson,D101,City Council City OF Lawrenceburg,,,Anthony Dale SEARCY,196,99,91,5,1
+Anderson,D101,City Council City OF Lawrenceburg,,,Aaron GRACE,87,39,46,1,1
+Anderson,D101,City Council City OF Lawrenceburg,,,Myles T. YOUNG,151,62,85,4,0
+Anderson,D101,City Council City OF Lawrenceburg,,,Mike WELLS,130,62,66,2,0
+Anderson,D101,City Council City OF Lawrenceburg,,,Steven RUCKER,148,72,71,5,0
+Anderson,D101,City Council City OF Lawrenceburg,,,Aaryn Gilbert HARVEY,99,51,46,1,1
+Anderson,D101,City Council City OF Lawrenceburg,,,Jason GRUBBS,109,48,57,3,1
+Anderson,D101,City Council City OF Lawrenceburg,,,Joe MARSHALL,195,102,89,3,1
+Anderson,D101,City Council City OF Lawrenceburg,,,Gary L. MORROW,88,46,41,1,0
+Anderson,D101,City Council City OF Lawrenceburg,,,Robbie HUME,192,93,94,4,1
+Anderson,D101,City Council City OF Lawrenceburg,,,Patricia ROSALES-PONCE,101,48,51,2,0
+Anderson,D101,City Council City OF Lawrenceburg,,,Under Votes,1582,730,787,65,0
+Anderson,D101,City Council City OF Lawrenceburg,,,Over Votes,3,2,1,0,0
+Anderson,E101,Straight Party,,REP,Republican Party,439,222,212,5,0
+Anderson,E101,Straight Party,,DEM,Democratic Party,160,76,81,3,0
+Anderson,E101,Straight Party,,KY,Kentucky Party,5,1,4,0,0
+Anderson,E101,Straight Party,,,Under Votes,565,282,269,13,1
+Anderson,E101,Straight Party,,,Over Votes,0,0,0,0,0
+Anderson,E101,U.S. Senate,,REP,Andy BARR,795,395,389,10,1
+Anderson,E101,U.S. Senate,,DEM,Charles BOOKER,347,180,156,11,0
+Anderson,E101,U.S. Senate,,KY,Christopher CAMPBELL,20,4,16,0,0
+Anderson,E101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Anderson,E101,U.S. Senate,,,Under Votes,7,2,5,0,0
+Anderson,E101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Anderson,E101,Ballots Cast,,,,1169,,,,
+Anderson,E101,U.S. House,6,REP,Ralph ALVARADO,723,356,359,8,0
+Anderson,E101,U.S. House,6,DEM,Zach DEMBO,383,200,171,12,0
+Anderson,E101,U.S. House,6,IND,Jay J BOWMAN,37,17,19,0,1
+Anderson,E101,U.S. House,6,KY,Pete LYNCH,11,3,7,1,0
+Anderson,E101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Anderson,E101,U.S. House,6,,Under Votes,13,4,9,0,0
+Anderson,E101,U.S. House,6,,Over Votes,1,1,0,0,0
+Anderson,E101,State Representative,53,REP,James Allen TIPTON,896,435,447,13,1
+Anderson,E101,State Representative,53,,Under Votes,273,146,119,8,0
+Anderson,E101,State Representative,53,,Over Votes,0,0,0,0,0
+Anderson,E101,Property Valuation Administrator,,REP,Brian STIVERS,909,446,447,15,1
+Anderson,E101,Property Valuation Administrator,,,Under Votes,260,135,119,6,0
+Anderson,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Anderson,E101,County Judge/Executive,,REP,Orbrey GRITTON,901,445,443,12,1
+Anderson,E101,County Judge/Executive,,,Under Votes,268,136,123,9,0
+Anderson,E101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Anderson,E101,County Attorney,,REP,Dotty McCann WATTS,899,445,439,14,1
+Anderson,E101,County Attorney,,,Under Votes,270,136,127,7,0
+Anderson,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Anderson,E101,County Clerk,,REP,Jason Todd DENNY,945,470,458,16,1
+Anderson,E101,County Clerk,,,Under Votes,224,111,108,5,0
+Anderson,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Anderson,E101,Sheriff,,REP,Joe MILAM,913,452,444,16,1
+Anderson,E101,Sheriff,,,Under Votes,256,129,122,5,0
+Anderson,E101,Sheriff,,,Over Votes,0,0,0,0,0
+Anderson,E101,Jailer,,REP,Tasha HELLARD,889,437,438,13,1
+Anderson,E101,Jailer,,,Under Votes,280,144,128,8,0
+Anderson,E101,Jailer,,,Over Votes,0,0,0,0,0
+Anderson,E101,Coroner,,REP,Lora A. HARRISON,873,429,432,11,1
+Anderson,E101,Coroner,,,Under Votes,296,152,134,10,0
+Anderson,E101,Coroner,,,Over Votes,0,0,0,0,0
+Anderson,E101,County Surveyor,,IND,Dan PHILLIPS,573,270,293,9,1
+Anderson,E101,County Surveyor,,,Under Votes,596,311,273,12,0
+Anderson,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Anderson,E101,Magistrate,,REP,Noal COTTON JR.,899,449,435,14,1
+Anderson,E101,Magistrate,,,Under Votes,269,132,130,7,0
+Anderson,E101,Magistrate,,,Over Votes,1,0,1,0,0
+Anderson,E101,Constable,,REP,Phillip CAUDILL,854,419,423,11,1
+Anderson,E101,Constable,,,Under Votes,315,162,143,10,0
+Anderson,E101,Constable,,,Over Votes,0,0,0,0,0
+Anderson,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,575,267,297,10,1
+Anderson,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,594,314,269,11,0
+Anderson,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Anderson,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,563,265,287,10,1
+Anderson,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,606,316,279,11,0
+Anderson,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Anderson,E101,"District Judge, 53rd Judicial District",1,,Laura WITT,589,278,300,10,1
+Anderson,E101,"District Judge, 53rd Judicial District",1,,Under Votes,580,303,266,11,0
+Anderson,E101,"District Judge, 53rd Judicial District",1,,Over Votes,0,0,0,0,0
+Anderson,E101,"District Judge, 53rd Judicial District",2,,Donna DUTTON,592,281,299,11,1
+Anderson,E101,"District Judge, 53rd Judicial District",2,,Under Votes,577,300,267,10,0
+Anderson,E101,"District Judge, 53rd Judicial District",2,,Over Votes,0,0,0,0,0
+Anderson,E101,Soil and Water Conservation District Supervisors,,,Don SAYRE,544,269,269,5,1
+Anderson,E101,Soil and Water Conservation District Supervisors,,,Tamela J. WILSON,362,168,185,8,1
+Anderson,E101,Soil and Water Conservation District Supervisors,,,Brittany DAVENPORT (W),0,0,0,0,0
+Anderson,E101,Soil and Water Conservation District Supervisors,,,Under Votes,2601,1306,1244,50,1
+Anderson,E101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Anderson,E101,Member Board OF Education 3rd Educational District,,,James M. SARGENT,600,279,308,12,1
+Anderson,E101,Member Board OF Education 3rd Educational District,,,Under Votes,569,302,258,9,0
+Anderson,E101,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Anderson,E103,Straight Party,,REP,Republican Party,264,124,140,0,0
+Anderson,E103,Straight Party,,DEM,Democratic Party,107,47,55,5,0
+Anderson,E103,Straight Party,,KY,Kentucky Party,6,0,6,0,0
+Anderson,E103,Straight Party,,,Under Votes,363,181,178,4,0
+Anderson,E103,Straight Party,,,Over Votes,1,1,0,0,0
+Anderson,E103,U.S. Senate,,REP,Andy BARR,494,242,250,2,0
+Anderson,E103,U.S. Senate,,DEM,Charles BOOKER,221,99,115,7,0
+Anderson,E103,U.S. Senate,,KY,Christopher CAMPBELL,21,7,14,0,0
+Anderson,E103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Anderson,E103,U.S. Senate,,,Under Votes,5,5,0,0,0
+Anderson,E103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Anderson,E103,Ballots Cast,,,,741,,,,
+Anderson,E103,U.S. House,1,REP,James R. COMER,506,242,262,2,0
+Anderson,E103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",218,100,111,7,0
+Anderson,E103,U.S. House,1,,Under Votes,17,11,6,0,0
+Anderson,E103,U.S. House,1,,Over Votes,0,0,0,0,0
+Anderson,E103,State Representative,53,REP,James Allen TIPTON,561,266,293,2,0
+Anderson,E103,State Representative,53,,Under Votes,180,87,86,7,0
+Anderson,E103,State Representative,53,,Over Votes,0,0,0,0,0
+Anderson,E103,Property Valuation Administrator,,REP,Brian STIVERS,577,274,300,3,0
+Anderson,E103,Property Valuation Administrator,,,Under Votes,164,79,79,6,0
+Anderson,E103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Anderson,E103,County Judge/Executive,,REP,Orbrey GRITTON,562,268,291,3,0
+Anderson,E103,County Judge/Executive,,,Under Votes,179,85,88,6,0
+Anderson,E103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Anderson,E103,County Attorney,,REP,Dotty McCann WATTS,560,265,293,2,0
+Anderson,E103,County Attorney,,,Under Votes,181,88,86,7,0
+Anderson,E103,County Attorney,,,Over Votes,0,0,0,0,0
+Anderson,E103,County Clerk,,REP,Jason Todd DENNY,585,283,299,3,0
+Anderson,E103,County Clerk,,,Under Votes,156,70,80,6,0
+Anderson,E103,County Clerk,,,Over Votes,0,0,0,0,0
+Anderson,E103,Sheriff,,REP,Joe MILAM,573,268,302,3,0
+Anderson,E103,Sheriff,,,Under Votes,168,85,77,6,0
+Anderson,E103,Sheriff,,,Over Votes,0,0,0,0,0
+Anderson,E103,Jailer,,REP,Tasha HELLARD,555,262,290,3,0
+Anderson,E103,Jailer,,,Under Votes,186,91,89,6,0
+Anderson,E103,Jailer,,,Over Votes,0,0,0,0,0
+Anderson,E103,Coroner,,REP,Lora A. HARRISON,553,260,291,2,0
+Anderson,E103,Coroner,,,Under Votes,188,93,88,7,0
+Anderson,E103,Coroner,,,Over Votes,0,0,0,0,0
+Anderson,E103,County Surveyor,,IND,Dan PHILLIPS,375,173,198,4,0
+Anderson,E103,County Surveyor,,,Under Votes,366,180,181,5,0
+Anderson,E103,County Surveyor,,,Over Votes,0,0,0,0,0
+Anderson,E103,Magistrate,,REP,Noal COTTON JR.,583,281,298,4,0
+Anderson,E103,Magistrate,,,Under Votes,158,72,81,5,0
+Anderson,E103,Magistrate,,,Over Votes,0,0,0,0,0
+Anderson,E103,Constable,,REP,Phillip CAUDILL,529,245,281,3,0
+Anderson,E103,Constable,,,Under Votes,211,107,98,6,0
+Anderson,E103,Constable,,,Over Votes,1,1,0,0,0
+Anderson,E103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,364,164,196,4,0
+Anderson,E103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,376,188,183,5,0
+Anderson,E103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,1,1,0,0,0
+Anderson,E103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,362,160,198,4,0
+Anderson,E103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,377,192,180,5,0
+Anderson,E103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,2,1,1,0,0
+Anderson,E103,"District Judge, 53rd Judicial District",1,,Laura WITT,366,158,204,4,0
+Anderson,E103,"District Judge, 53rd Judicial District",1,,Under Votes,374,194,175,5,0
+Anderson,E103,"District Judge, 53rd Judicial District",1,,Over Votes,1,1,0,0,0
+Anderson,E103,"District Judge, 53rd Judicial District",2,,Donna DUTTON,378,170,203,5,0
+Anderson,E103,"District Judge, 53rd Judicial District",2,,Under Votes,363,183,176,4,0
+Anderson,E103,"District Judge, 53rd Judicial District",2,,Over Votes,0,0,0,0,0
+Anderson,E103,Soil and Water Conservation District Supervisors,,,Don SAYRE,345,160,181,4,0
+Anderson,E103,Soil and Water Conservation District Supervisors,,,Tamela J. WILSON,246,117,123,6,0
+Anderson,E103,Soil and Water Conservation District Supervisors,,,Brittany DAVENPORT (W),1,1,0,0,0
+Anderson,E103,Soil and Water Conservation District Supervisors,,,Under Votes,1631,781,833,17,0
+Anderson,E103,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Anderson,E103,Member Board OF Education 3rd Educational District,,,James M. SARGENT,409,185,220,4,0
+Anderson,E103,Member Board OF Education 3rd Educational District,,,Under Votes,332,168,159,5,0
+Anderson,E103,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Anderson,F101,Straight Party,,REP,Republican Party,281,147,130,4,0
+Anderson,F101,Straight Party,,DEM,Democratic Party,80,53,21,5,1
+Anderson,F101,Straight Party,,KY,Kentucky Party,3,2,1,0,0
+Anderson,F101,Straight Party,,,Under Votes,316,157,152,6,1
+Anderson,F101,Straight Party,,,Over Votes,0,0,0,0,0
+Anderson,F101,U.S. Senate,,REP,Andy BARR,497,244,246,6,1
+Anderson,F101,U.S. Senate,,DEM,Charles BOOKER,161,101,50,9,1
+Anderson,F101,U.S. Senate,,KY,Christopher CAMPBELL,18,10,8,0,0
+Anderson,F101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Anderson,F101,U.S. Senate,,,Under Votes,4,4,0,0,0
+Anderson,F101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Anderson,F101,Ballots Cast,,,,680,,,,
+Anderson,F101,U.S. House,6,REP,Ralph ALVARADO,444,215,222,6,1
+Anderson,F101,U.S. House,6,DEM,Zach DEMBO,184,121,55,7,1
+Anderson,F101,U.S. House,6,IND,Jay J BOWMAN,29,15,14,0,0
+Anderson,F101,U.S. House,6,KY,Pete LYNCH,14,5,7,2,0
+Anderson,F101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Anderson,F101,U.S. House,6,,Under Votes,8,3,5,0,0
+Anderson,F101,U.S. House,6,,Over Votes,0,0,0,0,0
+Anderson,F101,State Representative,53,REP,James Allen TIPTON,532,262,259,10,1
+Anderson,F101,State Representative,53,,Under Votes,148,97,45,5,1
+Anderson,F101,State Representative,53,,Over Votes,0,0,0,0,0
+Anderson,F101,Property Valuation Administrator,,REP,Brian STIVERS,542,274,257,10,1
+Anderson,F101,Property Valuation Administrator,,,Under Votes,138,85,47,5,1
+Anderson,F101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Anderson,F101,County Judge/Executive,,REP,Orbrey GRITTON,537,269,257,10,1
+Anderson,F101,County Judge/Executive,,,Under Votes,143,90,47,5,1
+Anderson,F101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Anderson,F101,County Attorney,,REP,Dotty McCann WATTS,540,272,257,10,1
+Anderson,F101,County Attorney,,,Under Votes,140,87,47,5,1
+Anderson,F101,County Attorney,,,Over Votes,0,0,0,0,0
+Anderson,F101,County Clerk,,REP,Jason Todd DENNY,557,286,260,10,1
+Anderson,F101,County Clerk,,,Under Votes,123,73,44,5,1
+Anderson,F101,County Clerk,,,Over Votes,0,0,0,0,0
+Anderson,F101,Sheriff,,REP,Joe MILAM,556,280,265,10,1
+Anderson,F101,Sheriff,,,Under Votes,123,79,38,5,1
+Anderson,F101,Sheriff,,,Over Votes,1,0,1,0,0
+Anderson,F101,Jailer,,REP,Tasha HELLARD,528,264,253,10,1
+Anderson,F101,Jailer,,,Under Votes,152,95,51,5,1
+Anderson,F101,Jailer,,,Over Votes,0,0,0,0,0
+Anderson,F101,Coroner,,REP,Lora A. HARRISON,524,261,252,10,1
+Anderson,F101,Coroner,,,Under Votes,156,98,52,5,1
+Anderson,F101,Coroner,,,Over Votes,0,0,0,0,0
+Anderson,F101,County Surveyor,,IND,Dan PHILLIPS,329,161,159,8,1
+Anderson,F101,County Surveyor,,,Under Votes,351,198,145,7,1
+Anderson,F101,County Surveyor,,,Over Votes,0,0,0,0,0
+Anderson,F101,Magistrate,,REP,Kenny BARNETT,452,230,213,8,1
+Anderson,F101,Magistrate,,DEM,Michael Owen MATTINGLY,218,126,84,7,1
+Anderson,F101,Magistrate,,,Under Votes,10,3,7,0,0
+Anderson,F101,Magistrate,,,Over Votes,0,0,0,0,0
+Anderson,F101,Constable,,REP,Mark ADAMS,510,253,246,10,1
+Anderson,F101,Constable,,,Under Votes,170,106,58,5,1
+Anderson,F101,Constable,,,Over Votes,0,0,0,0,0
+Anderson,F101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,312,149,155,8,0
+Anderson,F101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,368,210,149,7,2
+Anderson,F101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Anderson,F101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,304,145,151,8,0
+Anderson,F101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,376,214,153,7,2
+Anderson,F101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Anderson,F101,"District Judge, 53rd Judicial District",1,,Laura WITT,313,152,153,8,0
+Anderson,F101,"District Judge, 53rd Judicial District",1,,Under Votes,367,207,151,7,2
+Anderson,F101,"District Judge, 53rd Judicial District",1,,Over Votes,0,0,0,0,0
+Anderson,F101,"District Judge, 53rd Judicial District",2,,Donna DUTTON,321,155,158,8,0
+Anderson,F101,"District Judge, 53rd Judicial District",2,,Under Votes,359,204,146,7,2
+Anderson,F101,"District Judge, 53rd Judicial District",2,,Over Votes,0,0,0,0,0
+Anderson,F101,Soil and Water Conservation District Supervisors,,,Don SAYRE,331,166,158,6,1
+Anderson,F101,Soil and Water Conservation District Supervisors,,,Tamela J. WILSON,198,105,84,8,1
+Anderson,F101,Soil and Water Conservation District Supervisors,,,Brittany DAVENPORT (W),0,0,0,0,0
+Anderson,F101,Soil and Water Conservation District Supervisors,,,Under Votes,1511,806,670,31,4
+Anderson,F101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Anderson,F102,Straight Party,,REP,Republican Party,417,191,215,11,0
+Anderson,F102,Straight Party,,DEM,Democratic Party,117,62,43,9,3
+Anderson,F102,Straight Party,,KY,Kentucky Party,7,1,6,0,0
+Anderson,F102,Straight Party,,,Under Votes,490,254,227,8,1
+Anderson,F102,Straight Party,,,Over Votes,0,0,0,0,0
+Anderson,F102,U.S. Senate,,REP,Andy BARR,767,366,385,15,1
+Anderson,F102,U.S. Senate,,DEM,Charles BOOKER,240,131,93,13,3
+Anderson,F102,U.S. Senate,,KY,Christopher CAMPBELL,21,10,11,0,0
+Anderson,F102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Anderson,F102,U.S. Senate,,,Under Votes,3,1,2,0,0
+Anderson,F102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Anderson,F102,Ballots Cast,,,,1031,,,,
+Anderson,F102,U.S. House,1,REP,James R. COMER,769,370,382,16,1
+Anderson,F102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",250,132,103,12,3
+Anderson,F102,U.S. House,1,,Under Votes,11,6,5,0,0
+Anderson,F102,U.S. House,1,,Over Votes,1,0,1,0,0
+Anderson,F102,State Representative,53,REP,James Allen TIPTON,799,382,401,16,0
+Anderson,F102,State Representative,53,,Under Votes,232,126,90,12,4
+Anderson,F102,State Representative,53,,Over Votes,0,0,0,0,0
+Anderson,F102,Property Valuation Administrator,,REP,Brian STIVERS,809,385,405,18,1
+Anderson,F102,Property Valuation Administrator,,,Under Votes,222,123,86,10,3
+Anderson,F102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Anderson,F102,County Judge/Executive,,REP,Orbrey GRITTON,800,382,402,16,0
+Anderson,F102,County Judge/Executive,,,Under Votes,231,126,89,12,4
+Anderson,F102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Anderson,F102,County Attorney,,REP,Dotty McCann WATTS,783,380,386,16,1
+Anderson,F102,County Attorney,,,Under Votes,248,128,105,12,3
+Anderson,F102,County Attorney,,,Over Votes,0,0,0,0,0
+Anderson,F102,County Clerk,,REP,Jason Todd DENNY,823,396,408,18,1
+Anderson,F102,County Clerk,,,Under Votes,208,112,83,10,3
+Anderson,F102,County Clerk,,,Over Votes,0,0,0,0,0
+Anderson,F102,Sheriff,,REP,Joe MILAM,820,392,409,19,0
+Anderson,F102,Sheriff,,,Under Votes,211,116,82,9,4
+Anderson,F102,Sheriff,,,Over Votes,0,0,0,0,0
+Anderson,F102,Jailer,,REP,Tasha HELLARD,789,380,390,18,1
+Anderson,F102,Jailer,,,Under Votes,242,128,101,10,3
+Anderson,F102,Jailer,,,Over Votes,0,0,0,0,0
+Anderson,F102,Coroner,,REP,Lora A. HARRISON,775,366,391,18,0
+Anderson,F102,Coroner,,,Under Votes,256,142,100,10,4
+Anderson,F102,Coroner,,,Over Votes,0,0,0,0,0
+Anderson,F102,County Surveyor,,IND,Dan PHILLIPS,499,240,249,9,1
+Anderson,F102,County Surveyor,,,Under Votes,532,268,242,19,3
+Anderson,F102,County Surveyor,,,Over Votes,0,0,0,0,0
+Anderson,F102,Magistrate,,REP,Kenny BARNETT,683,318,351,13,1
+Anderson,F102,Magistrate,,DEM,Michael Owen MATTINGLY,335,182,135,15,3
+Anderson,F102,Magistrate,,,Under Votes,13,8,5,0,0
+Anderson,F102,Magistrate,,,Over Votes,0,0,0,0,0
+Anderson,F102,Constable,,REP,Mark ADAMS,769,363,390,16,0
+Anderson,F102,Constable,,,Under Votes,262,145,101,12,4
+Anderson,F102,Constable,,,Over Votes,0,0,0,0,0
+Anderson,F102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,474,215,245,13,1
+Anderson,F102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,557,293,246,15,3
+Anderson,F102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Anderson,F102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,455,204,237,13,1
+Anderson,F102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,576,304,254,15,3
+Anderson,F102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Anderson,F102,"District Judge, 53rd Judicial District",1,,Laura WITT,475,217,244,13,1
+Anderson,F102,"District Judge, 53rd Judicial District",1,,Under Votes,556,291,247,15,3
+Anderson,F102,"District Judge, 53rd Judicial District",1,,Over Votes,0,0,0,0,0
+Anderson,F102,"District Judge, 53rd Judicial District",2,,Donna DUTTON,492,229,249,13,1
+Anderson,F102,"District Judge, 53rd Judicial District",2,,Under Votes,539,279,242,15,3
+Anderson,F102,"District Judge, 53rd Judicial District",2,,Over Votes,0,0,0,0,0
+Anderson,F102,Soil and Water Conservation District Supervisors,,,Don SAYRE,479,220,246,13,0
+Anderson,F102,Soil and Water Conservation District Supervisors,,,Tamela J. WILSON,297,126,163,8,0
+Anderson,F102,Soil and Water Conservation District Supervisors,,,Brittany DAVENPORT (W),3,1,2,0,0
+Anderson,F102,Soil and Water Conservation District Supervisors,,,Under Votes,2314,1177,1062,63,12
+Anderson,F102,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Anderson,F102,Member Board OF Education 3rd Educational District,,,James M. SARGENT,280,131,145,3,1
+Anderson,F102,Member Board OF Education 3rd Educational District,,,Under Votes,292,148,138,3,3
+Anderson,F102,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0

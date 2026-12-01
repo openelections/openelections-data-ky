@@ -1,0 +1,815 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Metcalfe,A101,Straight Party,,REP,Republican Party,75,28,45,2,0
+Metcalfe,A101,Straight Party,,DEM,Democratic Party,64,25,34,5,0
+Metcalfe,A101,Straight Party,,KY,Kentucky Party,15,4,10,0,1
+Metcalfe,A101,Straight Party,,,Under Votes,399,144,234,18,3
+Metcalfe,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,U.S. Senate,,REP,Andy BARR,324,107,209,5,3
+Metcalfe,A101,U.S. Senate,,DEM,Charles BOOKER,173,77,80,15,1
+Metcalfe,A101,U.S. Senate,,KY,Christopher CAMPBELL,15,4,10,1,0
+Metcalfe,A101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,A101,U.S. Senate,,,Under Votes,39,12,23,4,0
+Metcalfe,A101,U.S. Senate,,,Over Votes,2,1,1,0,0
+Metcalfe,A101,Ballots Cast,,,,553,,,,
+Metcalfe,A101,U.S. House,1,REP,James R. COMER,379,134,231,10,4
+Metcalfe,A101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",144,57,74,13,0
+Metcalfe,A101,U.S. House,1,,Under Votes,30,10,18,2,0
+Metcalfe,A101,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,A101,State Senate,16,REP,"George Maxwell ""Max"" WISE",334,119,202,9,4
+Metcalfe,A101,State Senate,16,,Under Votes,219,82,121,16,0
+Metcalfe,A101,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,A101,State Representative,21,REP,Amy NEIGHBORS,370,128,228,10,4
+Metcalfe,A101,State Representative,21,,Under Votes,182,73,94,15,0
+Metcalfe,A101,State Representative,21,,Over Votes,1,0,1,0,0
+Metcalfe,A101,Property Valuation Administrator,,DEM,Michael Reid WELSH,372,144,206,18,4
+Metcalfe,A101,Property Valuation Administrator,,,Under Votes,181,57,117,7,0
+Metcalfe,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,County Judge/Executive,,REP,Daniel BRAGG,239,77,152,7,3
+Metcalfe,A101,County Judge/Executive,,DEM,Larry N. WILSON,303,121,163,18,1
+Metcalfe,A101,County Judge/Executive,,,Under Votes,10,3,7,0,0
+Metcalfe,A101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Metcalfe,A101,County Attorney,,REP,Sharon Bowles HOWARD,331,120,200,9,2
+Metcalfe,A101,County Attorney,,,Under Votes,222,81,123,16,2
+Metcalfe,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,County Clerk,,DEM,Shannon FIELDS,380,139,216,22,3
+Metcalfe,A101,County Clerk,,,Under Votes,173,62,107,3,1
+Metcalfe,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,Sheriff,,REP,Joshua Coy NEAL,230,78,142,9,1
+Metcalfe,A101,Sheriff,,DEM,Dustin CLEMMONS,306,116,173,14,3
+Metcalfe,A101,Sheriff,,,Under Votes,17,7,8,2,0
+Metcalfe,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,Jailer,,REP,Randall SHIVE,373,138,222,10,3
+Metcalfe,A101,Jailer,,,Under Votes,180,63,101,15,1
+Metcalfe,A101,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,Coroner,,REP,Dennis Dean ROWE II.,194,64,120,8,2
+Metcalfe,A101,Coroner,,DEM,Lee Ann CAFFEE-JONES,351,136,196,17,2
+Metcalfe,A101,Coroner,,,Under Votes,8,1,7,0,0
+Metcalfe,A101,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,County Surveyor,,,Under Votes,553,201,323,25,4
+Metcalfe,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,Magistrate,,REP,Ronnie MILLER,274,98,159,15,2
+Metcalfe,A101,Magistrate,,DEM,Dalton BRAGG,255,97,147,9,2
+Metcalfe,A101,Magistrate,,,Under Votes,23,6,16,1,0
+Metcalfe,A101,Magistrate,,,Over Votes,1,0,1,0,0
+Metcalfe,A101,Constable,,REP,Jacob KERR,214,69,140,4,1
+Metcalfe,A101,Constable,,DEM,Stanley BURRIS,291,117,152,19,3
+Metcalfe,A101,Constable,,,Under Votes,48,15,31,2,0
+Metcalfe,A101,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,250,81,157,9,3
+Metcalfe,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,302,119,166,16,1
+Metcalfe,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,1,1,0,0,0
+Metcalfe,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,244,80,154,7,3
+Metcalfe,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,309,121,169,18,1
+Metcalfe,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,A101,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,290,102,176,10,2
+Metcalfe,A101,District Judge 43rd Judicial District,,,Under Votes,262,98,147,15,2
+Metcalfe,A101,District Judge 43rd Judicial District,,,Over Votes,1,1,0,0,0
+Metcalfe,A101,Mayor City OF Edmonton,,,Doug SMITH,141,52,79,9,1
+Metcalfe,A101,Mayor City OF Edmonton,,,Under Votes,136,48,79,9,0
+Metcalfe,A101,Mayor City OF Edmonton,,,Over Votes,0,0,0,0,0
+Metcalfe,A101,City Council City OF Edmonton,,,Stacy BEARD,134,44,80,9,1
+Metcalfe,A101,City Council City OF Edmonton,,,Cathy NUNN,124,45,71,7,1
+Metcalfe,A101,City Council City OF Edmonton,,,Curt ESTES,154,62,79,13,0
+Metcalfe,A101,City Council City OF Edmonton,,,Faye WORD,137,54,71,11,1
+Metcalfe,A101,City Council City OF Edmonton,,,Donnita ENGLAND,121,45,72,4,0
+Metcalfe,A101,City Council City OF Edmonton,,,John L. COMPTON,80,34,40,5,1
+Metcalfe,A101,City Council City OF Edmonton,,,Jerry Mac GARMON,91,34,49,8,0
+Metcalfe,A101,City Council City OF Edmonton,,,Tommy ENGLAND,138,53,75,9,1
+Metcalfe,A101,City Council City OF Edmonton,,,Teresa HAMLETT,139,55,76,7,1
+Metcalfe,A101,City Council City OF Edmonton,,,Under Votes,544,174,335,35,0
+Metcalfe,A101,City Council City OF Edmonton,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Straight Party,,REP,Republican Party,78,13,64,1,0
+Metcalfe,A102,Straight Party,,DEM,Democratic Party,50,14,33,3,0
+Metcalfe,A102,Straight Party,,KY,Kentucky Party,8,2,6,0,0
+Metcalfe,A102,Straight Party,,,Under Votes,416,141,259,14,2
+Metcalfe,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,U.S. Senate,,REP,Andy BARR,344,97,238,8,1
+Metcalfe,A102,U.S. Senate,,DEM,Charles BOOKER,165,54,100,10,1
+Metcalfe,A102,U.S. Senate,,KY,Christopher CAMPBELL,11,2,9,0,0
+Metcalfe,A102,U.S. Senate,,,Thomas Michael MURPHY (W),1,0,1,0,0
+Metcalfe,A102,U.S. Senate,,,Under Votes,31,17,14,0,0
+Metcalfe,A102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Ballots Cast,,,,552,,,,
+Metcalfe,A102,U.S. House,1,REP,James R. COMER,392,111,272,8,1
+Metcalfe,A102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",138,46,82,9,1
+Metcalfe,A102,U.S. House,1,,Under Votes,22,13,8,1,0
+Metcalfe,A102,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,A102,State Senate,16,REP,"George Maxwell ""Max"" WISE",336,85,245,5,1
+Metcalfe,A102,State Senate,16,,Under Votes,216,85,117,13,1
+Metcalfe,A102,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,A102,State Representative,21,REP,Amy NEIGHBORS,380,99,266,14,1
+Metcalfe,A102,State Representative,21,,Under Votes,172,71,96,4,1
+Metcalfe,A102,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Property Valuation Administrator,,DEM,Michael Reid WELSH,363,101,246,14,2
+Metcalfe,A102,Property Valuation Administrator,,,Under Votes,189,69,116,4,0
+Metcalfe,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,County Judge/Executive,,REP,Daniel BRAGG,260,73,179,7,1
+Metcalfe,A102,County Judge/Executive,,DEM,Larry N. WILSON,278,89,178,10,1
+Metcalfe,A102,County Judge/Executive,,,Under Votes,14,8,5,1,0
+Metcalfe,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,County Attorney,,REP,Sharon Bowles HOWARD,353,92,249,11,1
+Metcalfe,A102,County Attorney,,,Under Votes,199,78,113,7,1
+Metcalfe,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,County Clerk,,DEM,Shannon FIELDS,369,101,252,15,1
+Metcalfe,A102,County Clerk,,,Under Votes,183,69,110,3,1
+Metcalfe,A102,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Sheriff,,REP,Joshua Coy NEAL,232,66,157,9,0
+Metcalfe,A102,Sheriff,,DEM,Dustin CLEMMONS,303,98,195,8,2
+Metcalfe,A102,Sheriff,,,Under Votes,17,6,10,1,0
+Metcalfe,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Jailer,,REP,Randall SHIVE,379,97,269,12,1
+Metcalfe,A102,Jailer,,,Under Votes,173,73,93,6,1
+Metcalfe,A102,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Coroner,,REP,Dennis Dean ROWE II.,193,61,121,11,0
+Metcalfe,A102,Coroner,,DEM,Lee Ann CAFFEE-JONES,351,105,237,7,2
+Metcalfe,A102,Coroner,,,Under Votes,8,4,4,0,0
+Metcalfe,A102,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,County Surveyor,,,Under Votes,552,170,362,18,2
+Metcalfe,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Magistrate,,REP,Shane DIAL,205,61,138,6,0
+Metcalfe,A102,Magistrate,,DEM,Harvey HAWKINS,323,101,208,12,2
+Metcalfe,A102,Magistrate,,,Under Votes,24,8,16,0,0
+Metcalfe,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Constable,,REP,Andrew PULLIAM,306,79,222,5,0
+Metcalfe,A102,Constable,,,Under Votes,246,91,140,13,2
+Metcalfe,A102,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,254,69,177,8,0
+Metcalfe,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,298,101,185,10,2
+Metcalfe,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,246,67,171,8,0
+Metcalfe,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,306,103,191,10,2
+Metcalfe,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,A102,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,292,83,197,11,1
+Metcalfe,A102,District Judge 43rd Judicial District,,,Under Votes,260,87,165,7,1
+Metcalfe,A102,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,Mayor City OF Edmonton,,,Doug SMITH,128,34,85,8,1
+Metcalfe,A102,Mayor City OF Edmonton,,,Under Votes,126,50,72,4,0
+Metcalfe,A102,Mayor City OF Edmonton,,,Over Votes,0,0,0,0,0
+Metcalfe,A102,City Council City OF Edmonton,,,Stacy BEARD,119,43,74,2,0
+Metcalfe,A102,City Council City OF Edmonton,,,Cathy NUNN,107,36,64,7,0
+Metcalfe,A102,City Council City OF Edmonton,,,Curt ESTES,121,41,75,5,0
+Metcalfe,A102,City Council City OF Edmonton,,,Faye WORD,116,38,67,10,1
+Metcalfe,A102,City Council City OF Edmonton,,,Donnita ENGLAND,108,31,74,2,1
+Metcalfe,A102,City Council City OF Edmonton,,,John L. COMPTON,84,35,42,7,0
+Metcalfe,A102,City Council City OF Edmonton,,,Jerry Mac GARMON,92,28,59,5,0
+Metcalfe,A102,City Council City OF Edmonton,,,Tommy ENGLAND,126,44,77,5,0
+Metcalfe,A102,City Council City OF Edmonton,,,Teresa HAMLETT,109,34,68,7,0
+Metcalfe,A102,City Council City OF Edmonton,,,Under Votes,542,174,342,22,4
+Metcalfe,A102,City Council City OF Edmonton,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Straight Party,,REP,Republican Party,118,15,103,0,0
+Metcalfe,A103,Straight Party,,DEM,Democratic Party,25,4,20,1,0
+Metcalfe,A103,Straight Party,,KY,Kentucky Party,6,0,6,0,0
+Metcalfe,A103,Straight Party,,,Under Votes,440,75,357,6,2
+Metcalfe,A103,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,U.S. Senate,,REP,Andy BARR,458,74,381,2,1
+Metcalfe,A103,U.S. Senate,,DEM,Charles BOOKER,93,14,75,4,0
+Metcalfe,A103,U.S. Senate,,KY,Christopher CAMPBELL,18,1,16,1,0
+Metcalfe,A103,U.S. Senate,,,Thomas Michael MURPHY (W),2,0,2,0,0
+Metcalfe,A103,U.S. Senate,,,Under Votes,18,5,12,0,1
+Metcalfe,A103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Ballots Cast,,,,589,,,,
+Metcalfe,A103,U.S. House,1,REP,James R. COMER,500,77,417,4,2
+Metcalfe,A103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",75,13,59,3,0
+Metcalfe,A103,U.S. House,1,,Under Votes,14,4,10,0,0
+Metcalfe,A103,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,A103,State Senate,16,REP,"George Maxwell ""Max"" WISE",447,70,372,4,1
+Metcalfe,A103,State Senate,16,,Under Votes,142,24,114,3,1
+Metcalfe,A103,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,A103,State Representative,21,REP,Amy NEIGHBORS,462,75,381,5,1
+Metcalfe,A103,State Representative,21,,Under Votes,127,19,105,2,1
+Metcalfe,A103,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Property Valuation Administrator,,DEM,Michael Reid WELSH,346,57,281,6,2
+Metcalfe,A103,Property Valuation Administrator,,,Under Votes,243,37,205,1,0
+Metcalfe,A103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,County Judge/Executive,,REP,Daniel BRAGG,343,54,286,1,2
+Metcalfe,A103,County Judge/Executive,,DEM,Larry N. WILSON,232,35,191,6,0
+Metcalfe,A103,County Judge/Executive,,,Under Votes,14,5,9,0,0
+Metcalfe,A103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,County Attorney,,REP,Sharon Bowles HOWARD,419,64,348,5,2
+Metcalfe,A103,County Attorney,,,Under Votes,170,30,138,2,0
+Metcalfe,A103,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,County Clerk,,DEM,Shannon FIELDS,384,60,316,6,2
+Metcalfe,A103,County Clerk,,,Under Votes,205,34,170,1,0
+Metcalfe,A103,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Sheriff,,REP,Joshua Coy NEAL,275,52,220,3,0
+Metcalfe,A103,Sheriff,,DEM,Dustin CLEMMONS,301,37,258,4,2
+Metcalfe,A103,Sheriff,,,Under Votes,13,5,8,0,0
+Metcalfe,A103,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Jailer,,REP,Randall SHIVE,450,72,371,5,2
+Metcalfe,A103,Jailer,,,Under Votes,139,22,115,2,0
+Metcalfe,A103,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Coroner,,REP,Dennis Dean ROWE II.,260,43,215,1,1
+Metcalfe,A103,Coroner,,DEM,Lee Ann CAFFEE-JONES,318,49,262,6,1
+Metcalfe,A103,Coroner,,,Under Votes,11,2,9,0,0
+Metcalfe,A103,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,County Surveyor,,,Under Votes,589,94,486,7,2
+Metcalfe,A103,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Magistrate,,REP,Shane DIAL,291,45,243,2,1
+Metcalfe,A103,Magistrate,,DEM,Harvey HAWKINS,279,46,228,5,0
+Metcalfe,A103,Magistrate,,,Under Votes,19,3,15,0,1
+Metcalfe,A103,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Constable,,REP,Andrew PULLIAM,398,60,330,6,2
+Metcalfe,A103,Constable,,,Under Votes,191,34,156,1,0
+Metcalfe,A103,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,292,48,239,4,1
+Metcalfe,A103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,297,46,247,3,1
+Metcalfe,A103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,291,48,238,4,1
+Metcalfe,A103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,298,46,248,3,1
+Metcalfe,A103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,A103,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,352,61,285,4,2
+Metcalfe,A103,District Judge 43rd Judicial District,,,Under Votes,237,33,201,3,0
+Metcalfe,A103,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,A103,Member Board OF Education 2nd Educational District,,,Daniel GLASS,364,63,295,4,2
+Metcalfe,A103,Member Board OF Education 2nd Educational District,,,Under Votes,225,31,191,3,0
+Metcalfe,A103,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Straight Party,,REP,Republican Party,34,8,25,1,0
+Metcalfe,A104,Straight Party,,DEM,Democratic Party,17,2,14,1,0
+Metcalfe,A104,Straight Party,,KY,Kentucky Party,1,1,0,0,0
+Metcalfe,A104,Straight Party,,,Under Votes,159,38,119,2,0
+Metcalfe,A104,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,U.S. Senate,,REP,Andy BARR,140,32,106,2,0
+Metcalfe,A104,U.S. Senate,,DEM,Charles BOOKER,52,12,38,2,0
+Metcalfe,A104,U.S. Senate,,KY,Christopher CAMPBELL,6,1,5,0,0
+Metcalfe,A104,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,A104,U.S. Senate,,,Under Votes,13,4,9,0,0
+Metcalfe,A104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Ballots Cast,,,,211,,,,
+Metcalfe,A104,U.S. House,1,REP,James R. COMER,156,36,117,3,0
+Metcalfe,A104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",48,11,36,1,0
+Metcalfe,A104,U.S. House,1,,Under Votes,7,2,5,0,0
+Metcalfe,A104,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,A104,State Senate,16,REP,"George Maxwell ""Max"" WISE",144,27,114,3,0
+Metcalfe,A104,State Senate,16,,Under Votes,67,22,44,1,0
+Metcalfe,A104,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,A104,State Representative,21,REP,Amy NEIGHBORS,157,32,122,3,0
+Metcalfe,A104,State Representative,21,,Under Votes,54,17,36,1,0
+Metcalfe,A104,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Property Valuation Administrator,,DEM,Michael Reid WELSH,130,27,100,3,0
+Metcalfe,A104,Property Valuation Administrator,,,Under Votes,81,22,58,1,0
+Metcalfe,A104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,County Judge/Executive,,REP,Daniel BRAGG,92,20,71,1,0
+Metcalfe,A104,County Judge/Executive,,DEM,Larry N. WILSON,115,29,83,3,0
+Metcalfe,A104,County Judge/Executive,,,Under Votes,4,0,4,0,0
+Metcalfe,A104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,County Attorney,,REP,Sharon Bowles HOWARD,140,28,109,3,0
+Metcalfe,A104,County Attorney,,,Under Votes,71,21,49,1,0
+Metcalfe,A104,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,County Clerk,,DEM,Shannon FIELDS,150,35,112,3,0
+Metcalfe,A104,County Clerk,,,Under Votes,61,14,46,1,0
+Metcalfe,A104,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Sheriff,,REP,Joshua Coy NEAL,84,22,60,2,0
+Metcalfe,A104,Sheriff,,DEM,Dustin CLEMMONS,126,27,97,2,0
+Metcalfe,A104,Sheriff,,,Under Votes,1,0,1,0,0
+Metcalfe,A104,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Jailer,,REP,Randall SHIVE,146,28,115,3,0
+Metcalfe,A104,Jailer,,,Under Votes,65,21,43,1,0
+Metcalfe,A104,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Coroner,,REP,Dennis Dean ROWE II.,62,15,46,1,0
+Metcalfe,A104,Coroner,,DEM,Lee Ann CAFFEE-JONES,148,34,111,3,0
+Metcalfe,A104,Coroner,,,Under Votes,1,0,1,0,0
+Metcalfe,A104,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,County Surveyor,,,Under Votes,211,49,158,4,0
+Metcalfe,A104,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Magistrate,,REP,Ronnie MILLER,86,26,58,2,0
+Metcalfe,A104,Magistrate,,DEM,Dalton BRAGG,120,21,97,2,0
+Metcalfe,A104,Magistrate,,,Under Votes,5,2,3,0,0
+Metcalfe,A104,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Constable,,REP,Jacob KERR,92,23,67,2,0
+Metcalfe,A104,Constable,,DEM,Stanley BURRIS,114,23,89,2,0
+Metcalfe,A104,Constable,,,Under Votes,5,3,2,0,0
+Metcalfe,A104,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,105,18,85,2,0
+Metcalfe,A104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,106,31,73,2,0
+Metcalfe,A104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,A104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,103,18,83,2,0
+Metcalfe,A104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,108,31,75,2,0
+Metcalfe,A104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,A104,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,116,25,89,2,0
+Metcalfe,A104,District Judge 43rd Judicial District,,,Under Votes,95,24,69,2,0
+Metcalfe,A104,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Straight Party,,REP,Republican Party,53,3,50,0,0
+Metcalfe,B101,Straight Party,,DEM,Democratic Party,24,7,15,2,0
+Metcalfe,B101,Straight Party,,KY,Kentucky Party,4,1,3,0,0
+Metcalfe,B101,Straight Party,,,Under Votes,159,28,128,3,0
+Metcalfe,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,U.S. Senate,,REP,Andy BARR,161,17,143,1,0
+Metcalfe,B101,U.S. Senate,,DEM,Charles BOOKER,57,20,33,4,0
+Metcalfe,B101,U.S. Senate,,KY,Christopher CAMPBELL,8,1,7,0,0
+Metcalfe,B101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,B101,U.S. Senate,,,Under Votes,14,1,13,0,0
+Metcalfe,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Ballots Cast,,,,240,,,,
+Metcalfe,B101,U.S. House,1,REP,James R. COMER,180,22,157,1,0
+Metcalfe,B101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",50,16,30,4,0
+Metcalfe,B101,U.S. House,1,,Under Votes,10,1,9,0,0
+Metcalfe,B101,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,B101,State Senate,16,REP,"George Maxwell ""Max"" WISE",153,20,131,2,0
+Metcalfe,B101,State Senate,16,,Under Votes,87,19,65,3,0
+Metcalfe,B101,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,B101,State Representative,21,REP,Amy NEIGHBORS,172,24,146,2,0
+Metcalfe,B101,State Representative,21,,Under Votes,68,15,50,3,0
+Metcalfe,B101,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Property Valuation Administrator,,DEM,Michael Reid WELSH,122,28,89,5,0
+Metcalfe,B101,Property Valuation Administrator,,,Under Votes,118,11,107,0,0
+Metcalfe,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,County Judge/Executive,,REP,Daniel BRAGG,122,13,109,0,0
+Metcalfe,B101,County Judge/Executive,,DEM,Larry N. WILSON,118,26,87,5,0
+Metcalfe,B101,County Judge/Executive,,,Under Votes,0,0,0,0,0
+Metcalfe,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,County Attorney,,REP,Sharon Bowles HOWARD,161,26,132,3,0
+Metcalfe,B101,County Attorney,,,Under Votes,79,13,64,2,0
+Metcalfe,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,County Clerk,,DEM,Shannon FIELDS,157,34,118,5,0
+Metcalfe,B101,County Clerk,,,Under Votes,83,5,78,0,0
+Metcalfe,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Sheriff,,REP,Joshua Coy NEAL,152,22,129,1,0
+Metcalfe,B101,Sheriff,,DEM,Dustin CLEMMONS,85,16,65,4,0
+Metcalfe,B101,Sheriff,,,Under Votes,3,1,2,0,0
+Metcalfe,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Jailer,,REP,Randall SHIVE,167,26,139,2,0
+Metcalfe,B101,Jailer,,,Under Votes,73,13,57,3,0
+Metcalfe,B101,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Coroner,,REP,Dennis Dean ROWE II.,87,11,75,1,0
+Metcalfe,B101,Coroner,,DEM,Lee Ann CAFFEE-JONES,146,28,114,4,0
+Metcalfe,B101,Coroner,,,Under Votes,7,0,7,0,0
+Metcalfe,B101,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,County Surveyor,,,Under Votes,240,39,196,5,0
+Metcalfe,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Magistrate,,REP,Kevin CRAIN,144,21,122,1,0
+Metcalfe,B101,Magistrate,,DEM,Bobby L. EDWARDS,90,18,68,4,0
+Metcalfe,B101,Magistrate,,,Under Votes,6,0,6,0,0
+Metcalfe,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Constable,,DEM,Jeffery GARMON,127,27,95,5,0
+Metcalfe,B101,Constable,,,Under Votes,113,12,101,0,0
+Metcalfe,B101,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,91,16,72,3,0
+Metcalfe,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,149,23,124,2,0
+Metcalfe,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,90,15,71,4,0
+Metcalfe,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,150,24,125,1,0
+Metcalfe,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,B101,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,100,20,78,2,0
+Metcalfe,B101,District Judge 43rd Judicial District,,,Under Votes,140,19,118,3,0
+Metcalfe,B101,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,B101,Member Board OF Education 2nd Educational District,,,Daniel GLASS,111,19,89,3,0
+Metcalfe,B101,Member Board OF Education 2nd Educational District,,,Under Votes,129,20,107,2,0
+Metcalfe,B101,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Straight Party,,REP,Republican Party,14,0,13,1,0
+Metcalfe,B102,Straight Party,,DEM,Democratic Party,6,1,5,0,0
+Metcalfe,B102,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Metcalfe,B102,Straight Party,,,Under Votes,61,5,53,2,1
+Metcalfe,B102,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,U.S. Senate,,REP,Andy BARR,56,2,53,1,0
+Metcalfe,B102,U.S. Senate,,DEM,Charles BOOKER,17,3,12,2,0
+Metcalfe,B102,U.S. Senate,,KY,Christopher CAMPBELL,4,1,3,0,0
+Metcalfe,B102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,B102,U.S. Senate,,,Under Votes,4,0,3,0,1
+Metcalfe,B102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Ballots Cast,,,,81,,,,
+Metcalfe,B102,U.S. House,1,REP,James R. COMER,68,4,61,3,0
+Metcalfe,B102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",12,2,10,0,0
+Metcalfe,B102,U.S. House,1,,Under Votes,1,0,0,0,1
+Metcalfe,B102,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,B102,State Senate,16,REP,"George Maxwell ""Max"" WISE",53,4,46,3,0
+Metcalfe,B102,State Senate,16,,Under Votes,28,2,25,0,1
+Metcalfe,B102,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,B102,State Representative,21,REP,Amy NEIGHBORS,58,4,51,3,0
+Metcalfe,B102,State Representative,21,,Under Votes,23,2,20,0,1
+Metcalfe,B102,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Property Valuation Administrator,,DEM,Michael Reid WELSH,43,5,36,2,0
+Metcalfe,B102,Property Valuation Administrator,,,Under Votes,38,1,35,1,1
+Metcalfe,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,County Judge/Executive,,REP,Daniel BRAGG,41,3,37,1,0
+Metcalfe,B102,County Judge/Executive,,DEM,Larry N. WILSON,39,3,33,2,1
+Metcalfe,B102,County Judge/Executive,,,Under Votes,1,0,1,0,0
+Metcalfe,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,County Attorney,,REP,Sharon Bowles HOWARD,55,4,50,1,0
+Metcalfe,B102,County Attorney,,,Under Votes,26,2,21,2,1
+Metcalfe,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,County Clerk,,DEM,Shannon FIELDS,53,6,44,2,1
+Metcalfe,B102,County Clerk,,,Under Votes,28,0,27,1,0
+Metcalfe,B102,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Sheriff,,REP,Joshua Coy NEAL,43,2,38,3,0
+Metcalfe,B102,Sheriff,,DEM,Dustin CLEMMONS,36,4,31,0,1
+Metcalfe,B102,Sheriff,,,Under Votes,2,0,2,0,0
+Metcalfe,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Jailer,,REP,Randall SHIVE,53,4,46,3,0
+Metcalfe,B102,Jailer,,,Under Votes,28,2,25,0,1
+Metcalfe,B102,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Coroner,,REP,Dennis Dean ROWE II.,39,1,37,1,0
+Metcalfe,B102,Coroner,,DEM,Lee Ann CAFFEE-JONES,39,5,31,2,1
+Metcalfe,B102,Coroner,,,Under Votes,3,0,3,0,0
+Metcalfe,B102,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,County Surveyor,,,Under Votes,81,6,71,3,1
+Metcalfe,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Magistrate,,REP,Kevin CRAIN,54,4,47,3,0
+Metcalfe,B102,Magistrate,,DEM,Bobby L. EDWARDS,27,2,24,0,1
+Metcalfe,B102,Magistrate,,,Under Votes,0,0,0,0,0
+Metcalfe,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Constable,,DEM,Jeffery GARMON,33,4,29,0,0
+Metcalfe,B102,Constable,,,Under Votes,48,2,42,3,1
+Metcalfe,B102,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,30,4,26,0,0
+Metcalfe,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,51,2,45,3,1
+Metcalfe,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,29,4,25,0,0
+Metcalfe,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,52,2,46,3,1
+Metcalfe,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,B102,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,38,5,32,1,0
+Metcalfe,B102,District Judge 43rd Judicial District,,,Under Votes,43,1,39,2,1
+Metcalfe,B102,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,B102,Member Board OF Education 1st Educational District,,,Wes JOLLY,50,5,42,3,0
+Metcalfe,B102,Member Board OF Education 1st Educational District,,,Under Votes,31,1,29,0,1
+Metcalfe,B102,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Straight Party,,REP,Republican Party,40,4,34,0,2
+Metcalfe,B103,Straight Party,,DEM,Democratic Party,16,0,16,0,0
+Metcalfe,B103,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Metcalfe,B103,Straight Party,,,Under Votes,178,12,159,6,1
+Metcalfe,B103,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,U.S. Senate,,REP,Andy BARR,175,8,162,4,1
+Metcalfe,B103,U.S. Senate,,DEM,Charles BOOKER,45,8,34,2,1
+Metcalfe,B103,U.S. Senate,,KY,Christopher CAMPBELL,8,0,7,0,1
+Metcalfe,B103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,B103,U.S. Senate,,,Under Votes,8,0,8,0,0
+Metcalfe,B103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Ballots Cast,,,,236,,,,
+Metcalfe,B103,U.S. House,1,REP,James R. COMER,192,10,176,4,2
+Metcalfe,B103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",40,6,32,1,1
+Metcalfe,B103,U.S. House,1,,Under Votes,4,0,3,1,0
+Metcalfe,B103,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,B103,State Senate,16,REP,"George Maxwell ""Max"" WISE",157,10,140,5,2
+Metcalfe,B103,State Senate,16,,Under Votes,79,6,71,1,1
+Metcalfe,B103,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,B103,State Representative,21,REP,Amy NEIGHBORS,173,11,155,5,2
+Metcalfe,B103,State Representative,21,,Under Votes,63,5,56,1,1
+Metcalfe,B103,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Property Valuation Administrator,,DEM,Michael Reid WELSH,141,13,122,5,1
+Metcalfe,B103,Property Valuation Administrator,,,Under Votes,95,3,89,1,2
+Metcalfe,B103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,County Judge/Executive,,REP,Daniel BRAGG,118,7,108,1,2
+Metcalfe,B103,County Judge/Executive,,DEM,Larry N. WILSON,113,9,98,5,1
+Metcalfe,B103,County Judge/Executive,,,Under Votes,4,0,4,0,0
+Metcalfe,B103,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Metcalfe,B103,County Attorney,,REP,Sharon Bowles HOWARD,164,11,146,5,2
+Metcalfe,B103,County Attorney,,,Under Votes,72,5,65,1,1
+Metcalfe,B103,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,County Clerk,,DEM,Shannon FIELDS,150,12,132,5,1
+Metcalfe,B103,County Clerk,,,Under Votes,86,4,79,1,2
+Metcalfe,B103,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Sheriff,,REP,Joshua Coy NEAL,148,6,137,3,2
+Metcalfe,B103,Sheriff,,DEM,Dustin CLEMMONS,87,10,73,3,1
+Metcalfe,B103,Sheriff,,,Under Votes,1,0,1,0,0
+Metcalfe,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Jailer,,REP,Randall SHIVE,175,13,155,5,2
+Metcalfe,B103,Jailer,,,Under Votes,61,3,56,1,1
+Metcalfe,B103,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Coroner,,REP,Dennis Dean ROWE II.,90,3,83,2,2
+Metcalfe,B103,Coroner,,DEM,Lee Ann CAFFEE-JONES,143,13,125,4,1
+Metcalfe,B103,Coroner,,,Under Votes,3,0,3,0,0
+Metcalfe,B103,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,County Surveyor,,,Under Votes,236,16,211,6,3
+Metcalfe,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Magistrate,,REP,Kevin CRAIN,184,13,163,5,3
+Metcalfe,B103,Magistrate,,DEM,Bobby L. EDWARDS,50,3,46,1,0
+Metcalfe,B103,Magistrate,,,Under Votes,2,0,2,0,0
+Metcalfe,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Constable,,DEM,Jeffery GARMON,118,11,102,5,0
+Metcalfe,B103,Constable,,,Under Votes,118,5,109,1,3
+Metcalfe,B103,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,99,7,86,5,1
+Metcalfe,B103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,136,9,124,1,2
+Metcalfe,B103,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,1,0,1,0,0
+Metcalfe,B103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,100,6,88,5,1
+Metcalfe,B103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,136,10,123,1,2
+Metcalfe,B103,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,B103,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,98,7,85,5,1
+Metcalfe,B103,District Judge 43rd Judicial District,,,Under Votes,138,9,126,1,2
+Metcalfe,B103,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,B103,Member Board OF Education 1st Educational District,,,Wes JOLLY,124,10,108,5,1
+Metcalfe,B103,Member Board OF Education 1st Educational District,,,Under Votes,112,6,103,1,2
+Metcalfe,B103,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Straight Party,,REP,Republican Party,51,13,38,0,0
+Metcalfe,B104,Straight Party,,DEM,Democratic Party,48,19,25,4,0
+Metcalfe,B104,Straight Party,,KY,Kentucky Party,6,2,4,0,0
+Metcalfe,B104,Straight Party,,,Under Votes,212,57,144,10,1
+Metcalfe,B104,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,U.S. Senate,,REP,Andy BARR,184,43,137,4,0
+Metcalfe,B104,U.S. Senate,,DEM,Charles BOOKER,107,42,57,8,0
+Metcalfe,B104,U.S. Senate,,KY,Christopher CAMPBELL,11,0,9,2,0
+Metcalfe,B104,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,B104,U.S. Senate,,,Under Votes,14,6,7,0,1
+Metcalfe,B104,U.S. Senate,,,Over Votes,1,0,1,0,0
+Metcalfe,B104,Ballots Cast,,,,317,,,,
+Metcalfe,B104,U.S. House,1,REP,James R. COMER,208,48,151,8,1
+Metcalfe,B104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",92,38,49,5,0
+Metcalfe,B104,U.S. House,1,,Under Votes,17,5,11,1,0
+Metcalfe,B104,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,B104,State Senate,16,REP,"George Maxwell ""Max"" WISE",194,47,141,6,0
+Metcalfe,B104,State Senate,16,,Under Votes,123,44,70,8,1
+Metcalfe,B104,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,B104,State Representative,21,REP,Amy NEIGHBORS,212,53,151,8,0
+Metcalfe,B104,State Representative,21,,Under Votes,105,38,60,6,1
+Metcalfe,B104,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Property Valuation Administrator,,DEM,Michael Reid WELSH,200,57,131,12,0
+Metcalfe,B104,Property Valuation Administrator,,,Under Votes,117,34,80,2,1
+Metcalfe,B104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,County Judge/Executive,,REP,Daniel BRAGG,139,42,94,2,1
+Metcalfe,B104,County Judge/Executive,,DEM,Larry N. WILSON,174,48,114,12,0
+Metcalfe,B104,County Judge/Executive,,,Under Votes,3,1,2,0,0
+Metcalfe,B104,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Metcalfe,B104,County Attorney,,REP,Sharon Bowles HOWARD,202,47,145,10,0
+Metcalfe,B104,County Attorney,,,Under Votes,115,44,66,4,1
+Metcalfe,B104,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,County Clerk,,DEM,Shannon FIELDS,212,61,137,13,1
+Metcalfe,B104,County Clerk,,,Under Votes,105,30,74,1,0
+Metcalfe,B104,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Sheriff,,REP,Joshua Coy NEAL,152,34,114,4,0
+Metcalfe,B104,Sheriff,,DEM,Dustin CLEMMONS,154,54,90,9,1
+Metcalfe,B104,Sheriff,,,Under Votes,11,3,7,1,0
+Metcalfe,B104,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Jailer,,REP,Randall SHIVE,211,49,152,9,1
+Metcalfe,B104,Jailer,,,Under Votes,106,42,59,5,0
+Metcalfe,B104,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Coroner,,REP,Dennis Dean ROWE II.,125,29,93,3,0
+Metcalfe,B104,Coroner,,DEM,Lee Ann CAFFEE-JONES,183,62,109,11,1
+Metcalfe,B104,Coroner,,,Under Votes,9,0,9,0,0
+Metcalfe,B104,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,County Surveyor,,,Under Votes,317,91,211,14,1
+Metcalfe,B104,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Magistrate,,REP,Kevin CRAIN,169,44,120,4,1
+Metcalfe,B104,Magistrate,,DEM,Bobby L. EDWARDS,132,41,81,10,0
+Metcalfe,B104,Magistrate,,,Under Votes,16,6,10,0,0
+Metcalfe,B104,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Constable,,DEM,Jeffery GARMON,167,46,113,8,0
+Metcalfe,B104,Constable,,,Under Votes,150,45,98,6,1
+Metcalfe,B104,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,146,37,102,7,0
+Metcalfe,B104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,171,54,109,7,1
+Metcalfe,B104,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,139,34,98,7,0
+Metcalfe,B104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,178,57,113,7,1
+Metcalfe,B104,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,B104,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,167,44,112,11,0
+Metcalfe,B104,District Judge 43rd Judicial District,,,Under Votes,150,47,99,3,1
+Metcalfe,B104,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,B104,Member Board OF Education 1st Educational District,,,Wes JOLLY,184,47,125,11,1
+Metcalfe,B104,Member Board OF Education 1st Educational District,,,Under Votes,133,44,86,3,0
+Metcalfe,B104,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Straight Party,,REP,Republican Party,79,9,70,0,0
+Metcalfe,C101,Straight Party,,DEM,Democratic Party,31,2,28,1,0
+Metcalfe,C101,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Metcalfe,C101,Straight Party,,,Under Votes,219,27,187,4,1
+Metcalfe,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,U.S. Senate,,REP,Andy BARR,229,27,199,2,1
+Metcalfe,C101,U.S. Senate,,DEM,Charles BOOKER,77,9,65,3,0
+Metcalfe,C101,U.S. Senate,,KY,Christopher CAMPBELL,7,1,6,0,0
+Metcalfe,C101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,C101,U.S. Senate,,,Under Votes,17,1,16,0,0
+Metcalfe,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Ballots Cast,,,,330,,,,
+Metcalfe,C101,U.S. House,1,REP,James R. COMER,252,32,217,2,1
+Metcalfe,C101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",67,6,58,3,0
+Metcalfe,C101,U.S. House,1,,Under Votes,11,0,11,0,0
+Metcalfe,C101,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,C101,State Senate,16,REP,"George Maxwell ""Max"" WISE",219,29,188,2,0
+Metcalfe,C101,State Senate,16,,Under Votes,111,9,98,3,1
+Metcalfe,C101,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,C101,State Representative,21,REP,Amy NEIGHBORS,233,31,200,2,0
+Metcalfe,C101,State Representative,21,,Under Votes,97,7,86,3,1
+Metcalfe,C101,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Property Valuation Administrator,,DEM,Michael Reid WELSH,187,27,154,5,1
+Metcalfe,C101,Property Valuation Administrator,,,Under Votes,143,11,132,0,0
+Metcalfe,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,County Judge/Executive,,REP,Daniel BRAGG,196,23,171,1,1
+Metcalfe,C101,County Judge/Executive,,DEM,Larry N. WILSON,119,15,100,4,0
+Metcalfe,C101,County Judge/Executive,,,Under Votes,14,0,14,0,0
+Metcalfe,C101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Metcalfe,C101,County Attorney,,REP,Sharon Bowles HOWARD,219,29,188,2,0
+Metcalfe,C101,County Attorney,,,Under Votes,111,9,98,3,1
+Metcalfe,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,County Clerk,,DEM,Shannon FIELDS,203,25,172,5,1
+Metcalfe,C101,County Clerk,,,Under Votes,127,13,114,0,0
+Metcalfe,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Sheriff,,REP,Joshua Coy NEAL,148,18,128,2,0
+Metcalfe,C101,Sheriff,,DEM,Dustin CLEMMONS,174,17,153,3,1
+Metcalfe,C101,Sheriff,,,Under Votes,8,3,5,0,0
+Metcalfe,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Jailer,,REP,Randall SHIVE,239,30,206,2,1
+Metcalfe,C101,Jailer,,,Under Votes,91,8,80,3,0
+Metcalfe,C101,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Coroner,,REP,Dennis Dean ROWE II.,132,14,117,1,0
+Metcalfe,C101,Coroner,,DEM,Lee Ann CAFFEE-JONES,185,24,156,4,1
+Metcalfe,C101,Coroner,,,Under Votes,13,0,13,0,0
+Metcalfe,C101,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,County Surveyor,,,Under Votes,330,38,286,5,1
+Metcalfe,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Magistrate,,REP,Dwight SMITH,155,21,133,1,0
+Metcalfe,C101,Magistrate,,DEM,Moe HENSLEY,169,17,147,4,1
+Metcalfe,C101,Magistrate,,,Under Votes,6,0,6,0,0
+Metcalfe,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Constable,,DEM,"Jeremy ""Tac"" GARMON",141,15,123,3,0
+Metcalfe,C101,Constable,,,Under Votes,189,23,163,2,1
+Metcalfe,C101,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,122,17,102,3,0
+Metcalfe,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,208,21,184,2,1
+Metcalfe,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,117,17,97,3,0
+Metcalfe,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,213,21,189,2,1
+Metcalfe,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,C101,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,127,25,99,3,0
+Metcalfe,C101,District Judge 43rd Judicial District,,,Under Votes,203,13,187,2,1
+Metcalfe,C101,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Straight Party,,REP,Republican Party,54,8,45,1,0
+Metcalfe,C102,Straight Party,,DEM,Democratic Party,22,3,15,1,3
+Metcalfe,C102,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Metcalfe,C102,Straight Party,,,Under Votes,113,16,94,2,1
+Metcalfe,C102,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,U.S. Senate,,REP,Andy BARR,136,12,124,0,0
+Metcalfe,C102,U.S. Senate,,DEM,Charles BOOKER,44,15,21,4,4
+Metcalfe,C102,U.S. Senate,,KY,Christopher CAMPBELL,6,0,6,0,0
+Metcalfe,C102,U.S. Senate,,,Thomas Michael MURPHY (W),2,0,2,0,0
+Metcalfe,C102,U.S. Senate,,,Under Votes,3,0,3,0,0
+Metcalfe,C102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Ballots Cast,,,,191,,,,
+Metcalfe,C102,U.S. House,1,REP,James R. COMER,147,13,133,0,1
+Metcalfe,C102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",42,14,21,4,3
+Metcalfe,C102,U.S. House,1,,Under Votes,2,0,2,0,0
+Metcalfe,C102,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,C102,State Senate,16,REP,"George Maxwell ""Max"" WISE",143,18,123,1,1
+Metcalfe,C102,State Senate,16,,Under Votes,48,9,33,3,3
+Metcalfe,C102,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,C102,State Representative,21,REP,Amy NEIGHBORS,145,20,123,1,1
+Metcalfe,C102,State Representative,21,,Under Votes,46,7,33,3,3
+Metcalfe,C102,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Property Valuation Administrator,,DEM,Michael Reid WELSH,97,17,72,4,4
+Metcalfe,C102,Property Valuation Administrator,,,Under Votes,94,10,84,0,0
+Metcalfe,C102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,County Judge/Executive,,REP,Daniel BRAGG,105,16,89,0,0
+Metcalfe,C102,County Judge/Executive,,DEM,Larry N. WILSON,81,10,63,4,4
+Metcalfe,C102,County Judge/Executive,,,Under Votes,4,1,3,0,0
+Metcalfe,C102,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Metcalfe,C102,County Attorney,,REP,Sharon Bowles HOWARD,144,19,122,1,2
+Metcalfe,C102,County Attorney,,,Under Votes,47,8,34,3,2
+Metcalfe,C102,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,County Clerk,,DEM,Shannon FIELDS,118,17,93,4,4
+Metcalfe,C102,County Clerk,,,Under Votes,73,10,63,0,0
+Metcalfe,C102,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Sheriff,,REP,Joshua Coy NEAL,87,12,75,0,0
+Metcalfe,C102,Sheriff,,DEM,Dustin CLEMMONS,100,13,79,4,4
+Metcalfe,C102,Sheriff,,,Under Votes,4,2,2,0,0
+Metcalfe,C102,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Jailer,,REP,Randall SHIVE,141,19,119,2,1
+Metcalfe,C102,Jailer,,,Under Votes,50,8,37,2,3
+Metcalfe,C102,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Coroner,,REP,Dennis Dean ROWE II.,96,14,82,0,0
+Metcalfe,C102,Coroner,,DEM,Lee Ann CAFFEE-JONES,90,13,69,4,4
+Metcalfe,C102,Coroner,,,Under Votes,4,0,4,0,0
+Metcalfe,C102,Coroner,,,Over Votes,1,0,1,0,0
+Metcalfe,C102,County Surveyor,,,Under Votes,191,27,156,4,4
+Metcalfe,C102,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Magistrate,,REP,Dwight SMITH,103,14,89,0,0
+Metcalfe,C102,Magistrate,,DEM,Moe HENSLEY,86,13,65,4,4
+Metcalfe,C102,Magistrate,,,Under Votes,2,0,2,0,0
+Metcalfe,C102,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Constable,,DEM,"Jeremy ""Tac"" GARMON",102,17,77,4,4
+Metcalfe,C102,Constable,,,Under Votes,89,10,79,0,0
+Metcalfe,C102,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,82,15,63,1,3
+Metcalfe,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,109,12,93,3,1
+Metcalfe,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,78,13,62,1,2
+Metcalfe,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,113,14,94,3,2
+Metcalfe,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,C102,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,83,16,64,1,2
+Metcalfe,C102,District Judge 43rd Judicial District,,,Under Votes,108,11,92,3,2
+Metcalfe,C102,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Straight Party,,REP,Republican Party,85,19,62,4,0
+Metcalfe,D101,Straight Party,,DEM,Democratic Party,31,9,20,2,0
+Metcalfe,D101,Straight Party,,KY,Kentucky Party,5,0,5,0,0
+Metcalfe,D101,Straight Party,,,Under Votes,280,46,216,16,2
+Metcalfe,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,U.S. Senate,,REP,Andy BARR,301,52,234,14,1
+Metcalfe,D101,U.S. Senate,,DEM,Charles BOOKER,70,20,41,8,1
+Metcalfe,D101,U.S. Senate,,KY,Christopher CAMPBELL,10,1,9,0,0
+Metcalfe,D101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,D101,U.S. Senate,,,Under Votes,20,1,19,0,0
+Metcalfe,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Ballots Cast,,,,401,,,,
+Metcalfe,D101,U.S. House,1,REP,James R. COMER,319,53,251,14,1
+Metcalfe,D101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",66,20,37,8,1
+Metcalfe,D101,U.S. House,1,,Under Votes,16,1,15,0,0
+Metcalfe,D101,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,D101,State Senate,16,REP,"George Maxwell ""Max"" WISE",277,47,216,14,0
+Metcalfe,D101,State Senate,16,,Under Votes,124,27,87,8,2
+Metcalfe,D101,State Senate,16,,Over Votes,0,0,0,0,0
+Metcalfe,D101,State Representative,21,REP,Amy NEIGHBORS,296,51,229,15,1
+Metcalfe,D101,State Representative,21,,Under Votes,105,23,74,7,1
+Metcalfe,D101,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Property Valuation Administrator,,DEM,Michael Reid WELSH,235,46,174,14,1
+Metcalfe,D101,Property Valuation Administrator,,,Under Votes,166,28,129,8,1
+Metcalfe,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,County Judge/Executive,,REP,Daniel BRAGG,233,44,176,13,0
+Metcalfe,D101,County Judge/Executive,,DEM,Larry N. WILSON,159,30,118,9,2
+Metcalfe,D101,County Judge/Executive,,,Under Votes,9,0,9,0,0
+Metcalfe,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,County Attorney,,REP,Sharon Bowles HOWARD,285,48,221,15,1
+Metcalfe,D101,County Attorney,,,Under Votes,116,26,82,7,1
+Metcalfe,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,County Clerk,,DEM,Shannon FIELDS,251,49,186,15,1
+Metcalfe,D101,County Clerk,,,Under Votes,150,25,117,7,1
+Metcalfe,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Sheriff,,REP,Joshua Coy NEAL,158,30,120,7,1
+Metcalfe,D101,Sheriff,,DEM,Dustin CLEMMONS,231,43,173,14,1
+Metcalfe,D101,Sheriff,,,Under Votes,12,1,10,1,0
+Metcalfe,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Jailer,,REP,Randall SHIVE,292,48,229,14,1
+Metcalfe,D101,Jailer,,,Under Votes,109,26,74,8,1
+Metcalfe,D101,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Coroner,,REP,Dennis Dean ROWE II.,168,31,129,8,0
+Metcalfe,D101,Coroner,,DEM,Lee Ann CAFFEE-JONES,221,43,162,14,2
+Metcalfe,D101,Coroner,,,Under Votes,12,0,12,0,0
+Metcalfe,D101,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,County Surveyor,,,Under Votes,401,74,303,22,2
+Metcalfe,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Magistrate,,REP,Dwight SMITH,239,49,177,12,1
+Metcalfe,D101,Magistrate,,DEM,Moe HENSLEY,151,25,115,10,1
+Metcalfe,D101,Magistrate,,,Under Votes,11,0,11,0,0
+Metcalfe,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Constable,,DEM,"Jeremy ""Tac"" GARMON",208,43,151,14,0
+Metcalfe,D101,Constable,,,Under Votes,193,31,152,8,2
+Metcalfe,D101,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,175,33,131,11,0
+Metcalfe,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,226,41,172,11,2
+Metcalfe,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,178,35,132,11,0
+Metcalfe,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,223,39,171,11,2
+Metcalfe,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,D101,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,210,39,161,9,1
+Metcalfe,D101,District Judge 43rd Judicial District,,,Under Votes,191,35,142,13,1
+Metcalfe,D101,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Straight Party,,REP,Republican Party,82,28,51,1,2
+Metcalfe,D102,Straight Party,,DEM,Democratic Party,12,1,11,0,0
+Metcalfe,D102,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Metcalfe,D102,Straight Party,,,Under Votes,111,22,80,7,2
+Metcalfe,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,U.S. Senate,,REP,Andy BARR,170,49,112,7,2
+Metcalfe,D102,U.S. Senate,,DEM,Charles BOOKER,22,1,21,0,0
+Metcalfe,D102,U.S. Senate,,KY,Christopher CAMPBELL,9,0,7,1,1
+Metcalfe,D102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Metcalfe,D102,U.S. Senate,,,Under Votes,6,1,4,0,1
+Metcalfe,D102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Ballots Cast,,,,207,,,,
+Metcalfe,D102,U.S. House,1,REP,James R. COMER,178,48,118,8,4
+Metcalfe,D102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",20,1,19,0,0
+Metcalfe,D102,U.S. House,1,,Under Votes,9,2,7,0,0
+Metcalfe,D102,U.S. House,1,,Over Votes,0,0,0,0,0
+Metcalfe,D102,State Senate,16,REP,"George Maxwell ""Max"" WISE",160,41,112,4,3
+Metcalfe,D102,State Senate,16,,Under Votes,46,9,32,4,1
+Metcalfe,D102,State Senate,16,,Over Votes,1,1,0,0,0
+Metcalfe,D102,State Representative,21,REP,Amy NEIGHBORS,170,46,117,4,3
+Metcalfe,D102,State Representative,21,,Under Votes,37,5,27,4,1
+Metcalfe,D102,State Representative,21,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Property Valuation Administrator,,DEM,Michael Reid WELSH,94,21,71,1,1
+Metcalfe,D102,Property Valuation Administrator,,,Under Votes,113,30,73,7,3
+Metcalfe,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,County Judge/Executive,,REP,Daniel BRAGG,138,40,90,5,3
+Metcalfe,D102,County Judge/Executive,,DEM,Larry N. WILSON,65,11,50,3,1
+Metcalfe,D102,County Judge/Executive,,,Under Votes,4,0,4,0,0
+Metcalfe,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,County Attorney,,REP,Sharon Bowles HOWARD,162,44,110,5,3
+Metcalfe,D102,County Attorney,,,Under Votes,45,7,34,3,1
+Metcalfe,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,County Clerk,,DEM,Shannon FIELDS,113,23,82,5,3
+Metcalfe,D102,County Clerk,,,Under Votes,94,28,62,3,1
+Metcalfe,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Sheriff,,REP,Joshua Coy NEAL,120,33,84,2,1
+Metcalfe,D102,Sheriff,,DEM,Dustin CLEMMONS,80,18,53,6,3
+Metcalfe,D102,Sheriff,,,Under Votes,7,0,7,0,0
+Metcalfe,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Jailer,,REP,Randall SHIVE,169,47,113,6,3
+Metcalfe,D102,Jailer,,,Under Votes,38,4,31,2,1
+Metcalfe,D102,Jailer,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Coroner,,REP,Dennis Dean ROWE II.,135,40,89,3,3
+Metcalfe,D102,Coroner,,DEM,Lee Ann CAFFEE-JONES,63,9,48,5,1
+Metcalfe,D102,Coroner,,,Under Votes,9,2,7,0,0
+Metcalfe,D102,Coroner,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,County Surveyor,,,Under Votes,207,51,144,8,4
+Metcalfe,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Magistrate,,REP,Ronnie MILLER,121,35,84,1,1
+Metcalfe,D102,Magistrate,,DEM,Dalton BRAGG,78,15,54,6,3
+Metcalfe,D102,Magistrate,,,Under Votes,8,1,6,1,0
+Metcalfe,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Constable,,REP,Jacob KERR,135,37,96,1,1
+Metcalfe,D102,Constable,,DEM,Stanley BURRIS,56,13,34,6,3
+Metcalfe,D102,Constable,,,Under Votes,16,1,14,1,0
+Metcalfe,D102,Constable,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,92,23,66,1,2
+Metcalfe,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,115,28,78,7,2
+Metcalfe,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Metcalfe,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,86,20,63,1,2
+Metcalfe,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,121,31,81,7,2
+Metcalfe,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Metcalfe,D102,District Judge 43rd Judicial District,,,John Gabriel PENDLETON,92,28,64,0,0
+Metcalfe,D102,District Judge 43rd Judicial District,,,Under Votes,115,23,80,8,4
+Metcalfe,D102,District Judge 43rd Judicial District,,,Over Votes,0,0,0,0,0

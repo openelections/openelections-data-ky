@@ -1,0 +1,854 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Simpson,A101,Straight Party,,REP,Republican Party,214,48,163,2,1
+Simpson,A101,Straight Party,,DEM,Democratic Party,50,18,28,4,0
+Simpson,A101,Straight Party,,KY,Kentucky Party,5,2,2,1,0
+Simpson,A101,Straight Party,,,Under Votes,199,69,122,6,2
+Simpson,A101,Straight Party,,,Over Votes,1,0,1,0,0
+Simpson,A101,U.S. Senate,,REP,Andy BARR,343,86,251,3,3
+Simpson,A101,U.S. Senate,,DEM,Charles BOOKER,114,49,56,9,0
+Simpson,A101,U.S. Senate,,KY,Christopher CAMPBELL,11,2,8,1,0
+Simpson,A101,U.S. Senate,,,Under Votes,1,0,1,0,0
+Simpson,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,A101,Ballots Cast,,,,469,,,,
+Simpson,A101,U.S. House,1,REP,James R. COMER,352,89,256,4,3
+Simpson,A101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",113,46,58,9,0
+Simpson,A101,U.S. House,1,,Under Votes,4,2,2,0,0
+Simpson,A101,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,A101,State Senate,32,REP,Mike WILSON,373,97,268,6,2
+Simpson,A101,State Senate,32,,Under Votes,89,39,42,7,1
+Simpson,A101,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,A101,State Representative,22,REP,Shawn McPHERSON,368,95,266,5,2
+Simpson,A101,State Representative,22,,Under Votes,95,42,45,7,1
+Simpson,A101,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,A101,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,371,95,270,4,2
+Simpson,A101,Property Valuation Administrator,,,Under Votes,94,42,44,7,1
+Simpson,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,A101,County Judge/Executive,,REP,Mason BARNES,382,99,274,7,2
+Simpson,A101,County Judge/Executive,,,Under Votes,83,36,40,6,1
+Simpson,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,A101,County Attorney,,REP,Corey MORGAN,365,93,265,5,2
+Simpson,A101,County Attorney,,,Under Votes,100,44,47,8,1
+Simpson,A101,County Attorney,,,Over Votes,1,0,1,0,0
+Simpson,A101,County Clerk,,REP,Austin JOHNSON,383,99,274,8,2
+Simpson,A101,County Clerk,,,Under Votes,85,38,41,5,1
+Simpson,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,A101,Sheriff,,REP,Matt FREEMAN,381,98,273,8,2
+Simpson,A101,Sheriff,,,Under Votes,86,39,41,5,1
+Simpson,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,A101,Jailer,,REP,Eric VAUGHN,360,90,263,5,2
+Simpson,A101,Jailer,,,Under Votes,101,46,47,7,1
+Simpson,A101,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,A101,Coroner,,REP,Patrick N. CRAFTON,379,98,271,8,2
+Simpson,A101,Coroner,,,Under Votes,82,38,38,5,1
+Simpson,A101,Coroner,,,Over Votes,1,0,1,0,0
+Simpson,A101,County Surveyor,,,Under Votes,452,134,303,12,3
+Simpson,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,A101,Magistrate,,REP,Michael GREGORY,361,95,259,5,2
+Simpson,A101,Magistrate,,,Under Votes,90,41,40,8,1
+Simpson,A101,Magistrate,,,Over Votes,2,0,2,0,0
+Simpson,A101,Constable,,REP,Jeff HENDERSON,373,98,268,5,2
+Simpson,A101,Constable,,,Under Votes,94,39,46,8,1
+Simpson,A101,Constable,,,Over Votes,0,0,0,0,0
+Simpson,A101,District Judge 49th Judicial District,,,Christopher TOMLINSON,253,71,174,7,1
+Simpson,A101,District Judge 49th Judicial District,,,Under Votes,212,66,139,6,1
+Simpson,A101,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,A101,Member Board OF Education 5th Educational District,,,"Joe ""David"" WEBSTER",257,67,181,7,2
+Simpson,A101,Member Board OF Education 5th Educational District,,,Under Votes,209,69,133,6,1
+Simpson,A101,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Simpson,A102,Straight Party,,REP,Republican Party,157,42,112,1,2
+Simpson,A102,Straight Party,,DEM,Democratic Party,44,21,20,3,0
+Simpson,A102,Straight Party,,KY,Kentucky Party,5,0,5,0,0
+Simpson,A102,Straight Party,,,Under Votes,163,59,101,3,0
+Simpson,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,A102,U.S. Senate,,REP,Andy BARR,265,81,179,3,2
+Simpson,A102,U.S. Senate,,DEM,Charles BOOKER,90,40,46,4,0
+Simpson,A102,U.S. Senate,,KY,Christopher CAMPBELL,9,0,9,0,0
+Simpson,A102,U.S. Senate,,,Under Votes,4,1,3,0,0
+Simpson,A102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,A102,Ballots Cast,,,,369,,,,
+Simpson,A102,U.S. House,1,REP,James R. COMER,270,81,184,3,2
+Simpson,A102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",93,40,49,4,0
+Simpson,A102,U.S. House,1,,Under Votes,6,1,5,0,0
+Simpson,A102,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,A102,State Senate,32,REP,Mike WILSON,292,89,198,3,2
+Simpson,A102,State Senate,32,,Under Votes,71,29,38,4,0
+Simpson,A102,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,A102,State Representative,22,REP,Shawn McPHERSON,290,89,196,3,2
+Simpson,A102,State Representative,22,,Under Votes,74,29,41,4,0
+Simpson,A102,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,A102,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,303,95,202,4,2
+Simpson,A102,Property Valuation Administrator,,,Under Votes,61,23,35,3,0
+Simpson,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,A102,County Judge/Executive,,REP,Mason BARNES,289,86,198,3,2
+Simpson,A102,County Judge/Executive,,,Under Votes,68,29,35,4,0
+Simpson,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,A102,County Attorney,,REP,Corey MORGAN,281,81,195,3,2
+Simpson,A102,County Attorney,,,Under Votes,79,34,41,4,0
+Simpson,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,A102,County Clerk,,REP,Austin JOHNSON,299,96,198,3,2
+Simpson,A102,County Clerk,,,Under Votes,66,23,39,4,0
+Simpson,A102,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,A102,Sheriff,,REP,Matt FREEMAN,296,92,199,3,2
+Simpson,A102,Sheriff,,,Under Votes,68,27,37,4,0
+Simpson,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,A102,Jailer,,REP,Eric VAUGHN,284,92,188,2,2
+Simpson,A102,Jailer,,,Under Votes,76,26,45,5,0
+Simpson,A102,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,A102,Coroner,,REP,Patrick N. CRAFTON,299,97,197,3,2
+Simpson,A102,Coroner,,,Under Votes,62,21,37,4,0
+Simpson,A102,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,A102,County Surveyor,,,Under Votes,352,116,227,7,2
+Simpson,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,A102,Magistrate,,REP,Michael GREGORY,288,91,192,3,2
+Simpson,A102,Magistrate,,,Under Votes,68,26,40,2,0
+Simpson,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,A102,Constable,,REP,Jeff HENDERSON,290,88,197,3,2
+Simpson,A102,Constable,,,Under Votes,75,31,40,4,0
+Simpson,A102,Constable,,,Over Votes,0,0,0,0,0
+Simpson,A102,District Judge 49th Judicial District,,,Christopher TOMLINSON,192,62,126,4,0
+Simpson,A102,District Judge 49th Judicial District,,,Under Votes,175,59,111,3,2
+Simpson,A102,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,A102,Member Board OF Education 5th Educational District,,,"Joe ""David"" WEBSTER",189,61,125,3,0
+Simpson,A102,Member Board OF Education 5th Educational District,,,Under Votes,176,58,112,4,2
+Simpson,A102,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Simpson,A103,Straight Party,,REP,Republican Party,77,15,62,0,0
+Simpson,A103,Straight Party,,DEM,Democratic Party,64,24,37,1,2
+Simpson,A103,Straight Party,,KY,Kentucky Party,5,1,4,0,0
+Simpson,A103,Straight Party,,,Under Votes,148,49,95,4,0
+Simpson,A103,Straight Party,,,Over Votes,1,0,1,0,0
+Simpson,A103,U.S. Senate,,REP,Andy BARR,166,41,124,1,0
+Simpson,A103,U.S. Senate,,DEM,Charles BOOKER,112,43,64,3,2
+Simpson,A103,U.S. Senate,,KY,Christopher CAMPBELL,8,4,4,0,0
+Simpson,A103,U.S. Senate,,,Under Votes,8,1,6,1,0
+Simpson,A103,U.S. Senate,,,Over Votes,1,0,1,0,0
+Simpson,A103,Ballots Cast,,,,295,,,,
+Simpson,A103,U.S. House,1,REP,James R. COMER,174,41,131,2,0
+Simpson,A103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",113,46,62,3,2
+Simpson,A103,U.S. House,1,,Under Votes,8,2,6,0,0
+Simpson,A103,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,A103,State Senate,32,REP,Mike WILSON,188,46,140,2,0
+Simpson,A103,State Senate,32,,Under Votes,99,41,54,2,2
+Simpson,A103,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,A103,State Representative,22,REP,Shawn McPHERSON,189,47,140,2,0
+Simpson,A103,State Representative,22,,Under Votes,98,40,54,2,2
+Simpson,A103,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,A103,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,199,51,144,3,1
+Simpson,A103,Property Valuation Administrator,,,Under Votes,89,36,50,2,1
+Simpson,A103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,A103,County Judge/Executive,,REP,Mason BARNES,201,55,143,3,0
+Simpson,A103,County Judge/Executive,,,Under Votes,85,30,51,2,2
+Simpson,A103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,A103,County Attorney,,REP,Corey MORGAN,199,51,145,3,0
+Simpson,A103,County Attorney,,,Under Votes,90,36,50,2,2
+Simpson,A103,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,A103,County Clerk,,REP,Austin JOHNSON,203,53,146,3,1
+Simpson,A103,County Clerk,,,Under Votes,88,35,50,2,1
+Simpson,A103,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,A103,Sheriff,,REP,Matt FREEMAN,211,53,154,3,1
+Simpson,A103,Sheriff,,,Under Votes,78,34,41,2,1
+Simpson,A103,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,A103,Jailer,,REP,Eric VAUGHN,195,51,141,3,0
+Simpson,A103,Jailer,,,Under Votes,89,35,50,2,2
+Simpson,A103,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,A103,Coroner,,REP,Patrick N. CRAFTON,213,56,151,4,2
+Simpson,A103,Coroner,,,Under Votes,73,29,43,1,0
+Simpson,A103,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,A103,County Surveyor,,,Under Votes,277,87,183,5,2
+Simpson,A103,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,A103,Magistrate,,REP,Michael GREGORY,190,46,142,2,0
+Simpson,A103,Magistrate,,,Under Votes,95,40,50,3,2
+Simpson,A103,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,A103,Constable,,REP,Jeff HENDERSON,200,50,147,3,0
+Simpson,A103,Constable,,,Under Votes,90,37,49,2,2
+Simpson,A103,Constable,,,Over Votes,0,0,0,0,0
+Simpson,A103,District Judge 49th Judicial District,,,Christopher TOMLINSON,173,46,124,3,0
+Simpson,A103,District Judge 49th Judicial District,,,Under Votes,120,42,74,2,2
+Simpson,A103,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,A103,Member Board OF Education 2nd Educational District,,,Nancy E. UHLS,150,45,102,2,1
+Simpson,A103,Member Board OF Education 2nd Educational District,,,Under Votes,82,25,55,1,1
+Simpson,A103,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Simpson,A103,Member Board OF Education 5th Educational District,,,"Joe ""David"" WEBSTER",28,6,22,0,0
+Simpson,A103,Member Board OF Education 5th Educational District,,,Under Votes,13,6,6,1,0
+Simpson,A103,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Simpson,A103,Mayor City OF Franklin,,,Kelly BUSH,149,48,100,1,0
+Simpson,A103,Mayor City OF Franklin,,,Doug THOMPSON,41,9,30,2,0
+Simpson,A103,Mayor City OF Franklin,,,Wendell STEWART,96,30,62,2,2
+Simpson,A103,Mayor City OF Franklin,,,Under Votes,8,2,6,0,0
+Simpson,A103,Mayor City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,A103,City Commissioners City OF Franklin,,,Ryan Alan FRYE,79,17,59,1,2
+Simpson,A103,City Commissioners City OF Franklin,,,Jamie POWELL,87,27,57,1,2
+Simpson,A103,City Commissioners City OF Franklin,,,Emerson KOCHENDERFER JR.,28,13,15,0,0
+Simpson,A103,City Commissioners City OF Franklin,,,Nathan A. BRACE,35,7,28,0,0
+Simpson,A103,City Commissioners City OF Franklin,,,Bryan CALVERT,64,18,46,0,0
+Simpson,A103,City Commissioners City OF Franklin,,,"William ""Bill"" SHOOK",58,18,38,2,0
+Simpson,A103,City Commissioners City OF Franklin,,,Adrienne McNEW,94,25,67,1,1
+Simpson,A103,City Commissioners City OF Franklin,,,Steve BUTT,90,27,63,0,0
+Simpson,A103,City Commissioners City OF Franklin,,,Tom OTTO,99,34,64,1,0
+Simpson,A103,City Commissioners City OF Franklin,,,Dale McCREARY,94,32,61,1,0
+Simpson,A103,City Commissioners City OF Franklin,,,Mark DOBBS,91,21,68,2,0
+Simpson,A103,City Commissioners City OF Franklin,,,Suzanne FORSHEE,103,25,74,3,1
+Simpson,A103,City Commissioners City OF Franklin,,,Under Votes,240,85,145,8,2
+Simpson,A103,City Commissioners City OF Franklin,,,Over Votes,2,1,1,0,0
+Simpson,B101,Straight Party,,REP,Republican Party,156,53,99,1,3
+Simpson,B101,Straight Party,,DEM,Democratic Party,50,21,25,4,0
+Simpson,B101,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Simpson,B101,Straight Party,,,Under Votes,200,54,141,4,1
+Simpson,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,B101,U.S. Senate,,REP,Andy BARR,271,84,181,2,4
+Simpson,B101,U.S. Senate,,DEM,Charles BOOKER,125,42,76,7,0
+Simpson,B101,U.S. Senate,,KY,Christopher CAMPBELL,10,2,8,0,0
+Simpson,B101,U.S. Senate,,,Under Votes,0,0,0,0,0
+Simpson,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,B101,Ballots Cast,,,,407,,,,
+Simpson,B101,U.S. House,1,REP,James R. COMER,279,84,190,1,4
+Simpson,B101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",126,44,74,8,0
+Simpson,B101,U.S. House,1,,Under Votes,0,0,0,0,0
+Simpson,B101,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,B101,State Senate,32,REP,Mike WILSON,303,95,199,5,4
+Simpson,B101,State Senate,32,,Under Votes,97,29,64,4,0
+Simpson,B101,State Senate,32,,Over Votes,1,0,1,0,0
+Simpson,B101,State Representative,22,REP,Shawn McPHERSON,301,96,198,3,4
+Simpson,B101,State Representative,22,,Under Votes,99,28,65,6,0
+Simpson,B101,State Representative,22,,Over Votes,1,0,1,0,0
+Simpson,B101,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,311,99,203,5,4
+Simpson,B101,Property Valuation Administrator,,,Under Votes,91,26,61,4,0
+Simpson,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,B101,County Judge/Executive,,REP,Mason BARNES,297,96,192,5,4
+Simpson,B101,County Judge/Executive,,,Under Votes,100,28,68,4,0
+Simpson,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,B101,County Attorney,,REP,Corey MORGAN,297,96,194,3,4
+Simpson,B101,County Attorney,,,Under Votes,104,29,69,6,0
+Simpson,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,B101,County Clerk,,REP,Austin JOHNSON,309,98,202,5,4
+Simpson,B101,County Clerk,,,Under Votes,94,28,62,4,0
+Simpson,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,B101,Sheriff,,REP,Matt FREEMAN,312,99,204,5,4
+Simpson,B101,Sheriff,,,Under Votes,90,27,59,4,0
+Simpson,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,B101,Jailer,,REP,Eric VAUGHN,293,94,190,5,4
+Simpson,B101,Jailer,,,Under Votes,103,31,68,4,0
+Simpson,B101,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,B101,Coroner,,REP,Patrick N. CRAFTON,309,103,197,5,4
+Simpson,B101,Coroner,,,Under Votes,92,22,66,4,0
+Simpson,B101,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,B101,County Surveyor,,,Under Votes,379,122,245,8,4
+Simpson,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,B101,Magistrate,,REP,Matthew CARTER,307,98,202,3,4
+Simpson,B101,Magistrate,,,Under Votes,97,28,63,6,0
+Simpson,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,B101,Constable,,REP,Jimmy FLEMING,308,97,204,3,4
+Simpson,B101,Constable,,,Under Votes,95,29,60,6,0
+Simpson,B101,Constable,,,Over Votes,0,0,0,0,0
+Simpson,B101,District Judge 49th Judicial District,,,Christopher TOMLINSON,211,63,144,3,1
+Simpson,B101,District Judge 49th Judicial District,,,Under Votes,194,65,120,6,3
+Simpson,B101,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,B102,Straight Party,,REP,Republican Party,69,24,45,0,0
+Simpson,B102,Straight Party,,DEM,Democratic Party,74,24,40,9,1
+Simpson,B102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Simpson,B102,Straight Party,,,Under Votes,91,23,63,4,1
+Simpson,B102,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,B102,U.S. Senate,,REP,Andy BARR,107,33,73,0,1
+Simpson,B102,U.S. Senate,,DEM,Charles BOOKER,116,37,65,13,1
+Simpson,B102,U.S. Senate,,KY,Christopher CAMPBELL,7,1,6,0,0
+Simpson,B102,U.S. Senate,,,Under Votes,5,0,5,0,0
+Simpson,B102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,B102,Ballots Cast,,,,235,,,,
+Simpson,B102,U.S. House,1,REP,James R. COMER,110,34,75,0,1
+Simpson,B102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",114,37,65,11,1
+Simpson,B102,U.S. House,1,,Under Votes,9,0,7,2,0
+Simpson,B102,U.S. House,1,,Over Votes,2,0,2,0,0
+Simpson,B102,State Senate,32,REP,Mike WILSON,142,40,101,0,1
+Simpson,B102,State Senate,32,,Under Votes,80,28,38,13,1
+Simpson,B102,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,B102,State Representative,22,REP,Shawn McPHERSON,140,40,99,0,1
+Simpson,B102,State Representative,22,,Under Votes,84,28,42,13,1
+Simpson,B102,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,B102,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,143,38,104,0,1
+Simpson,B102,Property Valuation Administrator,,,Under Votes,83,28,41,13,1
+Simpson,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,B102,County Judge/Executive,,REP,Mason BARNES,149,42,105,1,1
+Simpson,B102,County Judge/Executive,,,Under Votes,79,26,40,12,1
+Simpson,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,B102,County Attorney,,REP,Corey MORGAN,148,42,104,1,1
+Simpson,B102,County Attorney,,,Under Votes,77,26,38,12,1
+Simpson,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,B102,County Clerk,,REP,Austin JOHNSON,151,41,108,1,1
+Simpson,B102,County Clerk,,,Under Votes,77,28,36,12,1
+Simpson,B102,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,B102,Sheriff,,REP,Matt FREEMAN,149,42,105,1,1
+Simpson,B102,Sheriff,,,Under Votes,78,26,39,12,1
+Simpson,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,B102,Jailer,,REP,Eric VAUGHN,152,42,108,1,1
+Simpson,B102,Jailer,,,Under Votes,77,27,37,12,1
+Simpson,B102,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,B102,Coroner,,REP,Patrick N. CRAFTON,157,45,109,2,1
+Simpson,B102,Coroner,,,Under Votes,73,24,37,11,1
+Simpson,B102,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,B102,County Surveyor,,,Under Votes,223,67,141,13,2
+Simpson,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,B102,Magistrate,,REP,Matthew CARTER,144,40,104,0,0
+Simpson,B102,Magistrate,,,Under Votes,84,28,41,13,2
+Simpson,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,B102,Constable,,REP,Jimmy FLEMING,144,40,103,1,0
+Simpson,B102,Constable,,,Under Votes,82,27,41,12,2
+Simpson,B102,Constable,,,Over Votes,0,0,0,0,0
+Simpson,B102,District Judge 49th Judicial District,,,Christopher TOMLINSON,117,26,89,2,0
+Simpson,B102,District Judge 49th Judicial District,,,Under Votes,111,42,56,11,2
+Simpson,B102,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,B102,Mayor City OF Franklin,,,Kelly BUSH,103,33,65,4,1
+Simpson,B102,Mayor City OF Franklin,,,Doug THOMPSON,25,5,19,1,0
+Simpson,B102,Mayor City OF Franklin,,,Wendell STEWART,89,26,54,8,1
+Simpson,B102,Mayor City OF Franklin,,,Under Votes,17,6,11,0,0
+Simpson,B102,Mayor City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,B102,City Commissioners City OF Franklin,,,Ryan Alan FRYE,49,7,40,2,0
+Simpson,B102,City Commissioners City OF Franklin,,,Jamie POWELL,86,32,47,6,1
+Simpson,B102,City Commissioners City OF Franklin,,,Emerson KOCHENDERFER JR.,30,7,22,1,0
+Simpson,B102,City Commissioners City OF Franklin,,,Nathan A. BRACE,22,5,16,0,1
+Simpson,B102,City Commissioners City OF Franklin,,,Bryan CALVERT,36,8,24,4,0
+Simpson,B102,City Commissioners City OF Franklin,,,"William ""Bill"" SHOOK",42,11,30,0,1
+Simpson,B102,City Commissioners City OF Franklin,,,Adrienne McNEW,83,25,54,4,0
+Simpson,B102,City Commissioners City OF Franklin,,,Steve BUTT,70,22,47,1,0
+Simpson,B102,City Commissioners City OF Franklin,,,Tom OTTO,46,16,29,0,1
+Simpson,B102,City Commissioners City OF Franklin,,,Dale McCREARY,68,20,43,5,0
+Simpson,B102,City Commissioners City OF Franklin,,,Mark DOBBS,73,22,46,3,2
+Simpson,B102,City Commissioners City OF Franklin,,,Suzanne FORSHEE,81,25,50,5,1
+Simpson,B102,City Commissioners City OF Franklin,,,Under Votes,248,79,147,21,1
+Simpson,B102,City Commissioners City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,B103,Straight Party,,REP,Republican Party,219,74,131,7,7
+Simpson,B103,Straight Party,,DEM,Democratic Party,110,43,61,5,1
+Simpson,B103,Straight Party,,KY,Kentucky Party,5,2,3,0,0
+Simpson,B103,Straight Party,,,Under Votes,450,171,257,19,3
+Simpson,B103,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,B103,U.S. Senate,,REP,Andy BARR,462,160,282,13,7
+Simpson,B103,U.S. Senate,,DEM,Charles BOOKER,275,116,144,12,3
+Simpson,B103,U.S. Senate,,KY,Christopher CAMPBELL,28,10,15,3,0
+Simpson,B103,U.S. Senate,,,Under Votes,18,4,10,3,1
+Simpson,B103,U.S. Senate,,,Over Votes,1,0,1,0,0
+Simpson,B103,Ballots Cast,,,,784,,,,
+Simpson,B103,U.S. House,1,REP,James R. COMER,494,171,299,16,8
+Simpson,B103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",268,112,139,14,3
+Simpson,B103,U.S. House,1,,Under Votes,22,7,14,1,0
+Simpson,B103,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,B103,State Senate,32,REP,Mike WILSON,521,170,326,18,7
+Simpson,B103,State Senate,32,,Under Votes,250,115,118,13,4
+Simpson,B103,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,B103,State Representative,22,REP,Shawn McPHERSON,521,170,325,19,7
+Simpson,B103,State Representative,22,,Under Votes,249,114,119,12,4
+Simpson,B103,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,B103,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,538,180,329,21,8
+Simpson,B103,Property Valuation Administrator,,,Under Votes,231,105,113,10,3
+Simpson,B103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,B103,County Judge/Executive,,REP,Mason BARNES,529,180,324,18,7
+Simpson,B103,County Judge/Executive,,,Under Votes,232,102,115,11,4
+Simpson,B103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,B103,County Attorney,,REP,Corey MORGAN,525,175,324,19,7
+Simpson,B103,County Attorney,,,Under Votes,242,109,117,12,4
+Simpson,B103,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,B103,County Clerk,,REP,Austin JOHNSON,565,194,342,21,8
+Simpson,B103,County Clerk,,,Under Votes,208,93,102,10,3
+Simpson,B103,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,B103,Sheriff,,REP,Matt FREEMAN,555,189,339,20,7
+Simpson,B103,Sheriff,,,Under Votes,216,97,104,11,4
+Simpson,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,B103,Jailer,,REP,Eric VAUGHN,545,181,335,21,8
+Simpson,B103,Jailer,,,Under Votes,222,106,103,10,3
+Simpson,B103,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,B103,Coroner,,REP,Patrick N. CRAFTON,561,186,347,21,7
+Simpson,B103,Coroner,,,Under Votes,203,97,94,9,3
+Simpson,B103,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,B103,County Surveyor,,,Under Votes,743,282,422,28,11
+Simpson,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,B103,Magistrate,,REP,Matthew CARTER,522,175,323,17,7
+Simpson,B103,Magistrate,,,Under Votes,250,110,122,14,4
+Simpson,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,B103,Constable,,REP,Jimmy FLEMING,526,174,329,16,7
+Simpson,B103,Constable,,,Under Votes,246,112,115,15,4
+Simpson,B103,Constable,,,Over Votes,0,0,0,0,0
+Simpson,B103,District Judge 49th Judicial District,,,Christopher TOMLINSON,422,138,262,19,3
+Simpson,B103,District Judge 49th Judicial District,,,Under Votes,355,150,185,12,8
+Simpson,B103,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,B103,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,492,185,282,20,5
+Simpson,B103,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Simpson,B103,Mayor City OF Franklin,,,Kelly BUSH,329,125,188,13,3
+Simpson,B103,Mayor City OF Franklin,,,Doug THOMPSON,154,62,86,4,2
+Simpson,B103,Mayor City OF Franklin,,,Wendell STEWART,255,89,149,11,6
+Simpson,B103,Mayor City OF Franklin,,,Under Votes,46,14,29,3,0
+Simpson,B103,Mayor City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,B103,City Commissioners City OF Franklin,,,Ryan Alan FRYE,179,73,102,3,1
+Simpson,B103,City Commissioners City OF Franklin,,,Jamie POWELL,173,55,102,13,3
+Simpson,B103,City Commissioners City OF Franklin,,,Emerson KOCHENDERFER JR.,61,22,39,0,0
+Simpson,B103,City Commissioners City OF Franklin,,,Nathan A. BRACE,51,17,33,1,0
+Simpson,B103,City Commissioners City OF Franklin,,,Bryan CALVERT,106,47,50,8,1
+Simpson,B103,City Commissioners City OF Franklin,,,"William ""Bill"" SHOOK",180,80,91,7,2
+Simpson,B103,City Commissioners City OF Franklin,,,Adrienne McNEW,320,147,163,7,3
+Simpson,B103,City Commissioners City OF Franklin,,,Steve BUTT,275,81,178,12,4
+Simpson,B103,City Commissioners City OF Franklin,,,Tom OTTO,213,78,126,7,2
+Simpson,B103,City Commissioners City OF Franklin,,,Dale McCREARY,209,72,119,15,3
+Simpson,B103,City Commissioners City OF Franklin,,,Mark DOBBS,320,120,185,13,2
+Simpson,B103,City Commissioners City OF Franklin,,,Suzanne FORSHEE,319,113,186,16,4
+Simpson,B103,City Commissioners City OF Franklin,,,Under Votes,727,254,432,22,19
+Simpson,B103,City Commissioners City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,C101,Straight Party,,REP,Republican Party,70,19,46,2,3
+Simpson,C101,Straight Party,,DEM,Democratic Party,35,10,25,0,0
+Simpson,C101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Simpson,C101,Straight Party,,,Under Votes,139,68,69,2,0
+Simpson,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,C101,U.S. Senate,,REP,Andy BARR,158,63,89,3,3
+Simpson,C101,U.S. Senate,,DEM,Charles BOOKER,74,28,45,1,0
+Simpson,C101,U.S. Senate,,KY,Christopher CAMPBELL,6,1,5,0,0
+Simpson,C101,U.S. Senate,,,Under Votes,8,5,3,0,0
+Simpson,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,C101,Ballots Cast,,,,246,,,,
+Simpson,C101,U.S. House,1,REP,James R. COMER,162,63,93,3,3
+Simpson,C101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",75,30,44,1,0
+Simpson,C101,U.S. House,1,,Under Votes,8,4,4,0,0
+Simpson,C101,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,C101,State Senate,32,REP,Mike WILSON,178,66,105,4,3
+Simpson,C101,State Senate,32,,Under Votes,68,31,37,0,0
+Simpson,C101,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,C101,State Representative,22,REP,Shawn McPHERSON,176,64,105,4,3
+Simpson,C101,State Representative,22,,Under Votes,70,33,37,0,0
+Simpson,C101,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,C101,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,180,65,108,4,3
+Simpson,C101,Property Valuation Administrator,,,Under Votes,66,32,34,0,0
+Simpson,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,C101,County Judge/Executive,,REP,Mason BARNES,174,61,106,4,3
+Simpson,C101,County Judge/Executive,,,Under Votes,70,35,35,0,0
+Simpson,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,C101,County Attorney,,REP,Corey MORGAN,170,61,102,4,3
+Simpson,C101,County Attorney,,,Under Votes,70,35,35,0,0
+Simpson,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,C101,County Clerk,,REP,Austin JOHNSON,183,69,107,4,3
+Simpson,C101,County Clerk,,,Under Votes,63,28,35,0,0
+Simpson,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,C101,Sheriff,,REP,Matt FREEMAN,177,64,106,4,3
+Simpson,C101,Sheriff,,,Under Votes,67,33,34,0,0
+Simpson,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,C101,Jailer,,REP,Eric VAUGHN,175,63,106,3,3
+Simpson,C101,Jailer,,,Under Votes,69,33,35,1,0
+Simpson,C101,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,C101,Coroner,,REP,Patrick N. CRAFTON,186,67,112,4,3
+Simpson,C101,Coroner,,,Under Votes,57,29,28,0,0
+Simpson,C101,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,C101,County Surveyor,,,Under Votes,234,94,134,3,3
+Simpson,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,C101,Magistrate,,REP,Scott POSTON,172,64,101,4,3
+Simpson,C101,Magistrate,,,Under Votes,73,33,40,0,0
+Simpson,C101,Magistrate,,,Over Votes,1,0,1,0,0
+Simpson,C101,Constable,,REP,Devin NEALY,160,57,96,4,3
+Simpson,C101,Constable,,,Under Votes,84,39,45,0,0
+Simpson,C101,Constable,,,Over Votes,0,0,0,0,0
+Simpson,C101,District Judge 49th Judicial District,,,Christopher TOMLINSON,133,53,78,2,0
+Simpson,C101,District Judge 49th Judicial District,,,Under Votes,113,44,64,2,3
+Simpson,C101,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,C101,Mayor City OF Franklin,,,Kelly BUSH,97,30,63,3,1
+Simpson,C101,Mayor City OF Franklin,,,Doug THOMPSON,51,30,20,0,1
+Simpson,C101,Mayor City OF Franklin,,,Wendell STEWART,89,35,53,1,0
+Simpson,C101,Mayor City OF Franklin,,,Under Votes,8,1,6,0,1
+Simpson,C101,Mayor City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,C101,City Commissioners City OF Franklin,,,Ryan Alan FRYE,79,32,46,1,0
+Simpson,C101,City Commissioners City OF Franklin,,,Jamie POWELL,67,22,42,2,1
+Simpson,C101,City Commissioners City OF Franklin,,,Emerson KOCHENDERFER JR.,28,13,15,0,0
+Simpson,C101,City Commissioners City OF Franklin,,,Nathan A. BRACE,7,2,5,0,0
+Simpson,C101,City Commissioners City OF Franklin,,,Bryan CALVERT,45,21,24,0,0
+Simpson,C101,City Commissioners City OF Franklin,,,"William ""Bill"" SHOOK",59,32,26,0,1
+Simpson,C101,City Commissioners City OF Franklin,,,Adrienne McNEW,82,37,44,1,0
+Simpson,C101,City Commissioners City OF Franklin,,,Steve BUTT,84,36,45,2,1
+Simpson,C101,City Commissioners City OF Franklin,,,Tom OTTO,68,28,39,1,0
+Simpson,C101,City Commissioners City OF Franklin,,,Dale McCREARY,68,26,39,3,0
+Simpson,C101,City Commissioners City OF Franklin,,,Mark DOBBS,108,45,61,1,1
+Simpson,C101,City Commissioners City OF Franklin,,,Suzanne FORSHEE,97,41,51,4,1
+Simpson,C101,City Commissioners City OF Franklin,,,Under Votes,183,52,123,1,7
+Simpson,C101,City Commissioners City OF Franklin,,,Over Votes,1,0,1,0,0
+Simpson,C103,Straight Party,,REP,Republican Party,136,57,75,4,0
+Simpson,C103,Straight Party,,DEM,Democratic Party,92,27,60,5,0
+Simpson,C103,Straight Party,,KY,Kentucky Party,4,1,2,1,0
+Simpson,C103,Straight Party,,,Under Votes,263,107,142,8,6
+Simpson,C103,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,C103,U.S. Senate,,REP,Andy BARR,280,105,162,7,6
+Simpson,C103,U.S. Senate,,DEM,Charles BOOKER,191,79,102,10,0
+Simpson,C103,U.S. Senate,,KY,Christopher CAMPBELL,15,5,9,1,0
+Simpson,C103,U.S. Senate,,,Under Votes,9,3,6,0,0
+Simpson,C103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,C103,Ballots Cast,,,,495,,,,
+Simpson,C103,U.S. House,1,REP,James R. COMER,295,107,174,8,6
+Simpson,C103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",192,82,100,10,0
+Simpson,C103,U.S. House,1,,Under Votes,8,3,5,0,0
+Simpson,C103,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,C103,State Senate,32,REP,Mike WILSON,346,123,209,9,5
+Simpson,C103,State Senate,32,,Under Votes,142,67,66,8,1
+Simpson,C103,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,C103,State Representative,22,REP,Shawn McPHERSON,346,122,210,9,5
+Simpson,C103,State Representative,22,,Under Votes,141,67,65,8,1
+Simpson,C103,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,C103,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,365,134,216,9,6
+Simpson,C103,Property Valuation Administrator,,,Under Votes,123,55,60,8,0
+Simpson,C103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,C103,County Judge/Executive,,REP,Mason BARNES,343,123,208,7,5
+Simpson,C103,County Judge/Executive,,,Under Votes,141,67,65,8,1
+Simpson,C103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,C103,County Attorney,,REP,Corey MORGAN,343,120,210,8,5
+Simpson,C103,County Attorney,,,Under Votes,146,70,66,9,1
+Simpson,C103,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,C103,County Clerk,,REP,Austin JOHNSON,368,137,215,10,6
+Simpson,C103,County Clerk,,,Under Votes,124,54,62,8,0
+Simpson,C103,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,C103,Sheriff,,REP,Matt FREEMAN,353,127,212,9,5
+Simpson,C103,Sheriff,,,Under Votes,138,65,64,8,1
+Simpson,C103,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,C103,Jailer,,REP,Eric VAUGHN,355,130,211,9,5
+Simpson,C103,Jailer,,,Under Votes,130,60,61,8,1
+Simpson,C103,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,C103,Coroner,,REP,Patrick N. CRAFTON,365,136,214,9,6
+Simpson,C103,Coroner,,,Under Votes,122,53,61,8,0
+Simpson,C103,Coroner,,,Over Votes,1,1,0,0,0
+Simpson,C103,County Surveyor,,,Under Votes,475,187,265,17,6
+Simpson,C103,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,C103,Magistrate,,REP,Scott POSTON,355,131,210,9,5
+Simpson,C103,Magistrate,,,Under Votes,134,60,65,8,1
+Simpson,C103,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,C103,Constable,,REP,Devin NEALY,334,118,203,8,5
+Simpson,C103,Constable,,,Under Votes,157,73,73,10,1
+Simpson,C103,Constable,,,Over Votes,0,0,0,0,0
+Simpson,C103,District Judge 49th Judicial District,,,Christopher TOMLINSON,296,104,181,8,3
+Simpson,C103,District Judge 49th Judicial District,,,Under Votes,199,88,98,10,3
+Simpson,C103,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,C103,Member Board OF Education 2nd Educational District,,,Nancy E. UHLS,226,79,142,2,3
+Simpson,C103,Member Board OF Education 2nd Educational District,,,Under Votes,100,31,62,5,2
+Simpson,C103,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Simpson,C103,Mayor City OF Franklin,,,Kelly BUSH,184,65,110,7,2
+Simpson,C103,Mayor City OF Franklin,,,Doug THOMPSON,104,42,54,8,0
+Simpson,C103,Mayor City OF Franklin,,,Wendell STEWART,173,74,94,2,3
+Simpson,C103,Mayor City OF Franklin,,,Under Votes,31,10,19,1,1
+Simpson,C103,Mayor City OF Franklin,,,Over Votes,1,0,1,0,0
+Simpson,C103,City Commissioners City OF Franklin,,,Ryan Alan FRYE,131,51,77,2,1
+Simpson,C103,City Commissioners City OF Franklin,,,Jamie POWELL,123,46,72,2,3
+Simpson,C103,City Commissioners City OF Franklin,,,Emerson KOCHENDERFER JR.,44,10,34,0,0
+Simpson,C103,City Commissioners City OF Franklin,,,Nathan A. BRACE,44,17,25,1,1
+Simpson,C103,City Commissioners City OF Franklin,,,Bryan CALVERT,86,33,51,2,0
+Simpson,C103,City Commissioners City OF Franklin,,,"William ""Bill"" SHOOK",109,56,44,7,2
+Simpson,C103,City Commissioners City OF Franklin,,,Adrienne McNEW,197,90,95,10,2
+Simpson,C103,City Commissioners City OF Franklin,,,Steve BUTT,154,48,95,9,2
+Simpson,C103,City Commissioners City OF Franklin,,,Tom OTTO,100,39,54,6,1
+Simpson,C103,City Commissioners City OF Franklin,,,Dale McCREARY,138,52,80,3,3
+Simpson,C103,City Commissioners City OF Franklin,,,Mark DOBBS,196,84,104,5,3
+Simpson,C103,City Commissioners City OF Franklin,,,Suzanne FORSHEE,225,89,124,10,2
+Simpson,C103,City Commissioners City OF Franklin,,,Under Votes,430,152,259,15,4
+Simpson,C103,City Commissioners City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,C104,Straight Party,,REP,Republican Party,329,100,223,5,1
+Simpson,C104,Straight Party,,DEM,Democratic Party,107,38,60,9,0
+Simpson,C104,Straight Party,,KY,Kentucky Party,6,1,5,0,0
+Simpson,C104,Straight Party,,,Under Votes,356,114,231,6,5
+Simpson,C104,Straight Party,,,Over Votes,1,0,1,0,0
+Simpson,C104,U.S. Senate,,REP,Andy BARR,554,171,371,8,4
+Simpson,C104,U.S. Senate,,DEM,Charles BOOKER,225,76,136,11,2
+Simpson,C104,U.S. Senate,,KY,Christopher CAMPBELL,16,4,11,1,0
+Simpson,C104,U.S. Senate,,,Under Votes,4,2,2,0,0
+Simpson,C104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,C104,Ballots Cast,,,,799,,,,
+Simpson,C104,U.S. House,1,REP,James R. COMER,569,171,385,9,4
+Simpson,C104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",224,81,130,11,2
+Simpson,C104,U.S. House,1,,Under Votes,6,1,5,0,0
+Simpson,C104,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,C104,State Senate,32,REP,Mike WILSON,624,182,425,13,4
+Simpson,C104,State Senate,32,,Under Votes,169,69,91,7,2
+Simpson,C104,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,C104,State Representative,22,REP,Shawn McPHERSON,621,184,420,13,4
+Simpson,C104,State Representative,22,,Under Votes,170,67,94,7,2
+Simpson,C104,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,C104,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,633,188,426,14,5
+Simpson,C104,Property Valuation Administrator,,,Under Votes,158,62,89,6,1
+Simpson,C104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,C104,County Judge/Executive,,REP,Mason BARNES,615,179,420,13,3
+Simpson,C104,County Judge/Executive,,,Under Votes,174,71,93,7,3
+Simpson,C104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,C104,County Attorney,,REP,Corey MORGAN,600,177,407,13,3
+Simpson,C104,County Attorney,,,Under Votes,190,73,107,7,3
+Simpson,C104,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,C104,County Clerk,,REP,Austin JOHNSON,638,189,431,14,4
+Simpson,C104,County Clerk,,,Under Votes,154,62,84,6,2
+Simpson,C104,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,C104,Sheriff,,REP,Matt FREEMAN,628,181,430,14,3
+Simpson,C104,Sheriff,,,Under Votes,165,69,87,6,3
+Simpson,C104,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,C104,Jailer,,REP,Eric VAUGHN,620,185,417,14,4
+Simpson,C104,Jailer,,,Under Votes,172,66,98,6,2
+Simpson,C104,Jailer,,,Over Votes,1,0,1,0,0
+Simpson,C104,Coroner,,REP,Patrick N. CRAFTON,637,189,431,13,4
+Simpson,C104,Coroner,,,Under Votes,152,61,82,7,2
+Simpson,C104,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,C104,County Surveyor,,,Under Votes,774,246,503,19,6
+Simpson,C104,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,C104,Magistrate,,REP,Scott POSTON,633,186,430,13,4
+Simpson,C104,Magistrate,,,Under Votes,155,61,85,7,2
+Simpson,C104,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,C104,Constable,,REP,Devin NEALY,591,170,405,13,3
+Simpson,C104,Constable,,,Under Votes,202,81,111,7,3
+Simpson,C104,Constable,,,Over Votes,0,0,0,0,0
+Simpson,C104,District Judge 49th Judicial District,,,Christopher TOMLINSON,404,124,266,11,3
+Simpson,C104,District Judge 49th Judicial District,,,Under Votes,391,127,252,9,3
+Simpson,C104,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,C104,Member Board OF Education 2nd Educational District,,,Nancy E. UHLS,346,111,224,10,1
+Simpson,C104,Member Board OF Education 2nd Educational District,,,Under Votes,251,78,164,5,4
+Simpson,C104,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Simpson,C104,Member Board OF Education 5th Educational District,,,"Joe ""David"" WEBSTER",13,0,13,0,0
+Simpson,C104,Member Board OF Education 5th Educational District,,,Under Votes,18,7,11,0,0
+Simpson,C104,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Simpson,D101,Straight Party,,REP,Republican Party,70,33,35,1,1
+Simpson,D101,Straight Party,,DEM,Democratic Party,19,9,9,1,0
+Simpson,D101,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Simpson,D101,Straight Party,,,Under Votes,91,30,57,2,2
+Simpson,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,D101,U.S. Senate,,REP,Andy BARR,113,45,65,2,1
+Simpson,D101,U.S. Senate,,DEM,Charles BOOKER,59,25,31,2,1
+Simpson,D101,U.S. Senate,,KY,Christopher CAMPBELL,8,2,5,0,1
+Simpson,D101,U.S. Senate,,,Under Votes,1,0,1,0,0
+Simpson,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,D101,Ballots Cast,,,,181,,,,
+Simpson,D101,U.S. House,1,REP,James R. COMER,121,45,73,2,1
+Simpson,D101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",58,27,27,2,2
+Simpson,D101,U.S. House,1,,Under Votes,2,0,2,0,0
+Simpson,D101,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,D101,State Senate,32,REP,Mike WILSON,130,52,75,2,1
+Simpson,D101,State Senate,32,,Under Votes,49,20,25,2,2
+Simpson,D101,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,D101,State Representative,22,REP,Shawn McPHERSON,130,52,75,2,1
+Simpson,D101,State Representative,22,,Under Votes,49,20,25,2,2
+Simpson,D101,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,D101,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,137,54,80,2,1
+Simpson,D101,Property Valuation Administrator,,,Under Votes,42,18,20,2,2
+Simpson,D101,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Simpson,D101,County Judge/Executive,,REP,Mason BARNES,134,52,78,2,2
+Simpson,D101,County Judge/Executive,,,Under Votes,44,19,22,2,1
+Simpson,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,D101,County Attorney,,REP,Corey MORGAN,133,51,79,2,1
+Simpson,D101,County Attorney,,,Under Votes,48,21,23,2,2
+Simpson,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,D101,County Clerk,,REP,Austin JOHNSON,140,54,82,3,1
+Simpson,D101,County Clerk,,,Under Votes,40,18,19,1,2
+Simpson,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,D101,Sheriff,,REP,Matt FREEMAN,140,54,82,3,1
+Simpson,D101,Sheriff,,,Under Votes,41,18,20,1,2
+Simpson,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,D101,Jailer,,REP,Eric VAUGHN,133,52,77,3,1
+Simpson,D101,Jailer,,,Under Votes,45,19,23,1,2
+Simpson,D101,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,D101,Coroner,,REP,Patrick N. CRAFTON,136,53,80,2,1
+Simpson,D101,Coroner,,,Under Votes,44,19,21,2,2
+Simpson,D101,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,D101,County Surveyor,,,Under Votes,172,70,95,4,3
+Simpson,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,D101,Magistrate,,REP,"Buddy ""Pee Wee"" SLIGER",124,49,71,3,1
+Simpson,D101,Magistrate,,DEM,Nathaniel DOWNEY,49,23,23,1,2
+Simpson,D101,Magistrate,,,Under Votes,4,0,4,0,0
+Simpson,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,D101,Constable,,REP,Chuck FLEMING,131,50,78,2,1
+Simpson,D101,Constable,,,Under Votes,47,20,23,2,2
+Simpson,D101,Constable,,,Over Votes,0,0,0,0,0
+Simpson,D101,District Judge 49th Judicial District,,,Christopher TOMLINSON,89,28,57,3,1
+Simpson,D101,District Judge 49th Judicial District,,,Under Votes,90,43,44,1,2
+Simpson,D101,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,170,69,94,4,3
+Simpson,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Simpson,D102,Straight Party,,REP,Republican Party,114,30,80,2,2
+Simpson,D102,Straight Party,,DEM,Democratic Party,38,16,21,0,1
+Simpson,D102,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Simpson,D102,Straight Party,,,Under Votes,143,46,93,3,1
+Simpson,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,D102,U.S. Senate,,REP,Andy BARR,208,55,148,2,3
+Simpson,D102,U.S. Senate,,DEM,Charles BOOKER,77,32,42,3,0
+Simpson,D102,U.S. Senate,,KY,Christopher CAMPBELL,6,3,3,0,0
+Simpson,D102,U.S. Senate,,,Under Votes,3,2,1,0,0
+Simpson,D102,U.S. Senate,,,Over Votes,1,0,0,0,1
+Simpson,D102,Ballots Cast,,,,295,,,,
+Simpson,D102,U.S. House,1,REP,James R. COMER,215,58,152,2,3
+Simpson,D102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",77,32,41,3,1
+Simpson,D102,U.S. House,1,,Under Votes,3,2,1,0,0
+Simpson,D102,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,D102,State Senate,32,REP,Mike WILSON,226,61,161,2,2
+Simpson,D102,State Senate,32,,Under Votes,66,31,31,2,2
+Simpson,D102,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,D102,State Representative,22,REP,Shawn McPHERSON,225,60,161,2,2
+Simpson,D102,State Representative,22,,Under Votes,68,32,31,3,2
+Simpson,D102,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,D102,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,240,69,166,2,3
+Simpson,D102,Property Valuation Administrator,,,Under Votes,54,23,27,3,1
+Simpson,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,D102,County Judge/Executive,,REP,Mason BARNES,228,62,161,2,3
+Simpson,D102,County Judge/Executive,,,Under Votes,65,29,32,3,1
+Simpson,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,D102,County Attorney,,REP,Corey MORGAN,224,61,159,2,2
+Simpson,D102,County Attorney,,,Under Votes,71,31,35,3,2
+Simpson,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,D102,County Clerk,,REP,Austin JOHNSON,238,66,167,2,3
+Simpson,D102,County Clerk,,,Under Votes,56,25,27,3,1
+Simpson,D102,County Clerk,,,Over Votes,1,1,0,0,0
+Simpson,D102,Sheriff,,REP,Matt FREEMAN,237,67,165,2,3
+Simpson,D102,Sheriff,,,Under Votes,58,25,29,3,1
+Simpson,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,D102,Jailer,,REP,Eric VAUGHN,236,67,165,2,2
+Simpson,D102,Jailer,,,Under Votes,56,25,26,3,2
+Simpson,D102,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,D102,Coroner,,REP,Patrick N. CRAFTON,239,71,163,2,3
+Simpson,D102,Coroner,,,Under Votes,53,21,28,3,1
+Simpson,D102,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,D102,County Surveyor,,,Under Votes,284,92,183,5,4
+Simpson,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,D102,Magistrate,,REP,"Buddy ""Pee Wee"" SLIGER",216,59,152,2,3
+Simpson,D102,Magistrate,,DEM,Nathaniel DOWNEY,63,28,32,2,1
+Simpson,D102,Magistrate,,,Under Votes,15,5,9,1,0
+Simpson,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,D102,Constable,,REP,Chuck FLEMING,232,61,166,2,3
+Simpson,D102,Constable,,,Under Votes,62,30,28,3,1
+Simpson,D102,Constable,,,Over Votes,0,0,0,0,0
+Simpson,D102,District Judge 49th Judicial District,,,Christopher TOMLINSON,136,30,103,1,2
+Simpson,D102,District Judge 49th Judicial District,,,Under Votes,159,62,91,4,2
+Simpson,D102,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,D103,Straight Party,,REP,Republican Party,64,24,39,0,1
+Simpson,D103,Straight Party,,DEM,Democratic Party,120,51,68,1,0
+Simpson,D103,Straight Party,,KY,Kentucky Party,5,0,5,0,0
+Simpson,D103,Straight Party,,,Under Votes,142,68,62,10,2
+Simpson,D103,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,D103,U.S. Senate,,REP,Andy BARR,107,37,67,2,1
+Simpson,D103,U.S. Senate,,DEM,Charles BOOKER,207,97,100,8,2
+Simpson,D103,U.S. Senate,,KY,Christopher CAMPBELL,9,4,5,0,0
+Simpson,D103,U.S. Senate,,,Under Votes,8,5,2,1,0
+Simpson,D103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,D103,Ballots Cast,,,,331,,,,
+Simpson,D103,U.S. House,1,REP,James R. COMER,115,42,69,3,1
+Simpson,D103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",206,96,100,8,2
+Simpson,D103,U.S. House,1,,Under Votes,10,5,5,0,0
+Simpson,D103,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,D103,State Senate,32,REP,Mike WILSON,147,56,82,8,1
+Simpson,D103,State Senate,32,,Under Votes,170,82,83,3,2
+Simpson,D103,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,D103,State Representative,22,REP,Shawn McPHERSON,145,57,79,8,1
+Simpson,D103,State Representative,22,,Under Votes,174,83,86,3,2
+Simpson,D103,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,D103,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,174,75,90,8,1
+Simpson,D103,Property Valuation Administrator,,,Under Votes,148,67,76,3,2
+Simpson,D103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,D103,County Judge/Executive,,REP,Mason BARNES,165,69,87,8,1
+Simpson,D103,County Judge/Executive,,,Under Votes,155,72,78,3,2
+Simpson,D103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,D103,County Attorney,,REP,Corey MORGAN,156,58,89,8,1
+Simpson,D103,County Attorney,,,Under Votes,166,82,79,3,2
+Simpson,D103,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,D103,County Clerk,,REP,Austin JOHNSON,168,68,91,8,1
+Simpson,D103,County Clerk,,,Under Votes,154,73,76,3,2
+Simpson,D103,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,D103,Sheriff,,REP,Matt FREEMAN,165,66,90,8,1
+Simpson,D103,Sheriff,,,Under Votes,159,76,78,3,2
+Simpson,D103,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,D103,Jailer,,REP,Eric VAUGHN,168,70,89,8,1
+Simpson,D103,Jailer,,,Under Votes,154,71,78,3,2
+Simpson,D103,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,D103,Coroner,,REP,Patrick N. CRAFTON,192,80,102,9,1
+Simpson,D103,Coroner,,,Under Votes,132,62,66,2,2
+Simpson,D103,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,D103,County Surveyor,,,Under Votes,311,135,162,11,3
+Simpson,D103,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,D103,Magistrate,,REP,"Buddy ""Pee Wee"" SLIGER",133,51,76,5,1
+Simpson,D103,Magistrate,,DEM,Nathaniel DOWNEY,173,77,89,5,2
+Simpson,D103,Magistrate,,,Under Votes,23,15,7,1,0
+Simpson,D103,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,D103,Constable,,REP,Chuck FLEMING,153,61,84,7,1
+Simpson,D103,Constable,,,Under Votes,168,80,82,4,2
+Simpson,D103,Constable,,,Over Votes,0,0,0,0,0
+Simpson,D103,District Judge 49th Judicial District,,,Christopher TOMLINSON,134,47,80,7,0
+Simpson,D103,District Judge 49th Judicial District,,,Under Votes,193,96,90,4,3
+Simpson,D103,District Judge 49th Judicial District,,,Over Votes,0,0,0,0,0
+Simpson,D103,Mayor City OF Franklin,,,Kelly BUSH,79,29,47,2,1
+Simpson,D103,Mayor City OF Franklin,,,Doug THOMPSON,44,23,19,2,0
+Simpson,D103,Mayor City OF Franklin,,,Wendell STEWART,198,87,103,7,1
+Simpson,D103,Mayor City OF Franklin,,,Under Votes,10,4,5,0,1
+Simpson,D103,Mayor City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,D103,City Commissioners City OF Franklin,,,Ryan Alan FRYE,64,25,38,0,1
+Simpson,D103,City Commissioners City OF Franklin,,,Jamie POWELL,158,73,79,5,1
+Simpson,D103,City Commissioners City OF Franklin,,,Emerson KOCHENDERFER JR.,27,12,15,0,0
+Simpson,D103,City Commissioners City OF Franklin,,,Nathan A. BRACE,12,8,4,0,0
+Simpson,D103,City Commissioners City OF Franklin,,,Bryan CALVERT,40,19,21,0,0
+Simpson,D103,City Commissioners City OF Franklin,,,"William ""Bill"" SHOOK",61,22,36,1,2
+Simpson,D103,City Commissioners City OF Franklin,,,Adrienne McNEW,130,63,60,4,3
+Simpson,D103,City Commissioners City OF Franklin,,,Steve BUTT,86,27,57,1,1
+Simpson,D103,City Commissioners City OF Franklin,,,Tom OTTO,60,22,35,3,0
+Simpson,D103,City Commissioners City OF Franklin,,,Dale McCREARY,89,44,40,5,0
+Simpson,D103,City Commissioners City OF Franklin,,,Mark DOBBS,101,44,53,3,1
+Simpson,D103,City Commissioners City OF Franklin,,,Suzanne FORSHEE,133,60,68,3,2
+Simpson,D103,City Commissioners City OF Franklin,,,Under Votes,353,146,187,19,1
+Simpson,D103,City Commissioners City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,D104,Straight Party,,REP,Republican Party,146,32,108,5,1
+Simpson,D104,Straight Party,,DEM,Democratic Party,109,37,70,1,1
+Simpson,D104,Straight Party,,KY,Kentucky Party,3,1,2,0,0
+Simpson,D104,Straight Party,,,Under Votes,217,63,146,6,2
+Simpson,D104,Straight Party,,,Over Votes,0,0,0,0,0
+Simpson,D104,U.S. Senate,,REP,Andy BARR,262,62,190,7,3
+Simpson,D104,U.S. Senate,,DEM,Charles BOOKER,196,63,127,5,1
+Simpson,D104,U.S. Senate,,KY,Christopher CAMPBELL,10,6,4,0,0
+Simpson,D104,U.S. Senate,,,Under Votes,7,2,5,0,0
+Simpson,D104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Simpson,D104,Ballots Cast,,,,475,,,,
+Simpson,D104,U.S. House,1,REP,James R. COMER,269,63,196,7,3
+Simpson,D104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",194,66,122,5,1
+Simpson,D104,U.S. House,1,,Under Votes,12,4,8,0,0
+Simpson,D104,U.S. House,1,,Over Votes,0,0,0,0,0
+Simpson,D104,State Senate,32,REP,Mike WILSON,319,77,232,7,3
+Simpson,D104,State Senate,32,,Under Votes,144,51,87,5,1
+Simpson,D104,State Senate,32,,Over Votes,0,0,0,0,0
+Simpson,D104,State Representative,22,REP,Shawn McPHERSON,318,78,230,7,3
+Simpson,D104,State Representative,22,,Under Votes,147,50,91,5,1
+Simpson,D104,State Representative,22,,Over Votes,0,0,0,0,0
+Simpson,D104,Property Valuation Administrator,,REP,Alison Smith CUMMINGS,327,80,233,11,3
+Simpson,D104,Property Valuation Administrator,,,Under Votes,137,47,88,1,1
+Simpson,D104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Simpson,D104,County Judge/Executive,,REP,Mason BARNES,336,84,241,8,3
+Simpson,D104,County Judge/Executive,,,Under Votes,129,44,80,4,1
+Simpson,D104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Simpson,D104,County Attorney,,REP,Corey MORGAN,330,85,235,7,3
+Simpson,D104,County Attorney,,,Under Votes,138,45,87,5,1
+Simpson,D104,County Attorney,,,Over Votes,0,0,0,0,0
+Simpson,D104,County Clerk,,REP,Austin JOHNSON,328,83,232,10,3
+Simpson,D104,County Clerk,,,Under Votes,141,47,91,2,1
+Simpson,D104,County Clerk,,,Over Votes,0,0,0,0,0
+Simpson,D104,Sheriff,,REP,Matt FREEMAN,334,85,239,7,3
+Simpson,D104,Sheriff,,,Under Votes,134,45,83,5,1
+Simpson,D104,Sheriff,,,Over Votes,0,0,0,0,0
+Simpson,D104,Jailer,,REP,Eric VAUGHN,323,78,235,7,3
+Simpson,D104,Jailer,,,Under Votes,140,49,85,5,1
+Simpson,D104,Jailer,,,Over Votes,0,0,0,0,0
+Simpson,D104,Coroner,,REP,Patrick N. CRAFTON,338,89,238,8,3
+Simpson,D104,Coroner,,,Under Votes,124,40,79,4,1
+Simpson,D104,Coroner,,,Over Votes,0,0,0,0,0
+Simpson,D104,County Surveyor,,,Under Votes,444,126,303,11,4
+Simpson,D104,County Surveyor,,,Over Votes,0,0,0,0,0
+Simpson,D104,Magistrate,,REP,"Buddy ""Pee Wee"" SLIGER",287,75,201,8,3
+Simpson,D104,Magistrate,,DEM,Nathaniel DOWNEY,169,53,111,4,1
+Simpson,D104,Magistrate,,,Under Votes,19,5,14,0,0
+Simpson,D104,Magistrate,,,Over Votes,0,0,0,0,0
+Simpson,D104,Constable,,REP,Chuck FLEMING,330,81,239,7,3
+Simpson,D104,Constable,,,Under Votes,139,49,84,5,1
+Simpson,D104,Constable,,,Over Votes,0,0,0,0,0
+Simpson,D104,District Judge 49th Judicial District,,,Christopher TOMLINSON,274,65,202,4,3
+Simpson,D104,District Judge 49th Judicial District,,,Under Votes,197,66,122,8,1
+Simpson,D104,District Judge 49th Judicial District,,,Over Votes,1,0,1,0,0
+Simpson,D104,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,447,127,305,11,4
+Simpson,D104,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Simpson,D104,Mayor City OF Franklin,,,Kelly BUSH,188,50,135,3,0
+Simpson,D104,Mayor City OF Franklin,,,Doug THOMPSON,87,25,58,3,1
+Simpson,D104,Mayor City OF Franklin,,,Wendell STEWART,171,49,116,4,2
+Simpson,D104,Mayor City OF Franklin,,,Under Votes,29,9,17,2,1
+Simpson,D104,Mayor City OF Franklin,,,Over Votes,0,0,0,0,0
+Simpson,D104,City Commissioners City OF Franklin,,,Ryan Alan FRYE,120,27,90,3,0
+Simpson,D104,City Commissioners City OF Franklin,,,Jamie POWELL,153,40,105,8,0
+Simpson,D104,City Commissioners City OF Franklin,,,Emerson KOCHENDERFER JR.,43,9,33,1,0
+Simpson,D104,City Commissioners City OF Franklin,,,Nathan A. BRACE,44,5,36,2,1
+Simpson,D104,City Commissioners City OF Franklin,,,Bryan CALVERT,80,22,56,2,0
+Simpson,D104,City Commissioners City OF Franklin,,,"William ""Bill"" SHOOK",114,30,82,2,0
+Simpson,D104,City Commissioners City OF Franklin,,,Adrienne McNEW,172,53,114,3,2
+Simpson,D104,City Commissioners City OF Franklin,,,Steve BUTT,180,45,133,1,1
+Simpson,D104,City Commissioners City OF Franklin,,,Tom OTTO,107,30,72,4,1
+Simpson,D104,City Commissioners City OF Franklin,,,Dale McCREARY,104,27,74,2,1
+Simpson,D104,City Commissioners City OF Franklin,,,Mark DOBBS,178,60,113,4,1
+Simpson,D104,City Commissioners City OF Franklin,,,Suzanne FORSHEE,162,44,108,7,3
+Simpson,D104,City Commissioners City OF Franklin,,,Under Votes,431,140,281,4,6
+Simpson,D104,City Commissioners City OF Franklin,,,Over Votes,1,0,0,1,0

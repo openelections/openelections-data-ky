@@ -1,0 +1,689 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Hancock,A101,Straight Party,,REP,Republican Party,62,8,54,0,0
+Hancock,A101,Straight Party,,DEM,Democratic Party,50,4,44,2,0
+Hancock,A101,Straight Party,,KY,Kentucky Party,4,1,3,0,0
+Hancock,A101,Straight Party,,,Under Votes,199,26,171,2,0
+Hancock,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,A101,U.S. Senate,,REP,Andy BARR,185,23,161,1,0
+Hancock,A101,U.S. Senate,,DEM,Charles BOOKER,112,14,95,3,0
+Hancock,A101,U.S. Senate,,KY,Christopher CAMPBELL,9,0,9,0,0
+Hancock,A101,U.S. Senate,,,Under Votes,9,2,7,0,0
+Hancock,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,A101,Ballots Cast,,,,315,,,,
+Hancock,A101,U.S. House,2,REP,S. Brett GUTHRIE,202,23,178,1,0
+Hancock,A101,U.S. House,2,DEM,Megan WINGFIELD,97,12,82,3,0
+Hancock,A101,U.S. House,2,IND,Thomas A. LOECKEN,6,0,6,0,0
+Hancock,A101,U.S. House,2,,Under Votes,10,4,6,0,0
+Hancock,A101,U.S. House,2,,Over Votes,0,0,0,0,0
+Hancock,A101,State Senate,8,REP,Gary M. BOSWELL,197,23,174,0,0
+Hancock,A101,State Senate,8,DEM,Vicki QUISENBERRY,109,13,92,4,0
+Hancock,A101,State Senate,8,,Under Votes,9,3,6,0,0
+Hancock,A101,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,A101,State Representative,14,REP,Wes PATE,227,26,199,2,0
+Hancock,A101,State Representative,14,DEM,Donna HAYNES,84,12,70,2,0
+Hancock,A101,State Representative,14,,Under Votes,4,1,3,0,0
+Hancock,A101,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,A101,Property Valuation Administrator,,REP,Karen M. ROBERTSON,241,26,214,1,0
+Hancock,A101,Property Valuation Administrator,,,Under Votes,74,13,58,3,0
+Hancock,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,A101,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",252,30,220,2,0
+Hancock,A101,County Judge/Executive,,,Under Votes,63,9,52,2,0
+Hancock,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,A101,County Attorney,,DEM,Paul L. MADDEN JR.,218,22,192,4,0
+Hancock,A101,County Attorney,,,Under Votes,97,17,80,0,0
+Hancock,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,A101,County Clerk,,REP,Austin GRAY,107,17,90,0,0
+Hancock,A101,County Clerk,,DEM,Jake POWERS,203,21,178,4,0
+Hancock,A101,County Clerk,,,Under Votes,4,1,3,0,0
+Hancock,A101,County Clerk,,,Over Votes,1,0,1,0,0
+Hancock,A101,Sheriff,,REP,Billy BURTON,115,10,104,1,0
+Hancock,A101,Sheriff,,DEM,Aaron J. EMMICK,194,27,164,3,0
+Hancock,A101,Sheriff,,,Under Votes,6,2,4,0,0
+Hancock,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,A101,Jailer,,REP,Steve JACKSON,197,20,176,1,0
+Hancock,A101,Jailer,,DEM,Jonathan RICE,104,13,88,3,0
+Hancock,A101,Jailer,,,Under Votes,14,6,8,0,0
+Hancock,A101,Jailer,,,Over Votes,0,0,0,0,0
+Hancock,A101,Coroner,,REP,D. A. GIBSON,247,26,219,2,0
+Hancock,A101,Coroner,,,Under Votes,68,13,53,2,0
+Hancock,A101,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,A101,County Surveyor,,,Under Votes,315,39,272,4,0
+Hancock,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,A101,Magistrate,,REP,Brent WIGGINTON,234,24,210,0,0
+Hancock,A101,Magistrate,,,Under Votes,81,15,62,4,0
+Hancock,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,A101,Constable,,,Under Votes,315,39,272,4,0
+Hancock,A101,Constable,,,Over Votes,0,0,0,0,0
+Hancock,A101,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,175,16,158,1,0
+Hancock,A101,"District Judge, 38th Judicial District",1,,Under Votes,140,23,114,3,0
+Hancock,A101,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,A101,"District Judge, 38th Judicial District",2,,Daniel BOLING,205,18,185,2,0
+Hancock,A101,"District Judge, 38th Judicial District",2,,Under Votes,110,21,87,2,0
+Hancock,A101,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Hancock,A101,City Council City OF Lewisport,,,Mary Meyers HAWKINS,176,20,155,1,0
+Hancock,A101,City Council City OF Lewisport,,,Marsha JOHNSON,186,22,163,1,0
+Hancock,A101,City Council City OF Lewisport,,,Josh ROBERTS,215,25,188,2,0
+Hancock,A101,City Council City OF Lewisport,,,Kelly VANOVER,183,20,161,2,0
+Hancock,A101,City Council City OF Lewisport,,,Kimberlee STAPLES (W),3,0,3,0,0
+Hancock,A101,City Council City OF Lewisport,,,Under Votes,887,111,764,12,0
+Hancock,A101,City Council City OF Lewisport,,,Over Votes,0,0,0,0,0
+Hancock,A102,Straight Party,,REP,Republican Party,99,10,86,2,1
+Hancock,A102,Straight Party,,DEM,Democratic Party,83,12,68,3,0
+Hancock,A102,Straight Party,,KY,Kentucky Party,12,1,10,1,0
+Hancock,A102,Straight Party,,,Under Votes,321,35,282,4,0
+Hancock,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,A102,U.S. Senate,,REP,Andy BARR,258,21,233,3,1
+Hancock,A102,U.S. Senate,,DEM,Charles BOOKER,227,37,183,7,0
+Hancock,A102,U.S. Senate,,KY,Christopher CAMPBELL,20,0,20,0,0
+Hancock,A102,U.S. Senate,,,Under Votes,9,0,9,0,0
+Hancock,A102,U.S. Senate,,,Over Votes,1,0,1,0,0
+Hancock,A102,Ballots Cast,,,,515,,,,
+Hancock,A102,U.S. House,2,REP,S. Brett GUTHRIE,273,25,244,3,1
+Hancock,A102,U.S. House,2,DEM,Megan WINGFIELD,214,31,176,7,0
+Hancock,A102,U.S. House,2,IND,Thomas A. LOECKEN,16,1,15,0,0
+Hancock,A102,U.S. House,2,,Under Votes,12,1,11,0,0
+Hancock,A102,U.S. House,2,,Over Votes,0,0,0,0,0
+Hancock,A102,State Senate,8,REP,Gary M. BOSWELL,276,25,247,3,1
+Hancock,A102,State Senate,8,DEM,Vicki QUISENBERRY,225,33,185,7,0
+Hancock,A102,State Senate,8,,Under Votes,14,0,14,0,0
+Hancock,A102,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,A102,State Representative,14,REP,Wes PATE,348,33,308,6,1
+Hancock,A102,State Representative,14,DEM,Donna HAYNES,159,24,131,4,0
+Hancock,A102,State Representative,14,,Under Votes,8,1,7,0,0
+Hancock,A102,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,A102,Property Valuation Administrator,,REP,Karen M. ROBERTSON,387,39,341,6,1
+Hancock,A102,Property Valuation Administrator,,,Under Votes,128,19,105,4,0
+Hancock,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,A102,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",376,40,329,6,1
+Hancock,A102,County Judge/Executive,,,Under Votes,139,18,117,4,0
+Hancock,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,A102,County Attorney,,DEM,Paul L. MADDEN JR.,379,49,321,8,1
+Hancock,A102,County Attorney,,,Under Votes,136,9,125,2,0
+Hancock,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,A102,County Clerk,,REP,Austin GRAY,178,12,164,2,0
+Hancock,A102,County Clerk,,DEM,Jake POWERS,331,46,276,8,1
+Hancock,A102,County Clerk,,,Under Votes,5,0,5,0,0
+Hancock,A102,County Clerk,,,Over Votes,1,0,1,0,0
+Hancock,A102,Sheriff,,REP,Billy BURTON,184,17,165,2,0
+Hancock,A102,Sheriff,,DEM,Aaron J. EMMICK,322,40,273,8,1
+Hancock,A102,Sheriff,,,Under Votes,8,1,7,0,0
+Hancock,A102,Sheriff,,,Over Votes,1,0,1,0,0
+Hancock,A102,Jailer,,REP,Steve JACKSON,295,29,262,3,1
+Hancock,A102,Jailer,,DEM,Jonathan RICE,195,27,161,7,0
+Hancock,A102,Jailer,,,Under Votes,24,2,22,0,0
+Hancock,A102,Jailer,,,Over Votes,1,0,1,0,0
+Hancock,A102,Coroner,,REP,D. A. GIBSON,383,41,336,5,1
+Hancock,A102,Coroner,,,Under Votes,132,17,110,5,0
+Hancock,A102,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,A102,County Surveyor,,,Under Votes,515,58,446,10,1
+Hancock,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,A102,Magistrate,,REP,Brent WIGGINTON,364,39,318,6,1
+Hancock,A102,Magistrate,,,Under Votes,151,19,128,4,0
+Hancock,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,A102,Constable,,,Under Votes,515,58,446,10,1
+Hancock,A102,Constable,,,Over Votes,0,0,0,0,0
+Hancock,A102,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,280,33,243,3,1
+Hancock,A102,"District Judge, 38th Judicial District",1,,Under Votes,235,25,203,7,0
+Hancock,A102,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,A102,"District Judge, 38th Judicial District",2,,Daniel BOLING,319,32,282,4,1
+Hancock,A102,"District Judge, 38th Judicial District",2,,Under Votes,195,26,163,6,0
+Hancock,A102,"District Judge, 38th Judicial District",2,,Over Votes,1,0,1,0,0
+Hancock,A102,Member Board OF Education 3rd Educational District,,,Brooke PAYNE,13,3,10,0,0
+Hancock,A102,Member Board OF Education 3rd Educational District,,,Under Votes,18,5,13,0,0
+Hancock,A102,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Hancock,A102,City Council City OF Lewisport,,,Mary Meyers HAWKINS,188,16,169,3,0
+Hancock,A102,City Council City OF Lewisport,,,Marsha JOHNSON,197,15,177,5,0
+Hancock,A102,City Council City OF Lewisport,,,Josh ROBERTS,220,17,199,4,0
+Hancock,A102,City Council City OF Lewisport,,,Kelly VANOVER,183,13,166,4,0
+Hancock,A102,City Council City OF Lewisport,,,Kimberlee STAPLES (W),6,0,6,0,0
+Hancock,A102,City Council City OF Lewisport,,,Under Votes,1180,101,1047,32,0
+Hancock,A102,City Council City OF Lewisport,,,Over Votes,0,0,0,0,0
+Hancock,B101,Straight Party,,REP,Republican Party,30,8,22,0,0
+Hancock,B101,Straight Party,,DEM,Democratic Party,42,16,25,1,0
+Hancock,B101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Hancock,B101,Straight Party,,,Under Votes,213,31,178,1,3
+Hancock,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,B101,U.S. Senate,,REP,Andy BARR,170,30,138,0,2
+Hancock,B101,U.S. Senate,,DEM,Charles BOOKER,96,25,69,2,0
+Hancock,B101,U.S. Senate,,KY,Christopher CAMPBELL,9,0,8,0,1
+Hancock,B101,U.S. Senate,,,Under Votes,10,0,10,0,0
+Hancock,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,B101,Ballots Cast,,,,285,,,,
+Hancock,B101,U.S. House,2,REP,S. Brett GUTHRIE,181,31,148,0,2
+Hancock,B101,U.S. House,2,DEM,Megan WINGFIELD,93,23,67,2,1
+Hancock,B101,U.S. House,2,IND,Thomas A. LOECKEN,4,1,3,0,0
+Hancock,B101,U.S. House,2,,Under Votes,7,0,7,0,0
+Hancock,B101,U.S. House,2,,Over Votes,0,0,0,0,0
+Hancock,B101,State Senate,8,REP,Gary M. BOSWELL,178,32,144,0,2
+Hancock,B101,State Senate,8,DEM,Vicki QUISENBERRY,102,23,76,2,1
+Hancock,B101,State Senate,8,,Under Votes,5,0,5,0,0
+Hancock,B101,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,B101,State Representative,14,REP,Wes PATE,208,35,169,1,3
+Hancock,B101,State Representative,14,DEM,Donna HAYNES,76,20,55,1,0
+Hancock,B101,State Representative,14,,Under Votes,1,0,1,0,0
+Hancock,B101,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,B101,Property Valuation Administrator,,REP,Karen M. ROBERTSON,221,38,180,1,2
+Hancock,B101,Property Valuation Administrator,,,Under Votes,64,17,45,1,1
+Hancock,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,B101,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",220,36,182,0,2
+Hancock,B101,County Judge/Executive,,,Under Votes,65,19,43,2,1
+Hancock,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,B101,County Attorney,,DEM,Paul L. MADDEN JR.,231,41,186,2,2
+Hancock,B101,County Attorney,,,Under Votes,54,14,39,0,1
+Hancock,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,B101,County Clerk,,REP,Austin GRAY,80,15,63,0,2
+Hancock,B101,County Clerk,,DEM,Jake POWERS,203,39,161,2,1
+Hancock,B101,County Clerk,,,Under Votes,2,1,1,0,0
+Hancock,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Hancock,B101,Sheriff,,REP,Billy BURTON,106,16,88,1,1
+Hancock,B101,Sheriff,,DEM,Aaron J. EMMICK,179,39,137,1,2
+Hancock,B101,Sheriff,,,Under Votes,0,0,0,0,0
+Hancock,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,B101,Jailer,,REP,Steve JACKSON,183,32,148,1,2
+Hancock,B101,Jailer,,DEM,Jonathan RICE,96,23,71,1,1
+Hancock,B101,Jailer,,,Under Votes,6,0,6,0,0
+Hancock,B101,Jailer,,,Over Votes,0,0,0,0,0
+Hancock,B101,Coroner,,REP,D. A. GIBSON,222,37,183,0,2
+Hancock,B101,Coroner,,,Under Votes,63,18,42,2,1
+Hancock,B101,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,B101,County Surveyor,,,Under Votes,285,55,225,2,3
+Hancock,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,B101,Magistrate,,DEM,Kasey EMMICK,231,41,189,1,0
+Hancock,B101,Magistrate,,,Under Votes,54,14,36,1,3
+Hancock,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,B101,Constable,,REP,Brandon BOONE,104,25,79,0,0
+Hancock,B101,Constable,,DEM,Josh ESTES,152,26,123,2,1
+Hancock,B101,Constable,,,Under Votes,29,4,23,0,2
+Hancock,B101,Constable,,,Over Votes,0,0,0,0,0
+Hancock,B101,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,168,28,140,0,0
+Hancock,B101,"District Judge, 38th Judicial District",1,,Under Votes,117,27,85,2,3
+Hancock,B101,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,B101,"District Judge, 38th Judicial District",2,,Daniel BOLING,214,34,176,2,2
+Hancock,B101,"District Judge, 38th Judicial District",2,,Under Votes,71,21,49,0,1
+Hancock,B101,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Hancock,B102,Straight Party,,REP,Republican Party,71,18,51,2,0
+Hancock,B102,Straight Party,,DEM,Democratic Party,45,4,33,8,0
+Hancock,B102,Straight Party,,KY,Kentucky Party,4,0,3,1,0
+Hancock,B102,Straight Party,,,Under Votes,243,58,181,3,1
+Hancock,B102,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,B102,U.S. Senate,,REP,Andy BARR,237,60,174,3,0
+Hancock,B102,U.S. Senate,,DEM,Charles BOOKER,107,16,80,10,1
+Hancock,B102,U.S. Senate,,KY,Christopher CAMPBELL,8,1,6,1,0
+Hancock,B102,U.S. Senate,,,Under Votes,11,3,8,0,0
+Hancock,B102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,B102,Ballots Cast,,,,363,,,,
+Hancock,B102,U.S. House,2,REP,S. Brett GUTHRIE,240,60,177,3,0
+Hancock,B102,U.S. House,2,DEM,Megan WINGFIELD,106,16,79,10,1
+Hancock,B102,U.S. House,2,IND,Thomas A. LOECKEN,7,1,5,1,0
+Hancock,B102,U.S. House,2,,Under Votes,9,3,6,0,0
+Hancock,B102,U.S. House,2,,Over Votes,1,0,1,0,0
+Hancock,B102,State Senate,8,REP,Gary M. BOSWELL,235,62,168,5,0
+Hancock,B102,State Senate,8,DEM,Vicki QUISENBERRY,120,15,95,9,1
+Hancock,B102,State Senate,8,,Under Votes,8,3,5,0,0
+Hancock,B102,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,B102,State Representative,14,REP,Wes PATE,276,68,205,3,0
+Hancock,B102,State Representative,14,DEM,Donna HAYNES,85,12,61,11,1
+Hancock,B102,State Representative,14,,Under Votes,2,0,2,0,0
+Hancock,B102,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,B102,Property Valuation Administrator,,REP,Karen M. ROBERTSON,292,65,222,4,1
+Hancock,B102,Property Valuation Administrator,,,Under Votes,71,15,46,10,0
+Hancock,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,B102,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",297,67,225,4,1
+Hancock,B102,County Judge/Executive,,,Under Votes,66,13,43,10,0
+Hancock,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,B102,County Attorney,,DEM,Paul L. MADDEN JR.,256,50,193,12,1
+Hancock,B102,County Attorney,,,Under Votes,106,30,74,2,0
+Hancock,B102,County Attorney,,,Over Votes,1,0,1,0,0
+Hancock,B102,County Clerk,,REP,Austin GRAY,163,35,126,2,0
+Hancock,B102,County Clerk,,DEM,Jake POWERS,198,45,140,12,1
+Hancock,B102,County Clerk,,,Under Votes,1,0,1,0,0
+Hancock,B102,County Clerk,,,Over Votes,1,0,1,0,0
+Hancock,B102,Sheriff,,REP,Billy BURTON,154,39,113,2,0
+Hancock,B102,Sheriff,,DEM,Aaron J. EMMICK,207,39,155,12,1
+Hancock,B102,Sheriff,,,Under Votes,2,2,0,0,0
+Hancock,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,B102,Jailer,,REP,Steve JACKSON,243,58,182,2,1
+Hancock,B102,Jailer,,DEM,Jonathan RICE,105,19,74,12,0
+Hancock,B102,Jailer,,,Under Votes,15,3,12,0,0
+Hancock,B102,Jailer,,,Over Votes,0,0,0,0,0
+Hancock,B102,Coroner,,REP,D. A. GIBSON,299,66,228,4,1
+Hancock,B102,Coroner,,,Under Votes,64,14,40,10,0
+Hancock,B102,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,B102,County Surveyor,,,Under Votes,363,80,268,14,1
+Hancock,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,B102,Magistrate,,DEM,Kasey EMMICK,246,50,185,10,1
+Hancock,B102,Magistrate,,,Under Votes,117,30,83,4,0
+Hancock,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,B102,Constable,,REP,Brandon BOONE,170,45,123,2,0
+Hancock,B102,Constable,,DEM,Josh ESTES,174,30,132,11,1
+Hancock,B102,Constable,,,Under Votes,18,5,12,1,0
+Hancock,B102,Constable,,,Over Votes,1,0,1,0,0
+Hancock,B102,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,198,40,156,1,1
+Hancock,B102,"District Judge, 38th Judicial District",1,,Under Votes,165,40,112,13,0
+Hancock,B102,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,B102,"District Judge, 38th Judicial District",2,,Daniel BOLING,244,52,191,1,0
+Hancock,B102,"District Judge, 38th Judicial District",2,,Under Votes,118,28,76,13,1
+Hancock,B102,"District Judge, 38th Judicial District",2,,Over Votes,1,0,1,0,0
+Hancock,B102,Member Board OF Education 3rd Educational District,,,Brooke PAYNE,74,13,61,0,0
+Hancock,B102,Member Board OF Education 3rd Educational District,,,Under Votes,46,14,27,5,0
+Hancock,B102,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Hancock,B102,City Council City OF Lewisport,,,Mary Meyers HAWKINS,2,2,0,0,0
+Hancock,B102,City Council City OF Lewisport,,,Marsha JOHNSON,2,2,0,0,0
+Hancock,B102,City Council City OF Lewisport,,,Josh ROBERTS,2,2,0,0,0
+Hancock,B102,City Council City OF Lewisport,,,Kelly VANOVER,3,2,0,1,0
+Hancock,B102,City Council City OF Lewisport,,,Kimberlee STAPLES (W),0,0,0,0,0
+Hancock,B102,City Council City OF Lewisport,,,Under Votes,45,4,0,41,0
+Hancock,B102,City Council City OF Lewisport,,,Over Votes,0,0,0,0,0
+Hancock,B103,Straight Party,,REP,Republican Party,52,14,35,1,2
+Hancock,B103,Straight Party,,DEM,Democratic Party,43,14,27,2,0
+Hancock,B103,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Hancock,B103,Straight Party,,,Under Votes,154,38,114,2,0
+Hancock,B103,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,B103,U.S. Senate,,REP,Andy BARR,162,41,118,1,2
+Hancock,B103,U.S. Senate,,DEM,Charles BOOKER,69,20,45,4,0
+Hancock,B103,U.S. Senate,,KY,Christopher CAMPBELL,10,3,7,0,0
+Hancock,B103,U.S. Senate,,,Under Votes,8,2,6,0,0
+Hancock,B103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,B103,Ballots Cast,,,,249,,,,
+Hancock,B103,U.S. House,2,REP,S. Brett GUTHRIE,165,40,122,1,2
+Hancock,B103,U.S. House,2,DEM,Megan WINGFIELD,70,24,42,4,0
+Hancock,B103,U.S. House,2,IND,Thomas A. LOECKEN,7,0,7,0,0
+Hancock,B103,U.S. House,2,,Under Votes,7,2,5,0,0
+Hancock,B103,U.S. House,2,,Over Votes,0,0,0,0,0
+Hancock,B103,State Senate,8,REP,Gary M. BOSWELL,166,38,125,1,2
+Hancock,B103,State Senate,8,DEM,Vicki QUISENBERRY,78,26,48,4,0
+Hancock,B103,State Senate,8,,Under Votes,5,2,3,0,0
+Hancock,B103,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,B103,State Representative,14,REP,Wes PATE,180,42,135,1,2
+Hancock,B103,State Representative,14,DEM,Donna HAYNES,67,23,40,4,0
+Hancock,B103,State Representative,14,,Under Votes,2,1,1,0,0
+Hancock,B103,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,B103,Property Valuation Administrator,,REP,Karen M. ROBERTSON,194,51,140,1,2
+Hancock,B103,Property Valuation Administrator,,,Under Votes,55,15,36,4,0
+Hancock,B103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,B103,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",199,54,142,1,2
+Hancock,B103,County Judge/Executive,,,Under Votes,50,12,34,4,0
+Hancock,B103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,B103,County Attorney,,DEM,Paul L. MADDEN JR.,180,49,129,2,0
+Hancock,B103,County Attorney,,,Under Votes,69,17,47,3,2
+Hancock,B103,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,B103,County Clerk,,REP,Austin GRAY,100,24,74,1,1
+Hancock,B103,County Clerk,,DEM,Jake POWERS,148,41,102,4,1
+Hancock,B103,County Clerk,,,Under Votes,0,0,0,0,0
+Hancock,B103,County Clerk,,,Over Votes,1,1,0,0,0
+Hancock,B103,Sheriff,,REP,Billy BURTON,124,30,90,3,1
+Hancock,B103,Sheriff,,DEM,Aaron J. EMMICK,123,34,86,2,1
+Hancock,B103,Sheriff,,,Under Votes,2,2,0,0,0
+Hancock,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,B103,Jailer,,REP,Steve JACKSON,180,43,132,3,2
+Hancock,B103,Jailer,,DEM,Jonathan RICE,63,20,41,2,0
+Hancock,B103,Jailer,,,Under Votes,6,3,3,0,0
+Hancock,B103,Jailer,,,Over Votes,0,0,0,0,0
+Hancock,B103,Coroner,,REP,D. A. GIBSON,202,54,143,3,2
+Hancock,B103,Coroner,,,Under Votes,47,12,33,2,0
+Hancock,B103,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,B103,County Surveyor,,,Under Votes,249,66,176,5,2
+Hancock,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,B103,Magistrate,,DEM,Kasey EMMICK,175,49,124,2,0
+Hancock,B103,Magistrate,,,Under Votes,74,17,52,3,2
+Hancock,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,B103,Constable,,REP,Brandon BOONE,122,27,92,1,2
+Hancock,B103,Constable,,DEM,Josh ESTES,115,35,76,4,0
+Hancock,B103,Constable,,,Under Votes,12,4,8,0,0
+Hancock,B103,Constable,,,Over Votes,0,0,0,0,0
+Hancock,B103,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,137,38,99,0,0
+Hancock,B103,"District Judge, 38th Judicial District",1,,Under Votes,112,28,77,5,2
+Hancock,B103,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,B103,"District Judge, 38th Judicial District",2,,Daniel BOLING,173,50,123,0,0
+Hancock,B103,"District Judge, 38th Judicial District",2,,Under Votes,76,16,53,5,2
+Hancock,B103,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Hancock,B103,Member Board OF Education 3rd Educational District,,,Brooke PAYNE,164,45,119,0,0
+Hancock,B103,Member Board OF Education 3rd Educational District,,,Under Votes,85,21,57,5,2
+Hancock,B103,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Hancock,C101,Straight Party,,REP,Republican Party,102,19,80,3,0
+Hancock,C101,Straight Party,,DEM,Democratic Party,56,14,39,3,0
+Hancock,C101,Straight Party,,KY,Kentucky Party,5,0,3,2,0
+Hancock,C101,Straight Party,,,Under Votes,338,81,245,10,2
+Hancock,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,C101,U.S. Senate,,REP,Andy BARR,322,57,251,13,1
+Hancock,C101,U.S. Senate,,DEM,Charles BOOKER,152,48,100,4,0
+Hancock,C101,U.S. Senate,,KY,Christopher CAMPBELL,13,4,9,0,0
+Hancock,C101,U.S. Senate,,,Under Votes,14,5,7,1,1
+Hancock,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,C101,Ballots Cast,,,,501,,,,
+Hancock,C101,U.S. House,2,REP,S. Brett GUTHRIE,336,59,264,12,1
+Hancock,C101,U.S. House,2,DEM,Megan WINGFIELD,135,45,85,5,0
+Hancock,C101,U.S. House,2,IND,Thomas A. LOECKEN,14,5,9,0,0
+Hancock,C101,U.S. House,2,,Under Votes,16,5,9,1,1
+Hancock,C101,U.S. House,2,,Over Votes,0,0,0,0,0
+Hancock,C101,State Senate,8,REP,Gary M. BOSWELL,332,59,259,13,1
+Hancock,C101,State Senate,8,DEM,Vicki QUISENBERRY,152,49,99,4,0
+Hancock,C101,State Senate,8,,Under Votes,17,6,9,1,1
+Hancock,C101,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,C101,State Representative,14,REP,Wes PATE,382,77,289,14,2
+Hancock,C101,State Representative,14,DEM,Donna HAYNES,111,35,73,3,0
+Hancock,C101,State Representative,14,,Under Votes,8,2,5,1,0
+Hancock,C101,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,C101,Property Valuation Administrator,,REP,Karen M. ROBERTSON,407,83,310,12,2
+Hancock,C101,Property Valuation Administrator,,,Under Votes,94,31,57,6,0
+Hancock,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,C101,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",400,84,302,12,2
+Hancock,C101,County Judge/Executive,,,Under Votes,101,30,65,6,0
+Hancock,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,C101,County Attorney,,DEM,Paul L. MADDEN JR.,360,78,268,12,2
+Hancock,C101,County Attorney,,,Under Votes,141,36,99,6,0
+Hancock,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,C101,County Clerk,,REP,Austin GRAY,197,39,147,11,0
+Hancock,C101,County Clerk,,DEM,Jake POWERS,299,73,217,7,2
+Hancock,C101,County Clerk,,,Under Votes,5,2,3,0,0
+Hancock,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Hancock,C101,Sheriff,,REP,Billy BURTON,227,47,172,8,0
+Hancock,C101,Sheriff,,DEM,Aaron J. EMMICK,270,67,191,10,2
+Hancock,C101,Sheriff,,,Under Votes,4,0,4,0,0
+Hancock,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,C101,Jailer,,REP,Steve JACKSON,349,68,266,14,1
+Hancock,C101,Jailer,,DEM,Jonathan RICE,143,45,95,3,0
+Hancock,C101,Jailer,,,Under Votes,9,1,6,1,1
+Hancock,C101,Jailer,,,Over Votes,0,0,0,0,0
+Hancock,C101,Coroner,,REP,D. A. GIBSON,415,87,314,12,2
+Hancock,C101,Coroner,,,Under Votes,85,27,52,6,0
+Hancock,C101,Coroner,,,Over Votes,1,0,1,0,0
+Hancock,C101,County Surveyor,,,Under Votes,501,114,367,18,2
+Hancock,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,C101,Magistrate,,REP,John Mark GRAY,394,80,301,11,2
+Hancock,C101,Magistrate,,,Under Votes,107,34,66,7,0
+Hancock,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,C101,Constable,,DEM,Brandon D. BOZARTH,337,73,252,11,1
+Hancock,C101,Constable,,,Under Votes,164,41,115,7,1
+Hancock,C101,Constable,,,Over Votes,0,0,0,0,0
+Hancock,C101,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,286,51,225,9,1
+Hancock,C101,"District Judge, 38th Judicial District",1,,Under Votes,215,63,142,9,1
+Hancock,C101,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,C101,"District Judge, 38th Judicial District",2,,Daniel BOLING,357,72,276,9,0
+Hancock,C101,"District Judge, 38th Judicial District",2,,Under Votes,144,42,91,9,2
+Hancock,C101,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Hancock,C101,Member Board OF Education 1st Educational District,,,Vanessa Adkins COX,358,74,275,8,1
+Hancock,C101,Member Board OF Education 1st Educational District,,,Under Votes,143,40,92,10,1
+Hancock,C101,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Hancock,C101,Mayor City OF Hawesville,,,Robbie McCORMICK,187,43,140,3,1
+Hancock,C101,Mayor City OF Hawesville,,,Under Votes,76,18,50,8,0
+Hancock,C101,Mayor City OF Hawesville,,,Over Votes,0,0,0,0,0
+Hancock,C101,City Council City OF Hawesville,,,Jordan NUGENT,142,31,108,3,0
+Hancock,C101,City Council City OF Hawesville,,,Danny DOYLE,153,37,112,3,1
+Hancock,C101,City Council City OF Hawesville,,,Kevin LINN,142,35,104,3,0
+Hancock,C101,City Council City OF Hawesville,,,Tracy O. JOHNSON,152,39,108,4,1
+Hancock,C101,City Council City OF Hawesville,,,Chase HERNDON,138,31,104,3,0
+Hancock,C101,City Council City OF Hawesville,,,Tyler O'BRYAN,136,32,101,3,0
+Hancock,C101,City Council City OF Hawesville,,,Under Votes,709,161,497,47,4
+Hancock,C101,City Council City OF Hawesville,,,Over Votes,1,0,1,0,0
+Hancock,C102,Straight Party,,REP,Republican Party,88,21,65,0,2
+Hancock,C102,Straight Party,,DEM,Democratic Party,57,26,27,3,1
+Hancock,C102,Straight Party,,KY,Kentucky Party,1,0,0,1,0
+Hancock,C102,Straight Party,,,Under Votes,225,59,157,7,2
+Hancock,C102,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,C102,U.S. Senate,,REP,Andy BARR,230,61,163,3,3
+Hancock,C102,U.S. Senate,,DEM,Charles BOOKER,119,41,71,6,1
+Hancock,C102,U.S. Senate,,KY,Christopher CAMPBELL,11,3,6,2,0
+Hancock,C102,U.S. Senate,,,Under Votes,11,1,9,0,1
+Hancock,C102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,C102,Ballots Cast,,,,371,,,,
+Hancock,C102,U.S. House,2,REP,S. Brett GUTHRIE,239,63,170,3,3
+Hancock,C102,U.S. House,2,DEM,Megan WINGFIELD,113,42,65,5,1
+Hancock,C102,U.S. House,2,IND,Thomas A. LOECKEN,6,0,5,1,0
+Hancock,C102,U.S. House,2,,Under Votes,13,1,9,2,1
+Hancock,C102,U.S. House,2,,Over Votes,0,0,0,0,0
+Hancock,C102,State Senate,8,REP,Gary M. BOSWELL,232,60,166,3,3
+Hancock,C102,State Senate,8,DEM,Vicki QUISENBERRY,127,44,76,6,1
+Hancock,C102,State Senate,8,,Under Votes,12,2,7,2,1
+Hancock,C102,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,C102,State Representative,14,REP,Wes PATE,273,69,196,5,3
+Hancock,C102,State Representative,14,DEM,Donna HAYNES,92,35,52,4,1
+Hancock,C102,State Representative,14,,Under Votes,6,2,1,2,1
+Hancock,C102,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,C102,Property Valuation Administrator,,REP,Karen M. ROBERTSON,282,79,192,8,3
+Hancock,C102,Property Valuation Administrator,,,Under Votes,89,27,57,3,2
+Hancock,C102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,C102,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",284,76,196,9,3
+Hancock,C102,County Judge/Executive,,,Under Votes,86,29,53,2,2
+Hancock,C102,County Judge/Executive,,,Over Votes,1,1,0,0,0
+Hancock,C102,County Attorney,,DEM,Paul L. MADDEN JR.,245,74,160,9,2
+Hancock,C102,County Attorney,,,Under Votes,126,32,89,2,3
+Hancock,C102,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,C102,County Clerk,,REP,Austin GRAY,167,48,117,0,2
+Hancock,C102,County Clerk,,DEM,Jake POWERS,201,58,129,11,3
+Hancock,C102,County Clerk,,,Under Votes,3,0,3,0,0
+Hancock,C102,County Clerk,,,Over Votes,0,0,0,0,0
+Hancock,C102,Sheriff,,REP,Billy BURTON,158,42,112,4,0
+Hancock,C102,Sheriff,,DEM,Aaron J. EMMICK,211,63,136,7,5
+Hancock,C102,Sheriff,,,Under Votes,2,1,1,0,0
+Hancock,C102,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,C102,Jailer,,REP,Steve JACKSON,266,67,190,6,3
+Hancock,C102,Jailer,,DEM,Jonathan RICE,97,35,56,5,1
+Hancock,C102,Jailer,,,Under Votes,7,3,3,0,1
+Hancock,C102,Jailer,,,Over Votes,1,1,0,0,0
+Hancock,C102,Coroner,,REP,D. A. GIBSON,289,79,199,8,3
+Hancock,C102,Coroner,,,Under Votes,82,27,50,3,2
+Hancock,C102,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,C102,County Surveyor,,,Under Votes,371,106,249,11,5
+Hancock,C102,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,C102,Magistrate,,REP,John Mark GRAY,270,73,188,6,3
+Hancock,C102,Magistrate,,,Under Votes,101,33,61,5,2
+Hancock,C102,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,C102,Constable,,DEM,Brandon D. BOZARTH,240,73,155,9,3
+Hancock,C102,Constable,,,Under Votes,131,33,94,2,2
+Hancock,C102,Constable,,,Over Votes,0,0,0,0,0
+Hancock,C102,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,174,43,122,7,2
+Hancock,C102,"District Judge, 38th Judicial District",1,,Under Votes,197,63,127,4,3
+Hancock,C102,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,C102,"District Judge, 38th Judicial District",2,,Daniel BOLING,235,64,161,8,2
+Hancock,C102,"District Judge, 38th Judicial District",2,,Under Votes,135,42,87,3,3
+Hancock,C102,"District Judge, 38th Judicial District",2,,Over Votes,1,0,1,0,0
+Hancock,C102,Member Board OF Education 1st Educational District,,,Vanessa Adkins COX,54,21,31,2,0
+Hancock,C102,Member Board OF Education 1st Educational District,,,Under Votes,48,19,22,4,3
+Hancock,C102,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Hancock,C102,Mayor City OF Hawesville,,,Robbie McCORMICK,50,22,27,1,0
+Hancock,C102,Mayor City OF Hawesville,,,Under Votes,31,13,12,3,3
+Hancock,C102,Mayor City OF Hawesville,,,Over Votes,0,0,0,0,0
+Hancock,C102,City Council City OF Hawesville,,,Jordan NUGENT,47,22,24,1,0
+Hancock,C102,City Council City OF Hawesville,,,Danny DOYLE,46,24,21,1,0
+Hancock,C102,City Council City OF Hawesville,,,Kevin LINN,48,24,23,1,0
+Hancock,C102,City Council City OF Hawesville,,,Tracy O. JOHNSON,40,20,19,1,0
+Hancock,C102,City Council City OF Hawesville,,,Chase HERNDON,42,19,22,1,0
+Hancock,C102,City Council City OF Hawesville,,,Tyler O'BRYAN,40,19,20,1,0
+Hancock,C102,City Council City OF Hawesville,,,Under Votes,223,82,105,18,18
+Hancock,C102,City Council City OF Hawesville,,,Over Votes,0,0,0,0,0
+Hancock,D101,Straight Party,,REP,Republican Party,94,11,83,0,0
+Hancock,D101,Straight Party,,DEM,Democratic Party,43,13,28,1,1
+Hancock,D101,Straight Party,,KY,Kentucky Party,5,1,4,0,0
+Hancock,D101,Straight Party,,,Under Votes,178,21,157,0,0
+Hancock,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,D101,U.S. Senate,,REP,Andy BARR,224,27,197,0,0
+Hancock,D101,U.S. Senate,,DEM,Charles BOOKER,77,18,57,1,1
+Hancock,D101,U.S. Senate,,KY,Christopher CAMPBELL,12,1,11,0,0
+Hancock,D101,U.S. Senate,,,Under Votes,7,0,7,0,0
+Hancock,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,D101,Ballots Cast,,,,320,,,,
+Hancock,D101,U.S. House,2,REP,S. Brett GUTHRIE,231,29,202,0,0
+Hancock,D101,U.S. House,2,DEM,Megan WINGFIELD,73,15,56,1,1
+Hancock,D101,U.S. House,2,IND,Thomas A. LOECKEN,9,2,7,0,0
+Hancock,D101,U.S. House,2,,Under Votes,7,0,7,0,0
+Hancock,D101,U.S. House,2,,Over Votes,0,0,0,0,0
+Hancock,D101,State Senate,8,REP,Gary M. BOSWELL,230,28,202,0,0
+Hancock,D101,State Senate,8,DEM,Vicki QUISENBERRY,81,17,62,1,1
+Hancock,D101,State Senate,8,,Under Votes,9,1,8,0,0
+Hancock,D101,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,D101,State Representative,14,REP,Wes PATE,247,28,219,0,0
+Hancock,D101,State Representative,14,DEM,Donna HAYNES,70,17,51,1,1
+Hancock,D101,State Representative,14,,Under Votes,3,1,2,0,0
+Hancock,D101,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,D101,Property Valuation Administrator,,REP,Karen M. ROBERTSON,260,31,229,0,0
+Hancock,D101,Property Valuation Administrator,,,Under Votes,60,15,43,1,1
+Hancock,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,D101,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",254,32,222,0,0
+Hancock,D101,County Judge/Executive,,,Under Votes,66,14,50,1,1
+Hancock,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,D101,County Attorney,,DEM,Paul L. MADDEN JR.,196,30,164,1,1
+Hancock,D101,County Attorney,,,Under Votes,124,16,108,0,0
+Hancock,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,D101,County Clerk,,REP,Austin GRAY,162,20,142,0,0
+Hancock,D101,County Clerk,,DEM,Jake POWERS,156,26,128,1,1
+Hancock,D101,County Clerk,,,Under Votes,1,0,1,0,0
+Hancock,D101,County Clerk,,,Over Votes,1,0,1,0,0
+Hancock,D101,Sheriff,,REP,Billy BURTON,160,25,135,0,0
+Hancock,D101,Sheriff,,DEM,Aaron J. EMMICK,158,21,135,1,1
+Hancock,D101,Sheriff,,,Under Votes,2,0,2,0,0
+Hancock,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,D101,Jailer,,REP,Steve JACKSON,229,26,203,0,0
+Hancock,D101,Jailer,,DEM,Jonathan RICE,86,20,64,1,1
+Hancock,D101,Jailer,,,Under Votes,5,0,5,0,0
+Hancock,D101,Jailer,,,Over Votes,0,0,0,0,0
+Hancock,D101,Coroner,,REP,D. A. GIBSON,251,30,221,0,0
+Hancock,D101,Coroner,,,Under Votes,69,16,51,1,1
+Hancock,D101,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,D101,County Surveyor,,,Under Votes,320,46,272,1,1
+Hancock,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,D101,Magistrate,,REP,Gary BAKER,253,28,225,0,0
+Hancock,D101,Magistrate,,,Under Votes,67,18,47,1,1
+Hancock,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,D101,Constable,,DEM,W. Lloyd BASHAM,204,30,172,1,1
+Hancock,D101,Constable,,,Under Votes,116,16,100,0,0
+Hancock,D101,Constable,,,Over Votes,0,0,0,0,0
+Hancock,D101,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,181,20,161,0,0
+Hancock,D101,"District Judge, 38th Judicial District",1,,Under Votes,139,26,111,1,1
+Hancock,D101,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,D101,"District Judge, 38th Judicial District",2,,Daniel BOLING,211,28,183,0,0
+Hancock,D101,"District Judge, 38th Judicial District",2,,Under Votes,109,18,89,1,1
+Hancock,D101,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Hancock,D101,Member Board OF Education 3rd Educational District,,,Brooke PAYNE,23,4,19,0,0
+Hancock,D101,Member Board OF Education 3rd Educational District,,,Under Votes,21,2,18,1,0
+Hancock,D101,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Hancock,D102,Straight Party,,REP,Republican Party,129,9,119,1,0
+Hancock,D102,Straight Party,,DEM,Democratic Party,27,1,24,2,0
+Hancock,D102,Straight Party,,KY,Kentucky Party,5,1,4,0,0
+Hancock,D102,Straight Party,,,Under Votes,201,12,183,3,3
+Hancock,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,D102,U.S. Senate,,REP,Andy BARR,275,17,255,1,2
+Hancock,D102,U.S. Senate,,DEM,Charles BOOKER,64,5,53,5,1
+Hancock,D102,U.S. Senate,,KY,Christopher CAMPBELL,20,1,19,0,0
+Hancock,D102,U.S. Senate,,,Under Votes,3,0,3,0,0
+Hancock,D102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,D102,Ballots Cast,,,,362,,,,
+Hancock,D102,U.S. House,2,REP,S. Brett GUTHRIE,282,16,263,1,2
+Hancock,D102,U.S. House,2,DEM,Megan WINGFIELD,63,5,52,5,1
+Hancock,D102,U.S. House,2,IND,Thomas A. LOECKEN,14,2,12,0,0
+Hancock,D102,U.S. House,2,,Under Votes,3,0,3,0,0
+Hancock,D102,U.S. House,2,,Over Votes,0,0,0,0,0
+Hancock,D102,State Senate,8,REP,Gary M. BOSWELL,278,18,257,1,2
+Hancock,D102,State Senate,8,DEM,Vicki QUISENBERRY,79,4,69,5,1
+Hancock,D102,State Senate,8,,Under Votes,5,1,4,0,0
+Hancock,D102,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,D102,State Representative,14,REP,Wes PATE,296,18,275,1,2
+Hancock,D102,State Representative,14,DEM,Donna HAYNES,63,4,53,5,1
+Hancock,D102,State Representative,14,,Under Votes,3,1,2,0,0
+Hancock,D102,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,D102,Property Valuation Administrator,,REP,Karen M. ROBERTSON,309,18,286,3,2
+Hancock,D102,Property Valuation Administrator,,,Under Votes,53,5,44,3,1
+Hancock,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,D102,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",303,19,279,3,2
+Hancock,D102,County Judge/Executive,,,Under Votes,59,4,51,3,1
+Hancock,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,D102,County Attorney,,DEM,Paul L. MADDEN JR.,203,12,184,5,2
+Hancock,D102,County Attorney,,,Under Votes,159,11,146,1,1
+Hancock,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,D102,County Clerk,,REP,Austin GRAY,197,11,184,1,1
+Hancock,D102,County Clerk,,DEM,Jake POWERS,162,12,143,5,2
+Hancock,D102,County Clerk,,,Under Votes,3,0,3,0,0
+Hancock,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Hancock,D102,Sheriff,,REP,Billy BURTON,217,14,200,1,2
+Hancock,D102,Sheriff,,DEM,Aaron J. EMMICK,140,9,125,5,1
+Hancock,D102,Sheriff,,,Under Votes,5,0,5,0,0
+Hancock,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,D102,Jailer,,REP,Steve JACKSON,293,19,270,2,2
+Hancock,D102,Jailer,,DEM,Jonathan RICE,64,4,55,4,1
+Hancock,D102,Jailer,,,Under Votes,5,0,5,0,0
+Hancock,D102,Jailer,,,Over Votes,0,0,0,0,0
+Hancock,D102,Coroner,,REP,D. A. GIBSON,304,18,283,3,0
+Hancock,D102,Coroner,,,Under Votes,58,5,47,3,3
+Hancock,D102,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,D102,County Surveyor,,,Under Votes,362,23,330,6,3
+Hancock,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,D102,Magistrate,,REP,Gary BAKER,297,18,273,4,2
+Hancock,D102,Magistrate,,,Under Votes,65,5,57,2,1
+Hancock,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Hancock,D102,Constable,,DEM,W. Lloyd BASHAM,205,10,189,4,2
+Hancock,D102,Constable,,,Under Votes,157,13,141,2,1
+Hancock,D102,Constable,,,Over Votes,0,0,0,0,0
+Hancock,D102,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,183,10,169,4,0
+Hancock,D102,"District Judge, 38th Judicial District",1,,Under Votes,179,13,161,2,3
+Hancock,D102,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,D102,"District Judge, 38th Judicial District",2,,Daniel BOLING,238,14,217,5,2
+Hancock,D102,"District Judge, 38th Judicial District",2,,Under Votes,124,9,113,1,1
+Hancock,D102,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Hancock,D102,Member Board OF Education 3rd Educational District,,,Brooke PAYNE,215,10,200,4,1
+Hancock,D102,Member Board OF Education 3rd Educational District,,,Under Votes,147,13,130,2,2
+Hancock,D102,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Hancock,D103,Straight Party,,REP,Republican Party,92,9,83,0,0
+Hancock,D103,Straight Party,,DEM,Democratic Party,30,4,26,0,0
+Hancock,D103,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Hancock,D103,Straight Party,,,Under Votes,178,14,162,1,1
+Hancock,D103,Straight Party,,,Over Votes,0,0,0,0,0
+Hancock,D103,U.S. Senate,,REP,Andy BARR,208,16,190,1,1
+Hancock,D103,U.S. Senate,,DEM,Charles BOOKER,70,10,60,0,0
+Hancock,D103,U.S. Senate,,KY,Christopher CAMPBELL,15,1,14,0,0
+Hancock,D103,U.S. Senate,,,Under Votes,10,0,10,0,0
+Hancock,D103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hancock,D103,Ballots Cast,,,,303,,,,
+Hancock,D103,U.S. House,2,REP,S. Brett GUTHRIE,209,17,190,1,1
+Hancock,D103,U.S. House,2,DEM,Megan WINGFIELD,70,10,60,0,0
+Hancock,D103,U.S. House,2,IND,Thomas A. LOECKEN,12,0,12,0,0
+Hancock,D103,U.S. House,2,,Under Votes,11,0,11,0,0
+Hancock,D103,U.S. House,2,,Over Votes,1,0,1,0,0
+Hancock,D103,State Senate,8,REP,Gary M. BOSWELL,222,16,204,1,1
+Hancock,D103,State Senate,8,DEM,Vicki QUISENBERRY,71,11,60,0,0
+Hancock,D103,State Senate,8,,Under Votes,10,0,10,0,0
+Hancock,D103,State Senate,8,,Over Votes,0,0,0,0,0
+Hancock,D103,State Representative,14,REP,Wes PATE,238,18,218,1,1
+Hancock,D103,State Representative,14,DEM,Donna HAYNES,60,9,51,0,0
+Hancock,D103,State Representative,14,,Under Votes,5,0,5,0,0
+Hancock,D103,State Representative,14,,Over Votes,0,0,0,0,0
+Hancock,D103,Property Valuation Administrator,,REP,Karen M. ROBERTSON,244,22,221,1,0
+Hancock,D103,Property Valuation Administrator,,,Under Votes,59,5,53,0,1
+Hancock,D103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hancock,D103,County Judge/Executive,,REP,"Johnny ""CHIC"" ROBERTS",248,22,225,1,0
+Hancock,D103,County Judge/Executive,,,Under Votes,55,5,49,0,1
+Hancock,D103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hancock,D103,County Attorney,,DEM,Paul L. MADDEN JR.,187,16,170,1,0
+Hancock,D103,County Attorney,,,Under Votes,116,11,104,0,1
+Hancock,D103,County Attorney,,,Over Votes,0,0,0,0,0
+Hancock,D103,County Clerk,,REP,Austin GRAY,157,15,140,1,1
+Hancock,D103,County Clerk,,DEM,Jake POWERS,143,12,131,0,0
+Hancock,D103,County Clerk,,,Under Votes,3,0,3,0,0
+Hancock,D103,County Clerk,,,Over Votes,0,0,0,0,0
+Hancock,D103,Sheriff,,REP,Billy BURTON,147,13,133,1,0
+Hancock,D103,Sheriff,,DEM,Aaron J. EMMICK,156,14,141,0,1
+Hancock,D103,Sheriff,,,Under Votes,0,0,0,0,0
+Hancock,D103,Sheriff,,,Over Votes,0,0,0,0,0
+Hancock,D103,Jailer,,REP,Steve JACKSON,223,16,206,1,0
+Hancock,D103,Jailer,,DEM,Jonathan RICE,70,11,59,0,0
+Hancock,D103,Jailer,,,Under Votes,10,0,9,0,1
+Hancock,D103,Jailer,,,Over Votes,0,0,0,0,0
+Hancock,D103,Coroner,,REP,D. A. GIBSON,250,21,228,1,0
+Hancock,D103,Coroner,,,Under Votes,53,6,46,0,1
+Hancock,D103,Coroner,,,Over Votes,0,0,0,0,0
+Hancock,D103,County Surveyor,,,Under Votes,303,27,274,1,1
+Hancock,D103,County Surveyor,,,Over Votes,0,0,0,0,0
+Hancock,D103,Magistrate,,REP,Gary BAKER,249,20,228,1,0
+Hancock,D103,Magistrate,,,Under Votes,53,7,45,0,1
+Hancock,D103,Magistrate,,,Over Votes,1,0,1,0,0
+Hancock,D103,Constable,,DEM,W. Lloyd BASHAM,182,16,166,0,0
+Hancock,D103,Constable,,,Under Votes,121,11,108,1,1
+Hancock,D103,Constable,,,Over Votes,0,0,0,0,0
+Hancock,D103,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,154,13,140,1,0
+Hancock,D103,"District Judge, 38th Judicial District",1,,Under Votes,149,14,134,0,1
+Hancock,D103,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Hancock,D103,"District Judge, 38th Judicial District",2,,Daniel BOLING,213,17,195,1,0
+Hancock,D103,"District Judge, 38th Judicial District",2,,Under Votes,90,10,79,0,1
+Hancock,D103,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Hancock,D103,Member Board OF Education 3rd Educational District,,,Brooke PAYNE,10,3,7,0,0
+Hancock,D103,Member Board OF Education 3rd Educational District,,,Under Votes,10,1,9,0,0
+Hancock,D103,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0

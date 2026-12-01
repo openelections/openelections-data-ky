@@ -1,0 +1,413 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Marion,A101,Straight Party,,REP,Republican Party,249,49,198,2,0
+Marion,A101,Straight Party,,DEM,Democratic Party,193,65,123,4,1
+Marion,A101,Straight Party,,KY,Kentucky Party,13,1,12,0,0
+Marion,A101,Straight Party,,,Under Votes,810,254,534,21,1
+Marion,A101,Straight Party,,,Over Votes,1,0,1,0,0
+Marion,A101,U.S. Senate,,REP,Andy BARR,802,201,589,11,1
+Marion,A101,U.S. Senate,,DEM,Charles BOOKER,405,151,237,16,1
+Marion,A101,U.S. Senate,,KY,Christopher CAMPBELL,32,7,25,0,0
+Marion,A101,U.S. Senate,,,Under Votes,26,10,16,0,0
+Marion,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Marion,A101,Ballots Cast,,,,1266,,,,
+Marion,A101,U.S. House,1,REP,James R. COMER,826,203,611,11,1
+Marion,A101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",400,154,229,16,1
+Marion,A101,U.S. House,1,,Under Votes,40,12,28,0,0
+Marion,A101,U.S. House,1,,Over Votes,0,0,0,0,0
+Marion,A101,State Senate,14,REP,Ben MUDD,752,178,560,13,1
+Marion,A101,State Senate,14,DEM,Carrie Gribbins TRUITT,501,185,301,14,1
+Marion,A101,State Senate,14,,Under Votes,13,6,7,0,0
+Marion,A101,State Senate,14,,Over Votes,0,0,0,0,0
+Marion,A101,State Representative,51,REP,"Michael ""Sarge"" POLLOCK",852,208,627,16,1
+Marion,A101,State Representative,51,,Under Votes,390,153,225,11,1
+Marion,A101,State Representative,51,,Over Votes,0,0,0,0,0
+Marion,A101,Property Valuation Administrator,,DEM,"Terry ""CATFISH"" RAKES",839,256,558,23,2
+Marion,A101,Property Valuation Administrator,,,Under Votes,415,111,300,4,0
+Marion,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Marion,A101,County Judge/Executive,,REP,Joe STRONG,436,104,328,4,0
+Marion,A101,County Judge/Executive,,DEM,David DAUGHERTY,806,258,524,22,2
+Marion,A101,County Judge/Executive,,,Under Votes,22,6,15,1,0
+Marion,A101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Marion,A101,County Attorney,,DEM,Lisa Kay NALLY-MARTIN,806,251,531,22,2
+Marion,A101,County Attorney,,,Under Votes,442,114,323,5,0
+Marion,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Marion,A101,County Clerk,,DEM,Chad G. MATTINGLY,889,279,584,24,2
+Marion,A101,County Clerk,,,Under Votes,370,90,277,3,0
+Marion,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Marion,A101,Sheriff,,DEM,Jeff CALDWELL,868,265,577,25,1
+Marion,A101,Sheriff,,,Under Votes,377,100,274,2,1
+Marion,A101,Sheriff,,,Over Votes,2,0,2,0,0
+Marion,A101,Jailer,,REP,Adam Bradley GORDON,525,115,402,7,1
+Marion,A101,Jailer,,DEM,Tina Wright HUNTSBERGER,708,246,442,19,1
+Marion,A101,Jailer,,,Under Votes,31,7,23,1,0
+Marion,A101,Jailer,,,Over Votes,2,1,1,0,0
+Marion,A101,Coroner,,DEM,R. Alan MATTINGLY,825,258,541,24,2
+Marion,A101,Coroner,,,Under Votes,436,111,322,3,0
+Marion,A101,Coroner,,,Over Votes,1,0,1,0,0
+Marion,A101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Marion,A101,County Surveyor,,,Under Votes,1225,359,837,27,2
+Marion,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Marion,A101,Magistrate,,DEM,Joe Pat KIRKLAND,834,257,553,22,2
+Marion,A101,Magistrate,,,Under Votes,421,111,305,5,0
+Marion,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Marion,A101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Marion,A101,Constable,,,Under Votes,1230,361,840,27,2
+Marion,A101,Constable,,,Over Votes,0,0,0,0,0
+Marion,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,591,164,409,17,1
+Marion,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,666,203,452,10,1
+Marion,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,1,0,1,0,0
+Marion,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Greg LAY,571,152,402,16,1
+Marion,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Under Votes,687,216,459,11,1
+Marion,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Over Votes,0,0,0,0,0
+Marion,A101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,651,185,446,19,1
+Marion,A101,"District Judge, 11th Judicial District",1,,Under Votes,609,182,418,8,1
+Marion,A101,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Marion,A101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",620,172,429,18,1
+Marion,A101,"District Judge, 11th Judicial District",2,,Under Votes,637,195,432,9,1
+Marion,A101,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Marion,A101,Mayor City OF Bradfordsville,,,Harry David EDELEN,54,6,47,1,0
+Marion,A101,Mayor City OF Bradfordsville,,,Under Votes,18,1,16,1,0
+Marion,A101,Mayor City OF Bradfordsville,,,Over Votes,0,0,0,0,0
+Marion,A101,City Commissioners City OF Bradfordsville,,,Sandy GRIBBINS,55,7,47,1,0
+Marion,A101,City Commissioners City OF Bradfordsville,,,Michelle ALLEN,49,7,41,1,0
+Marion,A101,City Commissioners City OF Bradfordsville,,,Monty Ray MULLINS,53,7,45,1,0
+Marion,A101,City Commissioners City OF Bradfordsville,,,Lisa LAYTON,47,6,40,1,0
+Marion,A101,City Commissioners City OF Bradfordsville,,,Under Votes,87,1,82,4,0
+Marion,A101,City Commissioners City OF Bradfordsville,,,Over Votes,1,0,1,0,0
+Marion,A101,Mayor City OF Lebanon,,,Patricia G. TURNER,35,13,20,2,0
+Marion,A101,Mayor City OF Lebanon,,,Jasmine L. HARDIN,159,64,81,13,1
+Marion,A101,Mayor City OF Lebanon,,,Under Votes,34,14,19,1,0
+Marion,A101,Mayor City OF Lebanon,,,Over Votes,0,0,0,0,0
+Marion,A101,City Council City OF Lebanon,,,John R. MATTINGLY,119,44,65,9,1
+Marion,A101,City Council City OF Lebanon,,,Kate PALAGI,116,50,57,9,0
+Marion,A101,City Council City OF Lebanon,,,Scott LAWSON,66,21,40,5,0
+Marion,A101,City Council City OF Lebanon,,,James F. SPRAGENS,111,48,53,10,0
+Marion,A101,City Council City OF Lebanon,,,"Elmer ""Joey"" GEORGE",120,53,59,8,0
+Marion,A101,City Council City OF Lebanon,,,Ricky MATTINGLY,71,27,35,8,1
+Marion,A101,City Council City OF Lebanon,,,Jonathan R. SPALDING,90,30,51,9,0
+Marion,A101,City Council City OF Lebanon,,,Trina Clark MARTIN,100,39,55,5,1
+Marion,A101,City Council City OF Lebanon,,,Under Votes,513,209,275,27,2
+Marion,A101,City Council City OF Lebanon,,,Over Votes,1,1,0,0,0
+Marion,C101,Straight Party,,REP,Republican Party,179,62,109,7,1
+Marion,C101,Straight Party,,DEM,Democratic Party,275,96,165,12,2
+Marion,C101,Straight Party,,KY,Kentucky Party,12,4,8,0,0
+Marion,C101,Straight Party,,,Under Votes,697,317,360,17,3
+Marion,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Marion,C101,U.S. Senate,,REP,Andy BARR,597,238,346,11,2
+Marion,C101,U.S. Senate,,DEM,Charles BOOKER,522,223,271,24,4
+Marion,C101,U.S. Senate,,KY,Christopher CAMPBELL,22,9,13,0,0
+Marion,C101,U.S. Senate,,,Under Votes,19,8,10,1,0
+Marion,C101,U.S. Senate,,,Over Votes,3,1,2,0,0
+Marion,C101,Ballots Cast,,,,1163,,,,
+Marion,C101,U.S. House,1,REP,James R. COMER,610,250,347,11,2
+Marion,C101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",513,219,268,22,4
+Marion,C101,U.S. House,1,,Under Votes,39,10,26,3,0
+Marion,C101,U.S. House,1,,Over Votes,0,0,0,0,0
+Marion,C101,State Senate,14,REP,Ben MUDD,584,230,341,11,2
+Marion,C101,State Senate,14,DEM,Carrie Gribbins TRUITT,564,245,292,23,4
+Marion,C101,State Senate,14,,Under Votes,15,4,9,2,0
+Marion,C101,State Senate,14,,Over Votes,0,0,0,0,0
+Marion,C101,State Representative,51,REP,"Michael ""Sarge"" POLLOCK",714,283,413,15,3
+Marion,C101,State Representative,51,,Under Votes,437,190,223,21,3
+Marion,C101,State Representative,51,,Over Votes,0,0,0,0,0
+Marion,C101,Property Valuation Administrator,,DEM,"Terry ""CATFISH"" RAKES",864,356,478,24,6
+Marion,C101,Property Valuation Administrator,,,Under Votes,293,121,160,12,0
+Marion,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Marion,C101,County Judge/Executive,,REP,Joe STRONG,327,118,201,7,1
+Marion,C101,County Judge/Executive,,DEM,David DAUGHERTY,822,358,432,27,5
+Marion,C101,County Judge/Executive,,,Under Votes,13,2,9,2,0
+Marion,C101,County Judge/Executive,,,Over Votes,1,1,0,0,0
+Marion,C101,County Attorney,,DEM,Lisa Kay NALLY-MARTIN,811,334,450,23,4
+Marion,C101,County Attorney,,,Under Votes,340,142,183,13,2
+Marion,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Marion,C101,County Clerk,,DEM,Chad G. MATTINGLY,895,370,496,23,6
+Marion,C101,County Clerk,,,Under Votes,266,109,144,13,0
+Marion,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Marion,C101,Sheriff,,DEM,Jeff CALDWELL,864,350,484,24,6
+Marion,C101,Sheriff,,,Under Votes,291,127,152,12,0
+Marion,C101,Sheriff,,,Over Votes,1,0,1,0,0
+Marion,C101,Jailer,,REP,Adam Bradley GORDON,420,154,254,9,3
+Marion,C101,Jailer,,DEM,Tina Wright HUNTSBERGER,711,312,372,24,3
+Marion,C101,Jailer,,,Under Votes,27,12,12,3,0
+Marion,C101,Jailer,,,Over Votes,3,1,2,0,0
+Marion,C101,Coroner,,DEM,R. Alan MATTINGLY,853,345,479,23,6
+Marion,C101,Coroner,,,Under Votes,305,132,160,13,0
+Marion,C101,Coroner,,,Over Votes,1,1,0,0,0
+Marion,C101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Marion,C101,County Surveyor,,,Under Votes,1129,471,618,35,5
+Marion,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Marion,C101,Magistrate,,DEM,Calab BUCKMAN,871,357,487,22,5
+Marion,C101,Magistrate,,,Under Votes,290,122,153,14,1
+Marion,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Marion,C101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Marion,C101,Constable,,,Under Votes,1121,465,616,35,5
+Marion,C101,Constable,,,Over Votes,0,0,0,0,0
+Marion,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,619,232,366,17,4
+Marion,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,541,246,274,19,2
+Marion,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Marion,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Greg LAY,593,221,351,16,5
+Marion,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Under Votes,567,257,289,20,1
+Marion,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Over Votes,0,0,0,0,0
+Marion,C101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,675,262,390,19,4
+Marion,C101,"District Judge, 11th Judicial District",1,,Under Votes,485,216,250,17,2
+Marion,C101,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Marion,C101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",645,243,380,18,4
+Marion,C101,"District Judge, 11th Judicial District",2,,Under Votes,514,235,259,18,2
+Marion,C101,"District Judge, 11th Judicial District",2,,Over Votes,1,0,1,0,0
+Marion,C101,Mayor City OF Lebanon,,,Patricia G. TURNER,154,55,94,5,0
+Marion,C101,Mayor City OF Lebanon,,,Jasmine L. HARDIN,483,207,256,18,2
+Marion,C101,Mayor City OF Lebanon,,,Under Votes,83,29,49,5,0
+Marion,C101,Mayor City OF Lebanon,,,Over Votes,0,0,0,0,0
+Marion,C101,City Council City OF Lebanon,,,John R. MATTINGLY,395,158,223,13,1
+Marion,C101,City Council City OF Lebanon,,,Kate PALAGI,391,172,202,16,1
+Marion,C101,City Council City OF Lebanon,,,Scott LAWSON,255,97,151,7,0
+Marion,C101,City Council City OF Lebanon,,,James F. SPRAGENS,358,161,182,13,2
+Marion,C101,City Council City OF Lebanon,,,"Elmer ""Joey"" GEORGE",381,161,206,12,2
+Marion,C101,City Council City OF Lebanon,,,Ricky MATTINGLY,251,102,140,9,0
+Marion,C101,City Council City OF Lebanon,,,Jonathan R. SPALDING,314,138,164,11,1
+Marion,C101,City Council City OF Lebanon,,,Trina Clark MARTIN,302,133,159,10,0
+Marion,C101,City Council City OF Lebanon,,,Under Votes,1491,528,895,64,4
+Marion,C101,City Council City OF Lebanon,,,Over Votes,0,0,0,0,0
+Marion,D101,Straight Party,,REP,Republican Party,197,56,141,0,0
+Marion,D101,Straight Party,,DEM,Democratic Party,235,110,116,9,0
+Marion,D101,Straight Party,,KY,Kentucky Party,9,1,8,0,0
+Marion,D101,Straight Party,,,Under Votes,932,361,551,16,4
+Marion,D101,Straight Party,,,Over Votes,2,2,0,0,0
+Marion,D101,U.S. Senate,,REP,Andy BARR,823,276,535,8,4
+Marion,D101,U.S. Senate,,DEM,Charles BOOKER,489,227,247,15,0
+Marion,D101,U.S. Senate,,KY,Christopher CAMPBELL,34,13,21,0,0
+Marion,D101,U.S. Senate,,,Under Votes,26,14,11,1,0
+Marion,D101,U.S. Senate,,,Over Votes,2,0,1,1,0
+Marion,D101,Ballots Cast,,,,1375,,,,
+Marion,D101,U.S. House,1,REP,James R. COMER,847,282,552,9,4
+Marion,D101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",484,227,242,15,0
+Marion,D101,U.S. House,1,,Under Votes,42,21,20,1,0
+Marion,D101,U.S. House,1,,Over Votes,0,0,0,0,0
+Marion,D101,State Senate,14,REP,Ben MUDD,760,257,494,7,2
+Marion,D101,State Senate,14,DEM,Carrie Gribbins TRUITT,600,265,315,18,2
+Marion,D101,State Senate,14,,Under Votes,13,7,6,0,0
+Marion,D101,State Senate,14,,Over Votes,0,0,0,0,0
+Marion,D101,State Representative,51,REP,"Michael ""Sarge"" POLLOCK",909,313,582,11,3
+Marion,D101,State Representative,51,,Under Votes,451,212,224,14,1
+Marion,D101,State Representative,51,,Over Votes,0,0,0,0,0
+Marion,D101,Property Valuation Administrator,,DEM,"Terry ""CATFISH"" RAKES",1021,399,600,19,3
+Marion,D101,Property Valuation Administrator,,,Under Votes,344,127,210,6,1
+Marion,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Marion,D101,County Judge/Executive,,REP,Joe STRONG,460,151,304,5,0
+Marion,D101,County Judge/Executive,,DEM,David DAUGHERTY,896,367,505,20,4
+Marion,D101,County Judge/Executive,,,Under Votes,17,10,7,0,0
+Marion,D101,County Judge/Executive,,,Over Votes,1,1,0,0,0
+Marion,D101,County Attorney,,DEM,Lisa Kay NALLY-MARTIN,937,374,542,19,2
+Marion,D101,County Attorney,,,Under Votes,424,151,265,6,2
+Marion,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Marion,D101,County Clerk,,DEM,Chad G. MATTINGLY,1055,423,607,22,3
+Marion,D101,County Clerk,,,Under Votes,315,105,206,3,1
+Marion,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Marion,D101,Sheriff,,DEM,Jeff CALDWELL,1008,400,585,20,3
+Marion,D101,Sheriff,,,Under Votes,346,123,218,4,1
+Marion,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Marion,D101,Jailer,,REP,Adam Bradley GORDON,510,170,332,5,3
+Marion,D101,Jailer,,DEM,Tina Wright HUNTSBERGER,826,342,466,17,1
+Marion,D101,Jailer,,,Under Votes,35,15,18,2,0
+Marion,D101,Jailer,,,Over Votes,3,2,0,1,0
+Marion,D101,Coroner,,DEM,R. Alan MATTINGLY,1000,396,580,21,3
+Marion,D101,Coroner,,,Under Votes,372,133,234,4,1
+Marion,D101,Coroner,,,Over Votes,0,0,0,0,0
+Marion,D101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Marion,D101,County Surveyor,,,Under Votes,1339,517,794,24,4
+Marion,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Marion,D101,Magistrate,,REP,David A. FARMER,552,177,369,5,1
+Marion,D101,Magistrate,,DEM,"Larry ""Snook"" MATTINGLY",807,347,438,19,3
+Marion,D101,Magistrate,,,Under Votes,14,5,8,1,0
+Marion,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Marion,D101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Marion,D101,Constable,,,Under Votes,1332,515,788,25,4
+Marion,D101,Constable,,,Over Votes,0,0,0,0,0
+Marion,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,662,240,407,12,3
+Marion,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,711,290,407,13,1
+Marion,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Marion,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Greg LAY,649,234,401,11,3
+Marion,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Under Votes,725,296,414,14,1
+Marion,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Over Votes,0,0,0,0,0
+Marion,D101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,746,280,452,11,3
+Marion,D101,"District Judge, 11th Judicial District",1,,Under Votes,624,250,360,13,1
+Marion,D101,"District Judge, 11th Judicial District",1,,Over Votes,2,0,1,1,0
+Marion,D101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",759,279,465,12,3
+Marion,D101,"District Judge, 11th Judicial District",2,,Under Votes,612,250,349,12,1
+Marion,D101,"District Judge, 11th Judicial District",2,,Over Votes,1,0,0,1,0
+Marion,D101,Member Board OF Education 2nd Educational District,,,Joey LEE II.,797,288,494,12,3
+Marion,D101,Member Board OF Education 2nd Educational District,,,Under Votes,574,241,319,13,1
+Marion,D101,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Marion,D101,Mayor City OF Lebanon,,,Patricia G. TURNER,93,45,45,3,0
+Marion,D101,Mayor City OF Lebanon,,,Jasmine L. HARDIN,331,182,137,10,2
+Marion,D101,Mayor City OF Lebanon,,,Under Votes,62,26,36,0,0
+Marion,D101,Mayor City OF Lebanon,,,Over Votes,0,0,0,0,0
+Marion,D101,City Council City OF Lebanon,,,John R. MATTINGLY,237,115,114,6,2
+Marion,D101,City Council City OF Lebanon,,,Kate PALAGI,288,159,118,9,2
+Marion,D101,City Council City OF Lebanon,,,Scott LAWSON,167,86,73,8,0
+Marion,D101,City Council City OF Lebanon,,,James F. SPRAGENS,277,163,103,10,1
+Marion,D101,City Council City OF Lebanon,,,"Elmer ""Joey"" GEORGE",287,154,127,5,1
+Marion,D101,City Council City OF Lebanon,,,Ricky MATTINGLY,141,71,66,2,2
+Marion,D101,City Council City OF Lebanon,,,Jonathan R. SPALDING,233,123,103,7,0
+Marion,D101,City Council City OF Lebanon,,,Trina Clark MARTIN,185,95,86,4,0
+Marion,D101,City Council City OF Lebanon,,,Under Votes,982,481,475,24,2
+Marion,D101,City Council City OF Lebanon,,,Over Votes,1,0,1,0,0
+Marion,E101,Straight Party,,REP,Republican Party,222,39,182,1,0
+Marion,E101,Straight Party,,DEM,Democratic Party,225,67,146,10,2
+Marion,E101,Straight Party,,KY,Kentucky Party,17,4,13,0,0
+Marion,E101,Straight Party,,,Under Votes,912,278,609,21,4
+Marion,E101,Straight Party,,,Over Votes,0,0,0,0,0
+Marion,E101,U.S. Senate,,REP,Andy BARR,812,198,598,13,3
+Marion,E101,U.S. Senate,,DEM,Charles BOOKER,495,175,298,19,3
+Marion,E101,U.S. Senate,,KY,Christopher CAMPBELL,37,7,30,0,0
+Marion,E101,U.S. Senate,,,Under Votes,29,7,22,0,0
+Marion,E101,U.S. Senate,,,Over Votes,1,1,0,0,0
+Marion,E101,Ballots Cast,,,,1376,,,,
+Marion,E101,U.S. House,1,REP,James R. COMER,835,207,609,15,4
+Marion,E101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",489,170,300,17,2
+Marion,E101,U.S. House,1,,Under Votes,50,11,39,0,0
+Marion,E101,U.S. House,1,,Over Votes,1,0,1,0,0
+Marion,E101,State Senate,14,REP,Ben MUDD,820,196,609,11,4
+Marion,E101,State Senate,14,DEM,Carrie Gribbins TRUITT,540,190,327,21,2
+Marion,E101,State Senate,14,,Under Votes,13,2,11,0,0
+Marion,E101,State Senate,14,,Over Votes,1,0,1,0,0
+Marion,E101,State Representative,51,REP,"Michael ""Sarge"" POLLOCK",915,230,664,18,3
+Marion,E101,State Representative,51,,Under Votes,438,150,271,14,3
+Marion,E101,State Representative,51,,Over Votes,0,0,0,0,0
+Marion,E101,Property Valuation Administrator,,DEM,"Terry ""CATFISH"" RAKES",1003,295,679,24,5
+Marion,E101,Property Valuation Administrator,,,Under Votes,360,90,261,8,1
+Marion,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Marion,E101,County Judge/Executive,,REP,Joe STRONG,442,90,345,6,1
+Marion,E101,County Judge/Executive,,DEM,David DAUGHERTY,916,292,593,26,5
+Marion,E101,County Judge/Executive,,,Under Votes,16,6,10,0,0
+Marion,E101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Marion,E101,County Attorney,,DEM,Lisa Kay NALLY-MARTIN,936,282,625,25,4
+Marion,E101,County Attorney,,,Under Votes,419,103,308,7,1
+Marion,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Marion,E101,County Clerk,,DEM,Chad G. MATTINGLY,1041,314,696,26,5
+Marion,E101,County Clerk,,,Under Votes,325,71,247,6,1
+Marion,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Marion,E101,Sheriff,,DEM,Jeff CALDWELL,1029,295,704,26,4
+Marion,E101,Sheriff,,,Under Votes,333,91,234,6,2
+Marion,E101,Sheriff,,,Over Votes,0,0,0,0,0
+Marion,E101,Jailer,,REP,Adam Bradley GORDON,564,135,416,10,3
+Marion,E101,Jailer,,DEM,Tina Wright HUNTSBERGER,787,245,517,22,3
+Marion,E101,Jailer,,,Under Votes,22,7,15,0,0
+Marion,E101,Jailer,,,Over Votes,0,0,0,0,0
+Marion,E101,Coroner,,DEM,R. Alan MATTINGLY,1010,295,685,26,4
+Marion,E101,Coroner,,,Under Votes,356,91,257,6,2
+Marion,E101,Coroner,,,Over Votes,0,0,0,0,0
+Marion,E101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Marion,E101,County Surveyor,,,Under Votes,1342,381,923,32,6
+Marion,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Marion,E101,Magistrate,,REP,Larry SMITH,473,107,358,6,2
+Marion,E101,Magistrate,,DEM,Craig Allen BISHOP,880,274,576,26,4
+Marion,E101,Magistrate,,,Under Votes,19,7,12,0,0
+Marion,E101,Magistrate,,,Over Votes,1,0,1,0,0
+Marion,E101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Marion,E101,Constable,,,Under Votes,1329,381,910,32,6
+Marion,E101,Constable,,,Over Votes,0,0,0,0,0
+Marion,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,716,203,495,16,2
+Marion,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,655,183,452,16,4
+Marion,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Marion,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Greg LAY,704,200,487,15,2
+Marion,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Under Votes,666,186,459,17,4
+Marion,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Over Votes,0,0,0,0,0
+Marion,E101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,768,215,535,16,2
+Marion,E101,"District Judge, 11th Judicial District",1,,Under Votes,597,169,408,16,4
+Marion,E101,"District Judge, 11th Judicial District",1,,Over Votes,4,1,3,0,0
+Marion,E101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",786,210,557,17,2
+Marion,E101,"District Judge, 11th Judicial District",2,,Under Votes,584,176,389,15,4
+Marion,E101,"District Judge, 11th Judicial District",2,,Over Votes,1,0,1,0,0
+Marion,E101,Member Board OF Education 3rd Educational District,,,Terry MILLS,917,270,626,19,2
+Marion,E101,Member Board OF Education 3rd Educational District,,,Under Votes,450,116,317,13,4
+Marion,E101,Member Board OF Education 3rd Educational District,,,Over Votes,1,1,0,0,0
+Marion,E101,Mayor City OF Lebanon,,,Patricia G. TURNER,27,9,18,0,0
+Marion,E101,Mayor City OF Lebanon,,,Jasmine L. HARDIN,122,60,61,1,0
+Marion,E101,Mayor City OF Lebanon,,,Under Votes,22,8,12,2,0
+Marion,E101,Mayor City OF Lebanon,,,Over Votes,1,0,1,0,0
+Marion,E101,City Council City OF Lebanon,,,John R. MATTINGLY,88,41,46,1,0
+Marion,E101,City Council City OF Lebanon,,,Kate PALAGI,84,38,45,1,0
+Marion,E101,City Council City OF Lebanon,,,Scott LAWSON,57,21,36,0,0
+Marion,E101,City Council City OF Lebanon,,,James F. SPRAGENS,80,37,43,0,0
+Marion,E101,City Council City OF Lebanon,,,"Elmer ""Joey"" GEORGE",100,45,54,1,0
+Marion,E101,City Council City OF Lebanon,,,Ricky MATTINGLY,54,19,35,0,0
+Marion,E101,City Council City OF Lebanon,,,Jonathan R. SPALDING,70,32,37,1,0
+Marion,E101,City Council City OF Lebanon,,,Trina Clark MARTIN,74,37,36,1,0
+Marion,E101,City Council City OF Lebanon,,,Under Votes,371,170,189,12,0
+Marion,E101,City Council City OF Lebanon,,,Over Votes,1,0,1,0,0
+Marion,H101,Straight Party,,REP,Republican Party,263,39,222,1,1
+Marion,H101,Straight Party,,DEM,Democratic Party,250,63,163,24,0
+Marion,H101,Straight Party,,KY,Kentucky Party,11,0,11,0,0
+Marion,H101,Straight Party,,,Under Votes,844,154,644,41,5
+Marion,H101,Straight Party,,,Over Votes,1,0,1,0,0
+Marion,H101,U.S. Senate,,REP,Andy BARR,825,128,676,17,4
+Marion,H101,U.S. Senate,,DEM,Charles BOOKER,473,116,307,48,2
+Marion,H101,U.S. Senate,,KY,Christopher CAMPBELL,49,7,41,1,0
+Marion,H101,U.S. Senate,,,Under Votes,21,5,16,0,0
+Marion,H101,U.S. Senate,,,Over Votes,1,0,1,0,0
+Marion,H101,Ballots Cast,,,,1369,,,,
+Marion,H101,U.S. House,1,REP,James R. COMER,866,134,708,18,6
+Marion,H101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",460,112,300,48,0
+Marion,H101,U.S. House,1,,Under Votes,43,10,33,0,0
+Marion,H101,U.S. House,1,,Over Votes,0,0,0,0,0
+Marion,H101,State Senate,14,REP,Ben MUDD,890,141,721,22,6
+Marion,H101,State Senate,14,DEM,Carrie Gribbins TRUITT,468,115,310,43,0
+Marion,H101,State Senate,14,,Under Votes,11,0,10,1,0
+Marion,H101,State Senate,14,,Over Votes,0,0,0,0,0
+Marion,H101,State Representative,51,REP,"Michael ""Sarge"" POLLOCK",904,146,723,29,6
+Marion,H101,State Representative,51,,Under Votes,447,105,306,36,0
+Marion,H101,State Representative,51,,Over Votes,0,0,0,0,0
+Marion,H101,Property Valuation Administrator,,DEM,"Terry ""CATFISH"" RAKES",978,193,722,57,6
+Marion,H101,Property Valuation Administrator,,,Under Votes,375,61,305,9,0
+Marion,H101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Marion,H101,County Judge/Executive,,REP,Joe STRONG,459,67,384,8,0
+Marion,H101,County Judge/Executive,,DEM,David DAUGHERTY,884,183,637,58,6
+Marion,H101,County Judge/Executive,,,Under Votes,23,6,17,0,0
+Marion,H101,County Judge/Executive,,,Over Votes,2,0,2,0,0
+Marion,H101,County Attorney,,DEM,Lisa Kay NALLY-MARTIN,939,189,689,58,3
+Marion,H101,County Attorney,,,Under Votes,417,67,340,7,3
+Marion,H101,County Attorney,,,Over Votes,0,0,0,0,0
+Marion,H101,County Clerk,,DEM,Chad G. MATTINGLY,1032,203,762,61,6
+Marion,H101,County Clerk,,,Under Votes,329,52,272,5,0
+Marion,H101,County Clerk,,,Over Votes,0,0,0,0,0
+Marion,H101,Sheriff,,DEM,Jeff CALDWELL,973,194,716,58,5
+Marion,H101,Sheriff,,,Under Votes,379,61,311,6,1
+Marion,H101,Sheriff,,,Over Votes,0,0,0,0,0
+Marion,H101,Jailer,,REP,Adam Bradley GORDON,483,85,392,5,1
+Marion,H101,Jailer,,DEM,Tina Wright HUNTSBERGER,867,170,631,61,5
+Marion,H101,Jailer,,,Under Votes,18,1,17,0,0
+Marion,H101,Jailer,,,Over Votes,1,0,1,0,0
+Marion,H101,Coroner,,DEM,R. Alan MATTINGLY,1038,199,775,60,4
+Marion,H101,Coroner,,,Under Votes,327,56,263,6,2
+Marion,H101,Coroner,,,Over Votes,0,0,0,0,0
+Marion,H101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Marion,H101,County Surveyor,,,Under Votes,1333,251,1010,66,6
+Marion,H101,County Surveyor,,,Over Votes,0,0,0,0,0
+Marion,H101,Magistrate,,DEM,Jackie FOGLE,989,194,732,58,5
+Marion,H101,Magistrate,,,Under Votes,373,61,303,8,1
+Marion,H101,Magistrate,,,Over Votes,0,0,0,0,0
+Marion,H101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Marion,H101,Constable,,,Under Votes,1329,249,1010,64,6
+Marion,H101,Constable,,,Over Votes,0,0,0,0,0
+Marion,H101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,662,129,490,39,4
+Marion,H101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,701,125,547,27,2
+Marion,H101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Marion,H101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Greg LAY,638,122,477,36,3
+Marion,H101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Under Votes,725,132,560,30,3
+Marion,H101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division,2,,Over Votes,0,0,0,0,0
+Marion,H101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,701,140,519,38,4
+Marion,H101,"District Judge, 11th Judicial District",1,,Under Votes,662,115,517,28,2
+Marion,H101,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Marion,H101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",685,134,512,35,4
+Marion,H101,"District Judge, 11th Judicial District",2,,Under Votes,680,120,527,31,2
+Marion,H101,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Marion,H101,Mayor City OF Loretto,,,Sammy MEDLEY,190,28,157,5,0
+Marion,H101,Mayor City OF Loretto,,,Under Votes,63,7,51,5,0
+Marion,H101,Mayor City OF Loretto,,,Over Votes,0,0,0,0,0
+Marion,H101,City Commissioners City OF Loretto,,,Scott SMITH,152,22,124,6,0
+Marion,H101,City Commissioners City OF Loretto,,,Josh BALLARD,173,26,142,5,0
+Marion,H101,City Commissioners City OF Loretto,,,Diane L. MATTINGLY,125,16,104,5,0
+Marion,H101,City Commissioners City OF Loretto,,,Eddie SMITH,138,23,109,6,0
+Marion,H101,City Commissioners City OF Loretto,,,Under Votes,409,56,335,18,0
+Marion,H101,City Commissioners City OF Loretto,,,Over Votes,3,0,3,0,0

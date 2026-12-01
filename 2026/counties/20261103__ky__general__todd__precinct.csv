@@ -1,0 +1,800 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Todd,A101,Straight Party,,REP,Republican Party,75,12,62,0,1
+Todd,A101,Straight Party,,DEM,Democratic Party,18,6,12,0,0
+Todd,A101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Todd,A101,Straight Party,,,Under Votes,142,26,113,2,1
+Todd,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,A101,U.S. Senate,,REP,Andy BARR,175,27,145,1,2
+Todd,A101,U.S. Senate,,DEM,Charles BOOKER,43,11,31,1,0
+Todd,A101,U.S. Senate,,KY,Christopher CAMPBELL,7,3,4,0,0
+Todd,A101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,A101,U.S. Senate,,,Under Votes,12,3,9,0,0
+Todd,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,A101,Ballots Cast,,,,237,,,,
+Todd,A101,U.S. House,1,REP,James R. COMER,183,29,151,1,2
+Todd,A101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",42,12,29,1,0
+Todd,A101,U.S. House,1,,Under Votes,11,3,8,0,0
+Todd,A101,U.S. House,1,,Over Votes,1,0,1,0,0
+Todd,A101,State Senate,32,REP,Mike WILSON,187,33,152,0,2
+Todd,A101,State Senate,32,,Under Votes,50,11,37,2,0
+Todd,A101,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,A101,State Representative,16,REP,Jason PETRIE,192,33,157,0,2
+Todd,A101,State Representative,16,,Under Votes,45,11,32,2,0
+Todd,A101,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,A101,Property Valuation Administrator,,DEM,Perry STOKES,142,32,108,1,1
+Todd,A101,Property Valuation Administrator,,,Under Votes,95,12,81,1,1
+Todd,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,A101,County Judge/Executive,,REP,Todd MANSFIELD,198,33,162,1,2
+Todd,A101,County Judge/Executive,,,Under Votes,39,11,27,1,0
+Todd,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,A101,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,139,29,108,1,1
+Todd,A101,County Attorney,,,Under Votes,98,15,81,1,1
+Todd,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,A101,County Clerk,,REP,Amanda Ricchuite FOWLER,198,34,161,1,2
+Todd,A101,County Clerk,,,Under Votes,39,10,28,1,0
+Todd,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,A101,Sheriff,,REP,Patrick TURNER,193,34,156,1,2
+Todd,A101,Sheriff,,,Under Votes,44,10,33,1,0
+Todd,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,A101,Jailer,,REP,Jeff PENICK,193,32,159,0,2
+Todd,A101,Jailer,,,Under Votes,44,12,30,2,0
+Todd,A101,Jailer,,,Over Votes,0,0,0,0,0
+Todd,A101,Coroner,,REP,Timothy T. WELLS,196,33,161,0,2
+Todd,A101,Coroner,,,Under Votes,41,11,28,2,0
+Todd,A101,Coroner,,,Over Votes,0,0,0,0,0
+Todd,A101,County Surveyor,,,Under Votes,237,44,189,2,2
+Todd,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,A101,Magistrate,,REP,Jack GANT,134,21,111,1,1
+Todd,A101,Magistrate,,DEM,Alfred BLAKE,80,14,64,1,1
+Todd,A101,Magistrate,,IND,Michael CASE,22,9,13,0,0
+Todd,A101,Magistrate,,,Under Votes,1,0,1,0,0
+Todd,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,A101,Constable,,,Kathy J. Morgan (W),0,0,0,0,0
+Todd,A101,Constable,,,Under Votes,237,44,189,2,2
+Todd,A101,Constable,,,Over Votes,0,0,0,0,0
+Todd,A101,District Judge 7th Judicial District,,,Ken WILLIAMS,122,25,97,0,0
+Todd,A101,District Judge 7th Judicial District,,,Under Votes,115,19,92,2,2
+Todd,A101,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,A101,Member Board OF Education 1st Educational District,,,Andrea Howard JONES,133,26,106,1,0
+Todd,A101,Member Board OF Education 1st Educational District,,,Under Votes,104,18,83,1,2
+Todd,A101,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Todd,A102,Straight Party,,REP,Republican Party,77,17,58,0,2
+Todd,A102,Straight Party,,DEM,Democratic Party,32,6,21,5,0
+Todd,A102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Todd,A102,Straight Party,,,Under Votes,123,15,101,4,3
+Todd,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,A102,U.S. Senate,,REP,Andy BARR,168,26,135,2,5
+Todd,A102,U.S. Senate,,DEM,Charles BOOKER,52,12,33,7,0
+Todd,A102,U.S. Senate,,KY,Christopher CAMPBELL,9,0,9,0,0
+Todd,A102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,A102,U.S. Senate,,,Under Votes,4,0,4,0,0
+Todd,A102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,A102,Ballots Cast,,,,233,,,,
+Todd,A102,U.S. House,1,REP,James R. COMER,172,26,139,2,5
+Todd,A102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",53,12,34,7,0
+Todd,A102,U.S. House,1,,Under Votes,8,0,8,0,0
+Todd,A102,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,A102,State Senate,32,REP,Mike WILSON,191,32,152,3,4
+Todd,A102,State Senate,32,,Under Votes,42,6,29,6,1
+Todd,A102,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,A102,State Representative,16,REP,Jason PETRIE,199,33,159,2,5
+Todd,A102,State Representative,16,,Under Votes,34,5,22,7,0
+Todd,A102,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,A102,Property Valuation Administrator,,DEM,Perry STOKES,151,27,112,9,3
+Todd,A102,Property Valuation Administrator,,,Under Votes,82,11,69,0,2
+Todd,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,A102,County Judge/Executive,,REP,Todd MANSFIELD,200,35,158,2,5
+Todd,A102,County Judge/Executive,,,Under Votes,33,3,23,7,0
+Todd,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,A102,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,148,28,108,9,3
+Todd,A102,County Attorney,,,Under Votes,85,10,73,0,2
+Todd,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,A102,County Clerk,,REP,Amanda Ricchuite FOWLER,198,35,156,2,5
+Todd,A102,County Clerk,,,Under Votes,35,3,25,7,0
+Todd,A102,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,A102,Sheriff,,REP,Patrick TURNER,196,34,155,2,5
+Todd,A102,Sheriff,,,Under Votes,37,4,26,7,0
+Todd,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,A102,Jailer,,REP,Jeff PENICK,198,34,157,2,5
+Todd,A102,Jailer,,,Under Votes,35,4,24,7,0
+Todd,A102,Jailer,,,Over Votes,0,0,0,0,0
+Todd,A102,Coroner,,REP,Timothy T. WELLS,199,34,157,3,5
+Todd,A102,Coroner,,,Under Votes,34,4,24,6,0
+Todd,A102,Coroner,,,Over Votes,0,0,0,0,0
+Todd,A102,County Surveyor,,,Under Votes,233,38,181,9,5
+Todd,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,A102,Magistrate,,REP,Jack GANT,133,15,116,1,1
+Todd,A102,Magistrate,,DEM,Alfred BLAKE,54,11,33,7,3
+Todd,A102,Magistrate,,IND,Michael CASE,45,12,31,1,1
+Todd,A102,Magistrate,,,Under Votes,1,0,1,0,0
+Todd,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,A102,Constable,,,Kathy J. Morgan (W),0,0,0,0,0
+Todd,A102,Constable,,,Under Votes,233,38,181,9,5
+Todd,A102,Constable,,,Over Votes,0,0,0,0,0
+Todd,A102,District Judge 7th Judicial District,,,Ken WILLIAMS,137,22,108,4,3
+Todd,A102,District Judge 7th Judicial District,,,Under Votes,96,16,73,5,2
+Todd,A102,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,A102,Member Board OF Education 1st Educational District,,,Andrea Howard JONES,142,24,111,4,3
+Todd,A102,Member Board OF Education 1st Educational District,,,Under Votes,91,14,70,5,2
+Todd,A102,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Todd,A102,Mayor City OF Elkton,,,Arthur GREEN,54,9,41,4,0
+Todd,A102,Mayor City OF Elkton,,,Under Votes,18,3,14,1,0
+Todd,A102,Mayor City OF Elkton,,,Over Votes,0,0,0,0,0
+Todd,A102,City Council City OF Elkton,,,"Lefa ""Big John"" MULLINS",34,4,28,2,0
+Todd,A102,City Council City OF Elkton,,,Frank McREYNOLDS,38,5,29,4,0
+Todd,A102,City Council City OF Elkton,,,Wade GRIFFIN,32,4,26,2,0
+Todd,A102,City Council City OF Elkton,,,Harold RAGER,33,4,27,2,0
+Todd,A102,City Council City OF Elkton,,,Danny O. LASTER,37,4,29,4,0
+Todd,A102,City Council City OF Elkton,,,George ORR,53,7,42,4,0
+Todd,A102,City Council City OF Elkton,,,Under Votes,205,44,149,12,0
+Todd,A102,City Council City OF Elkton,,,Over Votes,0,0,0,0,0
+Todd,A103,Straight Party,,REP,Republican Party,68,10,58,0,0
+Todd,A103,Straight Party,,DEM,Democratic Party,12,1,11,0,0
+Todd,A103,Straight Party,,KY,Kentucky Party,2,1,1,0,0
+Todd,A103,Straight Party,,,Under Votes,95,21,72,2,0
+Todd,A103,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,A103,U.S. Senate,,REP,Andy BARR,143,28,113,2,0
+Todd,A103,U.S. Senate,,DEM,Charles BOOKER,31,5,26,0,0
+Todd,A103,U.S. Senate,,KY,Christopher CAMPBELL,2,0,2,0,0
+Todd,A103,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,A103,U.S. Senate,,,Under Votes,1,0,1,0,0
+Todd,A103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,A103,Ballots Cast,,,,177,,,,
+Todd,A103,U.S. House,1,REP,James R. COMER,144,27,115,2,0
+Todd,A103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",32,6,26,0,0
+Todd,A103,U.S. House,1,,Under Votes,1,0,1,0,0
+Todd,A103,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,A103,State Senate,32,REP,Mike WILSON,141,29,110,2,0
+Todd,A103,State Senate,32,,Under Votes,36,4,32,0,0
+Todd,A103,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,A103,State Representative,16,REP,Jason PETRIE,146,32,112,2,0
+Todd,A103,State Representative,16,,Under Votes,31,1,30,0,0
+Todd,A103,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,A103,Property Valuation Administrator,,DEM,Perry STOKES,96,21,73,2,0
+Todd,A103,Property Valuation Administrator,,,Under Votes,81,12,69,0,0
+Todd,A103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,A103,County Judge/Executive,,REP,Todd MANSFIELD,147,32,113,2,0
+Todd,A103,County Judge/Executive,,,Under Votes,30,1,29,0,0
+Todd,A103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,A103,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,88,20,66,2,0
+Todd,A103,County Attorney,,,Under Votes,89,13,76,0,0
+Todd,A103,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,A103,County Clerk,,REP,Amanda Ricchuite FOWLER,147,32,113,2,0
+Todd,A103,County Clerk,,,Under Votes,30,1,29,0,0
+Todd,A103,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,A103,Sheriff,,REP,Patrick TURNER,142,31,109,2,0
+Todd,A103,Sheriff,,,Under Votes,35,2,33,0,0
+Todd,A103,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,A103,Jailer,,REP,Jeff PENICK,139,30,107,2,0
+Todd,A103,Jailer,,,Under Votes,38,3,35,0,0
+Todd,A103,Jailer,,,Over Votes,0,0,0,0,0
+Todd,A103,Coroner,,REP,Timothy T. WELLS,142,31,109,2,0
+Todd,A103,Coroner,,,Under Votes,35,2,33,0,0
+Todd,A103,Coroner,,,Over Votes,0,0,0,0,0
+Todd,A103,County Surveyor,,,Under Votes,177,33,142,2,0
+Todd,A103,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,A103,Magistrate,,REP,Jack GANT,88,14,74,0,0
+Todd,A103,Magistrate,,DEM,Alfred BLAKE,43,7,34,2,0
+Todd,A103,Magistrate,,IND,Michael CASE,45,12,33,0,0
+Todd,A103,Magistrate,,,Under Votes,1,0,1,0,0
+Todd,A103,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,A103,Constable,,,Kathy J. Morgan (W),0,0,0,0,0
+Todd,A103,Constable,,,Under Votes,177,33,142,2,0
+Todd,A103,Constable,,,Over Votes,0,0,0,0,0
+Todd,A103,District Judge 7th Judicial District,,,Ken WILLIAMS,79,21,56,2,0
+Todd,A103,District Judge 7th Judicial District,,,Under Votes,98,12,86,0,0
+Todd,A103,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,A103,Member Board OF Education 1st Educational District,,,Andrea Howard JONES,87,22,63,2,0
+Todd,A103,Member Board OF Education 1st Educational District,,,Under Votes,90,11,79,0,0
+Todd,A103,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Todd,B101,Straight Party,,REP,Republican Party,120,9,111,0,0
+Todd,B101,Straight Party,,DEM,Democratic Party,14,4,10,0,0
+Todd,B101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Todd,B101,Straight Party,,,Under Votes,125,9,115,1,0
+Todd,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,B101,U.S. Senate,,REP,Andy BARR,217,17,199,1,0
+Todd,B101,U.S. Senate,,DEM,Charles BOOKER,31,5,26,0,0
+Todd,B101,U.S. Senate,,KY,Christopher CAMPBELL,10,0,10,0,0
+Todd,B101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,B101,U.S. Senate,,,Under Votes,3,0,3,0,0
+Todd,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,B101,Ballots Cast,,,,261,,,,
+Todd,B101,U.S. House,1,REP,James R. COMER,220,16,203,1,0
+Todd,B101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",36,6,30,0,0
+Todd,B101,U.S. House,1,,Under Votes,5,0,5,0,0
+Todd,B101,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,B101,State Senate,32,REP,Mike WILSON,230,17,212,1,0
+Todd,B101,State Senate,32,,Under Votes,31,5,26,0,0
+Todd,B101,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,B101,State Representative,16,REP,Jason PETRIE,234,17,216,1,0
+Todd,B101,State Representative,16,,Under Votes,27,5,22,0,0
+Todd,B101,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,B101,Property Valuation Administrator,,DEM,Perry STOKES,137,12,124,1,0
+Todd,B101,Property Valuation Administrator,,,Under Votes,124,10,114,0,0
+Todd,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,B101,County Judge/Executive,,REP,Todd MANSFIELD,229,15,213,1,0
+Todd,B101,County Judge/Executive,,,Under Votes,32,7,25,0,0
+Todd,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,B101,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,127,9,117,1,0
+Todd,B101,County Attorney,,,Under Votes,134,13,121,0,0
+Todd,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,B101,County Clerk,,REP,Amanda Ricchuite FOWLER,235,16,218,1,0
+Todd,B101,County Clerk,,,Under Votes,26,6,20,0,0
+Todd,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,B101,Sheriff,,REP,Patrick TURNER,231,17,213,1,0
+Todd,B101,Sheriff,,,Under Votes,30,5,25,0,0
+Todd,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,B101,Jailer,,REP,Jeff PENICK,226,15,210,1,0
+Todd,B101,Jailer,,,Under Votes,35,7,28,0,0
+Todd,B101,Jailer,,,Over Votes,0,0,0,0,0
+Todd,B101,Coroner,,REP,Timothy T. WELLS,232,17,214,1,0
+Todd,B101,Coroner,,,Under Votes,29,5,24,0,0
+Todd,B101,Coroner,,,Over Votes,0,0,0,0,0
+Todd,B101,County Surveyor,,,Under Votes,261,22,238,1,0
+Todd,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,B101,Magistrate,,REP,Brad FORTNER,232,15,216,1,0
+Todd,B101,Magistrate,,,Under Votes,29,7,22,0,0
+Todd,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,B101,Constable,,,Charles Paul Gibner (W),0,0,0,0,0
+Todd,B101,Constable,,,Under Votes,261,22,238,1,0
+Todd,B101,Constable,,,Over Votes,0,0,0,0,0
+Todd,B101,District Judge 7th Judicial District,,,Ken WILLIAMS,135,7,127,1,0
+Todd,B101,District Judge 7th Judicial District,,,Under Votes,126,15,111,0,0
+Todd,B101,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,B102,Straight Party,,REP,Republican Party,87,5,82,0,0
+Todd,B102,Straight Party,,DEM,Democratic Party,17,1,16,0,0
+Todd,B102,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Todd,B102,Straight Party,,,Under Votes,104,10,93,1,0
+Todd,B102,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,B102,U.S. Senate,,REP,Andy BARR,166,13,153,0,0
+Todd,B102,U.S. Senate,,DEM,Charles BOOKER,36,3,32,1,0
+Todd,B102,U.S. Senate,,KY,Christopher CAMPBELL,6,0,6,0,0
+Todd,B102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,B102,U.S. Senate,,,Under Votes,0,0,0,0,0
+Todd,B102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,B102,Ballots Cast,,,,208,,,,
+Todd,B102,U.S. House,1,REP,James R. COMER,178,13,165,0,0
+Todd,B102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",30,3,26,1,0
+Todd,B102,U.S. House,1,,Under Votes,0,0,0,0,0
+Todd,B102,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,B102,State Senate,32,REP,Mike WILSON,183,15,168,0,0
+Todd,B102,State Senate,32,,Under Votes,25,1,23,1,0
+Todd,B102,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,B102,State Representative,16,REP,Jason PETRIE,188,15,173,0,0
+Todd,B102,State Representative,16,,Under Votes,20,1,18,1,0
+Todd,B102,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,B102,Property Valuation Administrator,,DEM,Perry STOKES,123,12,110,1,0
+Todd,B102,Property Valuation Administrator,,,Under Votes,85,4,81,0,0
+Todd,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,B102,County Judge/Executive,,REP,Todd MANSFIELD,191,15,176,0,0
+Todd,B102,County Judge/Executive,,,Under Votes,17,1,15,1,0
+Todd,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,B102,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,121,12,108,1,0
+Todd,B102,County Attorney,,,Under Votes,87,4,83,0,0
+Todd,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,B102,County Clerk,,REP,Amanda Ricchuite FOWLER,186,15,171,0,0
+Todd,B102,County Clerk,,,Under Votes,22,1,20,1,0
+Todd,B102,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,B102,Sheriff,,REP,Patrick TURNER,191,15,176,0,0
+Todd,B102,Sheriff,,,Under Votes,17,1,15,1,0
+Todd,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,B102,Jailer,,REP,Jeff PENICK,188,15,173,0,0
+Todd,B102,Jailer,,,Under Votes,20,1,18,1,0
+Todd,B102,Jailer,,,Over Votes,0,0,0,0,0
+Todd,B102,Coroner,,REP,Timothy T. WELLS,188,15,173,0,0
+Todd,B102,Coroner,,,Under Votes,20,1,18,1,0
+Todd,B102,Coroner,,,Over Votes,0,0,0,0,0
+Todd,B102,County Surveyor,,,Under Votes,208,16,191,1,0
+Todd,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,B102,Magistrate,,REP,Brad FORTNER,181,15,166,0,0
+Todd,B102,Magistrate,,,Under Votes,27,1,25,1,0
+Todd,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,B102,Constable,,,Charles Paul Gibner (W),1,1,0,0,0
+Todd,B102,Constable,,,Under Votes,207,15,191,1,0
+Todd,B102,Constable,,,Over Votes,0,0,0,0,0
+Todd,B102,District Judge 7th Judicial District,,,Ken WILLIAMS,103,12,91,0,0
+Todd,B102,District Judge 7th Judicial District,,,Under Votes,105,4,100,1,0
+Todd,B102,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,B103,Straight Party,,REP,Republican Party,30,2,28,0,0
+Todd,B103,Straight Party,,DEM,Democratic Party,8,1,7,0,0
+Todd,B103,Straight Party,,KY,Kentucky Party,1,0,0,1,0
+Todd,B103,Straight Party,,,Under Votes,46,5,41,0,0
+Todd,B103,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,B103,U.S. Senate,,REP,Andy BARR,66,5,61,0,0
+Todd,B103,U.S. Senate,,DEM,Charles BOOKER,19,3,15,1,0
+Todd,B103,U.S. Senate,,KY,Christopher CAMPBELL,0,0,0,0,0
+Todd,B103,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,B103,U.S. Senate,,,Under Votes,0,0,0,0,0
+Todd,B103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,B103,Ballots Cast,,,,85,,,,
+Todd,B103,U.S. House,1,REP,James R. COMER,62,5,57,0,0
+Todd,B103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",20,3,16,1,0
+Todd,B103,U.S. House,1,,Under Votes,3,0,3,0,0
+Todd,B103,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,B103,State Senate,32,REP,Mike WILSON,72,4,68,0,0
+Todd,B103,State Senate,32,,Under Votes,13,4,8,1,0
+Todd,B103,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,B103,State Representative,16,REP,Jason PETRIE,71,5,66,0,0
+Todd,B103,State Representative,16,,Under Votes,14,3,10,1,0
+Todd,B103,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,B103,Property Valuation Administrator,,DEM,Perry STOKES,52,6,45,1,0
+Todd,B103,Property Valuation Administrator,,,Under Votes,33,2,31,0,0
+Todd,B103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,B103,County Judge/Executive,,REP,Todd MANSFIELD,71,5,66,0,0
+Todd,B103,County Judge/Executive,,,Under Votes,14,3,10,1,0
+Todd,B103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,B103,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,50,6,43,1,0
+Todd,B103,County Attorney,,,Under Votes,35,2,33,0,0
+Todd,B103,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,B103,County Clerk,,REP,Amanda Ricchuite FOWLER,72,5,67,0,0
+Todd,B103,County Clerk,,,Under Votes,13,3,9,1,0
+Todd,B103,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,B103,Sheriff,,REP,Patrick TURNER,73,5,68,0,0
+Todd,B103,Sheriff,,,Under Votes,12,3,8,1,0
+Todd,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,B103,Jailer,,REP,Jeff PENICK,72,4,68,0,0
+Todd,B103,Jailer,,,Under Votes,13,4,8,1,0
+Todd,B103,Jailer,,,Over Votes,0,0,0,0,0
+Todd,B103,Coroner,,REP,Timothy T. WELLS,72,5,67,0,0
+Todd,B103,Coroner,,,Under Votes,13,3,9,1,0
+Todd,B103,Coroner,,,Over Votes,0,0,0,0,0
+Todd,B103,County Surveyor,,,Under Votes,85,8,76,1,0
+Todd,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,B103,Magistrate,,REP,Brad FORTNER,68,4,64,0,0
+Todd,B103,Magistrate,,,Under Votes,17,4,12,1,0
+Todd,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,B103,Constable,,,Charles Paul Gibner (W),0,0,0,0,0
+Todd,B103,Constable,,,Under Votes,85,8,76,1,0
+Todd,B103,Constable,,,Over Votes,0,0,0,0,0
+Todd,B103,District Judge 7th Judicial District,,,Ken WILLIAMS,51,2,49,0,0
+Todd,B103,District Judge 7th Judicial District,,,Under Votes,34,6,27,1,0
+Todd,B103,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,B104,Straight Party,,REP,Republican Party,32,2,30,0,0
+Todd,B104,Straight Party,,DEM,Democratic Party,4,0,4,0,0
+Todd,B104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Todd,B104,Straight Party,,,Under Votes,20,2,18,0,0
+Todd,B104,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,B104,U.S. Senate,,REP,Andy BARR,49,3,46,0,0
+Todd,B104,U.S. Senate,,DEM,Charles BOOKER,6,1,5,0,0
+Todd,B104,U.S. Senate,,KY,Christopher CAMPBELL,1,0,1,0,0
+Todd,B104,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,B104,U.S. Senate,,,Under Votes,0,0,0,0,0
+Todd,B104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,B104,Ballots Cast,,,,56,,,,
+Todd,B104,U.S. House,1,REP,James R. COMER,49,3,46,0,0
+Todd,B104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",7,1,6,0,0
+Todd,B104,U.S. House,1,,Under Votes,0,0,0,0,0
+Todd,B104,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,B104,State Senate,32,REP,Mike WILSON,50,3,47,0,0
+Todd,B104,State Senate,32,,Under Votes,6,1,5,0,0
+Todd,B104,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,B104,State Representative,16,REP,Jason PETRIE,49,3,46,0,0
+Todd,B104,State Representative,16,,Under Votes,7,1,6,0,0
+Todd,B104,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,B104,Property Valuation Administrator,,DEM,Perry STOKES,27,2,25,0,0
+Todd,B104,Property Valuation Administrator,,,Under Votes,29,2,27,0,0
+Todd,B104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,B104,County Judge/Executive,,REP,Todd MANSFIELD,51,4,47,0,0
+Todd,B104,County Judge/Executive,,,Under Votes,5,0,5,0,0
+Todd,B104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,B104,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,26,2,24,0,0
+Todd,B104,County Attorney,,,Under Votes,30,2,28,0,0
+Todd,B104,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,B104,County Clerk,,REP,Amanda Ricchuite FOWLER,49,3,46,0,0
+Todd,B104,County Clerk,,,Under Votes,7,1,6,0,0
+Todd,B104,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,B104,Sheriff,,REP,Patrick TURNER,49,3,46,0,0
+Todd,B104,Sheriff,,,Under Votes,7,1,6,0,0
+Todd,B104,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,B104,Jailer,,REP,Jeff PENICK,48,3,45,0,0
+Todd,B104,Jailer,,,Under Votes,8,1,7,0,0
+Todd,B104,Jailer,,,Over Votes,0,0,0,0,0
+Todd,B104,Coroner,,REP,Timothy T. WELLS,50,4,46,0,0
+Todd,B104,Coroner,,,Under Votes,6,0,6,0,0
+Todd,B104,Coroner,,,Over Votes,0,0,0,0,0
+Todd,B104,County Surveyor,,,Under Votes,56,4,52,0,0
+Todd,B104,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,B104,Magistrate,,REP,Brad FORTNER,49,3,46,0,0
+Todd,B104,Magistrate,,,Under Votes,7,1,6,0,0
+Todd,B104,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,B104,Constable,,,Charles Paul Gibner (W),0,0,0,0,0
+Todd,B104,Constable,,,Under Votes,56,4,52,0,0
+Todd,B104,Constable,,,Over Votes,0,0,0,0,0
+Todd,B104,District Judge 7th Judicial District,,,Ken WILLIAMS,23,1,22,0,0
+Todd,B104,District Judge 7th Judicial District,,,Under Votes,33,3,30,0,0
+Todd,B104,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,C101,Straight Party,,REP,Republican Party,139,34,103,0,2
+Todd,C101,Straight Party,,DEM,Democratic Party,86,20,64,1,1
+Todd,C101,Straight Party,,KY,Kentucky Party,4,0,4,0,0
+Todd,C101,Straight Party,,,Under Votes,205,49,155,1,0
+Todd,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,C101,U.S. Senate,,REP,Andy BARR,281,68,211,0,2
+Todd,C101,U.S. Senate,,DEM,Charles BOOKER,145,33,109,2,1
+Todd,C101,U.S. Senate,,KY,Christopher CAMPBELL,7,2,5,0,0
+Todd,C101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,C101,U.S. Senate,,,Under Votes,1,0,1,0,0
+Todd,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,C101,Ballots Cast,,,,434,,,,
+Todd,C101,U.S. House,1,REP,James R. COMER,278,66,210,0,2
+Todd,C101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",151,36,112,2,1
+Todd,C101,U.S. House,1,,Under Votes,4,1,3,0,0
+Todd,C101,U.S. House,1,,Over Votes,1,0,1,0,0
+Todd,C101,State Senate,32,REP,Mike WILSON,323,72,248,1,2
+Todd,C101,State Senate,32,,Under Votes,111,31,78,1,1
+Todd,C101,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,C101,State Representative,16,REP,Jason PETRIE,332,73,256,1,2
+Todd,C101,State Representative,16,,Under Votes,102,30,70,1,1
+Todd,C101,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,C101,Property Valuation Administrator,,DEM,Perry STOKES,286,64,219,2,1
+Todd,C101,Property Valuation Administrator,,,Under Votes,148,39,107,0,2
+Todd,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,C101,County Judge/Executive,,REP,Todd MANSFIELD,352,80,269,1,2
+Todd,C101,County Judge/Executive,,,Under Votes,82,23,57,1,1
+Todd,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,C101,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,278,62,213,2,1
+Todd,C101,County Attorney,,,Under Votes,156,41,113,0,2
+Todd,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,C101,County Clerk,,REP,Amanda Ricchuite FOWLER,343,79,261,1,2
+Todd,C101,County Clerk,,,Under Votes,91,24,65,1,1
+Todd,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,C101,Sheriff,,REP,Patrick TURNER,337,78,256,1,2
+Todd,C101,Sheriff,,,Under Votes,97,25,70,1,1
+Todd,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,C101,Jailer,,REP,Jeff PENICK,328,76,249,1,2
+Todd,C101,Jailer,,,Under Votes,106,27,77,1,1
+Todd,C101,Jailer,,,Over Votes,0,0,0,0,0
+Todd,C101,Coroner,,REP,Timothy T. WELLS,333,75,255,1,2
+Todd,C101,Coroner,,,Under Votes,101,28,71,1,1
+Todd,C101,Coroner,,,Over Votes,0,0,0,0,0
+Todd,C101,County Surveyor,,,Under Votes,434,103,326,2,3
+Todd,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,C101,Magistrate,,REP,Brent BROOKSHIRE,324,70,251,1,2
+Todd,C101,Magistrate,,,Under Votes,110,33,75,1,1
+Todd,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,C101,Constable,,,Frank Amaro (W),0,0,0,0,0
+Todd,C101,Constable,,,Under Votes,434,103,326,2,3
+Todd,C101,Constable,,,Over Votes,0,0,0,0,0
+Todd,C101,District Judge 7th Judicial District,,,Ken WILLIAMS,230,43,184,1,2
+Todd,C101,District Judge 7th Judicial District,,,Under Votes,204,60,142,1,1
+Todd,C101,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,C101,Mayor City OF Elkton,,,Arthur GREEN,194,40,151,2,1
+Todd,C101,Mayor City OF Elkton,,,Under Votes,84,22,60,0,2
+Todd,C101,Mayor City OF Elkton,,,Over Votes,0,0,0,0,0
+Todd,C101,City Council City OF Elkton,,,"Lefa ""Big John"" MULLINS",145,27,115,2,1
+Todd,C101,City Council City OF Elkton,,,Frank McREYNOLDS,153,33,116,2,2
+Todd,C101,City Council City OF Elkton,,,Wade GRIFFIN,139,29,108,2,0
+Todd,C101,City Council City OF Elkton,,,Harold RAGER,156,37,115,2,2
+Todd,C101,City Council City OF Elkton,,,Danny O. LASTER,158,35,120,2,1
+Todd,C101,City Council City OF Elkton,,,George ORR,199,52,143,2,2
+Todd,C101,City Council City OF Elkton,,,Under Votes,718,159,549,0,10
+Todd,C101,City Council City OF Elkton,,,Over Votes,0,0,0,0,0
+Todd,C102,Straight Party,,REP,Republican Party,102,7,94,1,0
+Todd,C102,Straight Party,,DEM,Democratic Party,48,3,45,0,0
+Todd,C102,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Todd,C102,Straight Party,,,Under Votes,140,8,131,1,0
+Todd,C102,Straight Party,,,Over Votes,1,0,1,0,0
+Todd,C102,U.S. Senate,,REP,Andy BARR,204,11,192,1,0
+Todd,C102,U.S. Senate,,DEM,Charles BOOKER,85,7,77,1,0
+Todd,C102,U.S. Senate,,KY,Christopher CAMPBELL,3,0,3,0,0
+Todd,C102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,C102,U.S. Senate,,,Under Votes,1,0,1,0,0
+Todd,C102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,C102,Ballots Cast,,,,293,,,,
+Todd,C102,U.S. House,1,REP,James R. COMER,203,11,191,1,0
+Todd,C102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",89,7,81,1,0
+Todd,C102,U.S. House,1,,Under Votes,1,0,1,0,0
+Todd,C102,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,C102,State Senate,32,REP,Mike WILSON,234,12,220,2,0
+Todd,C102,State Senate,32,,Under Votes,59,6,53,0,0
+Todd,C102,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,C102,State Representative,16,REP,Jason PETRIE,236,12,222,2,0
+Todd,C102,State Representative,16,,Under Votes,57,6,51,0,0
+Todd,C102,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,C102,Property Valuation Administrator,,DEM,Perry STOKES,184,11,172,1,0
+Todd,C102,Property Valuation Administrator,,,Under Votes,108,7,100,1,0
+Todd,C102,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Todd,C102,County Judge/Executive,,REP,Todd MANSFIELD,243,14,227,2,0
+Todd,C102,County Judge/Executive,,,Under Votes,50,4,46,0,0
+Todd,C102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,C102,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,181,11,169,1,0
+Todd,C102,County Attorney,,,Under Votes,112,7,104,1,0
+Todd,C102,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,C102,County Clerk,,REP,Amanda Ricchuite FOWLER,239,13,224,2,0
+Todd,C102,County Clerk,,,Under Votes,54,5,49,0,0
+Todd,C102,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,C102,Sheriff,,REP,Patrick TURNER,241,14,225,2,0
+Todd,C102,Sheriff,,,Under Votes,52,4,48,0,0
+Todd,C102,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,C102,Jailer,,REP,Jeff PENICK,232,14,216,2,0
+Todd,C102,Jailer,,,Under Votes,61,4,57,0,0
+Todd,C102,Jailer,,,Over Votes,0,0,0,0,0
+Todd,C102,Coroner,,REP,Timothy T. WELLS,234,14,218,2,0
+Todd,C102,Coroner,,,Under Votes,59,4,55,0,0
+Todd,C102,Coroner,,,Over Votes,0,0,0,0,0
+Todd,C102,County Surveyor,,,Under Votes,293,18,273,2,0
+Todd,C102,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,C102,Magistrate,,REP,Brent BROOKSHIRE,230,14,214,2,0
+Todd,C102,Magistrate,,,Under Votes,63,4,59,0,0
+Todd,C102,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,C102,Constable,,,Frank Amaro (W),4,0,4,0,0
+Todd,C102,Constable,,,Under Votes,289,18,269,2,0
+Todd,C102,Constable,,,Over Votes,0,0,0,0,0
+Todd,C102,District Judge 7th Judicial District,,,Ken WILLIAMS,163,7,154,2,0
+Todd,C102,District Judge 7th Judicial District,,,Under Votes,130,11,119,0,0
+Todd,C102,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,C102,Mayor City OF Trenton,,,Shelley Cole HALEY,95,6,89,0,0
+Todd,C102,Mayor City OF Trenton,,,Under Votes,26,2,23,1,0
+Todd,C102,Mayor City OF Trenton,,,Over Votes,0,0,0,0,0
+Todd,C102,City Commissioners City OF Trenton,,,Martha Jo RAY,70,3,67,0,0
+Todd,C102,City Commissioners City OF Trenton,,,Joyce EDWARDS,69,3,66,0,0
+Todd,C102,City Commissioners City OF Trenton,,,Tim KULESZA,72,3,68,1,0
+Todd,C102,City Commissioners City OF Trenton,,,Chuck SADLER,85,5,79,1,0
+Todd,C102,City Commissioners City OF Trenton,,,Under Votes,184,18,164,2,0
+Todd,C102,City Commissioners City OF Trenton,,,Over Votes,1,0,1,0,0
+Todd,D101,Straight Party,,REP,Republican Party,24,4,20,0,0
+Todd,D101,Straight Party,,DEM,Democratic Party,26,2,24,0,0
+Todd,D101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Todd,D101,Straight Party,,,Under Votes,56,17,37,2,0
+Todd,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,D101,U.S. Senate,,REP,Andy BARR,55,15,39,1,0
+Todd,D101,U.S. Senate,,DEM,Charles BOOKER,42,7,34,1,0
+Todd,D101,U.S. Senate,,KY,Christopher CAMPBELL,7,1,6,0,0
+Todd,D101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,D101,U.S. Senate,,,Under Votes,2,0,2,0,0
+Todd,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,D101,Ballots Cast,,,,106,,,,
+Todd,D101,U.S. House,1,REP,James R. COMER,59,16,41,2,0
+Todd,D101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",43,7,36,0,0
+Todd,D101,U.S. House,1,,Under Votes,4,0,4,0,0
+Todd,D101,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,D101,State Senate,32,REP,Mike WILSON,71,16,53,2,0
+Todd,D101,State Senate,32,,Under Votes,34,7,27,0,0
+Todd,D101,State Senate,32,,Over Votes,1,0,1,0,0
+Todd,D101,State Representative,16,REP,Jason PETRIE,76,17,57,2,0
+Todd,D101,State Representative,16,,Under Votes,30,6,24,0,0
+Todd,D101,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,D101,Property Valuation Administrator,,DEM,Perry STOKES,78,18,58,2,0
+Todd,D101,Property Valuation Administrator,,,Under Votes,28,5,23,0,0
+Todd,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,D101,County Judge/Executive,,REP,Todd MANSFIELD,75,18,55,2,0
+Todd,D101,County Judge/Executive,,,Under Votes,31,5,26,0,0
+Todd,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,D101,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,78,18,58,2,0
+Todd,D101,County Attorney,,,Under Votes,28,5,23,0,0
+Todd,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,D101,County Clerk,,REP,Amanda Ricchuite FOWLER,78,17,59,2,0
+Todd,D101,County Clerk,,,Under Votes,28,6,22,0,0
+Todd,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,D101,Sheriff,,REP,Patrick TURNER,75,16,57,2,0
+Todd,D101,Sheriff,,,Under Votes,31,7,24,0,0
+Todd,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,D101,Jailer,,REP,Jeff PENICK,76,16,58,2,0
+Todd,D101,Jailer,,,Under Votes,30,7,23,0,0
+Todd,D101,Jailer,,,Over Votes,0,0,0,0,0
+Todd,D101,Coroner,,REP,Timothy T. WELLS,75,16,57,2,0
+Todd,D101,Coroner,,,Under Votes,31,7,24,0,0
+Todd,D101,Coroner,,,Over Votes,0,0,0,0,0
+Todd,D101,County Surveyor,,,Under Votes,106,23,81,2,0
+Todd,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,D101,Magistrate,,REP,"Henry ""Boogie"" OLIVER II.",62,11,49,2,0
+Todd,D101,Magistrate,,DEM,"Cynthia ""Cindy"" McKINNEY",44,12,32,0,0
+Todd,D101,Magistrate,,,Under Votes,0,0,0,0,0
+Todd,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,D101,Constable,,,Under Votes,106,23,81,2,0
+Todd,D101,Constable,,,Over Votes,0,0,0,0,0
+Todd,D101,District Judge 7th Judicial District,,,Ken WILLIAMS,52,12,38,2,0
+Todd,D101,District Judge 7th Judicial District,,,Under Votes,54,11,43,0,0
+Todd,D101,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,D102,Straight Party,,REP,Republican Party,192,54,134,2,2
+Todd,D102,Straight Party,,DEM,Democratic Party,87,33,52,2,0
+Todd,D102,Straight Party,,KY,Kentucky Party,8,1,6,0,1
+Todd,D102,Straight Party,,,Under Votes,325,99,216,6,4
+Todd,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,D102,U.S. Senate,,REP,Andy BARR,409,115,287,3,4
+Todd,D102,U.S. Senate,,DEM,Charles BOOKER,178,63,105,7,3
+Todd,D102,U.S. Senate,,KY,Christopher CAMPBELL,22,7,15,0,0
+Todd,D102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,D102,U.S. Senate,,,Under Votes,3,2,1,0,0
+Todd,D102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,D102,Ballots Cast,,,,612,,,,
+Todd,D102,U.S. House,1,REP,James R. COMER,416,120,289,3,4
+Todd,D102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",192,64,118,7,3
+Todd,D102,U.S. House,1,,Under Votes,4,3,1,0,0
+Todd,D102,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,D102,State Senate,32,REP,Mike WILSON,461,125,326,6,4
+Todd,D102,State Senate,32,,Under Votes,151,62,82,4,3
+Todd,D102,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,D102,State Representative,16,REP,Jason PETRIE,477,130,337,5,5
+Todd,D102,State Representative,16,,Under Votes,135,57,71,5,2
+Todd,D102,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,D102,Property Valuation Administrator,,DEM,Perry STOKES,423,141,272,7,3
+Todd,D102,Property Valuation Administrator,,,Under Votes,189,46,136,3,4
+Todd,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,D102,County Judge/Executive,,REP,Todd MANSFIELD,500,146,343,6,5
+Todd,D102,County Judge/Executive,,,Under Votes,112,41,65,4,2
+Todd,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,D102,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,417,134,270,9,4
+Todd,D102,County Attorney,,,Under Votes,195,53,138,1,3
+Todd,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,D102,County Clerk,,REP,Amanda Ricchuite FOWLER,498,142,345,7,4
+Todd,D102,County Clerk,,,Under Votes,114,45,63,3,3
+Todd,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,D102,Sheriff,,REP,Patrick TURNER,482,137,335,6,4
+Todd,D102,Sheriff,,,Under Votes,130,50,73,4,3
+Todd,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,D102,Jailer,,REP,Jeff PENICK,483,139,334,6,4
+Todd,D102,Jailer,,,Under Votes,129,48,74,4,3
+Todd,D102,Jailer,,,Over Votes,0,0,0,0,0
+Todd,D102,Coroner,,REP,Timothy T. WELLS,492,138,343,7,4
+Todd,D102,Coroner,,,Under Votes,120,49,65,3,3
+Todd,D102,Coroner,,,Over Votes,0,0,0,0,0
+Todd,D102,County Surveyor,,,Under Votes,612,187,408,10,7
+Todd,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,D102,Magistrate,,REP,"Henry ""Boogie"" OLIVER II.",352,96,250,2,4
+Todd,D102,Magistrate,,DEM,"Cynthia ""Cindy"" McKINNEY",255,90,154,8,3
+Todd,D102,Magistrate,,,Under Votes,5,1,4,0,0
+Todd,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,D102,Constable,,,Under Votes,612,187,408,10,7
+Todd,D102,Constable,,,Over Votes,0,0,0,0,0
+Todd,D102,District Judge 7th Judicial District,,,Ken WILLIAMS,351,102,244,3,2
+Todd,D102,District Judge 7th Judicial District,,,Under Votes,261,85,164,7,5
+Todd,D102,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,D102,Mayor City OF Elkton,,,Arthur GREEN,148,39,104,4,1
+Todd,D102,Mayor City OF Elkton,,,Under Votes,63,24,36,2,1
+Todd,D102,Mayor City OF Elkton,,,Over Votes,0,0,0,0,0
+Todd,D102,City Council City OF Elkton,,,"Lefa ""Big John"" MULLINS",107,35,68,4,0
+Todd,D102,City Council City OF Elkton,,,Frank McREYNOLDS,120,40,74,5,1
+Todd,D102,City Council City OF Elkton,,,Wade GRIFFIN,104,35,66,3,0
+Todd,D102,City Council City OF Elkton,,,Harold RAGER,111,38,70,3,0
+Todd,D102,City Council City OF Elkton,,,Danny O. LASTER,126,42,79,4,1
+Todd,D102,City Council City OF Elkton,,,George ORR,140,45,90,5,0
+Todd,D102,City Council City OF Elkton,,,Under Votes,558,143,393,12,10
+Todd,D102,City Council City OF Elkton,,,Over Votes,0,0,0,0,0
+Todd,E101,Straight Party,,REP,Republican Party,88,4,81,2,1
+Todd,E101,Straight Party,,DEM,Democratic Party,53,13,40,0,0
+Todd,E101,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Todd,E101,Straight Party,,,Under Votes,109,15,93,1,0
+Todd,E101,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,E101,U.S. Senate,,REP,Andy BARR,155,13,139,2,1
+Todd,E101,U.S. Senate,,DEM,Charles BOOKER,85,19,65,1,0
+Todd,E101,U.S. Senate,,KY,Christopher CAMPBELL,8,0,8,0,0
+Todd,E101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,E101,U.S. Senate,,,Under Votes,5,0,5,0,0
+Todd,E101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,E101,Ballots Cast,,,,253,,,,
+Todd,E101,U.S. House,1,REP,James R. COMER,165,14,148,2,1
+Todd,E101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",81,18,62,1,0
+Todd,E101,U.S. House,1,,Under Votes,7,0,7,0,0
+Todd,E101,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,E101,State Senate,32,REP,Mike WILSON,186,16,167,2,1
+Todd,E101,State Senate,32,,Under Votes,67,16,50,1,0
+Todd,E101,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,E101,State Representative,16,REP,Jason PETRIE,188,18,167,2,1
+Todd,E101,State Representative,16,,Under Votes,64,14,49,1,0
+Todd,E101,State Representative,16,,Over Votes,1,0,1,0,0
+Todd,E101,Property Valuation Administrator,,DEM,Perry STOKES,158,23,133,1,1
+Todd,E101,Property Valuation Administrator,,,Under Votes,95,9,84,2,0
+Todd,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,E101,County Judge/Executive,,REP,Todd MANSFIELD,197,18,175,3,1
+Todd,E101,County Judge/Executive,,,Under Votes,55,14,41,0,0
+Todd,E101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Todd,E101,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,156,21,133,1,1
+Todd,E101,County Attorney,,,Under Votes,97,11,84,2,0
+Todd,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,E101,County Clerk,,REP,Amanda Ricchuite FOWLER,187,19,165,2,1
+Todd,E101,County Clerk,,,Under Votes,66,13,52,1,0
+Todd,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,E101,Sheriff,,REP,Patrick TURNER,188,17,168,2,1
+Todd,E101,Sheriff,,,Under Votes,65,15,49,1,0
+Todd,E101,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,E101,Jailer,,REP,Jeff PENICK,190,16,171,2,1
+Todd,E101,Jailer,,,Under Votes,63,16,46,1,0
+Todd,E101,Jailer,,,Over Votes,0,0,0,0,0
+Todd,E101,Coroner,,REP,Timothy T. WELLS,190,17,170,2,1
+Todd,E101,Coroner,,,Under Votes,63,15,47,1,0
+Todd,E101,Coroner,,,Over Votes,0,0,0,0,0
+Todd,E101,County Surveyor,,,Under Votes,253,32,217,3,1
+Todd,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,E101,Magistrate,,DEM,Jimmy TURNER,162,21,139,1,1
+Todd,E101,Magistrate,,,Under Votes,91,11,78,2,0
+Todd,E101,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,E101,Constable,,,Cory Michael Long (W),2,2,0,0,0
+Todd,E101,Constable,,,Under Votes,251,30,217,3,1
+Todd,E101,Constable,,,Over Votes,0,0,0,0,0
+Todd,E101,District Judge 7th Judicial District,,,Ken WILLIAMS,121,14,105,1,1
+Todd,E101,District Judge 7th Judicial District,,,Under Votes,132,18,112,2,0
+Todd,E101,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,E101,Member Board OF Education 5th Educational District,,,James Todd THOMAS,60,5,52,2,1
+Todd,E101,Member Board OF Education 5th Educational District,,,Norma Johnson WILLIAMS,115,14,100,1,0
+Todd,E101,Member Board OF Education 5th Educational District,,,Under Votes,78,13,65,0,0
+Todd,E101,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Todd,E101,Mayor City OF Guthrie,,,Scott MARSHALL,40,4,36,0,0
+Todd,E101,Mayor City OF Guthrie,,,Zollie ROSE,38,2,35,1,0
+Todd,E101,Mayor City OF Guthrie,,,"William H. ""Bill"" RADER",1,0,1,0,0
+Todd,E101,Mayor City OF Guthrie,,,Doreen LYNCH,12,1,11,0,0
+Todd,E101,Mayor City OF Guthrie,,,Under Votes,2,0,2,0,0
+Todd,E101,Mayor City OF Guthrie,,,Over Votes,1,0,1,0,0
+Todd,E101,City Council City OF Guthrie,,,Tracie Higgins BANTON,55,4,50,1,0
+Todd,E101,City Council City OF Guthrie,,,Lauren Patrick PADDY,30,2,28,0,0
+Todd,E101,City Council City OF Guthrie,,,Chad JOHNSON,42,4,38,0,0
+Todd,E101,City Council City OF Guthrie,,,Andrea MILKOWSKI,39,4,35,0,0
+Todd,E101,City Council City OF Guthrie,,,Howard DILL,46,1,45,0,0
+Todd,E101,City Council City OF Guthrie,,,Harry GREEN,45,1,43,1,0
+Todd,E101,City Council City OF Guthrie,,,Carrie CANTARELLI,46,4,42,0,0
+Todd,E101,City Council City OF Guthrie,,,Matthew Talley (W),23,4,19,0,0
+Todd,E101,City Council City OF Guthrie,,,Under Votes,232,18,210,4,0
+Todd,E101,City Council City OF Guthrie,,,Over Votes,1,0,1,0,0
+Todd,E102,Straight Party,,REP,Republican Party,80,10,70,0,0
+Todd,E102,Straight Party,,DEM,Democratic Party,93,7,85,1,0
+Todd,E102,Straight Party,,KY,Kentucky Party,7,0,7,0,0
+Todd,E102,Straight Party,,,Under Votes,130,10,117,3,0
+Todd,E102,Straight Party,,,Over Votes,0,0,0,0,0
+Todd,E102,U.S. Senate,,REP,Andy BARR,154,18,135,1,0
+Todd,E102,U.S. Senate,,DEM,Charles BOOKER,132,9,120,3,0
+Todd,E102,U.S. Senate,,KY,Christopher CAMPBELL,9,0,9,0,0
+Todd,E102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Todd,E102,U.S. Senate,,,Under Votes,15,0,15,0,0
+Todd,E102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Todd,E102,Ballots Cast,,,,310,,,,
+Todd,E102,U.S. House,1,REP,James R. COMER,163,19,141,3,0
+Todd,E102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",132,8,123,1,0
+Todd,E102,U.S. House,1,,Under Votes,15,0,15,0,0
+Todd,E102,U.S. House,1,,Over Votes,0,0,0,0,0
+Todd,E102,State Senate,32,REP,Mike WILSON,193,24,165,4,0
+Todd,E102,State Senate,32,,Under Votes,117,3,114,0,0
+Todd,E102,State Senate,32,,Over Votes,0,0,0,0,0
+Todd,E102,State Representative,16,REP,Jason PETRIE,200,22,174,4,0
+Todd,E102,State Representative,16,,Under Votes,110,5,105,0,0
+Todd,E102,State Representative,16,,Over Votes,0,0,0,0,0
+Todd,E102,Property Valuation Administrator,,DEM,Perry STOKES,209,17,188,4,0
+Todd,E102,Property Valuation Administrator,,,Under Votes,101,10,91,0,0
+Todd,E102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Todd,E102,County Judge/Executive,,REP,Todd MANSFIELD,203,22,177,4,0
+Todd,E102,County Judge/Executive,,,Under Votes,107,5,102,0,0
+Todd,E102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Todd,E102,County Attorney,,DEM,Jeffrey Brent TRAUGHBER,218,16,198,4,0
+Todd,E102,County Attorney,,,Under Votes,92,11,81,0,0
+Todd,E102,County Attorney,,,Over Votes,0,0,0,0,0
+Todd,E102,County Clerk,,REP,Amanda Ricchuite FOWLER,199,22,173,4,0
+Todd,E102,County Clerk,,,Under Votes,111,5,106,0,0
+Todd,E102,County Clerk,,,Over Votes,0,0,0,0,0
+Todd,E102,Sheriff,,REP,Patrick TURNER,204,23,177,4,0
+Todd,E102,Sheriff,,,Under Votes,106,4,102,0,0
+Todd,E102,Sheriff,,,Over Votes,0,0,0,0,0
+Todd,E102,Jailer,,REP,Jeff PENICK,203,23,176,4,0
+Todd,E102,Jailer,,,Under Votes,107,4,103,0,0
+Todd,E102,Jailer,,,Over Votes,0,0,0,0,0
+Todd,E102,Coroner,,REP,Timothy T. WELLS,205,23,178,4,0
+Todd,E102,Coroner,,,Under Votes,105,4,101,0,0
+Todd,E102,Coroner,,,Over Votes,0,0,0,0,0
+Todd,E102,County Surveyor,,,Under Votes,310,27,279,4,0
+Todd,E102,County Surveyor,,,Over Votes,0,0,0,0,0
+Todd,E102,Magistrate,,DEM,Jimmy TURNER,221,15,202,4,0
+Todd,E102,Magistrate,,,Under Votes,89,12,77,0,0
+Todd,E102,Magistrate,,,Over Votes,0,0,0,0,0
+Todd,E102,Constable,,,Cory Michael Long (W),1,1,0,0,0
+Todd,E102,Constable,,,Under Votes,309,26,279,4,0
+Todd,E102,Constable,,,Over Votes,0,0,0,0,0
+Todd,E102,District Judge 7th Judicial District,,,Ken WILLIAMS,156,14,138,4,0
+Todd,E102,District Judge 7th Judicial District,,,Under Votes,154,13,141,0,0
+Todd,E102,District Judge 7th Judicial District,,,Over Votes,0,0,0,0,0
+Todd,E102,Member Board OF Education 5th Educational District,,,James Todd THOMAS,70,4,65,1,0
+Todd,E102,Member Board OF Education 5th Educational District,,,Norma Johnson WILLIAMS,177,16,158,3,0
+Todd,E102,Member Board OF Education 5th Educational District,,,Under Votes,63,7,56,0,0
+Todd,E102,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Todd,E102,Mayor City OF Guthrie,,,Scott MARSHALL,109,9,96,4,0
+Todd,E102,Mayor City OF Guthrie,,,Zollie ROSE,121,14,107,0,0
+Todd,E102,Mayor City OF Guthrie,,,"William H. ""Bill"" RADER",5,0,5,0,0
+Todd,E102,Mayor City OF Guthrie,,,Doreen LYNCH,27,0,27,0,0
+Todd,E102,Mayor City OF Guthrie,,,Under Votes,4,0,4,0,0
+Todd,E102,Mayor City OF Guthrie,,,Over Votes,0,0,0,0,0
+Todd,E102,City Council City OF Guthrie,,,Tracie Higgins BANTON,176,13,159,4,0
+Todd,E102,City Council City OF Guthrie,,,Lauren Patrick PADDY,89,5,80,4,0
+Todd,E102,City Council City OF Guthrie,,,Chad JOHNSON,142,13,126,3,0
+Todd,E102,City Council City OF Guthrie,,,Andrea MILKOWSKI,101,10,88,3,0
+Todd,E102,City Council City OF Guthrie,,,Howard DILL,118,8,106,4,0
+Todd,E102,City Council City OF Guthrie,,,Harry GREEN,138,12,124,2,0
+Todd,E102,City Council City OF Guthrie,,,Carrie CANTARELLI,130,13,115,2,0
+Todd,E102,City Council City OF Guthrie,,,Matthew Talley (W),53,6,47,0,0
+Todd,E102,City Council City OF Guthrie,,,Under Votes,649,58,589,2,0
+Todd,E102,City Council City OF Guthrie,,,Over Votes,0,0,0,0,0

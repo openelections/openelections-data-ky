@@ -1,0 +1,713 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Green,A101,Straight Party,,REP,Republican Party,181,55,118,6,2
+Green,A101,Straight Party,,DEM,Democratic Party,50,12,29,6,3
+Green,A101,Straight Party,,KY,Kentucky Party,4,0,4,0,0
+Green,A101,Straight Party,,,Under Votes,288,80,197,10,1
+Green,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Green,A101,U.S. Senate,,REP,Andy BARR,374,109,255,8,2
+Green,A101,U.S. Senate,,DEM,Charles BOOKER,127,32,79,12,4
+Green,A101,U.S. Senate,,KY,Christopher CAMPBELL,7,0,7,0,0
+Green,A101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,A101,U.S. Senate,,,Under Votes,15,6,7,2,0
+Green,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,A101,Ballots Cast,,,,523,,,,
+Green,A101,U.S. House,2,REP,S. Brett GUTHRIE,385,111,261,11,2
+Green,A101,U.S. House,2,DEM,Megan WINGFIELD,111,32,66,9,4
+Green,A101,U.S. House,2,IND,Thomas A. LOECKEN,8,0,8,0,0
+Green,A101,U.S. House,2,,Under Votes,19,4,13,2,0
+Green,A101,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,A101,State Representative,24,REP,Ryan Dale BIVENS,378,110,258,8,2
+Green,A101,State Representative,24,DEM,Johnny PENNINGTON,123,31,76,12,4
+Green,A101,State Representative,24,,Under Votes,22,6,14,2,0
+Green,A101,State Representative,24,,Over Votes,0,0,0,0,0
+Green,A101,Property Valuation Administrator,,REP,Sean D. CURRY,420,124,279,14,3
+Green,A101,Property Valuation Administrator,,,Under Votes,103,23,69,8,3
+Green,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,A101,County Judge/Executive,,REP,James Daren BONTA,411,112,282,14,3
+Green,A101,County Judge/Executive,,,Under Votes,112,35,66,8,3
+Green,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,A101,County Attorney,,REP,Russell GOFF,422,117,287,15,3
+Green,A101,County Attorney,,,Under Votes,101,30,61,7,3
+Green,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Green,A101,County Clerk,,REP,Jessica Shofner BAKER,425,121,286,15,3
+Green,A101,County Clerk,,,Under Votes,98,26,62,7,3
+Green,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Green,A101,Sheriff,,REP,Robby BEARD,404,116,270,15,3
+Green,A101,Sheriff,,,Under Votes,119,31,78,7,3
+Green,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Green,A101,Jailer,,REP,Tommy PEPPER,401,111,273,14,3
+Green,A101,Jailer,,,Under Votes,122,36,75,8,3
+Green,A101,Jailer,,,Over Votes,0,0,0,0,0
+Green,A101,Coroner,,REP,David C. TAYLOR,412,118,277,14,3
+Green,A101,Coroner,,,Under Votes,111,29,71,8,3
+Green,A101,Coroner,,,Over Votes,0,0,0,0,0
+Green,A101,County Surveyor,,REP,Brian FERGUSON,396,110,270,13,3
+Green,A101,County Surveyor,,,Under Votes,127,37,78,9,3
+Green,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,A101,Magistrate,,REP,Andrew PARSON,407,115,275,14,3
+Green,A101,Magistrate,,,Under Votes,116,32,73,8,3
+Green,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Green,A101,Constable,,REP,Albert Lee RAY,371,97,258,13,3
+Green,A101,Constable,,,Under Votes,152,50,90,9,3
+Green,A101,Constable,,,Over Votes,0,0,0,0,0
+Green,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,256,62,181,12,1
+Green,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,267,85,167,10,5
+Green,A101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,242,58,172,11,1
+Green,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,281,89,176,11,5
+Green,A101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,A101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,316,83,218,12,3
+Green,A101,"District Judge, 11th Judicial District",1,,Under Votes,207,64,130,10,3
+Green,A101,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,A101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",281,74,194,12,1
+Green,A101,"District Judge, 11th Judicial District",2,,Under Votes,242,73,154,10,5
+Green,A101,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,A101,Mayor City OF Greensburg,,,Mark JUDD,140,49,77,10,4
+Green,A101,Mayor City OF Greensburg,,,Marty YOUNG,98,29,61,7,1
+Green,A101,Mayor City OF Greensburg,,,John Michael SHUFFETT,146,34,110,2,0
+Green,A101,Mayor City OF Greensburg,,,Under Votes,18,8,9,1,0
+Green,A101,Mayor City OF Greensburg,,,Over Votes,0,0,0,0,0
+Green,A101,City Council City OF Greensburg,,,Jerry E. COWHERD,270,72,176,17,5
+Green,A101,City Council City OF Greensburg,,,"Bobby ""Glenn"" LANDIS JR.",236,66,151,14,5
+Green,A101,City Council City OF Greensburg,,,"Edward ""Ed"" GORIN",220,73,126,16,5
+Green,A101,City Council City OF Greensburg,,,Chris BORDERS,153,42,100,6,5
+Green,A101,City Council City OF Greensburg,,,Kyle COFFEY,172,46,116,7,3
+Green,A101,City Council City OF Greensburg,,,Julie Givens SMYRICHINSKY,264,77,170,13,4
+Green,A101,City Council City OF Greensburg,,,Alex TAYLOR,178,44,122,9,3
+Green,A101,City Council City OF Greensburg,,,Under Votes,913,300,575,38,0
+Green,A101,City Council City OF Greensburg,,,Over Votes,1,0,1,0,0
+Green,A102,Straight Party,,REP,Republican Party,60,17,42,1,0
+Green,A102,Straight Party,,DEM,Democratic Party,7,3,4,0,0
+Green,A102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Green,A102,Straight Party,,,Under Votes,87,20,65,2,0
+Green,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Green,A102,U.S. Senate,,REP,Andy BARR,120,30,88,2,0
+Green,A102,U.S. Senate,,DEM,Charles BOOKER,29,8,20,1,0
+Green,A102,U.S. Senate,,KY,Christopher CAMPBELL,4,0,4,0,0
+Green,A102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,A102,U.S. Senate,,,Under Votes,2,2,0,0,0
+Green,A102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,A102,Ballots Cast,,,,155,,,,
+Green,A102,U.S. House,2,REP,S. Brett GUTHRIE,129,32,95,2,0
+Green,A102,U.S. House,2,DEM,Megan WINGFIELD,21,8,12,1,0
+Green,A102,U.S. House,2,IND,Thomas A. LOECKEN,4,0,4,0,0
+Green,A102,U.S. House,2,,Under Votes,1,0,1,0,0
+Green,A102,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,A102,State Representative,24,REP,Ryan Dale BIVENS,126,30,94,2,0
+Green,A102,State Representative,24,DEM,Johnny PENNINGTON,25,8,16,1,0
+Green,A102,State Representative,24,,Under Votes,4,2,2,0,0
+Green,A102,State Representative,24,,Over Votes,0,0,0,0,0
+Green,A102,Property Valuation Administrator,,REP,Sean D. CURRY,135,32,100,3,0
+Green,A102,Property Valuation Administrator,,,Under Votes,20,8,12,0,0
+Green,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,A102,County Judge/Executive,,REP,James Daren BONTA,130,31,96,3,0
+Green,A102,County Judge/Executive,,,Under Votes,25,9,16,0,0
+Green,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,A102,County Attorney,,REP,Russell GOFF,138,36,99,3,0
+Green,A102,County Attorney,,,Under Votes,17,4,13,0,0
+Green,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Green,A102,County Clerk,,REP,Jessica Shofner BAKER,139,37,99,3,0
+Green,A102,County Clerk,,,Under Votes,16,3,13,0,0
+Green,A102,County Clerk,,,Over Votes,0,0,0,0,0
+Green,A102,Sheriff,,REP,Robby BEARD,127,32,93,2,0
+Green,A102,Sheriff,,,Under Votes,28,8,19,1,0
+Green,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Green,A102,Jailer,,REP,Tommy PEPPER,135,32,100,3,0
+Green,A102,Jailer,,,Under Votes,20,8,12,0,0
+Green,A102,Jailer,,,Over Votes,0,0,0,0,0
+Green,A102,Coroner,,REP,David C. TAYLOR,136,33,100,3,0
+Green,A102,Coroner,,,Under Votes,19,7,12,0,0
+Green,A102,Coroner,,,Over Votes,0,0,0,0,0
+Green,A102,County Surveyor,,REP,Brian FERGUSON,129,30,96,3,0
+Green,A102,County Surveyor,,,Under Votes,26,10,16,0,0
+Green,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,A102,Magistrate,,REP,Andrew PARSON,133,34,98,1,0
+Green,A102,Magistrate,,,Under Votes,22,6,14,2,0
+Green,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Green,A102,Constable,,REP,Albert Lee RAY,117,26,88,3,0
+Green,A102,Constable,,,Under Votes,38,14,24,0,0
+Green,A102,Constable,,,Over Votes,0,0,0,0,0
+Green,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,87,19,66,2,0
+Green,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,68,21,46,1,0
+Green,A102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,80,18,60,2,0
+Green,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,75,22,52,1,0
+Green,A102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,A102,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,110,30,78,2,0
+Green,A102,"District Judge, 11th Judicial District",1,,Under Votes,45,10,34,1,0
+Green,A102,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,A102,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",93,23,68,2,0
+Green,A102,"District Judge, 11th Judicial District",2,,Under Votes,62,17,44,1,0
+Green,A102,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,A102,Mayor City OF Greensburg,,,Mark JUDD,49,12,36,1,0
+Green,A102,Mayor City OF Greensburg,,,Marty YOUNG,15,5,9,1,0
+Green,A102,Mayor City OF Greensburg,,,John Michael SHUFFETT,67,18,49,0,0
+Green,A102,Mayor City OF Greensburg,,,Under Votes,6,1,4,1,0
+Green,A102,Mayor City OF Greensburg,,,Over Votes,0,0,0,0,0
+Green,A102,City Council City OF Greensburg,,,Jerry E. COWHERD,95,24,69,2,0
+Green,A102,City Council City OF Greensburg,,,"Bobby ""Glenn"" LANDIS JR.",72,21,49,2,0
+Green,A102,City Council City OF Greensburg,,,"Edward ""Ed"" GORIN",84,26,57,1,0
+Green,A102,City Council City OF Greensburg,,,Chris BORDERS,48,13,33,2,0
+Green,A102,City Council City OF Greensburg,,,Kyle COFFEY,52,16,34,2,0
+Green,A102,City Council City OF Greensburg,,,Julie Givens SMYRICHINSKY,112,29,81,2,0
+Green,A102,City Council City OF Greensburg,,,Alex TAYLOR,86,24,61,1,0
+Green,A102,City Council City OF Greensburg,,,Under Votes,267,57,204,6,0
+Green,A102,City Council City OF Greensburg,,,Over Votes,1,1,0,0,0
+Green,B101,Straight Party,,REP,Republican Party,223,61,152,6,4
+Green,B101,Straight Party,,DEM,Democratic Party,52,18,30,4,0
+Green,B101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Green,B101,Straight Party,,,Under Votes,279,70,199,7,3
+Green,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Green,B101,U.S. Senate,,REP,Andy BARR,424,104,301,12,7
+Green,B101,U.S. Senate,,DEM,Charles BOOKER,113,41,67,5,0
+Green,B101,U.S. Senate,,KY,Christopher CAMPBELL,12,1,11,0,0
+Green,B101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,B101,U.S. Senate,,,Under Votes,5,3,2,0,0
+Green,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,B101,Ballots Cast,,,,554,,,,
+Green,B101,U.S. House,2,REP,S. Brett GUTHRIE,437,107,311,12,7
+Green,B101,U.S. House,2,DEM,Megan WINGFIELD,99,37,57,5,0
+Green,B101,U.S. House,2,IND,Thomas A. LOECKEN,6,1,5,0,0
+Green,B101,U.S. House,2,,Under Votes,11,4,7,0,0
+Green,B101,U.S. House,2,,Over Votes,1,0,1,0,0
+Green,B101,State Representative,24,REP,Ryan Dale BIVENS,442,109,314,12,7
+Green,B101,State Representative,24,DEM,Johnny PENNINGTON,99,34,60,5,0
+Green,B101,State Representative,24,,Under Votes,13,6,7,0,0
+Green,B101,State Representative,24,,Over Votes,0,0,0,0,0
+Green,B101,Property Valuation Administrator,,REP,Sean D. CURRY,458,115,323,13,7
+Green,B101,Property Valuation Administrator,,,Under Votes,96,34,58,4,0
+Green,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,B101,County Judge/Executive,,REP,James Daren BONTA,442,110,312,13,7
+Green,B101,County Judge/Executive,,,Under Votes,112,39,69,4,0
+Green,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,B101,County Attorney,,REP,Russell GOFF,449,115,313,14,7
+Green,B101,County Attorney,,,Under Votes,105,34,68,3,0
+Green,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Green,B101,County Clerk,,REP,Jessica Shofner BAKER,454,117,315,15,7
+Green,B101,County Clerk,,,Under Votes,100,32,66,2,0
+Green,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Green,B101,Sheriff,,REP,Robby BEARD,429,112,298,12,7
+Green,B101,Sheriff,,,Under Votes,125,37,83,5,0
+Green,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Green,B101,Jailer,,REP,Tommy PEPPER,441,112,310,12,7
+Green,B101,Jailer,,,Under Votes,113,37,71,5,0
+Green,B101,Jailer,,,Over Votes,0,0,0,0,0
+Green,B101,Coroner,,REP,David C. TAYLOR,448,116,313,12,7
+Green,B101,Coroner,,,Under Votes,106,33,68,5,0
+Green,B101,Coroner,,,Over Votes,0,0,0,0,0
+Green,B101,County Surveyor,,REP,Brian FERGUSON,444,113,311,13,7
+Green,B101,County Surveyor,,,Under Votes,110,36,70,4,0
+Green,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,B101,Magistrate,,REP,Tim DARNELL,455,119,316,13,7
+Green,B101,Magistrate,,,Under Votes,99,30,65,4,0
+Green,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Green,B101,Constable,,,Under Votes,554,149,381,17,7
+Green,B101,Constable,,,Over Votes,0,0,0,0,0
+Green,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,244,56,175,12,1
+Green,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,310,93,206,5,6
+Green,B101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,233,51,169,12,1
+Green,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,321,98,212,5,6
+Green,B101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,B101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,305,78,213,13,1
+Green,B101,"District Judge, 11th Judicial District",1,,Under Votes,249,71,168,4,6
+Green,B101,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,B101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",280,67,198,13,2
+Green,B101,"District Judge, 11th Judicial District",2,,Under Votes,274,82,183,4,5
+Green,B101,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,B101,Mayor City OF Greensburg,,,Mark JUDD,21,7,11,3,0
+Green,B101,Mayor City OF Greensburg,,,Marty YOUNG,7,0,6,1,0
+Green,B101,Mayor City OF Greensburg,,,John Michael SHUFFETT,20,10,10,0,0
+Green,B101,Mayor City OF Greensburg,,,Under Votes,2,1,1,0,0
+Green,B101,Mayor City OF Greensburg,,,Over Votes,0,0,0,0,0
+Green,B101,City Council City OF Greensburg,,,Jerry E. COWHERD,39,13,22,4,0
+Green,B101,City Council City OF Greensburg,,,"Bobby ""Glenn"" LANDIS JR.",30,13,13,4,0
+Green,B101,City Council City OF Greensburg,,,"Edward ""Ed"" GORIN",30,12,15,3,0
+Green,B101,City Council City OF Greensburg,,,Chris BORDERS,19,7,9,3,0
+Green,B101,City Council City OF Greensburg,,,Kyle COFFEY,18,7,10,1,0
+Green,B101,City Council City OF Greensburg,,,Julie Givens SMYRICHINSKY,37,16,18,3,0
+Green,B101,City Council City OF Greensburg,,,Alex TAYLOR,25,10,14,1,0
+Green,B101,City Council City OF Greensburg,,,Under Votes,102,30,67,5,0
+Green,B101,City Council City OF Greensburg,,,Over Votes,0,0,0,0,0
+Green,B102,Straight Party,,REP,Republican Party,92,20,67,5,0
+Green,B102,Straight Party,,DEM,Democratic Party,23,5,16,2,0
+Green,B102,Straight Party,,KY,Kentucky Party,2,1,1,0,0
+Green,B102,Straight Party,,,Under Votes,116,29,85,1,1
+Green,B102,Straight Party,,,Over Votes,0,0,0,0,0
+Green,B102,U.S. Senate,,REP,Andy BARR,163,36,120,6,1
+Green,B102,U.S. Senate,,DEM,Charles BOOKER,57,16,39,2,0
+Green,B102,U.S. Senate,,KY,Christopher CAMPBELL,8,0,8,0,0
+Green,B102,U.S. Senate,,,Thomas Michael Murphy (W),1,1,0,0,0
+Green,B102,U.S. Senate,,,Under Votes,3,1,2,0,0
+Green,B102,U.S. Senate,,,Over Votes,1,1,0,0,0
+Green,B102,Ballots Cast,,,,233,,,,
+Green,B102,U.S. House,2,REP,S. Brett GUTHRIE,174,42,126,5,1
+Green,B102,U.S. House,2,DEM,Megan WINGFIELD,52,12,38,2,0
+Green,B102,U.S. House,2,IND,Thomas A. LOECKEN,5,0,4,1,0
+Green,B102,U.S. House,2,,Under Votes,2,1,1,0,0
+Green,B102,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,B102,State Representative,24,REP,Ryan Dale BIVENS,177,40,130,6,1
+Green,B102,State Representative,24,DEM,Johnny PENNINGTON,53,14,37,2,0
+Green,B102,State Representative,24,,Under Votes,3,1,2,0,0
+Green,B102,State Representative,24,,Over Votes,0,0,0,0,0
+Green,B102,Property Valuation Administrator,,REP,Sean D. CURRY,194,42,144,7,1
+Green,B102,Property Valuation Administrator,,,Under Votes,39,13,25,1,0
+Green,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,B102,County Judge/Executive,,REP,James Daren BONTA,190,42,141,6,1
+Green,B102,County Judge/Executive,,,Under Votes,43,13,28,2,0
+Green,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,B102,County Attorney,,REP,Russell GOFF,195,44,142,8,1
+Green,B102,County Attorney,,,Under Votes,38,11,27,0,0
+Green,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Green,B102,County Clerk,,REP,Jessica Shofner BAKER,197,45,143,8,1
+Green,B102,County Clerk,,,Under Votes,36,10,26,0,0
+Green,B102,County Clerk,,,Over Votes,0,0,0,0,0
+Green,B102,Sheriff,,REP,Robby BEARD,184,42,135,6,1
+Green,B102,Sheriff,,,Under Votes,49,13,34,2,0
+Green,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Green,B102,Jailer,,REP,Tommy PEPPER,187,38,141,7,1
+Green,B102,Jailer,,,Under Votes,46,17,28,1,0
+Green,B102,Jailer,,,Over Votes,0,0,0,0,0
+Green,B102,Coroner,,REP,David C. TAYLOR,189,39,142,7,1
+Green,B102,Coroner,,,Under Votes,44,16,27,1,0
+Green,B102,Coroner,,,Over Votes,0,0,0,0,0
+Green,B102,County Surveyor,,REP,Brian FERGUSON,188,39,142,6,1
+Green,B102,County Surveyor,,,Under Votes,45,16,27,2,0
+Green,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,B102,Magistrate,,REP,Tim DARNELL,192,40,144,7,1
+Green,B102,Magistrate,,,Under Votes,41,15,25,1,0
+Green,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Green,B102,Constable,,,Under Votes,233,55,169,8,1
+Green,B102,Constable,,,Over Votes,0,0,0,0,0
+Green,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,128,27,95,5,1
+Green,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,105,28,74,3,0
+Green,B102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,120,25,91,3,1
+Green,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,113,30,78,5,0
+Green,B102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,B102,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,139,30,102,6,1
+Green,B102,"District Judge, 11th Judicial District",1,,Under Votes,94,25,67,2,0
+Green,B102,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,B102,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",131,29,97,4,1
+Green,B102,"District Judge, 11th Judicial District",2,,Under Votes,102,26,72,4,0
+Green,B102,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,B102,Mayor City OF Greensburg,,,Mark JUDD,30,6,20,4,0
+Green,B102,Mayor City OF Greensburg,,,Marty YOUNG,22,6,16,0,0
+Green,B102,Mayor City OF Greensburg,,,John Michael SHUFFETT,41,13,27,1,0
+Green,B102,Mayor City OF Greensburg,,,Under Votes,8,2,6,0,0
+Green,B102,Mayor City OF Greensburg,,,Over Votes,0,0,0,0,0
+Green,B102,City Council City OF Greensburg,,,Jerry E. COWHERD,61,19,38,4,0
+Green,B102,City Council City OF Greensburg,,,"Bobby ""Glenn"" LANDIS JR.",39,11,27,1,0
+Green,B102,City Council City OF Greensburg,,,"Edward ""Ed"" GORIN",46,13,30,3,0
+Green,B102,City Council City OF Greensburg,,,Chris BORDERS,41,11,29,1,0
+Green,B102,City Council City OF Greensburg,,,Kyle COFFEY,39,14,24,1,0
+Green,B102,City Council City OF Greensburg,,,Julie Givens SMYRICHINSKY,59,19,37,3,0
+Green,B102,City Council City OF Greensburg,,,Alex TAYLOR,47,16,27,4,0
+Green,B102,City Council City OF Greensburg,,,Under Votes,262,53,196,13,0
+Green,B102,City Council City OF Greensburg,,,Over Votes,2,1,1,0,0
+Green,C101,Straight Party,,REP,Republican Party,205,32,164,8,1
+Green,C101,Straight Party,,DEM,Democratic Party,21,2,19,0,0
+Green,C101,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Green,C101,Straight Party,,,Under Votes,204,43,155,0,6
+Green,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Green,C101,U.S. Senate,,REP,Andy BARR,360,67,278,8,7
+Green,C101,U.S. Senate,,DEM,Charles BOOKER,56,9,47,0,0
+Green,C101,U.S. Senate,,KY,Christopher CAMPBELL,8,0,8,0,0
+Green,C101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,C101,U.S. Senate,,,Under Votes,7,1,6,0,0
+Green,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,C101,Ballots Cast,,,,431,,,,
+Green,C101,U.S. House,2,REP,S. Brett GUTHRIE,378,71,292,8,7
+Green,C101,U.S. House,2,DEM,Megan WINGFIELD,43,6,37,0,0
+Green,C101,U.S. House,2,IND,Thomas A. LOECKEN,4,0,4,0,0
+Green,C101,U.S. House,2,,Under Votes,6,0,6,0,0
+Green,C101,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,C101,State Representative,24,REP,Ryan Dale BIVENS,375,70,290,8,7
+Green,C101,State Representative,24,DEM,Johnny PENNINGTON,45,4,41,0,0
+Green,C101,State Representative,24,,Under Votes,11,3,8,0,0
+Green,C101,State Representative,24,,Over Votes,0,0,0,0,0
+Green,C101,Property Valuation Administrator,,REP,Sean D. CURRY,379,65,299,8,7
+Green,C101,Property Valuation Administrator,,,Under Votes,52,12,40,0,0
+Green,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,C101,County Judge/Executive,,REP,James Daren BONTA,379,63,302,8,6
+Green,C101,County Judge/Executive,,,Under Votes,52,14,37,0,1
+Green,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,C101,County Attorney,,REP,Russell GOFF,374,64,296,8,6
+Green,C101,County Attorney,,,Under Votes,57,13,43,0,1
+Green,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Green,C101,County Clerk,,REP,Jessica Shofner BAKER,386,66,305,8,7
+Green,C101,County Clerk,,,Under Votes,45,11,34,0,0
+Green,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Green,C101,Sheriff,,REP,Robby BEARD,364,60,289,8,7
+Green,C101,Sheriff,,,Under Votes,67,17,50,0,0
+Green,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Green,C101,Jailer,,REP,Tommy PEPPER,371,62,295,8,6
+Green,C101,Jailer,,,Under Votes,60,15,44,0,1
+Green,C101,Jailer,,,Over Votes,0,0,0,0,0
+Green,C101,Coroner,,REP,David C. TAYLOR,374,63,297,8,6
+Green,C101,Coroner,,,Under Votes,57,14,42,0,1
+Green,C101,Coroner,,,Over Votes,0,0,0,0,0
+Green,C101,County Surveyor,,REP,Brian FERGUSON,370,64,292,8,6
+Green,C101,County Surveyor,,,Under Votes,61,13,47,0,1
+Green,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,C101,Magistrate,,REP,Heather MOSS,383,62,306,8,7
+Green,C101,Magistrate,,,Under Votes,48,15,33,0,0
+Green,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Green,C101,Constable,,,Under Votes,431,77,339,8,7
+Green,C101,Constable,,,Over Votes,0,0,0,0,0
+Green,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,215,32,176,3,4
+Green,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,216,45,163,5,3
+Green,C101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,198,30,161,3,4
+Green,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,233,47,178,5,3
+Green,C101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,C101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,246,41,195,6,4
+Green,C101,"District Judge, 11th Judicial District",1,,Under Votes,185,36,144,2,3
+Green,C101,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,C101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",226,33,184,5,4
+Green,C101,"District Judge, 11th Judicial District",2,,Under Votes,205,44,155,3,3
+Green,C101,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,C101,Member Board OF Education 3rd Educational District,,,Mike McCUBBIN,289,48,229,6,6
+Green,C101,Member Board OF Education 3rd Educational District,,,Under Votes,142,29,110,2,1
+Green,C101,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Green,C102,Straight Party,,REP,Republican Party,226,30,191,4,1
+Green,C102,Straight Party,,DEM,Democratic Party,42,11,27,3,1
+Green,C102,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Green,C102,Straight Party,,,Under Votes,151,22,124,2,3
+Green,C102,Straight Party,,,Over Votes,0,0,0,0,0
+Green,C102,U.S. Senate,,REP,Andy BARR,336,46,283,4,3
+Green,C102,U.S. Senate,,DEM,Charles BOOKER,77,17,53,5,2
+Green,C102,U.S. Senate,,KY,Christopher CAMPBELL,9,0,9,0,0
+Green,C102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,C102,U.S. Senate,,,Under Votes,0,0,0,0,0
+Green,C102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,C102,Ballots Cast,,,,422,,,,
+Green,C102,U.S. House,2,REP,S. Brett GUTHRIE,339,45,287,4,3
+Green,C102,U.S. House,2,DEM,Megan WINGFIELD,68,16,45,5,2
+Green,C102,U.S. House,2,IND,Thomas A. LOECKEN,13,2,11,0,0
+Green,C102,U.S. House,2,,Under Votes,2,0,2,0,0
+Green,C102,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,C102,State Representative,24,REP,Ryan Dale BIVENS,339,48,284,4,3
+Green,C102,State Representative,24,DEM,Johnny PENNINGTON,76,15,54,5,2
+Green,C102,State Representative,24,,Under Votes,7,0,7,0,0
+Green,C102,State Representative,24,,Over Votes,0,0,0,0,0
+Green,C102,Property Valuation Administrator,,REP,Sean D. CURRY,355,48,296,7,4
+Green,C102,Property Valuation Administrator,,,Under Votes,67,15,49,2,1
+Green,C102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,C102,County Judge/Executive,,REP,James Daren BONTA,355,48,296,7,4
+Green,C102,County Judge/Executive,,,Under Votes,67,15,49,2,1
+Green,C102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,C102,County Attorney,,REP,Russell GOFF,355,49,295,7,4
+Green,C102,County Attorney,,,Under Votes,67,14,50,2,1
+Green,C102,County Attorney,,,Over Votes,0,0,0,0,0
+Green,C102,County Clerk,,REP,Jessica Shofner BAKER,369,50,308,7,4
+Green,C102,County Clerk,,,Under Votes,53,13,37,2,1
+Green,C102,County Clerk,,,Over Votes,0,0,0,0,0
+Green,C102,Sheriff,,REP,Robby BEARD,358,48,300,6,4
+Green,C102,Sheriff,,,Under Votes,64,15,45,3,1
+Green,C102,Sheriff,,,Over Votes,0,0,0,0,0
+Green,C102,Jailer,,REP,Tommy PEPPER,359,49,299,7,4
+Green,C102,Jailer,,,Under Votes,63,14,46,2,1
+Green,C102,Jailer,,,Over Votes,0,0,0,0,0
+Green,C102,Coroner,,REP,David C. TAYLOR,355,49,295,7,4
+Green,C102,Coroner,,,Under Votes,67,14,50,2,1
+Green,C102,Coroner,,,Over Votes,0,0,0,0,0
+Green,C102,County Surveyor,,REP,Brian FERGUSON,353,49,294,6,4
+Green,C102,County Surveyor,,,Under Votes,69,14,51,3,1
+Green,C102,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,C102,Magistrate,,REP,Heather MOSS,358,49,298,7,4
+Green,C102,Magistrate,,,Under Votes,63,14,46,2,1
+Green,C102,Magistrate,,,Over Votes,1,0,1,0,0
+Green,C102,Constable,,,Under Votes,422,63,345,9,5
+Green,C102,Constable,,,Over Votes,0,0,0,0,0
+Green,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,164,26,131,3,4
+Green,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,258,37,214,6,1
+Green,C102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,166,25,134,3,4
+Green,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,256,38,211,6,1
+Green,C102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,C102,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,179,27,143,5,4
+Green,C102,"District Judge, 11th Judicial District",1,,Under Votes,243,36,202,4,1
+Green,C102,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,C102,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",175,26,141,4,4
+Green,C102,"District Judge, 11th Judicial District",2,,Under Votes,246,37,203,5,1
+Green,C102,"District Judge, 11th Judicial District",2,,Over Votes,1,0,1,0,0
+Green,C102,Member Board OF Education 3rd Educational District,,,Mike McCUBBIN,233,32,192,5,4
+Green,C102,Member Board OF Education 3rd Educational District,,,Under Votes,189,31,153,4,1
+Green,C102,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Green,D101,Straight Party,,REP,Republican Party,172,30,137,4,1
+Green,D101,Straight Party,,DEM,Democratic Party,29,2,22,5,0
+Green,D101,Straight Party,,KY,Kentucky Party,4,0,4,0,0
+Green,D101,Straight Party,,,Under Votes,179,31,140,7,1
+Green,D101,Straight Party,,,Over Votes,1,1,0,0,0
+Green,D101,U.S. Senate,,REP,Andy BARR,296,50,239,5,2
+Green,D101,U.S. Senate,,DEM,Charles BOOKER,78,11,56,11,0
+Green,D101,U.S. Senate,,KY,Christopher CAMPBELL,9,1,8,0,0
+Green,D101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,D101,U.S. Senate,,,Under Votes,2,2,0,0,0
+Green,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,D101,Ballots Cast,,,,385,,,,
+Green,D101,U.S. House,2,REP,S. Brett GUTHRIE,296,48,239,7,2
+Green,D101,U.S. House,2,DEM,Megan WINGFIELD,71,11,51,9,0
+Green,D101,U.S. House,2,IND,Thomas A. LOECKEN,7,1,6,0,0
+Green,D101,U.S. House,2,,Under Votes,11,4,7,0,0
+Green,D101,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,D101,State Representative,24,REP,Ryan Dale BIVENS,306,51,246,7,2
+Green,D101,State Representative,24,DEM,Johnny PENNINGTON,72,10,53,9,0
+Green,D101,State Representative,24,,Under Votes,7,3,4,0,0
+Green,D101,State Representative,24,,Over Votes,0,0,0,0,0
+Green,D101,Property Valuation Administrator,,REP,Sean D. CURRY,323,51,259,11,2
+Green,D101,Property Valuation Administrator,,,Under Votes,62,13,44,5,0
+Green,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,D101,County Judge/Executive,,REP,James Daren BONTA,320,52,255,11,2
+Green,D101,County Judge/Executive,,,Under Votes,65,12,48,5,0
+Green,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,D101,County Attorney,,REP,Russell GOFF,319,50,255,12,2
+Green,D101,County Attorney,,,Under Votes,66,14,48,4,0
+Green,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Green,D101,County Clerk,,REP,Jessica Shofner BAKER,326,54,259,11,2
+Green,D101,County Clerk,,,Under Votes,59,10,44,5,0
+Green,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Green,D101,Sheriff,,REP,Robby BEARD,315,48,254,11,2
+Green,D101,Sheriff,,,Under Votes,70,16,49,5,0
+Green,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Green,D101,Jailer,,REP,Tommy PEPPER,318,50,255,11,2
+Green,D101,Jailer,,,Under Votes,67,14,48,5,0
+Green,D101,Jailer,,,Over Votes,0,0,0,0,0
+Green,D101,Coroner,,REP,David C. TAYLOR,317,53,251,11,2
+Green,D101,Coroner,,,Under Votes,68,11,52,5,0
+Green,D101,Coroner,,,Over Votes,0,0,0,0,0
+Green,D101,County Surveyor,,REP,Brian FERGUSON,312,50,250,11,1
+Green,D101,County Surveyor,,,Under Votes,73,14,53,5,1
+Green,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,D101,Magistrate,,REP,Terry F. AARON,316,53,251,11,1
+Green,D101,Magistrate,,,Under Votes,69,11,52,5,1
+Green,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Green,D101,Constable,,REP,James W. ADKINS,309,49,247,11,2
+Green,D101,Constable,,,Under Votes,76,15,56,5,0
+Green,D101,Constable,,,Over Votes,0,0,0,0,0
+Green,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,211,29,172,10,0
+Green,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,173,34,131,6,2
+Green,D101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,1,1,0,0,0
+Green,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,204,27,167,9,1
+Green,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,181,37,136,7,1
+Green,D101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,D101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,246,32,201,12,1
+Green,D101,"District Judge, 11th Judicial District",1,,Under Votes,139,32,102,4,1
+Green,D101,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,D101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",230,33,186,10,1
+Green,D101,"District Judge, 11th Judicial District",2,,Under Votes,155,31,117,6,1
+Green,D101,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Garth BOBROWSKI,144,20,114,9,1
+Green,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Frederick Daniel MARCUM,19,2,17,0,0
+Green,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Kevin Ray HUDGINS,47,8,37,1,1
+Green,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Shelley BISHOP,109,14,91,4,0
+Green,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Jennifer MUNCY,22,2,18,2,0
+Green,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,43,17,26,0,0
+Green,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,1,1,0,0,0
+Green,D102,Straight Party,,REP,Republican Party,197,34,160,3,0
+Green,D102,Straight Party,,DEM,Democratic Party,21,3,18,0,0
+Green,D102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Green,D102,Straight Party,,,Under Votes,164,48,113,1,2
+Green,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Green,D102,U.S. Senate,,REP,Andy BARR,326,72,248,4,2
+Green,D102,U.S. Senate,,DEM,Charles BOOKER,49,12,37,0,0
+Green,D102,U.S. Senate,,KY,Christopher CAMPBELL,5,1,4,0,0
+Green,D102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,D102,U.S. Senate,,,Under Votes,3,0,3,0,0
+Green,D102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,D102,Ballots Cast,,,,383,,,,
+Green,D102,U.S. House,2,REP,S. Brett GUTHRIE,331,73,252,4,2
+Green,D102,U.S. House,2,DEM,Megan WINGFIELD,43,8,35,0,0
+Green,D102,U.S. House,2,IND,Thomas A. LOECKEN,3,1,2,0,0
+Green,D102,U.S. House,2,,Under Votes,6,3,3,0,0
+Green,D102,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,D102,State Representative,24,REP,Ryan Dale BIVENS,334,72,256,4,2
+Green,D102,State Representative,24,DEM,Johnny PENNINGTON,42,10,32,0,0
+Green,D102,State Representative,24,,Under Votes,7,3,4,0,0
+Green,D102,State Representative,24,,Over Votes,0,0,0,0,0
+Green,D102,Property Valuation Administrator,,REP,Sean D. CURRY,337,75,256,4,2
+Green,D102,Property Valuation Administrator,,,Under Votes,46,10,36,0,0
+Green,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,D102,County Judge/Executive,,REP,James Daren BONTA,334,70,258,4,2
+Green,D102,County Judge/Executive,,,Under Votes,49,15,34,0,0
+Green,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,D102,County Attorney,,REP,Russell GOFF,330,72,253,3,2
+Green,D102,County Attorney,,,Under Votes,53,13,39,1,0
+Green,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Green,D102,County Clerk,,REP,Jessica Shofner BAKER,337,73,258,4,2
+Green,D102,County Clerk,,,Under Votes,46,12,34,0,0
+Green,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Green,D102,Sheriff,,REP,Robby BEARD,318,69,245,4,0
+Green,D102,Sheriff,,,Under Votes,65,16,47,0,2
+Green,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Green,D102,Jailer,,REP,Tommy PEPPER,325,71,249,4,1
+Green,D102,Jailer,,,Under Votes,58,14,43,0,1
+Green,D102,Jailer,,,Over Votes,0,0,0,0,0
+Green,D102,Coroner,,REP,David C. TAYLOR,327,71,251,4,1
+Green,D102,Coroner,,,Under Votes,56,14,41,0,1
+Green,D102,Coroner,,,Over Votes,0,0,0,0,0
+Green,D102,County Surveyor,,REP,Brian FERGUSON,320,66,249,4,1
+Green,D102,County Surveyor,,,Under Votes,63,19,43,0,1
+Green,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,D102,Magistrate,,REP,Terry F. AARON,321,67,249,4,1
+Green,D102,Magistrate,,,Under Votes,62,18,43,0,1
+Green,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Green,D102,Constable,,REP,James W. ADKINS,324,69,250,4,1
+Green,D102,Constable,,,Under Votes,59,16,42,0,1
+Green,D102,Constable,,,Over Votes,0,0,0,0,0
+Green,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,171,32,134,4,1
+Green,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,212,53,158,0,1
+Green,D102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,166,30,131,4,1
+Green,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,217,55,161,0,1
+Green,D102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,D102,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,198,42,151,4,1
+Green,D102,"District Judge, 11th Judicial District",1,,Under Votes,185,43,141,0,1
+Green,D102,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,D102,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",181,40,137,3,1
+Green,D102,"District Judge, 11th Judicial District",2,,Under Votes,202,45,155,1,1
+Green,D102,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Garth BOBROWSKI,183,48,131,4,0
+Green,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Frederick Daniel MARCUM,7,1,6,0,0
+Green,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Kevin Ray HUDGINS,41,7,34,0,0
+Green,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Shelley BISHOP,85,13,70,0,2
+Green,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Jennifer MUNCY,6,2,4,0,0
+Green,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,61,14,47,0,0
+Green,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Green,E101,Straight Party,,REP,Republican Party,157,26,128,3,0
+Green,E101,Straight Party,,DEM,Democratic Party,23,5,10,7,1
+Green,E101,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Green,E101,Straight Party,,,Under Votes,155,22,124,8,1
+Green,E101,Straight Party,,,Over Votes,0,0,0,0,0
+Green,E101,U.S. Senate,,REP,Andy BARR,280,44,229,6,1
+Green,E101,U.S. Senate,,DEM,Charles BOOKER,44,8,24,11,1
+Green,E101,U.S. Senate,,KY,Christopher CAMPBELL,8,0,7,1,0
+Green,E101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,E101,U.S. Senate,,,Under Votes,4,1,3,0,0
+Green,E101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,E101,Ballots Cast,,,,336,,,,
+Green,E101,U.S. House,2,REP,S. Brett GUTHRIE,284,43,231,9,1
+Green,E101,U.S. House,2,DEM,Megan WINGFIELD,43,8,26,8,1
+Green,E101,U.S. House,2,IND,Thomas A. LOECKEN,2,0,1,1,0
+Green,E101,U.S. House,2,,Under Votes,7,2,5,0,0
+Green,E101,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,E101,State Representative,24,REP,Ryan Dale BIVENS,278,41,227,9,1
+Green,E101,State Representative,24,DEM,Johnny PENNINGTON,44,8,26,9,1
+Green,E101,State Representative,24,,Under Votes,14,4,10,0,0
+Green,E101,State Representative,24,,Over Votes,0,0,0,0,0
+Green,E101,Property Valuation Administrator,,REP,Sean D. CURRY,284,41,230,12,1
+Green,E101,Property Valuation Administrator,,,Under Votes,52,12,33,6,1
+Green,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,E101,County Judge/Executive,,REP,James Daren BONTA,279,38,223,16,2
+Green,E101,County Judge/Executive,,,Under Votes,57,15,40,2,0
+Green,E101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,E101,County Attorney,,REP,Russell GOFF,275,40,220,13,2
+Green,E101,County Attorney,,,Under Votes,61,13,43,5,0
+Green,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Green,E101,County Clerk,,REP,Jessica Shofner BAKER,285,42,228,13,2
+Green,E101,County Clerk,,,Under Votes,51,11,35,5,0
+Green,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Green,E101,Sheriff,,REP,Robby BEARD,277,38,224,13,2
+Green,E101,Sheriff,,,Under Votes,59,15,39,5,0
+Green,E101,Sheriff,,,Over Votes,0,0,0,0,0
+Green,E101,Jailer,,REP,Tommy PEPPER,275,39,224,11,1
+Green,E101,Jailer,,,Under Votes,61,14,39,7,1
+Green,E101,Jailer,,,Over Votes,0,0,0,0,0
+Green,E101,Coroner,,REP,David C. TAYLOR,278,40,225,11,2
+Green,E101,Coroner,,,Under Votes,58,13,38,7,0
+Green,E101,Coroner,,,Over Votes,0,0,0,0,0
+Green,E101,County Surveyor,,REP,Brian FERGUSON,279,41,223,13,2
+Green,E101,County Surveyor,,,Under Votes,57,12,40,5,0
+Green,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,E101,Magistrate,,REP,Charles JUDD,273,38,222,12,1
+Green,E101,Magistrate,,,Under Votes,63,15,41,6,1
+Green,E101,Magistrate,,,Over Votes,0,0,0,0,0
+Green,E101,Constable,,REP,Jerry L. DAVIS,270,39,219,11,1
+Green,E101,Constable,,,Under Votes,66,14,44,7,1
+Green,E101,Constable,,,Over Votes,0,0,0,0,0
+Green,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,160,17,133,9,1
+Green,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,176,36,130,9,1
+Green,E101,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,153,15,128,9,1
+Green,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,183,38,135,9,1
+Green,E101,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,E101,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,186,20,154,10,2
+Green,E101,"District Judge, 11th Judicial District",1,,Under Votes,150,33,109,8,0
+Green,E101,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,E101,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",174,21,143,9,1
+Green,E101,"District Judge, 11th Judicial District",2,,Under Votes,162,32,120,9,1
+Green,E101,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,E101,Member Board OF Education 5th Educational District,,,Charity FERGUSON,127,23,99,5,0
+Green,E101,Member Board OF Education 5th Educational District,,,Marshel DAVIS,50,6,40,3,1
+Green,E101,Member Board OF Education 5th Educational District,,,Emily L. BISHOP,117,16,91,9,1
+Green,E101,Member Board OF Education 5th Educational District,,,Under Votes,41,8,32,1,0
+Green,E101,Member Board OF Education 5th Educational District,,,Over Votes,1,0,1,0,0
+Green,E102,Straight Party,,REP,Republican Party,216,18,189,5,4
+Green,E102,Straight Party,,DEM,Democratic Party,30,7,21,2,0
+Green,E102,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Green,E102,Straight Party,,,Under Votes,161,31,124,4,2
+Green,E102,Straight Party,,,Over Votes,0,0,0,0,0
+Green,E102,U.S. Senate,,REP,Andy BARR,334,44,278,7,5
+Green,E102,U.S. Senate,,DEM,Charles BOOKER,64,11,48,4,1
+Green,E102,U.S. Senate,,KY,Christopher CAMPBELL,10,1,9,0,0
+Green,E102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Green,E102,U.S. Senate,,,Under Votes,1,0,1,0,0
+Green,E102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Green,E102,Ballots Cast,,,,409,,,,
+Green,E102,U.S. House,2,REP,S. Brett GUTHRIE,342,44,284,9,5
+Green,E102,U.S. House,2,DEM,Megan WINGFIELD,54,10,41,2,1
+Green,E102,U.S. House,2,IND,Thomas A. LOECKEN,8,1,7,0,0
+Green,E102,U.S. House,2,,Under Votes,5,1,4,0,0
+Green,E102,U.S. House,2,,Over Votes,0,0,0,0,0
+Green,E102,State Representative,24,REP,Ryan Dale BIVENS,339,42,283,9,5
+Green,E102,State Representative,24,DEM,Johnny PENNINGTON,64,12,49,2,1
+Green,E102,State Representative,24,,Under Votes,6,2,4,0,0
+Green,E102,State Representative,24,,Over Votes,0,0,0,0,0
+Green,E102,Property Valuation Administrator,,REP,Sean D. CURRY,349,41,292,10,6
+Green,E102,Property Valuation Administrator,,,Under Votes,60,15,44,1,0
+Green,E102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Green,E102,County Judge/Executive,,REP,James Daren BONTA,345,38,292,10,5
+Green,E102,County Judge/Executive,,,Under Votes,64,18,44,1,1
+Green,E102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Green,E102,County Attorney,,REP,Russell GOFF,347,39,292,10,6
+Green,E102,County Attorney,,,Under Votes,62,17,44,1,0
+Green,E102,County Attorney,,,Over Votes,0,0,0,0,0
+Green,E102,County Clerk,,REP,Jessica Shofner BAKER,350,41,293,10,6
+Green,E102,County Clerk,,,Under Votes,59,15,43,1,0
+Green,E102,County Clerk,,,Over Votes,0,0,0,0,0
+Green,E102,Sheriff,,REP,Robby BEARD,337,38,283,10,6
+Green,E102,Sheriff,,,Under Votes,72,18,53,1,0
+Green,E102,Sheriff,,,Over Votes,0,0,0,0,0
+Green,E102,Jailer,,REP,Tommy PEPPER,341,37,288,10,6
+Green,E102,Jailer,,,Under Votes,68,19,48,1,0
+Green,E102,Jailer,,,Over Votes,0,0,0,0,0
+Green,E102,Coroner,,REP,David C. TAYLOR,340,38,286,10,6
+Green,E102,Coroner,,,Under Votes,69,18,50,1,0
+Green,E102,Coroner,,,Over Votes,0,0,0,0,0
+Green,E102,County Surveyor,,REP,Brian FERGUSON,340,39,285,10,6
+Green,E102,County Surveyor,,,Under Votes,69,17,51,1,0
+Green,E102,County Surveyor,,,Over Votes,0,0,0,0,0
+Green,E102,Magistrate,,REP,Charles JUDD,340,38,287,10,5
+Green,E102,Magistrate,,,Under Votes,69,18,49,1,1
+Green,E102,Magistrate,,,Over Votes,0,0,0,0,0
+Green,E102,Constable,,REP,Jerry L. DAVIS,333,38,279,10,6
+Green,E102,Constable,,,Under Votes,76,18,57,1,0
+Green,E102,Constable,,,Over Votes,0,0,0,0,0
+Green,E102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Debra Hembree LAMBERT,173,25,141,6,1
+Green,E102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Under Votes,236,31,195,5,5
+Green,E102,Justice OF THE Supreme Court 3rd Supreme Court District,,,Over Votes,0,0,0,0,0
+Green,E102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Greg LAY,167,25,135,6,1
+Green,E102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Under Votes,242,31,201,5,5
+Green,E102,Judge OF THE Court OF Appeals 3rd Appellate District 2nd Division (unexpired Term),2,,Over Votes,0,0,0,0,0
+Green,E102,"District Judge, 11th Judicial District",1,,Amy Sullivan ANDERSON,196,29,160,6,1
+Green,E102,"District Judge, 11th Judicial District",1,,Under Votes,213,27,176,5,5
+Green,E102,"District Judge, 11th Judicial District",1,,Over Votes,0,0,0,0,0
+Green,E102,"District Judge, 11th Judicial District",2,,"William ""Mike"" HALL JR.",179,27,145,6,1
+Green,E102,"District Judge, 11th Judicial District",2,,Under Votes,230,29,191,5,5
+Green,E102,"District Judge, 11th Judicial District",2,,Over Votes,0,0,0,0,0
+Green,E102,Member Board OF Education 5th Educational District,,,Charity FERGUSON,128,21,104,1,2
+Green,E102,Member Board OF Education 5th Educational District,,,Marshel DAVIS,62,10,50,2,0
+Green,E102,Member Board OF Education 5th Educational District,,,Emily L. BISHOP,169,20,139,7,3
+Green,E102,Member Board OF Education 5th Educational District,,,Under Votes,50,5,43,1,1
+Green,E102,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0

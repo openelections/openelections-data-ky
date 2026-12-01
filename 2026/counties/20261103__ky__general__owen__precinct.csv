@@ -1,0 +1,864 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Owen,A101,Straight Party,,REP,Republican Party,62,5,53,1,3
+Owen,A101,Straight Party,,DEM,Democratic Party,18,4,14,0,0
+Owen,A101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Owen,A101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Owen,A101,Straight Party,,,Under Votes,110,13,90,7,0
+Owen,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,A101,U.S. Senate,,REP,Andy BARR,129,11,109,6,3
+Owen,A101,U.S. Senate,,DEM,Charles BOOKER,51,11,38,2,0
+Owen,A101,U.S. Senate,,KY,Christopher CAMPBELL,8,0,8,0,0
+Owen,A101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,A101,U.S. Senate,,,Under Votes,2,0,2,0,0
+Owen,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,A101,Ballots Cast,,,,190,,,,
+Owen,A101,U.S. House,4,REP,Ed GALLREIN,117,11,97,6,3
+Owen,A101,U.S. House,4,DEM,Melissa Claire STRANGE,59,11,46,2,0
+Owen,A101,U.S. House,4,LIB,Jeremy TODD,7,0,7,0,0
+Owen,A101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,A101,U.S. House,4,,Under Votes,7,0,7,0,0
+Owen,A101,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,A101,State Senate,20,REP,"Gex ""jay"" WILLIAMS",128,12,107,6,3
+Owen,A101,State Senate,20,DEM,Stella R. POLLARD,60,10,48,2,0
+Owen,A101,State Senate,20,,Under Votes,2,0,2,0,0
+Owen,A101,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,A101,State Representative,47,REP,Felicia RABOURN,150,13,127,7,3
+Owen,A101,State Representative,47,,Under Votes,40,9,30,1,0
+Owen,A101,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,A101,Property Valuation Administrator,,REP,Blake ROBERTSON,159,13,135,8,3
+Owen,A101,Property Valuation Administrator,,,Under Votes,31,9,22,0,0
+Owen,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,A101,County Judge/Executive,,REP,Todd WOODYARD,114,8,100,3,3
+Owen,A101,County Judge/Executive,,,Laurel P STIVERS (W),54,7,43,4,0
+Owen,A101,County Judge/Executive,,,Under Votes,22,7,14,1,0
+Owen,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Owen,A101,County Attorney,,DEM,Todd M. SPURGEON,110,13,91,6,0
+Owen,A101,County Attorney,,,Under Votes,79,9,66,1,3
+Owen,A101,County Attorney,,,Over Votes,1,0,0,1,0
+Owen,A101,County Clerk,,REP,Laura GAMBRELL,162,14,137,8,3
+Owen,A101,County Clerk,,,Under Votes,28,8,20,0,0
+Owen,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,A101,Sheriff,,REP,Brent CALDWELL,163,13,139,8,3
+Owen,A101,Sheriff,,,Under Votes,27,9,18,0,0
+Owen,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,A101,Jailer,,REP,Cindy Bruce WALKER,165,13,141,8,3
+Owen,A101,Jailer,,,Under Votes,25,9,16,0,0
+Owen,A101,Jailer,,,Over Votes,0,0,0,0,0
+Owen,A101,Coroner,,REP,Mark GARNETT,162,13,138,8,3
+Owen,A101,Coroner,,,Under Votes,28,9,19,0,0
+Owen,A101,Coroner,,,Over Votes,0,0,0,0,0
+Owen,A101,County Surveyor,,,Under Votes,190,22,157,8,3
+Owen,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,A101,Magistrate,,REP,J. T. OLDS,130,11,112,4,3
+Owen,A101,Magistrate,,DEM,Chris Powers SPURGEON,58,10,44,4,0
+Owen,A101,Magistrate,,,Under Votes,2,1,1,0,0
+Owen,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,A101,Constable,,REP,Bryan L. ROACH,146,11,126,6,3
+Owen,A101,Constable,,,Under Votes,44,11,31,2,0
+Owen,A101,Constable,,,Over Votes,0,0,0,0,0
+Owen,A101,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,24,3,18,3,0
+Owen,A101,"District Judge, 15th Judicial District",1,,Josh M. SMITH,120,7,106,5,2
+Owen,A101,"District Judge, 15th Judicial District",1,,Under Votes,45,11,33,0,1
+Owen,A101,"District Judge, 15th Judicial District",1,,Over Votes,1,1,0,0,0
+Owen,A101,"District Judge, 15th Judicial District",2,,Amy C. BURKE,112,7,99,5,1
+Owen,A101,"District Judge, 15th Judicial District",2,,Under Votes,78,15,58,3,2
+Owen,A101,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,A101,Soil and Water Conservation District Supervisors,,,John Russell NEW,92,8,77,5,2
+Owen,A101,Soil and Water Conservation District Supervisors,,,Randy BISHOP,110,9,94,5,2
+Owen,A101,Soil and Water Conservation District Supervisors,,,Under Votes,368,49,300,14,5
+Owen,A101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,A101,Member Board OF Education 5th Educational District,,,Cody BECKHAM,96,11,80,3,2
+Owen,A101,Member Board OF Education 5th Educational District,,,Neese CHILTON,62,6,51,4,1
+Owen,A101,Member Board OF Education 5th Educational District,,,Under Votes,31,5,25,1,0
+Owen,A101,Member Board OF Education 5th Educational District,,,Over Votes,1,0,1,0,0
+Owen,A103,Straight Party,,REP,Republican Party,117,17,97,3,0
+Owen,A103,Straight Party,,DEM,Democratic Party,23,5,17,1,0
+Owen,A103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Owen,A103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Owen,A103,Straight Party,,,Under Votes,151,19,125,6,1
+Owen,A103,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,A103,U.S. Senate,,REP,Andy BARR,224,34,183,6,1
+Owen,A103,U.S. Senate,,DEM,Charles BOOKER,51,7,40,4,0
+Owen,A103,U.S. Senate,,KY,Christopher CAMPBELL,12,0,12,0,0
+Owen,A103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,A103,U.S. Senate,,,Under Votes,5,0,5,0,0
+Owen,A103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,A103,Ballots Cast,,,,292,,,,
+Owen,A103,U.S. House,4,REP,Ed GALLREIN,210,30,173,6,1
+Owen,A103,U.S. House,4,DEM,Melissa Claire STRANGE,52,8,40,4,0
+Owen,A103,U.S. House,4,LIB,Jeremy TODD,20,3,17,0,0
+Owen,A103,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,A103,U.S. House,4,,Under Votes,10,0,10,0,0
+Owen,A103,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,A103,State Senate,20,REP,"Gex ""jay"" WILLIAMS",228,33,188,6,1
+Owen,A103,State Senate,20,DEM,Stella R. POLLARD,52,7,41,4,0
+Owen,A103,State Senate,20,,Under Votes,12,1,11,0,0
+Owen,A103,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,A103,State Representative,47,REP,Felicia RABOURN,242,35,198,8,1
+Owen,A103,State Representative,47,,Under Votes,50,6,42,2,0
+Owen,A103,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,A103,Property Valuation Administrator,,REP,Blake ROBERTSON,245,34,202,8,1
+Owen,A103,Property Valuation Administrator,,,Under Votes,47,7,38,2,0
+Owen,A103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,A103,County Judge/Executive,,REP,Todd WOODYARD,195,25,162,7,1
+Owen,A103,County Judge/Executive,,,Laurel P STIVERS (W),59,10,48,1,0
+Owen,A103,County Judge/Executive,,,Under Votes,37,6,29,2,0
+Owen,A103,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Owen,A103,County Attorney,,DEM,Todd M. SPURGEON,141,19,116,6,0
+Owen,A103,County Attorney,,,Under Votes,151,22,124,4,1
+Owen,A103,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,A103,County Clerk,,REP,Laura GAMBRELL,246,35,202,8,1
+Owen,A103,County Clerk,,,Under Votes,46,6,38,2,0
+Owen,A103,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,A103,Sheriff,,REP,Brent CALDWELL,253,36,208,8,1
+Owen,A103,Sheriff,,,Under Votes,39,5,32,2,0
+Owen,A103,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,A103,Jailer,,REP,Cindy Bruce WALKER,243,35,199,8,1
+Owen,A103,Jailer,,,Under Votes,49,6,41,2,0
+Owen,A103,Jailer,,,Over Votes,0,0,0,0,0
+Owen,A103,Coroner,,REP,Mark GARNETT,246,34,203,8,1
+Owen,A103,Coroner,,,Under Votes,46,7,37,2,0
+Owen,A103,Coroner,,,Over Votes,0,0,0,0,0
+Owen,A103,County Surveyor,,,Under Votes,292,41,240,10,1
+Owen,A103,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,A103,Magistrate,,REP,J. T. OLDS,240,31,201,7,1
+Owen,A103,Magistrate,,DEM,Chris Powers SPURGEON,48,10,35,3,0
+Owen,A103,Magistrate,,,Under Votes,4,0,4,0,0
+Owen,A103,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,A103,Constable,,REP,Bryan L. ROACH,234,34,192,8,0
+Owen,A103,Constable,,,Under Votes,58,7,48,2,1
+Owen,A103,Constable,,,Over Votes,0,0,0,0,0
+Owen,A103,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,29,4,25,0,0
+Owen,A103,"District Judge, 15th Judicial District",1,,Josh M. SMITH,195,27,159,8,1
+Owen,A103,"District Judge, 15th Judicial District",1,,Under Votes,68,10,56,2,0
+Owen,A103,"District Judge, 15th Judicial District",1,,Over Votes,0,0,0,0,0
+Owen,A103,"District Judge, 15th Judicial District",2,,Amy C. BURKE,159,22,130,7,0
+Owen,A103,"District Judge, 15th Judicial District",2,,Under Votes,133,19,110,3,1
+Owen,A103,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,A103,Soil and Water Conservation District Supervisors,,,John Russell NEW,130,18,108,4,0
+Owen,A103,Soil and Water Conservation District Supervisors,,,Randy BISHOP,135,18,109,8,0
+Owen,A103,Soil and Water Conservation District Supervisors,,,Under Votes,611,87,503,18,3
+Owen,A103,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,A103,Member Board OF Education 5th Educational District,,,Cody BECKHAM,200,27,167,6,0
+Owen,A103,Member Board OF Education 5th Educational District,,,Neese CHILTON,35,5,27,3,0
+Owen,A103,Member Board OF Education 5th Educational District,,,Under Votes,57,9,46,1,1
+Owen,A103,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Owen,A103,Mayor City OF Sparta,,,Sidney GULLION,6,2,4,0,0
+Owen,A103,Mayor City OF Sparta,,,Under Votes,3,0,3,0,0
+Owen,A103,Mayor City OF Sparta,,,Over Votes,0,0,0,0,0
+Owen,A103,City Commissioners City OF Sparta,,,Chad W. DUNAVENT,4,1,3,0,0
+Owen,A103,City Commissioners City OF Sparta,,,Bonnie S. BOND,5,2,3,0,0
+Owen,A103,City Commissioners City OF Sparta,,,Dale SAMUEL,4,1,3,0,0
+Owen,A103,City Commissioners City OF Sparta,,,Nick DUNAVENT,5,1,4,0,0
+Owen,A103,City Commissioners City OF Sparta,,,Under Votes,18,3,15,0,0
+Owen,A103,City Commissioners City OF Sparta,,,Over Votes,0,0,0,0,0
+Owen,A104,Straight Party,,REP,Republican Party,55,9,44,1,1
+Owen,A104,Straight Party,,DEM,Democratic Party,7,1,4,1,1
+Owen,A104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Owen,A104,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Owen,A104,Straight Party,,,Under Votes,59,10,45,3,1
+Owen,A104,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,A104,U.S. Senate,,REP,Andy BARR,101,17,79,3,2
+Owen,A104,U.S. Senate,,DEM,Charles BOOKER,17,2,12,2,1
+Owen,A104,U.S. Senate,,KY,Christopher CAMPBELL,2,1,1,0,0
+Owen,A104,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,A104,U.S. Senate,,,Under Votes,1,0,1,0,0
+Owen,A104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,A104,Ballots Cast,,,,121,,,,
+Owen,A104,U.S. House,4,REP,Ed GALLREIN,99,17,77,3,2
+Owen,A104,U.S. House,4,DEM,Melissa Claire STRANGE,17,2,12,2,1
+Owen,A104,U.S. House,4,LIB,Jeremy TODD,2,0,2,0,0
+Owen,A104,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,A104,U.S. House,4,,Under Votes,3,1,2,0,0
+Owen,A104,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,A104,State Senate,20,REP,"Gex ""jay"" WILLIAMS",100,16,79,3,2
+Owen,A104,State Senate,20,DEM,Stella R. POLLARD,19,4,13,1,1
+Owen,A104,State Senate,20,,Under Votes,2,0,1,1,0
+Owen,A104,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,A104,State Representative,47,REP,Felicia RABOURN,104,17,82,3,2
+Owen,A104,State Representative,47,,Under Votes,16,3,10,2,1
+Owen,A104,State Representative,47,,Over Votes,1,0,1,0,0
+Owen,A104,Property Valuation Administrator,,REP,Blake ROBERTSON,103,16,83,3,1
+Owen,A104,Property Valuation Administrator,,,Under Votes,18,4,10,2,2
+Owen,A104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,A104,County Judge/Executive,,REP,Todd WOODYARD,90,13,73,3,1
+Owen,A104,County Judge/Executive,,,Laurel P STIVERS (W),17,5,11,0,1
+Owen,A104,County Judge/Executive,,,Under Votes,14,2,9,2,1
+Owen,A104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Owen,A104,County Attorney,,DEM,Todd M. SPURGEON,54,10,39,3,2
+Owen,A104,County Attorney,,,Under Votes,67,10,54,2,1
+Owen,A104,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,A104,County Clerk,,REP,Laura GAMBRELL,107,18,83,4,2
+Owen,A104,County Clerk,,,Under Votes,14,2,10,1,1
+Owen,A104,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,A104,Sheriff,,REP,Brent CALDWELL,110,17,87,4,2
+Owen,A104,Sheriff,,,Under Votes,11,3,6,1,1
+Owen,A104,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,A104,Jailer,,REP,Cindy Bruce WALKER,107,17,84,4,2
+Owen,A104,Jailer,,,Under Votes,14,3,9,1,1
+Owen,A104,Jailer,,,Over Votes,0,0,0,0,0
+Owen,A104,Coroner,,REP,Mark GARNETT,108,18,84,4,2
+Owen,A104,Coroner,,,Under Votes,13,2,9,1,1
+Owen,A104,Coroner,,,Over Votes,0,0,0,0,0
+Owen,A104,County Surveyor,,,Under Votes,121,20,93,5,3
+Owen,A104,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,A104,Magistrate,,REP,J. T. OLDS,98,17,75,4,2
+Owen,A104,Magistrate,,DEM,Chris Powers SPURGEON,23,3,18,1,1
+Owen,A104,Magistrate,,,Under Votes,0,0,0,0,0
+Owen,A104,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,A104,Constable,,REP,Bryan L. ROACH,97,17,76,3,1
+Owen,A104,Constable,,,Under Votes,24,3,17,2,2
+Owen,A104,Constable,,,Over Votes,0,0,0,0,0
+Owen,A104,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,13,0,11,1,1
+Owen,A104,"District Judge, 15th Judicial District",1,,Josh M. SMITH,75,15,56,3,1
+Owen,A104,"District Judge, 15th Judicial District",1,,Under Votes,33,5,26,1,1
+Owen,A104,"District Judge, 15th Judicial District",1,,Over Votes,0,0,0,0,0
+Owen,A104,"District Judge, 15th Judicial District",2,,Amy C. BURKE,63,10,50,3,0
+Owen,A104,"District Judge, 15th Judicial District",2,,Under Votes,58,10,43,2,3
+Owen,A104,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,A104,Soil and Water Conservation District Supervisors,,,John Russell NEW,53,9,39,4,1
+Owen,A104,Soil and Water Conservation District Supervisors,,,Randy BISHOP,68,10,52,4,2
+Owen,A104,Soil and Water Conservation District Supervisors,,,Under Votes,242,41,188,7,6
+Owen,A104,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,A105,Straight Party,,REP,Republican Party,104,24,80,0,0
+Owen,A105,Straight Party,,DEM,Democratic Party,34,6,26,2,0
+Owen,A105,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Owen,A105,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Owen,A105,Straight Party,,,Under Votes,321,99,208,9,5
+Owen,A105,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,A105,U.S. Senate,,REP,Andy BARR,308,67,231,6,4
+Owen,A105,U.S. Senate,,DEM,Charles BOOKER,137,55,77,4,1
+Owen,A105,U.S. Senate,,KY,Christopher CAMPBELL,8,2,6,0,0
+Owen,A105,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,A105,U.S. Senate,,,Under Votes,8,4,3,1,0
+Owen,A105,U.S. Senate,,,Over Votes,1,1,0,0,0
+Owen,A105,Ballots Cast,,,,462,,,,
+Owen,A105,U.S. House,4,REP,Ed GALLREIN,297,62,227,4,4
+Owen,A105,U.S. House,4,DEM,Melissa Claire STRANGE,134,55,73,5,1
+Owen,A105,U.S. House,4,LIB,Jeremy TODD,12,7,5,0,0
+Owen,A105,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,A105,U.S. House,4,,Under Votes,19,5,12,2,0
+Owen,A105,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,A105,State Senate,20,REP,"Gex ""jay"" WILLIAMS",301,67,224,6,4
+Owen,A105,State Senate,20,DEM,Stella R. POLLARD,144,58,80,5,1
+Owen,A105,State Senate,20,,Under Votes,16,4,12,0,0
+Owen,A105,State Senate,20,,Over Votes,1,0,1,0,0
+Owen,A105,State Representative,47,REP,Felicia RABOURN,337,83,241,9,4
+Owen,A105,State Representative,47,,Under Votes,125,46,76,2,1
+Owen,A105,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,A105,Property Valuation Administrator,,REP,Blake ROBERTSON,359,92,255,9,3
+Owen,A105,Property Valuation Administrator,,,Under Votes,103,37,62,2,2
+Owen,A105,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,A105,County Judge/Executive,,REP,Todd WOODYARD,232,46,180,6,0
+Owen,A105,County Judge/Executive,,,Laurel P STIVERS (W),164,59,98,4,3
+Owen,A105,County Judge/Executive,,,Under Votes,65,23,39,1,2
+Owen,A105,County Judge/Executive,,,Over Votes,1,1,0,0,0
+Owen,A105,County Attorney,,DEM,Todd M. SPURGEON,286,85,190,8,3
+Owen,A105,County Attorney,,,Under Votes,176,44,127,3,2
+Owen,A105,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,A105,County Clerk,,REP,Laura GAMBRELL,379,102,262,10,5
+Owen,A105,County Clerk,,,Under Votes,83,27,55,1,0
+Owen,A105,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,A105,Sheriff,,REP,Brent CALDWELL,393,108,272,8,5
+Owen,A105,Sheriff,,,Under Votes,69,21,45,3,0
+Owen,A105,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,A105,Jailer,,REP,Cindy Bruce WALKER,386,105,267,9,5
+Owen,A105,Jailer,,,Under Votes,76,24,50,2,0
+Owen,A105,Jailer,,,Over Votes,0,0,0,0,0
+Owen,A105,Coroner,,REP,Mark GARNETT,380,101,267,7,5
+Owen,A105,Coroner,,,Under Votes,82,28,50,4,0
+Owen,A105,Coroner,,,Over Votes,0,0,0,0,0
+Owen,A105,County Surveyor,,,Under Votes,462,129,317,11,5
+Owen,A105,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,A105,Magistrate,,REP,J. T. OLDS,281,61,211,6,3
+Owen,A105,Magistrate,,DEM,Chris Powers SPURGEON,175,64,105,5,1
+Owen,A105,Magistrate,,,Under Votes,6,4,1,0,1
+Owen,A105,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,A105,Constable,,REP,Bryan L. ROACH,330,80,237,8,5
+Owen,A105,Constable,,,Under Votes,132,49,80,3,0
+Owen,A105,Constable,,,Over Votes,0,0,0,0,0
+Owen,A105,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,50,14,34,2,0
+Owen,A105,"District Judge, 15th Judicial District",1,,Josh M. SMITH,319,90,217,8,4
+Owen,A105,"District Judge, 15th Judicial District",1,,Under Votes,93,25,66,1,1
+Owen,A105,"District Judge, 15th Judicial District",1,,Over Votes,0,0,0,0,0
+Owen,A105,"District Judge, 15th Judicial District",2,,Amy C. BURKE,259,67,181,7,4
+Owen,A105,"District Judge, 15th Judicial District",2,,Under Votes,203,62,136,4,1
+Owen,A105,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,A105,Soil and Water Conservation District Supervisors,,,John Russell NEW,238,60,166,8,4
+Owen,A105,Soil and Water Conservation District Supervisors,,,Randy BISHOP,231,65,160,6,0
+Owen,A105,Soil and Water Conservation District Supervisors,,,Under Votes,917,262,625,19,11
+Owen,A105,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,B102,Straight Party,,REP,Republican Party,146,25,120,1,0
+Owen,B102,Straight Party,,DEM,Democratic Party,44,19,25,0,0
+Owen,B102,Straight Party,,KY,Kentucky Party,3,1,2,0,0
+Owen,B102,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Owen,B102,Straight Party,,,Under Votes,364,79,276,5,4
+Owen,B102,Straight Party,,,Over Votes,1,0,1,0,0
+Owen,B102,U.S. Senate,,REP,Andy BARR,387,67,313,4,3
+Owen,B102,U.S. Senate,,DEM,Charles BOOKER,134,49,83,1,1
+Owen,B102,U.S. Senate,,KY,Christopher CAMPBELL,26,3,22,1,0
+Owen,B102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,B102,U.S. Senate,,,Under Votes,12,5,7,0,0
+Owen,B102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,B102,Ballots Cast,,,,559,,,,
+Owen,B102,U.S. House,4,REP,Ed GALLREIN,374,61,305,5,3
+Owen,B102,U.S. House,4,DEM,Melissa Claire STRANGE,145,51,92,1,1
+Owen,B102,U.S. House,4,LIB,Jeremy TODD,25,7,18,0,0
+Owen,B102,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,B102,U.S. House,4,,Under Votes,15,5,10,0,0
+Owen,B102,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,B102,State Senate,20,REP,"Gex ""jay"" WILLIAMS",373,61,305,4,3
+Owen,B102,State Senate,20,DEM,Stella R. POLLARD,170,58,109,2,1
+Owen,B102,State Senate,20,,Under Votes,16,5,11,0,0
+Owen,B102,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,B102,State Representative,47,REP,Felicia RABOURN,415,70,339,4,2
+Owen,B102,State Representative,47,,Under Votes,144,54,86,2,2
+Owen,B102,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,B102,Property Valuation Administrator,,REP,Blake ROBERTSON,440,80,354,4,2
+Owen,B102,Property Valuation Administrator,,,Under Votes,119,44,71,2,2
+Owen,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,B102,County Judge/Executive,,REP,Todd WOODYARD,307,50,249,6,2
+Owen,B102,County Judge/Executive,,,Laurel P STIVERS (W),202,59,142,0,1
+Owen,B102,County Judge/Executive,,,Under Votes,50,15,34,0,1
+Owen,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Owen,B102,County Attorney,,DEM,Todd M. SPURGEON,357,84,266,4,3
+Owen,B102,County Attorney,,,Under Votes,202,40,159,2,1
+Owen,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,B102,County Clerk,,REP,Laura GAMBRELL,473,94,372,4,3
+Owen,B102,County Clerk,,,Under Votes,85,30,52,2,1
+Owen,B102,County Clerk,,,Over Votes,1,0,1,0,0
+Owen,B102,Sheriff,,REP,Brent CALDWELL,484,96,381,4,3
+Owen,B102,Sheriff,,,Under Votes,74,28,43,2,1
+Owen,B102,Sheriff,,,Over Votes,1,0,1,0,0
+Owen,B102,Jailer,,REP,Cindy Bruce WALKER,471,89,372,6,4
+Owen,B102,Jailer,,,Under Votes,88,35,53,0,0
+Owen,B102,Jailer,,,Over Votes,0,0,0,0,0
+Owen,B102,Coroner,,REP,Mark GARNETT,478,91,380,5,2
+Owen,B102,Coroner,,,Under Votes,81,33,45,1,2
+Owen,B102,Coroner,,,Over Votes,0,0,0,0,0
+Owen,B102,County Surveyor,,,Under Votes,559,124,425,6,4
+Owen,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,B102,Magistrate,,REP,Dane PERKINS,320,54,258,5,3
+Owen,B102,Magistrate,,DEM,Stuart BOWLING,230,66,162,1,1
+Owen,B102,Magistrate,,,Under Votes,9,4,5,0,0
+Owen,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,B102,Constable,,REP,Kevin HUDSON,248,42,202,3,1
+Owen,B102,Constable,,DEM,Brian D. RIDDLE,286,72,209,3,2
+Owen,B102,Constable,,,Under Votes,25,10,14,0,1
+Owen,B102,Constable,,,Over Votes,0,0,0,0,0
+Owen,B102,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,67,9,56,1,1
+Owen,B102,"District Judge, 15th Judicial District",1,,Josh M. SMITH,387,90,289,5,3
+Owen,B102,"District Judge, 15th Judicial District",1,,Under Votes,104,25,79,0,0
+Owen,B102,"District Judge, 15th Judicial District",1,,Over Votes,1,0,1,0,0
+Owen,B102,"District Judge, 15th Judicial District",2,,Amy C. BURKE,341,59,278,3,1
+Owen,B102,"District Judge, 15th Judicial District",2,,Under Votes,218,65,147,3,3
+Owen,B102,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,B102,Soil and Water Conservation District Supervisors,,,John Russell NEW,315,60,250,2,3
+Owen,B102,Soil and Water Conservation District Supervisors,,,Randy BISHOP,278,55,217,5,1
+Owen,B102,Soil and Water Conservation District Supervisors,,,Under Votes,1084,257,808,11,8
+Owen,B102,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,B103,Straight Party,,REP,Republican Party,91,19,65,5,2
+Owen,B103,Straight Party,,DEM,Democratic Party,35,8,25,2,0
+Owen,B103,Straight Party,,KY,Kentucky Party,4,1,3,0,0
+Owen,B103,Straight Party,,LIB,Libertarian Party,3,0,3,0,0
+Owen,B103,Straight Party,,,Under Votes,251,61,175,14,1
+Owen,B103,Straight Party,,,Over Votes,1,0,1,0,0
+Owen,B103,U.S. Senate,,REP,Andy BARR,237,53,175,7,2
+Owen,B103,U.S. Senate,,DEM,Charles BOOKER,113,31,71,11,0
+Owen,B103,U.S. Senate,,KY,Christopher CAMPBELL,25,2,22,1,0
+Owen,B103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,B103,U.S. Senate,,,Under Votes,10,3,4,2,1
+Owen,B103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,B103,Ballots Cast,,,,385,,,,
+Owen,B103,U.S. House,4,REP,Ed GALLREIN,221,49,162,8,2
+Owen,B103,U.S. House,4,DEM,Melissa Claire STRANGE,121,32,78,11,0
+Owen,B103,U.S. House,4,LIB,Jeremy TODD,26,2,23,1,0
+Owen,B103,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,B103,U.S. House,4,,Under Votes,17,6,9,1,1
+Owen,B103,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,B103,State Senate,20,REP,"Gex ""jay"" WILLIAMS",234,46,179,7,2
+Owen,B103,State Senate,20,DEM,Stella R. POLLARD,132,39,83,10,0
+Owen,B103,State Senate,20,,Under Votes,19,4,10,4,1
+Owen,B103,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,B103,State Representative,47,REP,Felicia RABOURN,285,60,211,12,2
+Owen,B103,State Representative,47,,Under Votes,100,29,61,9,1
+Owen,B103,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,B103,Property Valuation Administrator,,REP,Blake ROBERTSON,300,67,217,13,3
+Owen,B103,Property Valuation Administrator,,,Under Votes,85,22,55,8,0
+Owen,B103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,B103,County Judge/Executive,,REP,Todd WOODYARD,194,41,140,10,3
+Owen,B103,County Judge/Executive,,,Laurel P STIVERS (W),142,39,98,5,0
+Owen,B103,County Judge/Executive,,,Under Votes,49,9,34,6,0
+Owen,B103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Owen,B103,County Attorney,,DEM,Todd M. SPURGEON,245,55,176,14,0
+Owen,B103,County Attorney,,,Under Votes,139,34,95,7,3
+Owen,B103,County Attorney,,,Over Votes,1,0,1,0,0
+Owen,B103,County Clerk,,REP,Laura GAMBRELL,317,77,224,14,2
+Owen,B103,County Clerk,,,Under Votes,68,12,48,7,1
+Owen,B103,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,B103,Sheriff,,REP,Brent CALDWELL,321,72,232,14,3
+Owen,B103,Sheriff,,,Under Votes,64,17,40,7,0
+Owen,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,B103,Jailer,,REP,Cindy Bruce WALKER,323,74,232,14,3
+Owen,B103,Jailer,,,Under Votes,62,15,40,7,0
+Owen,B103,Jailer,,,Over Votes,0,0,0,0,0
+Owen,B103,Coroner,,REP,Mark GARNETT,320,71,231,15,3
+Owen,B103,Coroner,,,Under Votes,65,18,41,6,0
+Owen,B103,Coroner,,,Over Votes,0,0,0,0,0
+Owen,B103,County Surveyor,,,Under Votes,385,89,272,21,3
+Owen,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,B103,Magistrate,,REP,Dane PERKINS,202,39,153,8,2
+Owen,B103,Magistrate,,DEM,Stuart BOWLING,170,45,114,10,1
+Owen,B103,Magistrate,,,Under Votes,13,5,5,3,0
+Owen,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,B103,Constable,,REP,Kevin HUDSON,179,31,140,6,2
+Owen,B103,Constable,,DEM,Brian D. RIDDLE,178,52,115,10,1
+Owen,B103,Constable,,,Under Votes,28,6,17,5,0
+Owen,B103,Constable,,,Over Votes,0,0,0,0,0
+Owen,B103,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,54,7,42,5,0
+Owen,B103,"District Judge, 15th Judicial District",1,,Josh M. SMITH,265,65,191,6,3
+Owen,B103,"District Judge, 15th Judicial District",1,,Under Votes,66,17,39,10,0
+Owen,B103,"District Judge, 15th Judicial District",1,,Over Votes,0,0,0,0,0
+Owen,B103,"District Judge, 15th Judicial District",2,,Amy C. BURKE,219,46,165,7,1
+Owen,B103,"District Judge, 15th Judicial District",2,,Under Votes,166,43,107,14,2
+Owen,B103,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,B103,Soil and Water Conservation District Supervisors,,,John Russell NEW,208,39,157,9,3
+Owen,B103,Soil and Water Conservation District Supervisors,,,Randy BISHOP,202,53,141,6,2
+Owen,B103,Soil and Water Conservation District Supervisors,,,Under Votes,742,172,518,48,4
+Owen,B103,Soil and Water Conservation District Supervisors,,,Over Votes,1,1,0,0,0
+Owen,B103,Mayor City OF Owenton,,,Leigh HAWKINS,269,56,202,8,3
+Owen,B103,Mayor City OF Owenton,,,Under Votes,116,33,70,13,0
+Owen,B103,Mayor City OF Owenton,,,Over Votes,0,0,0,0,0
+Owen,B103,City Council City OF Owenton,,,Jill DUNAVENT,224,51,162,8,3
+Owen,B103,City Council City OF Owenton,,,Patty Sue MILLER,197,43,141,10,3
+Owen,B103,City Council City OF Owenton,,,Larry Dale PERRY,203,45,149,7,2
+Owen,B103,City Council City OF Owenton,,,James ABNER,198,50,139,7,2
+Owen,B103,City Council City OF Owenton,,,Logan W. FIELDS,177,44,126,6,1
+Owen,B103,City Council City OF Owenton,,,Tammy PERKINS,194,46,140,6,2
+Owen,B103,City Council City OF Owenton,,,Under Votes,1105,255,769,76,5
+Owen,B103,City Council City OF Owenton,,,Over Votes,2,0,1,1,0
+Owen,C101,Straight Party,,REP,Republican Party,161,11,147,2,1
+Owen,C101,Straight Party,,DEM,Democratic Party,30,0,28,2,0
+Owen,C101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Owen,C101,Straight Party,,LIB,Libertarian Party,3,0,3,0,0
+Owen,C101,Straight Party,,,Under Votes,121,9,110,2,0
+Owen,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,C101,U.S. Senate,,REP,Andy BARR,246,14,228,3,1
+Owen,C101,U.S. Senate,,DEM,Charles BOOKER,56,6,47,3,0
+Owen,C101,U.S. Senate,,KY,Christopher CAMPBELL,10,0,10,0,0
+Owen,C101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,C101,U.S. Senate,,,Under Votes,3,0,3,0,0
+Owen,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,C101,Ballots Cast,,,,315,,,,
+Owen,C101,U.S. House,4,REP,Ed GALLREIN,238,12,222,3,1
+Owen,C101,U.S. House,4,DEM,Melissa Claire STRANGE,61,8,50,3,0
+Owen,C101,U.S. House,4,LIB,Jeremy TODD,11,0,11,0,0
+Owen,C101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,C101,U.S. House,4,,Under Votes,5,0,5,0,0
+Owen,C101,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,C101,State Senate,20,REP,"Gex ""jay"" WILLIAMS",244,11,229,3,1
+Owen,C101,State Senate,20,DEM,Stella R. POLLARD,67,9,55,3,0
+Owen,C101,State Senate,20,,Under Votes,4,0,4,0,0
+Owen,C101,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,C101,State Representative,47,REP,Felicia RABOURN,263,14,245,3,1
+Owen,C101,State Representative,47,,Under Votes,51,6,42,3,0
+Owen,C101,State Representative,47,,Over Votes,1,0,1,0,0
+Owen,C101,Property Valuation Administrator,,REP,Blake ROBERTSON,275,18,253,3,1
+Owen,C101,Property Valuation Administrator,,,Under Votes,40,2,35,3,0
+Owen,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,C101,County Judge/Executive,,REP,Todd WOODYARD,233,13,216,3,1
+Owen,C101,County Judge/Executive,,,Laurel P STIVERS (W),41,5,36,0,0
+Owen,C101,County Judge/Executive,,,Under Votes,41,2,36,3,0
+Owen,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Owen,C101,County Attorney,,DEM,Todd M. SPURGEON,118,8,106,4,0
+Owen,C101,County Attorney,,,Under Votes,197,12,182,2,1
+Owen,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,C101,County Clerk,,REP,Laura GAMBRELL,274,17,253,3,1
+Owen,C101,County Clerk,,,Under Votes,41,3,35,3,0
+Owen,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,C101,Sheriff,,REP,Brent CALDWELL,276,17,255,3,1
+Owen,C101,Sheriff,,,Under Votes,39,3,33,3,0
+Owen,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,C101,Jailer,,REP,Cindy Bruce WALKER,275,17,254,3,1
+Owen,C101,Jailer,,,Under Votes,40,3,34,3,0
+Owen,C101,Jailer,,,Over Votes,0,0,0,0,0
+Owen,C101,Coroner,,REP,Mark GARNETT,274,17,253,3,1
+Owen,C101,Coroner,,,Under Votes,41,3,35,3,0
+Owen,C101,Coroner,,,Over Votes,0,0,0,0,0
+Owen,C101,County Surveyor,,,Under Votes,315,20,288,6,1
+Owen,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,C101,Magistrate,,REP,"Wayne ""Frog"" HARRIS",269,17,248,3,1
+Owen,C101,Magistrate,,,Under Votes,46,3,40,3,0
+Owen,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,C101,Constable,,REP,Tim L. MORRIS,236,12,220,3,1
+Owen,C101,Constable,,DEM,Jonathan HOUSE,69,7,59,3,0
+Owen,C101,Constable,,,Under Votes,10,1,9,0,0
+Owen,C101,Constable,,,Over Votes,0,0,0,0,0
+Owen,C101,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,41,2,39,0,0
+Owen,C101,"District Judge, 15th Judicial District",1,,Josh M. SMITH,144,10,131,3,0
+Owen,C101,"District Judge, 15th Judicial District",1,,Under Votes,130,8,118,3,1
+Owen,C101,"District Judge, 15th Judicial District",1,,Over Votes,0,0,0,0,0
+Owen,C101,"District Judge, 15th Judicial District",2,,Amy C. BURKE,149,9,139,1,0
+Owen,C101,"District Judge, 15th Judicial District",2,,Under Votes,166,11,149,5,1
+Owen,C101,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,C101,Soil and Water Conservation District Supervisors,,,John Russell NEW,125,8,117,0,0
+Owen,C101,Soil and Water Conservation District Supervisors,,,Randy BISHOP,133,10,120,3,0
+Owen,C101,Soil and Water Conservation District Supervisors,,,Under Votes,687,42,627,15,3
+Owen,C101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,C103,Straight Party,,REP,Republican Party,82,9,73,0,0
+Owen,C103,Straight Party,,DEM,Democratic Party,23,0,21,2,0
+Owen,C103,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Owen,C103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Owen,C103,Straight Party,,,Under Votes,137,17,115,4,1
+Owen,C103,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,C103,U.S. Senate,,REP,Andy BARR,181,21,157,2,1
+Owen,C103,U.S. Senate,,DEM,Charles BOOKER,47,4,40,3,0
+Owen,C103,U.S. Senate,,KY,Christopher CAMPBELL,8,0,8,0,0
+Owen,C103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,C103,U.S. Senate,,,Under Votes,6,1,4,1,0
+Owen,C103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,C103,Ballots Cast,,,,242,,,,
+Owen,C103,U.S. House,4,REP,Ed GALLREIN,178,21,154,2,1
+Owen,C103,U.S. House,4,DEM,Melissa Claire STRANGE,42,2,37,3,0
+Owen,C103,U.S. House,4,LIB,Jeremy TODD,12,1,11,0,0
+Owen,C103,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,C103,U.S. House,4,,Under Votes,10,2,7,1,0
+Owen,C103,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,C103,State Senate,20,REP,"Gex ""jay"" WILLIAMS",183,20,160,3,0
+Owen,C103,State Senate,20,DEM,Stella R. POLLARD,47,3,40,3,1
+Owen,C103,State Senate,20,,Under Votes,11,3,8,0,0
+Owen,C103,State Senate,20,,Over Votes,1,0,1,0,0
+Owen,C103,State Representative,47,REP,Felicia RABOURN,201,19,178,3,1
+Owen,C103,State Representative,47,,Under Votes,41,7,31,3,0
+Owen,C103,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,C103,Property Valuation Administrator,,REP,Blake ROBERTSON,208,23,181,3,1
+Owen,C103,Property Valuation Administrator,,,Under Votes,34,3,28,3,0
+Owen,C103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,C103,County Judge/Executive,,REP,Todd WOODYARD,161,12,148,0,1
+Owen,C103,County Judge/Executive,,,Laurel P STIVERS (W),54,12,38,4,0
+Owen,C103,County Judge/Executive,,,Under Votes,26,2,22,2,0
+Owen,C103,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Owen,C103,County Attorney,,DEM,Todd M. SPURGEON,134,11,118,4,1
+Owen,C103,County Attorney,,,Under Votes,108,15,91,2,0
+Owen,C103,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,C103,County Clerk,,REP,Laura GAMBRELL,211,24,182,4,1
+Owen,C103,County Clerk,,,Under Votes,31,2,27,2,0
+Owen,C103,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,C103,Sheriff,,REP,Brent CALDWELL,212,23,184,4,1
+Owen,C103,Sheriff,,,Under Votes,30,3,25,2,0
+Owen,C103,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,C103,Jailer,,REP,Cindy Bruce WALKER,215,22,188,4,1
+Owen,C103,Jailer,,,Under Votes,27,4,21,2,0
+Owen,C103,Jailer,,,Over Votes,0,0,0,0,0
+Owen,C103,Coroner,,REP,Mark GARNETT,214,22,187,4,1
+Owen,C103,Coroner,,,Under Votes,28,4,22,2,0
+Owen,C103,Coroner,,,Over Votes,0,0,0,0,0
+Owen,C103,County Surveyor,,,Under Votes,242,26,209,6,1
+Owen,C103,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,C103,Magistrate,,REP,"Wayne ""Frog"" HARRIS",208,21,183,3,1
+Owen,C103,Magistrate,,,Under Votes,34,5,26,3,0
+Owen,C103,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,C103,Constable,,REP,Tim L. MORRIS,142,15,125,2,0
+Owen,C103,Constable,,DEM,Jonathan HOUSE,90,9,77,3,1
+Owen,C103,Constable,,,Under Votes,10,2,7,1,0
+Owen,C103,Constable,,,Over Votes,0,0,0,0,0
+Owen,C103,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,26,4,21,1,0
+Owen,C103,"District Judge, 15th Judicial District",1,,Josh M. SMITH,156,17,134,4,1
+Owen,C103,"District Judge, 15th Judicial District",1,,Under Votes,60,5,54,1,0
+Owen,C103,"District Judge, 15th Judicial District",1,,Over Votes,0,0,0,0,0
+Owen,C103,"District Judge, 15th Judicial District",2,,Amy C. BURKE,140,12,124,3,1
+Owen,C103,"District Judge, 15th Judicial District",2,,Under Votes,102,14,85,3,0
+Owen,C103,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,C103,Soil and Water Conservation District Supervisors,,,John Russell NEW,137,14,118,4,1
+Owen,C103,Soil and Water Conservation District Supervisors,,,Randy BISHOP,115,12,99,4,0
+Owen,C103,Soil and Water Conservation District Supervisors,,,Under Votes,474,52,410,10,2
+Owen,C103,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,C104,Straight Party,,REP,Republican Party,87,17,65,1,4
+Owen,C104,Straight Party,,DEM,Democratic Party,31,11,16,2,2
+Owen,C104,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Owen,C104,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Owen,C104,Straight Party,,,Under Votes,168,35,123,5,5
+Owen,C104,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,C104,U.S. Senate,,REP,Andy BARR,194,36,147,3,8
+Owen,C104,U.S. Senate,,DEM,Charles BOOKER,73,23,42,5,3
+Owen,C104,U.S. Senate,,KY,Christopher CAMPBELL,15,2,13,0,0
+Owen,C104,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,C104,U.S. Senate,,,Under Votes,6,2,4,0,0
+Owen,C104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,C104,Ballots Cast,,,,288,,,,
+Owen,C104,U.S. House,4,REP,Ed GALLREIN,194,36,147,3,8
+Owen,C104,U.S. House,4,DEM,Melissa Claire STRANGE,79,26,45,5,3
+Owen,C104,U.S. House,4,LIB,Jeremy TODD,8,0,8,0,0
+Owen,C104,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,C104,U.S. House,4,,Under Votes,7,1,6,0,0
+Owen,C104,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,C104,State Senate,20,REP,"Gex ""jay"" WILLIAMS",191,35,144,4,8
+Owen,C104,State Senate,20,DEM,Stella R. POLLARD,88,27,54,4,3
+Owen,C104,State Senate,20,,Under Votes,9,1,8,0,0
+Owen,C104,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,C104,State Representative,47,REP,Felicia RABOURN,211,35,164,4,8
+Owen,C104,State Representative,47,,Under Votes,77,28,42,4,3
+Owen,C104,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,C104,Property Valuation Administrator,,REP,Blake ROBERTSON,218,42,165,4,7
+Owen,C104,Property Valuation Administrator,,,Under Votes,70,21,41,4,4
+Owen,C104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,C104,County Judge/Executive,,REP,Todd WOODYARD,167,32,126,4,5
+Owen,C104,County Judge/Executive,,,Laurel P STIVERS (W),76,15,52,4,5
+Owen,C104,County Judge/Executive,,,Under Votes,45,16,28,0,1
+Owen,C104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Owen,C104,County Attorney,,DEM,Todd M. SPURGEON,157,40,106,5,6
+Owen,C104,County Attorney,,,Under Votes,131,23,100,3,5
+Owen,C104,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,C104,County Clerk,,REP,Laura GAMBRELL,226,43,172,4,7
+Owen,C104,County Clerk,,,Under Votes,62,20,34,4,4
+Owen,C104,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,C104,Sheriff,,REP,Brent CALDWELL,237,44,181,5,7
+Owen,C104,Sheriff,,,Under Votes,51,19,25,3,4
+Owen,C104,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,C104,Jailer,,REP,Cindy Bruce WALKER,235,43,180,4,8
+Owen,C104,Jailer,,,Under Votes,53,20,26,4,3
+Owen,C104,Jailer,,,Over Votes,0,0,0,0,0
+Owen,C104,Coroner,,REP,Mark GARNETT,234,42,180,4,8
+Owen,C104,Coroner,,,Under Votes,54,21,26,4,3
+Owen,C104,Coroner,,,Over Votes,0,0,0,0,0
+Owen,C104,County Surveyor,,,Under Votes,288,63,206,8,11
+Owen,C104,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,C104,Magistrate,,REP,"Wayne ""Frog"" HARRIS",222,42,168,4,8
+Owen,C104,Magistrate,,,Under Votes,66,21,38,4,3
+Owen,C104,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,C104,Constable,,REP,Tim L. MORRIS,168,30,128,4,6
+Owen,C104,Constable,,DEM,Jonathan HOUSE,101,26,66,4,5
+Owen,C104,Constable,,,Under Votes,18,7,11,0,0
+Owen,C104,Constable,,,Over Votes,1,0,1,0,0
+Owen,C104,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,30,5,23,2,0
+Owen,C104,"District Judge, 15th Judicial District",1,,Josh M. SMITH,172,33,129,3,7
+Owen,C104,"District Judge, 15th Judicial District",1,,Under Votes,85,24,54,3,4
+Owen,C104,"District Judge, 15th Judicial District",1,,Over Votes,1,1,0,0,0
+Owen,C104,"District Judge, 15th Judicial District",2,,Amy C. BURKE,138,26,104,3,5
+Owen,C104,"District Judge, 15th Judicial District",2,,Under Votes,150,37,102,5,6
+Owen,C104,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,C104,Soil and Water Conservation District Supervisors,,,John Russell NEW,115,23,83,5,4
+Owen,C104,Soil and Water Conservation District Supervisors,,,Randy BISHOP,126,26,94,1,5
+Owen,C104,Soil and Water Conservation District Supervisors,,,Under Votes,623,140,441,18,24
+Owen,C104,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,D101,Straight Party,,REP,Republican Party,98,8,87,1,2
+Owen,D101,Straight Party,,DEM,Democratic Party,45,6,36,3,0
+Owen,D101,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Owen,D101,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Owen,D101,Straight Party,,,Under Votes,219,22,187,7,3
+Owen,D101,Straight Party,,,Over Votes,1,0,1,0,0
+Owen,D101,U.S. Senate,,REP,Andy BARR,234,19,204,8,3
+Owen,D101,U.S. Senate,,DEM,Charles BOOKER,109,16,88,3,2
+Owen,D101,U.S. Senate,,KY,Christopher CAMPBELL,12,0,12,0,0
+Owen,D101,U.S. Senate,,,Thomas Michael MURPHY (W),1,0,1,0,0
+Owen,D101,U.S. Senate,,,Under Votes,9,1,8,0,0
+Owen,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Owen,D101,Ballots Cast,,,,365,,,,
+Owen,D101,U.S. House,4,REP,Ed GALLREIN,219,18,191,7,3
+Owen,D101,U.S. House,4,DEM,Melissa Claire STRANGE,116,17,94,3,2
+Owen,D101,U.S. House,4,LIB,Jeremy TODD,14,0,14,0,0
+Owen,D101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,D101,U.S. House,4,,Under Votes,15,1,13,1,0
+Owen,D101,U.S. House,4,,Over Votes,1,0,1,0,0
+Owen,D101,State Senate,20,REP,"Gex ""jay"" WILLIAMS",226,18,197,8,3
+Owen,D101,State Senate,20,DEM,Stella R. POLLARD,127,17,105,3,2
+Owen,D101,State Senate,20,,Under Votes,12,1,11,0,0
+Owen,D101,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,D101,State Representative,47,REP,Felicia RABOURN,252,20,222,7,3
+Owen,D101,State Representative,47,,Under Votes,113,16,91,4,2
+Owen,D101,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,D101,Property Valuation Administrator,,REP,Blake ROBERTSON,275,23,240,8,4
+Owen,D101,Property Valuation Administrator,,,Under Votes,90,13,73,3,1
+Owen,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,D101,County Judge/Executive,,REP,Todd WOODYARD,236,21,202,8,5
+Owen,D101,County Judge/Executive,,,Laurel P STIVERS (W),72,9,63,0,0
+Owen,D101,County Judge/Executive,,,Under Votes,57,6,48,3,0
+Owen,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Owen,D101,County Attorney,,DEM,Todd M. SPURGEON,238,26,202,7,3
+Owen,D101,County Attorney,,,Under Votes,127,10,111,4,2
+Owen,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,D101,County Clerk,,REP,Laura GAMBRELL,284,25,246,8,5
+Owen,D101,County Clerk,,,Under Votes,81,11,67,3,0
+Owen,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,D101,Sheriff,,REP,Brent CALDWELL,292,25,254,8,5
+Owen,D101,Sheriff,,,Under Votes,73,11,59,3,0
+Owen,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,D101,Jailer,,REP,Cindy Bruce WALKER,284,22,249,8,5
+Owen,D101,Jailer,,,Under Votes,80,14,63,3,0
+Owen,D101,Jailer,,,Over Votes,1,0,1,0,0
+Owen,D101,Coroner,,REP,Mark GARNETT,286,22,251,8,5
+Owen,D101,Coroner,,,Under Votes,79,14,62,3,0
+Owen,D101,Coroner,,,Over Votes,0,0,0,0,0
+Owen,D101,County Surveyor,,,Under Votes,365,36,313,11,5
+Owen,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,D101,Magistrate,,REP,Travis W. FITZGERALD,240,19,209,8,4
+Owen,D101,Magistrate,,DEM,Mikayla ROARK,117,15,98,3,1
+Owen,D101,Magistrate,,,Under Votes,8,2,6,0,0
+Owen,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,D101,Constable,,REP,Bob WRIGHT,261,17,231,8,5
+Owen,D101,Constable,,,Under Votes,104,19,82,3,0
+Owen,D101,Constable,,,Over Votes,0,0,0,0,0
+Owen,D101,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,45,2,42,1,0
+Owen,D101,"District Judge, 15th Judicial District",1,,Josh M. SMITH,212,16,187,5,4
+Owen,D101,"District Judge, 15th Judicial District",1,,Under Votes,107,18,83,5,1
+Owen,D101,"District Judge, 15th Judicial District",1,,Over Votes,1,0,1,0,0
+Owen,D101,"District Judge, 15th Judicial District",2,,Amy C. BURKE,198,12,180,3,3
+Owen,D101,"District Judge, 15th Judicial District",2,,Under Votes,167,24,133,8,2
+Owen,D101,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,D101,Soil and Water Conservation District Supervisors,,,John Russell NEW,164,12,147,3,2
+Owen,D101,Soil and Water Conservation District Supervisors,,,Randy BISHOP,166,12,143,7,4
+Owen,D101,Soil and Water Conservation District Supervisors,,,Under Votes,765,84,649,23,9
+Owen,D101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,D101,Member Board OF Education 2nd Educational District,,,Tammy L. McDONALD,166,17,139,6,4
+Owen,D101,Member Board OF Education 2nd Educational District,,,Kelsey Johnson RUBLE,104,11,90,3,0
+Owen,D101,Member Board OF Education 2nd Educational District,,,Under Votes,93,8,83,1,1
+Owen,D101,Member Board OF Education 2nd Educational District,,,Over Votes,2,0,1,1,0
+Owen,D102,Straight Party,,REP,Republican Party,113,27,78,6,2
+Owen,D102,Straight Party,,DEM,Democratic Party,33,11,22,0,0
+Owen,D102,Straight Party,,KY,Kentucky Party,2,1,0,1,0
+Owen,D102,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Owen,D102,Straight Party,,,Under Votes,178,33,135,7,3
+Owen,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,D102,U.S. Senate,,REP,Andy BARR,227,52,163,8,4
+Owen,D102,U.S. Senate,,DEM,Charles BOOKER,85,20,59,5,1
+Owen,D102,U.S. Senate,,KY,Christopher CAMPBELL,12,0,11,1,0
+Owen,D102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,D102,U.S. Senate,,,Under Votes,1,0,1,0,0
+Owen,D102,U.S. Senate,,,Over Votes,1,0,1,0,0
+Owen,D102,Ballots Cast,,,,326,,,,
+Owen,D102,U.S. House,4,REP,Ed GALLREIN,213,47,154,8,4
+Owen,D102,U.S. House,4,DEM,Melissa Claire STRANGE,91,21,64,5,1
+Owen,D102,U.S. House,4,LIB,Jeremy TODD,15,3,12,0,0
+Owen,D102,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,D102,U.S. House,4,,Under Votes,7,1,5,1,0
+Owen,D102,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,D102,State Senate,20,REP,"Gex ""jay"" WILLIAMS",226,51,163,8,4
+Owen,D102,State Senate,20,DEM,Stella R. POLLARD,90,19,65,5,1
+Owen,D102,State Senate,20,,Under Votes,9,2,6,1,0
+Owen,D102,State Senate,20,,Over Votes,1,0,1,0,0
+Owen,D102,State Representative,47,REP,Felicia RABOURN,236,54,170,9,3
+Owen,D102,State Representative,47,,Under Votes,89,18,65,4,2
+Owen,D102,State Representative,47,,Over Votes,1,0,0,1,0
+Owen,D102,Property Valuation Administrator,,REP,Blake ROBERTSON,250,54,180,12,4
+Owen,D102,Property Valuation Administrator,,,Under Votes,76,18,55,2,1
+Owen,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,D102,County Judge/Executive,,REP,Todd WOODYARD,167,39,123,5,0
+Owen,D102,County Judge/Executive,,,Laurel P STIVERS (W),107,25,72,6,4
+Owen,D102,County Judge/Executive,,,Under Votes,51,8,39,3,1
+Owen,D102,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Owen,D102,County Attorney,,DEM,Todd M. SPURGEON,174,37,129,4,4
+Owen,D102,County Attorney,,,Under Votes,151,35,106,9,1
+Owen,D102,County Attorney,,,Over Votes,1,0,0,1,0
+Owen,D102,County Clerk,,REP,Laura GAMBRELL,259,56,185,13,5
+Owen,D102,County Clerk,,,Under Votes,67,16,50,1,0
+Owen,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,D102,Sheriff,,REP,Brent CALDWELL,269,59,193,12,5
+Owen,D102,Sheriff,,,Under Votes,57,13,42,2,0
+Owen,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,D102,Jailer,,REP,Cindy Bruce WALKER,266,60,189,13,4
+Owen,D102,Jailer,,,Under Votes,60,12,46,1,1
+Owen,D102,Jailer,,,Over Votes,0,0,0,0,0
+Owen,D102,Coroner,,REP,Mark GARNETT,263,60,187,12,4
+Owen,D102,Coroner,,,Under Votes,62,12,47,2,1
+Owen,D102,Coroner,,,Over Votes,1,0,1,0,0
+Owen,D102,County Surveyor,,,Under Votes,326,72,235,14,5
+Owen,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,D102,Magistrate,,REP,Travis W. FITZGERALD,208,44,155,8,1
+Owen,D102,Magistrate,,DEM,Mikayla ROARK,112,26,77,5,4
+Owen,D102,Magistrate,,,Under Votes,6,2,3,1,0
+Owen,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,D102,Constable,,REP,Bob WRIGHT,241,52,175,11,3
+Owen,D102,Constable,,,Under Votes,85,20,60,3,2
+Owen,D102,Constable,,,Over Votes,0,0,0,0,0
+Owen,D102,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,33,7,23,3,0
+Owen,D102,"District Judge, 15th Judicial District",1,,Josh M. SMITH,206,41,153,8,4
+Owen,D102,"District Judge, 15th Judicial District",1,,Under Votes,87,24,59,3,1
+Owen,D102,"District Judge, 15th Judicial District",1,,Over Votes,0,0,0,0,0
+Owen,D102,"District Judge, 15th Judicial District",2,,Amy C. BURKE,179,36,131,8,4
+Owen,D102,"District Judge, 15th Judicial District",2,,Under Votes,147,36,104,6,1
+Owen,D102,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,D102,Soil and Water Conservation District Supervisors,,,John Russell NEW,194,41,143,7,3
+Owen,D102,Soil and Water Conservation District Supervisors,,,Randy BISHOP,134,25,98,8,3
+Owen,D102,Soil and Water Conservation District Supervisors,,,Under Votes,650,150,464,27,9
+Owen,D102,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,D102,Member Board OF Education 2nd Educational District,,,Tammy L. McDONALD,161,44,103,9,5
+Owen,D102,Member Board OF Education 2nd Educational District,,,Kelsey Johnson RUBLE,70,6,63,1,0
+Owen,D102,Member Board OF Education 2nd Educational District,,,Under Votes,95,22,69,4,0
+Owen,D102,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Owen,D102,Mayor City OF Gratz,,,Joseph RUCKER,11,2,9,0,0
+Owen,D102,Mayor City OF Gratz,,,Under Votes,4,1,3,0,0
+Owen,D102,Mayor City OF Gratz,,,Over Votes,0,0,0,0,0
+Owen,D102,City Commissioners City OF Gratz,,,Under Votes,60,12,48,0,0
+Owen,D102,City Commissioners City OF Gratz,,,Over Votes,0,0,0,0,0
+Owen,D103,Straight Party,,REP,Republican Party,68,5,63,0,0
+Owen,D103,Straight Party,,DEM,Democratic Party,28,0,28,0,0
+Owen,D103,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Owen,D103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Owen,D103,Straight Party,,,Under Votes,134,17,112,5,0
+Owen,D103,Straight Party,,,Over Votes,0,0,0,0,0
+Owen,D103,U.S. Senate,,REP,Andy BARR,172,19,153,0,0
+Owen,D103,U.S. Senate,,DEM,Charles BOOKER,48,2,42,4,0
+Owen,D103,U.S. Senate,,KY,Christopher CAMPBELL,7,0,6,1,0
+Owen,D103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Owen,D103,U.S. Senate,,,Under Votes,2,1,1,0,0
+Owen,D103,U.S. Senate,,,Over Votes,1,0,1,0,0
+Owen,D103,Ballots Cast,,,,230,,,,
+Owen,D103,U.S. House,4,REP,Ed GALLREIN,162,18,143,1,0
+Owen,D103,U.S. House,4,DEM,Melissa Claire STRANGE,53,2,47,4,0
+Owen,D103,U.S. House,4,LIB,Jeremy TODD,12,1,11,0,0
+Owen,D103,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Owen,D103,U.S. House,4,,Under Votes,3,1,2,0,0
+Owen,D103,U.S. House,4,,Over Votes,0,0,0,0,0
+Owen,D103,State Senate,20,REP,"Gex ""jay"" WILLIAMS",173,18,154,1,0
+Owen,D103,State Senate,20,DEM,Stella R. POLLARD,53,2,47,4,0
+Owen,D103,State Senate,20,,Under Votes,4,2,2,0,0
+Owen,D103,State Senate,20,,Over Votes,0,0,0,0,0
+Owen,D103,State Representative,47,REP,Felicia RABOURN,180,19,160,1,0
+Owen,D103,State Representative,47,,Under Votes,50,3,43,4,0
+Owen,D103,State Representative,47,,Over Votes,0,0,0,0,0
+Owen,D103,Property Valuation Administrator,,REP,Blake ROBERTSON,181,19,159,3,0
+Owen,D103,Property Valuation Administrator,,,Under Votes,49,3,44,2,0
+Owen,D103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Owen,D103,County Judge/Executive,,REP,Todd WOODYARD,134,14,118,2,0
+Owen,D103,County Judge/Executive,,,Laurel P STIVERS (W),56,8,47,1,0
+Owen,D103,County Judge/Executive,,,Under Votes,40,0,38,2,0
+Owen,D103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Owen,D103,County Attorney,,DEM,Todd M. SPURGEON,129,10,115,4,0
+Owen,D103,County Attorney,,,Under Votes,101,12,88,1,0
+Owen,D103,County Attorney,,,Over Votes,0,0,0,0,0
+Owen,D103,County Clerk,,REP,Laura GAMBRELL,187,22,162,3,0
+Owen,D103,County Clerk,,,Under Votes,43,0,41,2,0
+Owen,D103,County Clerk,,,Over Votes,0,0,0,0,0
+Owen,D103,Sheriff,,REP,Brent CALDWELL,194,22,169,3,0
+Owen,D103,Sheriff,,,Under Votes,36,0,34,2,0
+Owen,D103,Sheriff,,,Over Votes,0,0,0,0,0
+Owen,D103,Jailer,,REP,Cindy Bruce WALKER,185,21,161,3,0
+Owen,D103,Jailer,,,Under Votes,45,1,42,2,0
+Owen,D103,Jailer,,,Over Votes,0,0,0,0,0
+Owen,D103,Coroner,,REP,Mark GARNETT,189,22,165,2,0
+Owen,D103,Coroner,,,Under Votes,41,0,38,3,0
+Owen,D103,Coroner,,,Over Votes,0,0,0,0,0
+Owen,D103,County Surveyor,,,Under Votes,230,22,203,5,0
+Owen,D103,County Surveyor,,,Over Votes,0,0,0,0,0
+Owen,D103,Magistrate,,REP,Travis W. FITZGERALD,166,19,146,1,0
+Owen,D103,Magistrate,,DEM,Mikayla ROARK,64,3,57,4,0
+Owen,D103,Magistrate,,,Under Votes,0,0,0,0,0
+Owen,D103,Magistrate,,,Over Votes,0,0,0,0,0
+Owen,D103,Constable,,REP,Bob WRIGHT,171,17,152,2,0
+Owen,D103,Constable,,,Under Votes,59,5,51,3,0
+Owen,D103,Constable,,,Over Votes,0,0,0,0,0
+Owen,D103,"District Judge, 15th Judicial District",1,,Enguerrand MEYRAT,19,1,17,1,0
+Owen,D103,"District Judge, 15th Judicial District",1,,Josh M. SMITH,147,16,129,2,0
+Owen,D103,"District Judge, 15th Judicial District",1,,Under Votes,64,5,57,2,0
+Owen,D103,"District Judge, 15th Judicial District",1,,Over Votes,0,0,0,0,0
+Owen,D103,"District Judge, 15th Judicial District",2,,Amy C. BURKE,128,14,112,2,0
+Owen,D103,"District Judge, 15th Judicial District",2,,Under Votes,102,8,91,3,0
+Owen,D103,"District Judge, 15th Judicial District",2,,Over Votes,0,0,0,0,0
+Owen,D103,Soil and Water Conservation District Supervisors,,,John Russell NEW,121,12,107,2,0
+Owen,D103,Soil and Water Conservation District Supervisors,,,Randy BISHOP,123,16,105,2,0
+Owen,D103,Soil and Water Conservation District Supervisors,,,Under Votes,446,38,397,11,0
+Owen,D103,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Owen,D103,Member Board OF Education 5th Educational District,,,Cody BECKHAM,101,10,90,1,0
+Owen,D103,Member Board OF Education 5th Educational District,,,Neese CHILTON,77,6,69,2,0
+Owen,D103,Member Board OF Education 5th Educational District,,,Under Votes,52,6,44,2,0
+Owen,D103,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0

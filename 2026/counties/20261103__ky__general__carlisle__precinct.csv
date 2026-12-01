@@ -1,0 +1,385 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Carlisle,A101,Straight Party,,REP,Republican Party,81,19,60,1,1
+Carlisle,A101,Straight Party,,DEM,Democratic Party,31,14,14,2,1
+Carlisle,A101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Carlisle,A101,Straight Party,,,Under Votes,163,42,113,3,5
+Carlisle,A101,Straight Party,,,Over Votes,1,1,0,0,0
+Carlisle,A101,U.S. Senate,,REP,Andy BARR,200,50,143,1,6
+Carlisle,A101,U.S. Senate,,DEM,Charles BOOKER,67,26,37,3,1
+Carlisle,A101,U.S. Senate,,KY,Christopher CAMPBELL,4,0,4,0,0
+Carlisle,A101,U.S. Senate,,,Under Votes,6,0,4,2,0
+Carlisle,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Carlisle,A101,Ballots Cast,,,,278,,,,
+Carlisle,A101,U.S. House,1,REP,James R. COMER,215,53,155,1,6
+Carlisle,A101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",59,22,32,4,1
+Carlisle,A101,U.S. House,1,,Under Votes,3,1,1,1,0
+Carlisle,A101,U.S. House,1,,Over Votes,0,0,0,0,0
+Carlisle,A101,State Senate,2,REP,Danny CARROLL,224,58,160,1,5
+Carlisle,A101,State Senate,2,,Under Votes,52,18,27,5,2
+Carlisle,A101,State Senate,2,,Over Votes,0,0,0,0,0
+Carlisle,A101,State Representative,1,REP,Steven Jack RUDY,214,53,154,1,6
+Carlisle,A101,State Representative,1,,Under Votes,61,23,32,5,1
+Carlisle,A101,State Representative,1,,Over Votes,0,0,0,0,0
+Carlisle,A101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,213,53,154,1,5
+Carlisle,A101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,64,23,34,5,2
+Carlisle,A101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Carlisle,A101,Property Valuation Administrator,,REP,Jonathan BRUER,219,55,158,1,5
+Carlisle,A101,Property Valuation Administrator,,,Under Votes,54,20,27,5,2
+Carlisle,A101,Property Valuation Administrator,,,Over Votes,1,1,0,0,0
+Carlisle,A101,County Judge/Executive,,REP,Jessica GALLOWAY,229,59,164,2,4
+Carlisle,A101,County Judge/Executive,,,Under Votes,46,17,22,4,3
+Carlisle,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Carlisle,A101,County Attorney,,DEM,Michael Boyd STACY II.,183,51,123,3,6
+Carlisle,A101,County Attorney,,,Under Votes,93,25,64,3,1
+Carlisle,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Carlisle,A101,County Clerk,,REP,Lindsey LEMONS,220,55,158,2,5
+Carlisle,A101,County Clerk,,,Under Votes,56,21,29,4,2
+Carlisle,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Carlisle,A101,Sheriff,,REP,Kyle WEBB,223,56,161,1,5
+Carlisle,A101,Sheriff,,,Under Votes,53,20,26,5,2
+Carlisle,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Carlisle,A101,Jailer,,REP,"David ""Pearhead"" WEBB",146,39,103,1,3
+Carlisle,A101,Jailer,,DEM,Kelly R. LAIRD,128,37,83,5,3
+Carlisle,A101,Jailer,,,Under Votes,3,0,2,0,1
+Carlisle,A101,Jailer,,,Over Votes,0,0,0,0,0
+Carlisle,A101,Coroner,,REP,Holly CURTSINGER,208,50,152,1,5
+Carlisle,A101,Coroner,,,Under Votes,67,25,35,5,2
+Carlisle,A101,Coroner,,,Over Votes,0,0,0,0,0
+Carlisle,A101,County Surveyor,,,Under Votes,272,75,184,6,7
+Carlisle,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Carlisle,A101,Magistrate,,REP,Lisa Mantle ADAMS,142,30,105,2,5
+Carlisle,A101,Magistrate,,DEM,Garrett TERRY,133,45,82,4,2
+Carlisle,A101,Magistrate,,,Under Votes,2,0,2,0,0
+Carlisle,A101,Magistrate,,,Over Votes,1,1,0,0,0
+Carlisle,A101,Constable,,DEM,Carey WEBB,173,50,113,4,6
+Carlisle,A101,Constable,,,Under Votes,100,26,71,2,1
+Carlisle,A101,Constable,,,Over Votes,0,0,0,0,0
+Carlisle,A101,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,146,36,106,0,4
+Carlisle,A101,District Judge 1st Judicial District,,,Under Votes,130,40,81,6,3
+Carlisle,A101,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Carlisle,A101,Mayor City OF Bardwell,,,James E. POWERS II.,10,3,7,0,0
+Carlisle,A101,Mayor City OF Bardwell,,,Philip D. KING,22,5,17,0,0
+Carlisle,A101,Mayor City OF Bardwell,,,Under Votes,8,2,6,0,0
+Carlisle,A101,Mayor City OF Bardwell,,,Over Votes,0,0,0,0,0
+Carlisle,A101,City Council City OF Bardwell,,,Diana SMITH,22,5,17,0,0
+Carlisle,A101,City Council City OF Bardwell,,,Steve PERRY,28,6,22,0,0
+Carlisle,A101,City Council City OF Bardwell,,,Ronnie CANARY,23,6,17,0,0
+Carlisle,A101,City Council City OF Bardwell,,,Mahlon THOMAS,24,7,17,0,0
+Carlisle,A101,City Council City OF Bardwell,,,Cody YATES,24,5,19,0,0
+Carlisle,A101,City Council City OF Bardwell,,,Under Votes,112,28,84,0,0
+Carlisle,A101,City Council City OF Bardwell,,,Over Votes,0,0,0,0,0
+Carlisle,A102,Straight Party,,REP,Republican Party,59,19,39,1,0
+Carlisle,A102,Straight Party,,DEM,Democratic Party,35,9,21,4,1
+Carlisle,A102,Straight Party,,KY,Kentucky Party,1,1,0,0,0
+Carlisle,A102,Straight Party,,,Under Votes,169,51,110,8,0
+Carlisle,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Carlisle,A102,U.S. Senate,,REP,Andy BARR,184,53,127,4,0
+Carlisle,A102,U.S. Senate,,DEM,Charles BOOKER,70,23,37,9,1
+Carlisle,A102,U.S. Senate,,KY,Christopher CAMPBELL,9,3,6,0,0
+Carlisle,A102,U.S. Senate,,,Under Votes,1,1,0,0,0
+Carlisle,A102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Carlisle,A102,Ballots Cast,,,,264,,,,
+Carlisle,A102,U.S. House,1,REP,James R. COMER,197,58,136,3,0
+Carlisle,A102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",64,20,33,10,1
+Carlisle,A102,U.S. House,1,,Under Votes,3,2,1,0,0
+Carlisle,A102,U.S. House,1,,Over Votes,0,0,0,0,0
+Carlisle,A102,State Senate,2,REP,Danny CARROLL,200,62,135,3,0
+Carlisle,A102,State Senate,2,,Under Votes,58,18,32,7,1
+Carlisle,A102,State Senate,2,,Over Votes,0,0,0,0,0
+Carlisle,A102,State Representative,1,REP,Steven Jack RUDY,194,57,133,4,0
+Carlisle,A102,State Representative,1,,Under Votes,65,23,35,6,1
+Carlisle,A102,State Representative,1,,Over Votes,0,0,0,0,0
+Carlisle,A102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,194,58,132,4,0
+Carlisle,A102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,64,21,36,6,1
+Carlisle,A102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Carlisle,A102,Property Valuation Administrator,,REP,Jonathan BRUER,199,60,134,5,0
+Carlisle,A102,Property Valuation Administrator,,,Under Votes,62,20,35,6,1
+Carlisle,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Carlisle,A102,County Judge/Executive,,REP,Jessica GALLOWAY,204,62,134,8,0
+Carlisle,A102,County Judge/Executive,,,Under Votes,58,18,34,5,1
+Carlisle,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Carlisle,A102,County Attorney,,DEM,Michael Boyd STACY II.,185,58,113,13,1
+Carlisle,A102,County Attorney,,,Under Votes,77,22,55,0,0
+Carlisle,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Carlisle,A102,County Clerk,,REP,Lindsey LEMONS,205,62,135,8,0
+Carlisle,A102,County Clerk,,,Under Votes,58,18,34,5,1
+Carlisle,A102,County Clerk,,,Over Votes,0,0,0,0,0
+Carlisle,A102,Sheriff,,REP,Kyle WEBB,195,58,132,5,0
+Carlisle,A102,Sheriff,,,Under Votes,61,21,34,5,1
+Carlisle,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Carlisle,A102,Jailer,,REP,"David ""Pearhead"" WEBB",144,49,92,3,0
+Carlisle,A102,Jailer,,DEM,Kelly R. LAIRD,115,31,74,9,1
+Carlisle,A102,Jailer,,,Under Votes,5,0,4,1,0
+Carlisle,A102,Jailer,,,Over Votes,0,0,0,0,0
+Carlisle,A102,Coroner,,REP,Holly CURTSINGER,193,57,131,5,0
+Carlisle,A102,Coroner,,,Under Votes,67,23,37,6,1
+Carlisle,A102,Coroner,,,Over Votes,0,0,0,0,0
+Carlisle,A102,County Surveyor,,,Under Votes,251,78,161,11,1
+Carlisle,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Carlisle,A102,Magistrate,,REP,Lisa Mantle ADAMS,146,40,103,3,0
+Carlisle,A102,Magistrate,,DEM,Garrett TERRY,117,40,66,10,1
+Carlisle,A102,Magistrate,,,Under Votes,1,0,1,0,0
+Carlisle,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Carlisle,A102,Constable,,DEM,Carey WEBB,178,54,111,12,1
+Carlisle,A102,Constable,,,Under Votes,84,26,57,1,0
+Carlisle,A102,Constable,,,Over Votes,0,0,0,0,0
+Carlisle,A102,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,155,43,103,9,0
+Carlisle,A102,District Judge 1st Judicial District,,,Under Votes,105,36,64,4,1
+Carlisle,A102,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Carlisle,A102,Mayor City OF Bardwell,,,James E. POWERS II.,21,5,15,0,1
+Carlisle,A102,Mayor City OF Bardwell,,,Philip D. KING,115,28,77,10,0
+Carlisle,A102,Mayor City OF Bardwell,,,Under Votes,15,10,5,0,0
+Carlisle,A102,Mayor City OF Bardwell,,,Over Votes,0,0,0,0,0
+Carlisle,A102,City Council City OF Bardwell,,,Diana SMITH,99,24,67,7,1
+Carlisle,A102,City Council City OF Bardwell,,,Steve PERRY,107,26,70,10,1
+Carlisle,A102,City Council City OF Bardwell,,,Ronnie CANARY,102,23,69,10,0
+Carlisle,A102,City Council City OF Bardwell,,,Mahlon THOMAS,107,25,71,10,1
+Carlisle,A102,City Council City OF Bardwell,,,Cody YATES,96,23,63,9,1
+Carlisle,A102,City Council City OF Bardwell,,,Under Votes,381,131,240,8,2
+Carlisle,A102,City Council City OF Bardwell,,,Over Votes,0,0,0,0,0
+Carlisle,B101,Straight Party,,REP,Republican Party,198,29,169,0,0
+Carlisle,B101,Straight Party,,DEM,Democratic Party,28,3,22,1,2
+Carlisle,B101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Carlisle,B101,Straight Party,,,Under Votes,251,50,197,4,0
+Carlisle,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Carlisle,B101,U.S. Senate,,REP,Andy BARR,395,64,329,2,0
+Carlisle,B101,U.S. Senate,,DEM,Charles BOOKER,74,15,54,3,2
+Carlisle,B101,U.S. Senate,,KY,Christopher CAMPBELL,4,1,3,0,0
+Carlisle,B101,U.S. Senate,,,Under Votes,4,2,2,0,0
+Carlisle,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Carlisle,B101,Ballots Cast,,,,477,,,,
+Carlisle,B101,U.S. House,1,REP,James R. COMER,404,66,336,2,0
+Carlisle,B101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",71,15,51,3,2
+Carlisle,B101,U.S. House,1,,Under Votes,2,1,1,0,0
+Carlisle,B101,U.S. House,1,,Over Votes,0,0,0,0,0
+Carlisle,B101,State Senate,2,REP,Danny CARROLL,413,63,347,3,0
+Carlisle,B101,State Senate,2,,Under Votes,62,17,41,2,2
+Carlisle,B101,State Senate,2,,Over Votes,0,0,0,0,0
+Carlisle,B101,State Representative,1,REP,Steven Jack RUDY,414,65,346,3,0
+Carlisle,B101,State Representative,1,,Under Votes,59,17,38,2,2
+Carlisle,B101,State Representative,1,,Over Votes,0,0,0,0,0
+Carlisle,B101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,400,62,335,3,0
+Carlisle,B101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,75,20,51,2,2
+Carlisle,B101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Carlisle,B101,Property Valuation Administrator,,REP,Jonathan BRUER,415,66,346,3,0
+Carlisle,B101,Property Valuation Administrator,,,Under Votes,58,15,39,2,2
+Carlisle,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Carlisle,B101,County Judge/Executive,,REP,Jessica GALLOWAY,418,67,348,3,0
+Carlisle,B101,County Judge/Executive,,,Under Votes,57,15,38,2,2
+Carlisle,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Carlisle,B101,County Attorney,,DEM,Michael Boyd STACY II.,257,45,205,5,2
+Carlisle,B101,County Attorney,,,Under Votes,215,37,178,0,0
+Carlisle,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Carlisle,B101,County Clerk,,REP,Lindsey LEMONS,419,68,348,3,0
+Carlisle,B101,County Clerk,,,Under Votes,56,14,38,2,2
+Carlisle,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Carlisle,B101,Sheriff,,REP,Kyle WEBB,418,69,346,3,0
+Carlisle,B101,Sheriff,,,Under Votes,57,13,40,2,2
+Carlisle,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Carlisle,B101,Jailer,,REP,"David ""Pearhead"" WEBB",347,54,291,2,0
+Carlisle,B101,Jailer,,DEM,Kelly R. LAIRD,123,26,92,3,2
+Carlisle,B101,Jailer,,,Under Votes,7,2,5,0,0
+Carlisle,B101,Jailer,,,Over Votes,0,0,0,0,0
+Carlisle,B101,Coroner,,REP,Holly CURTSINGER,403,62,338,3,0
+Carlisle,B101,Coroner,,,Under Votes,74,20,50,2,2
+Carlisle,B101,Coroner,,,Over Votes,0,0,0,0,0
+Carlisle,B101,County Surveyor,,,Under Votes,460,78,375,5,2
+Carlisle,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Carlisle,B101,Magistrate,,REP,Matt OLIVER,400,60,337,3,0
+Carlisle,B101,Magistrate,,,Under Votes,72,22,46,2,2
+Carlisle,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Carlisle,B101,Constable,,DEM,Dan M. BOWLES,275,47,221,5,2
+Carlisle,B101,Constable,,,Under Votes,200,35,165,0,0
+Carlisle,B101,Constable,,,Over Votes,0,0,0,0,0
+Carlisle,B101,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,240,37,200,3,0
+Carlisle,B101,District Judge 1st Judicial District,,,Under Votes,237,45,188,2,2
+Carlisle,B101,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Carlisle,B101,Member Board OF Education 5th Educational District,,,John Matt FOURSHEE,272,44,225,3,0
+Carlisle,B101,Member Board OF Education 5th Educational District,,,Under Votes,204,38,162,2,2
+Carlisle,B101,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Carlisle,B102,Straight Party,,REP,Republican Party,98,10,88,0,0
+Carlisle,B102,Straight Party,,DEM,Democratic Party,13,3,10,0,0
+Carlisle,B102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Carlisle,B102,Straight Party,,,Under Votes,87,6,79,1,1
+Carlisle,B102,Straight Party,,,Over Votes,0,0,0,0,0
+Carlisle,B102,U.S. Senate,,REP,Andy BARR,165,15,150,0,0
+Carlisle,B102,U.S. Senate,,DEM,Charles BOOKER,33,4,28,0,1
+Carlisle,B102,U.S. Senate,,KY,Christopher CAMPBELL,0,0,0,0,0
+Carlisle,B102,U.S. Senate,,,Under Votes,1,0,0,1,0
+Carlisle,B102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Carlisle,B102,Ballots Cast,,,,199,,,,
+Carlisle,B102,U.S. House,1,REP,James R. COMER,169,16,152,1,0
+Carlisle,B102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",30,3,26,0,1
+Carlisle,B102,U.S. House,1,,Under Votes,0,0,0,0,0
+Carlisle,B102,U.S. House,1,,Over Votes,0,0,0,0,0
+Carlisle,B102,State Senate,2,REP,Danny CARROLL,173,17,155,1,0
+Carlisle,B102,State Senate,2,,Under Votes,26,2,23,0,1
+Carlisle,B102,State Senate,2,,Over Votes,0,0,0,0,0
+Carlisle,B102,State Representative,1,REP,Steven Jack RUDY,174,17,156,1,0
+Carlisle,B102,State Representative,1,,Under Votes,25,2,22,0,1
+Carlisle,B102,State Representative,1,,Over Votes,0,0,0,0,0
+Carlisle,B102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,173,17,156,0,0
+Carlisle,B102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,26,2,22,1,1
+Carlisle,B102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Carlisle,B102,Property Valuation Administrator,,REP,Jonathan BRUER,174,16,157,1,0
+Carlisle,B102,Property Valuation Administrator,,,Under Votes,24,2,21,0,1
+Carlisle,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Carlisle,B102,County Judge/Executive,,REP,Jessica GALLOWAY,176,17,158,1,0
+Carlisle,B102,County Judge/Executive,,,Under Votes,23,2,20,0,1
+Carlisle,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Carlisle,B102,County Attorney,,DEM,Michael Boyd STACY II.,98,10,87,1,0
+Carlisle,B102,County Attorney,,,Under Votes,100,9,90,0,1
+Carlisle,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Carlisle,B102,County Clerk,,REP,Lindsey LEMONS,177,17,158,1,1
+Carlisle,B102,County Clerk,,,Under Votes,21,2,19,0,0
+Carlisle,B102,County Clerk,,,Over Votes,0,0,0,0,0
+Carlisle,B102,Sheriff,,REP,Kyle WEBB,173,17,155,1,0
+Carlisle,B102,Sheriff,,,Under Votes,25,2,22,0,1
+Carlisle,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Carlisle,B102,Jailer,,REP,"David ""Pearhead"" WEBB",148,12,135,1,0
+Carlisle,B102,Jailer,,DEM,Kelly R. LAIRD,49,7,41,0,1
+Carlisle,B102,Jailer,,,Under Votes,2,0,2,0,0
+Carlisle,B102,Jailer,,,Over Votes,0,0,0,0,0
+Carlisle,B102,Coroner,,REP,Holly CURTSINGER,173,17,156,0,0
+Carlisle,B102,Coroner,,,Under Votes,26,2,22,1,1
+Carlisle,B102,Coroner,,,Over Votes,0,0,0,0,0
+Carlisle,B102,County Surveyor,,,Under Votes,196,18,176,1,1
+Carlisle,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Carlisle,B102,Magistrate,,REP,Matt OLIVER,176,16,159,1,0
+Carlisle,B102,Magistrate,,,Under Votes,23,3,19,0,1
+Carlisle,B102,Magistrate,,,Over Votes,0,0,0,0,0
+Carlisle,B102,Constable,,DEM,Dan M. BOWLES,100,11,87,1,1
+Carlisle,B102,Constable,,,Under Votes,98,8,90,0,0
+Carlisle,B102,Constable,,,Over Votes,0,0,0,0,0
+Carlisle,B102,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,96,8,87,0,1
+Carlisle,B102,District Judge 1st Judicial District,,,Under Votes,102,11,90,1,0
+Carlisle,B102,District Judge 1st Judicial District,,,Over Votes,1,0,1,0,0
+Carlisle,B102,Member Board OF Education 2nd Educational District,,,Kirk ARNOLD,106,9,96,1,0
+Carlisle,B102,Member Board OF Education 2nd Educational District,,,Under Votes,93,10,82,0,1
+Carlisle,B102,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Carlisle,C101,Straight Party,,REP,Republican Party,76,13,61,2,0
+Carlisle,C101,Straight Party,,DEM,Democratic Party,21,1,19,1,0
+Carlisle,C101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Carlisle,C101,Straight Party,,,Under Votes,126,19,102,3,2
+Carlisle,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Carlisle,C101,U.S. Senate,,REP,Andy BARR,174,26,141,5,2
+Carlisle,C101,U.S. Senate,,DEM,Charles BOOKER,43,6,36,1,0
+Carlisle,C101,U.S. Senate,,KY,Christopher CAMPBELL,4,0,4,0,0
+Carlisle,C101,U.S. Senate,,,Under Votes,4,1,3,0,0
+Carlisle,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Carlisle,C101,Ballots Cast,,,,225,,,,
+Carlisle,C101,U.S. House,1,REP,James R. COMER,182,29,147,4,2
+Carlisle,C101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",39,4,33,2,0
+Carlisle,C101,U.S. House,1,,Under Votes,4,0,4,0,0
+Carlisle,C101,U.S. House,1,,Over Votes,0,0,0,0,0
+Carlisle,C101,State Senate,2,REP,Danny CARROLL,177,28,143,4,2
+Carlisle,C101,State Senate,2,,Under Votes,48,5,41,2,0
+Carlisle,C101,State Senate,2,,Over Votes,0,0,0,0,0
+Carlisle,C101,State Representative,1,REP,Steven Jack RUDY,174,28,141,3,2
+Carlisle,C101,State Representative,1,,Under Votes,51,5,43,3,0
+Carlisle,C101,State Representative,1,,Over Votes,0,0,0,0,0
+Carlisle,C101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,166,26,135,3,2
+Carlisle,C101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,58,7,48,3,0
+Carlisle,C101,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Carlisle,C101,Property Valuation Administrator,,REP,Jonathan BRUER,174,27,140,5,2
+Carlisle,C101,Property Valuation Administrator,,,Under Votes,51,6,44,1,0
+Carlisle,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Carlisle,C101,County Judge/Executive,,REP,Jessica GALLOWAY,171,30,135,4,2
+Carlisle,C101,County Judge/Executive,,,Under Votes,54,3,49,2,0
+Carlisle,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Carlisle,C101,County Attorney,,DEM,Michael Boyd STACY II.,122,16,101,4,1
+Carlisle,C101,County Attorney,,,Under Votes,102,17,82,2,1
+Carlisle,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Carlisle,C101,County Clerk,,REP,Lindsey LEMONS,171,29,135,5,2
+Carlisle,C101,County Clerk,,,Under Votes,54,4,49,1,0
+Carlisle,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Carlisle,C101,Sheriff,,REP,Kyle WEBB,180,28,145,5,2
+Carlisle,C101,Sheriff,,,Under Votes,44,4,39,1,0
+Carlisle,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Carlisle,C101,Jailer,,REP,"David ""Pearhead"" WEBB",143,23,114,4,2
+Carlisle,C101,Jailer,,DEM,Kelly R. LAIRD,74,9,63,2,0
+Carlisle,C101,Jailer,,,Under Votes,8,1,7,0,0
+Carlisle,C101,Jailer,,,Over Votes,0,0,0,0,0
+Carlisle,C101,Coroner,,REP,Holly CURTSINGER,173,28,139,4,2
+Carlisle,C101,Coroner,,,Under Votes,52,5,45,2,0
+Carlisle,C101,Coroner,,,Over Votes,0,0,0,0,0
+Carlisle,C101,County Surveyor,,,Under Votes,222,33,181,6,2
+Carlisle,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Carlisle,C101,Magistrate,,REP,Keith CRIDER,184,27,151,4,2
+Carlisle,C101,Magistrate,,,Under Votes,41,6,33,2,0
+Carlisle,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Carlisle,C101,Constable,,REP,Russell Scott ELLEGOOD,162,27,129,5,1
+Carlisle,C101,Constable,,,Under Votes,61,6,53,1,1
+Carlisle,C101,Constable,,,Over Votes,1,0,1,0,0
+Carlisle,C101,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,106,17,85,2,2
+Carlisle,C101,District Judge 1st Judicial District,,,Under Votes,119,16,99,4,0
+Carlisle,C101,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Carlisle,C101,Member Board OF Education 2nd Educational District,,,Kirk ARNOLD,128,23,100,3,2
+Carlisle,C101,Member Board OF Education 2nd Educational District,,,Under Votes,96,10,83,3,0
+Carlisle,C101,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Carlisle,C102,Straight Party,,REP,Republican Party,116,17,98,1,0
+Carlisle,C102,Straight Party,,DEM,Democratic Party,50,7,34,9,0
+Carlisle,C102,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Carlisle,C102,Straight Party,,,Under Votes,108,15,91,1,1
+Carlisle,C102,Straight Party,,,Over Votes,0,0,0,0,0
+Carlisle,C102,U.S. Senate,,REP,Andy BARR,189,30,156,2,1
+Carlisle,C102,U.S. Senate,,DEM,Charles BOOKER,79,8,62,9,0
+Carlisle,C102,U.S. Senate,,KY,Christopher CAMPBELL,6,1,5,0,0
+Carlisle,C102,U.S. Senate,,,Under Votes,1,0,1,0,0
+Carlisle,C102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Carlisle,C102,Ballots Cast,,,,276,,,,
+Carlisle,C102,U.S. House,1,REP,James R. COMER,199,31,165,2,1
+Carlisle,C102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",75,8,58,9,0
+Carlisle,C102,U.S. House,1,,Under Votes,1,0,1,0,0
+Carlisle,C102,U.S. House,1,,Over Votes,0,0,0,0,0
+Carlisle,C102,State Senate,2,REP,Danny CARROLL,206,28,175,2,1
+Carlisle,C102,State Senate,2,,Under Votes,65,11,47,7,0
+Carlisle,C102,State Senate,2,,Over Votes,0,0,0,0,0
+Carlisle,C102,State Representative,1,REP,Steven Jack RUDY,207,30,174,2,1
+Carlisle,C102,State Representative,1,,Under Votes,64,9,48,7,0
+Carlisle,C102,State Representative,1,,Over Votes,0,0,0,0,0
+Carlisle,C102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,REP,Grace E. STEWART,206,29,175,1,1
+Carlisle,C102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Under Votes,67,10,49,8,0
+Carlisle,C102,Commonwealth's Attorney 1st Judicial Circuit (unexpired Term),,,Over Votes,0,0,0,0,0
+Carlisle,C102,Property Valuation Administrator,,REP,Jonathan BRUER,212,29,181,1,1
+Carlisle,C102,Property Valuation Administrator,,,Under Votes,61,10,43,8,0
+Carlisle,C102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Carlisle,C102,County Judge/Executive,,REP,Jessica GALLOWAY,214,31,181,1,1
+Carlisle,C102,County Judge/Executive,,,Under Votes,59,8,43,8,0
+Carlisle,C102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Carlisle,C102,County Attorney,,DEM,Michael Boyd STACY II.,153,18,124,10,1
+Carlisle,C102,County Attorney,,,Under Votes,122,21,100,1,0
+Carlisle,C102,County Attorney,,,Over Votes,0,0,0,0,0
+Carlisle,C102,County Clerk,,REP,Lindsey LEMONS,212,30,180,1,1
+Carlisle,C102,County Clerk,,,Under Votes,61,9,44,8,0
+Carlisle,C102,County Clerk,,,Over Votes,0,0,0,0,0
+Carlisle,C102,Sheriff,,REP,Kyle WEBB,216,30,183,2,1
+Carlisle,C102,Sheriff,,,Under Votes,56,9,40,7,0
+Carlisle,C102,Sheriff,,,Over Votes,0,0,0,0,0
+Carlisle,C102,Jailer,,REP,"David ""Pearhead"" WEBB",174,27,144,2,1
+Carlisle,C102,Jailer,,DEM,Kelly R. LAIRD,97,12,76,9,0
+Carlisle,C102,Jailer,,,Under Votes,3,0,3,0,0
+Carlisle,C102,Jailer,,,Over Votes,1,0,1,0,0
+Carlisle,C102,Coroner,,REP,Holly CURTSINGER,211,29,180,1,1
+Carlisle,C102,Coroner,,,Under Votes,62,10,44,8,0
+Carlisle,C102,Coroner,,,Over Votes,0,0,0,0,0
+Carlisle,C102,County Surveyor,,,Under Votes,267,39,218,9,1
+Carlisle,C102,County Surveyor,,,Over Votes,0,0,0,0,0
+Carlisle,C102,Magistrate,,REP,Keith CRIDER,211,28,181,1,1
+Carlisle,C102,Magistrate,,,Under Votes,61,11,42,8,0
+Carlisle,C102,Magistrate,,,Over Votes,0,0,0,0,0
+Carlisle,C102,Constable,,REP,Russell Scott ELLEGOOD,205,26,177,1,1
+Carlisle,C102,Constable,,,Under Votes,68,13,47,8,0
+Carlisle,C102,Constable,,,Over Votes,0,0,0,0,0
+Carlisle,C102,District Judge 1st Judicial District,,,Mark Stephen MEDLIN,128,13,111,3,1
+Carlisle,C102,District Judge 1st Judicial District,,,Under Votes,144,26,110,8,0
+Carlisle,C102,District Judge 1st Judicial District,,,Over Votes,0,0,0,0,0
+Carlisle,C102,Mayor City OF Arlington,,,Bobby L. McGEE,51,4,45,1,1
+Carlisle,C102,Mayor City OF Arlington,,,Under Votes,33,6,23,4,0
+Carlisle,C102,Mayor City OF Arlington,,,Over Votes,0,0,0,0,0
+Carlisle,C102,City Commissioners City OF Arlington,,,Evelyn WEST,40,5,33,1,1
+Carlisle,C102,City Commissioners City OF Arlington,,,Nancy DODGE,46,6,38,1,1
+Carlisle,C102,City Commissioners City OF Arlington,,,Wayne WEATHERSPOON,45,6,38,0,1
+Carlisle,C102,City Commissioners City OF Arlington,,,Paul GADDIE,48,6,39,2,1
+Carlisle,C102,City Commissioners City OF Arlington,,,Under Votes,146,17,113,16,0
+Carlisle,C102,City Commissioners City OF Arlington,,,Over Votes,2,0,2,0,0

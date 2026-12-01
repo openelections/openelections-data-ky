@@ -1,0 +1,970 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Scott,A101,Straight Party,,REP,Republican Party,930,318,586,19,7
+Scott,A101,Straight Party,,DEM,Democratic Party,460,183,249,26,2
+Scott,A101,Straight Party,,KY,Kentucky Party,24,3,21,0,0
+Scott,A101,Straight Party,,,Under Votes,1461,522,891,43,5
+Scott,A101,Straight Party,,,Over Votes,1,0,1,0,0
+Scott,A101,U.S. Senate,,REP,Andy BARR,1668,558,1073,29,8
+Scott,A101,U.S. Senate,,DEM,Charles BOOKER,1122,451,609,56,6
+Scott,A101,U.S. Senate,,KY,Christopher CAMPBELL,71,13,55,3,0
+Scott,A101,U.S. Senate,,,Thomas Michael MURPHY (W),1,0,1,0,0
+Scott,A101,U.S. Senate,,,Under Votes,13,4,9,0,0
+Scott,A101,U.S. Senate,,,Over Votes,1,0,1,0,0
+Scott,A101,Ballots Cast,,,,2876,,,,
+Scott,A101,U.S. House,6,REP,Ralph ALVARADO,1555,521,997,29,8
+Scott,A101,U.S. House,6,DEM,Zach DEMBO,1164,475,626,57,6
+Scott,A101,U.S. House,6,IND,Jay J BOWMAN,92,16,74,2,0
+Scott,A101,U.S. House,6,KY,Pete LYNCH,43,8,35,0,0
+Scott,A101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Scott,A101,U.S. House,6,,Under Votes,21,6,15,0,0
+Scott,A101,U.S. House,6,,Over Votes,0,0,0,0,0
+Scott,A101,State Representative,62,REP,Tony HAMPTON,1803,599,1158,35,11
+Scott,A101,State Representative,62,DEM,Randy Jackson SIMPKINS,1036,415,565,53,3
+Scott,A101,State Representative,62,,Under Votes,37,12,25,0,0
+Scott,A101,State Representative,62,,Over Votes,0,0,0,0,0
+Scott,A101,Property Valuation Administrator,,REP,John BURKE,2051,668,1319,55,9
+Scott,A101,Property Valuation Administrator,,,Under Votes,824,358,428,33,5
+Scott,A101,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Scott,A101,County Judge/Executive,,REP,Joe Pat COVINGTON,2090,685,1340,56,9
+Scott,A101,County Judge/Executive,,,Under Votes,785,341,407,32,5
+Scott,A101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Scott,A101,County Attorney,,REP,Cam CULBERTSON,2068,673,1334,52,9
+Scott,A101,County Attorney,,,Under Votes,808,353,414,36,5
+Scott,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,A101,County Clerk,,REP,Rebecca M. JOHNSON,2109,688,1354,58,9
+Scott,A101,County Clerk,,,Under Votes,767,338,394,30,5
+Scott,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,A101,Sheriff,,REP,Jeremy NETTLES,2078,680,1335,54,9
+Scott,A101,Sheriff,,,Under Votes,798,346,413,34,5
+Scott,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,A101,Jailer,,REP,Derran C. BROYLES,2070,674,1334,53,9
+Scott,A101,Jailer,,,Under Votes,806,352,414,35,5
+Scott,A101,Jailer,,,Over Votes,0,0,0,0,0
+Scott,A101,Coroner,,REP,Mark SUTTON,2047,660,1324,54,9
+Scott,A101,Coroner,,,Under Votes,829,366,424,34,5
+Scott,A101,Coroner,,,Over Votes,0,0,0,0,0
+Scott,A101,County Surveyor,,REP,Barry BROCK,1994,639,1294,52,9
+Scott,A101,County Surveyor,,,Under Votes,882,387,454,36,5
+Scott,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,A101,Magistrate,,REP,Rick HOSTETLER,2006,642,1303,52,9
+Scott,A101,Magistrate,,,Under Votes,870,384,445,36,5
+Scott,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,A101,Constable,,REP,Ian BEATTIE,1653,543,1070,32,8
+Scott,A101,Constable,,,Under Votes,191,71,117,2,1
+Scott,A101,Constable,,,Over Votes,0,0,0,0,0
+Scott,A101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,1329,447,829,48,5
+Scott,A101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,719,264,429,23,3
+Scott,A101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,825,315,487,17,6
+Scott,A101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,3,0,3,0,0
+Scott,A101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,1526,484,983,53,6
+Scott,A101,"District Judge, 14th Judicial District",1,,Under Votes,1349,542,765,34,8
+Scott,A101,"District Judge, 14th Judicial District",1,,Over Votes,1,0,0,1,0
+Scott,A101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,1514,489,966,54,5
+Scott,A101,"District Judge, 14th Judicial District",2,,Under Votes,1362,537,782,34,9
+Scott,A101,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Scott,A101,Member Board OF Education 4th Educational District,,,Carolyn WEDEL,916,294,591,28,3
+Scott,A101,Member Board OF Education 4th Educational District,,,Becky B. NELSON,942,325,580,35,2
+Scott,A101,Member Board OF Education 4th Educational District,,,Under Votes,1017,406,577,25,9
+Scott,A101,Member Board OF Education 4th Educational District,,,Over Votes,1,1,0,0,0
+Scott,A101,Mayor City OF Georgetown,,,Burney JENKINS,56,14,40,2,0
+Scott,A101,Mayor City OF Georgetown,,,Kim MENKE,54,20,32,2,0
+Scott,A101,Mayor City OF Georgetown,,,Under Votes,23,7,15,1,0
+Scott,A101,Mayor City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,A101,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,41,13,27,1,0
+Scott,A101,City Council City OF Georgetown,,,Sonja Wilkins BRENT,38,14,24,0,0
+Scott,A101,City Council City OF Georgetown,,,Theta VINEGAR,47,17,30,0,0
+Scott,A101,City Council City OF Georgetown,,,Donnie BLACK,18,5,13,0,0
+Scott,A101,City Council City OF Georgetown,,,Stephen D. PRICE,21,5,16,0,0
+Scott,A101,City Council City OF Georgetown,,,Tony HALL,19,5,14,0,0
+Scott,A101,City Council City OF Georgetown,,,Karen TINGLE SAMES,41,17,22,2,0
+Scott,A101,City Council City OF Georgetown,,,Greg HAMPTON,34,3,30,1,0
+Scott,A101,City Council City OF Georgetown,,,Kevin JOHNSON,19,4,15,0,0
+Scott,A101,City Council City OF Georgetown,,,Michael JAMES,15,3,12,0,0
+Scott,A101,City Council City OF Georgetown,,,Connie K. TACKETT,42,16,26,0,0
+Scott,A101,City Council City OF Georgetown,,,Willow HAMBRICK,45,18,27,0,0
+Scott,A101,City Council City OF Georgetown,,,Michael CRISP,43,13,28,2,0
+Scott,A101,City Council City OF Georgetown,,,Todd STONE,40,10,30,0,0
+Scott,A101,City Council City OF Georgetown,,,Under Votes,573,179,360,34,0
+Scott,A101,City Council City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,A101,Mayor City OF Sadieville,,,Jennifer C. HALSEY,65,25,39,1,0
+Scott,A101,Mayor City OF Sadieville,,,Mike MIZELL,22,3,19,0,0
+Scott,A101,Mayor City OF Sadieville,,,Under Votes,8,4,4,0,0
+Scott,A101,Mayor City OF Sadieville,,,Over Votes,0,0,0,0,0
+Scott,A101,City Commissioners City OF Sadieville,,,Debra A. STAMPER,49,20,29,0,0
+Scott,A101,City Commissioners City OF Sadieville,,,Christopher J. TOTH,62,23,38,1,0
+Scott,A101,City Commissioners City OF Sadieville,,,Jessica BLEVINS,60,19,40,1,0
+Scott,A101,City Commissioners City OF Sadieville,,,Randy F. KAPLAN,59,22,36,1,0
+Scott,A101,City Commissioners City OF Sadieville,,,Under Votes,150,44,105,1,0
+Scott,A101,City Commissioners City OF Sadieville,,,Over Votes,0,0,0,0,0
+Scott,A103,Straight Party,,REP,Republican Party,193,63,123,4,3
+Scott,A103,Straight Party,,DEM,Democratic Party,164,73,83,7,1
+Scott,A103,Straight Party,,KY,Kentucky Party,4,0,4,0,0
+Scott,A103,Straight Party,,,Under Votes,438,183,249,5,1
+Scott,A103,Straight Party,,,Over Votes,0,0,0,0,0
+Scott,A103,U.S. Senate,,REP,Andy BARR,367,120,239,4,4
+Scott,A103,U.S. Senate,,DEM,Charles BOOKER,414,193,210,10,1
+Scott,A103,U.S. Senate,,KY,Christopher CAMPBELL,13,4,7,2,0
+Scott,A103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,A103,U.S. Senate,,,Under Votes,5,2,3,0,0
+Scott,A103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Scott,A103,Ballots Cast,,,,799,,,,
+Scott,A103,U.S. House,6,REP,Ralph ALVARADO,336,115,213,4,4
+Scott,A103,U.S. House,6,DEM,Zach DEMBO,420,196,214,9,1
+Scott,A103,U.S. House,6,IND,Jay J BOWMAN,28,4,22,2,0
+Scott,A103,U.S. House,6,KY,Pete LYNCH,10,2,7,1,0
+Scott,A103,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Scott,A103,U.S. House,6,,Under Votes,5,2,3,0,0
+Scott,A103,U.S. House,6,,Over Votes,0,0,0,0,0
+Scott,A103,State Representative,88,REP,Vanessa GROSSL,382,135,239,4,4
+Scott,A103,State Representative,88,IND,L. Scott MILLER,311,131,173,7,0
+Scott,A103,State Representative,88,,Under Votes,106,53,47,5,1
+Scott,A103,State Representative,88,,Over Votes,0,0,0,0,0
+Scott,A103,Property Valuation Administrator,,REP,John BURKE,496,172,313,7,4
+Scott,A103,Property Valuation Administrator,,,Under Votes,303,147,146,9,1
+Scott,A103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Scott,A103,County Judge/Executive,,REP,Joe Pat COVINGTON,507,176,320,7,4
+Scott,A103,County Judge/Executive,,,Under Votes,292,143,139,9,1
+Scott,A103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Scott,A103,County Attorney,,REP,Cam CULBERTSON,501,169,321,7,4
+Scott,A103,County Attorney,,,Under Votes,298,150,138,9,1
+Scott,A103,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,A103,County Clerk,,REP,Rebecca M. JOHNSON,521,187,323,7,4
+Scott,A103,County Clerk,,,Under Votes,278,132,136,9,1
+Scott,A103,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,A103,Sheriff,,REP,Jeremy NETTLES,504,172,321,7,4
+Scott,A103,Sheriff,,,Under Votes,295,147,138,9,1
+Scott,A103,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,A103,Jailer,,REP,Derran C. BROYLES,497,167,319,7,4
+Scott,A103,Jailer,,,Under Votes,302,152,140,9,1
+Scott,A103,Jailer,,,Over Votes,0,0,0,0,0
+Scott,A103,Coroner,,REP,Mark SUTTON,491,168,312,7,4
+Scott,A103,Coroner,,,Under Votes,308,151,147,9,1
+Scott,A103,Coroner,,,Over Votes,0,0,0,0,0
+Scott,A103,County Surveyor,,REP,Barry BROCK,485,167,307,7,4
+Scott,A103,County Surveyor,,,Under Votes,314,152,152,9,1
+Scott,A103,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,A103,Magistrate,,REP,Rick HOSTETLER,481,163,307,7,4
+Scott,A103,Magistrate,,,Under Votes,318,156,152,9,1
+Scott,A103,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,A103,Constable,,REP,Ian BEATTIE,355,124,223,4,4
+Scott,A103,Constable,,,Under Votes,58,26,32,0,0
+Scott,A103,Constable,,,Over Votes,0,0,0,0,0
+Scott,A103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,324,107,209,5,3
+Scott,A103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,227,98,124,4,1
+Scott,A103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,247,113,126,7,1
+Scott,A103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,1,1,0,0,0
+Scott,A103,"District Judge, 14th Judicial District",1,,Bolton BEVINS,388,122,258,5,3
+Scott,A103,"District Judge, 14th Judicial District",1,,Under Votes,411,197,201,11,2
+Scott,A103,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Scott,A103,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,396,126,261,6,3
+Scott,A103,"District Judge, 14th Judicial District",2,,Under Votes,402,193,197,10,2
+Scott,A103,"District Judge, 14th Judicial District",2,,Over Votes,1,0,1,0,0
+Scott,A103,Mayor City OF Georgetown,,,Burney JENKINS,373,146,219,8,0
+Scott,A103,Mayor City OF Georgetown,,,Kim MENKE,308,120,181,4,3
+Scott,A103,Mayor City OF Georgetown,,,Under Votes,109,49,54,4,2
+Scott,A103,Mayor City OF Georgetown,,,Over Votes,1,0,1,0,0
+Scott,A103,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,229,88,136,3,2
+Scott,A103,City Council City OF Georgetown,,,Sonja Wilkins BRENT,208,89,115,4,0
+Scott,A103,City Council City OF Georgetown,,,Theta VINEGAR,269,114,150,5,0
+Scott,A103,City Council City OF Georgetown,,,Donnie BLACK,89,36,53,0,0
+Scott,A103,City Council City OF Georgetown,,,Stephen D. PRICE,138,45,91,1,1
+Scott,A103,City Council City OF Georgetown,,,Tony HALL,166,55,110,0,1
+Scott,A103,City Council City OF Georgetown,,,Karen TINGLE SAMES,245,93,146,3,3
+Scott,A103,City Council City OF Georgetown,,,Greg HAMPTON,182,63,117,0,2
+Scott,A103,City Council City OF Georgetown,,,Kevin JOHNSON,123,39,81,2,1
+Scott,A103,City Council City OF Georgetown,,,Michael JAMES,113,35,78,0,0
+Scott,A103,City Council City OF Georgetown,,,Connie K. TACKETT,213,77,132,4,0
+Scott,A103,City Council City OF Georgetown,,,Willow HAMBRICK,246,98,141,5,2
+Scott,A103,City Council City OF Georgetown,,,Michael CRISP,256,103,150,1,2
+Scott,A103,City Council City OF Georgetown,,,Todd STONE,242,74,163,3,2
+Scott,A103,City Council City OF Georgetown,,,Under Votes,3432,1462,1853,95,22
+Scott,A103,City Council City OF Georgetown,,,Over Votes,4,1,3,0,0
+Scott,B100,Straight Party,,REP,Republican Party,1068,269,773,21,5
+Scott,B100,Straight Party,,DEM,Democratic Party,503,187,283,28,5
+Scott,B100,Straight Party,,KY,Kentucky Party,13,2,11,0,0
+Scott,B100,Straight Party,,,Under Votes,1749,459,1243,37,10
+Scott,B100,Straight Party,,,Over Votes,0,0,0,0,0
+Scott,B100,U.S. Senate,,REP,Andy BARR,2043,476,1517,40,10
+Scott,B100,U.S. Senate,,DEM,Charles BOOKER,1180,423,704,44,9
+Scott,B100,U.S. Senate,,KY,Christopher CAMPBELL,89,13,74,1,1
+Scott,B100,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,B100,U.S. Senate,,,Under Votes,21,5,15,1,0
+Scott,B100,U.S. Senate,,,Over Votes,0,0,0,0,0
+Scott,B100,Ballots Cast,,,,3333,,,,
+Scott,B100,U.S. House,6,REP,Ralph ALVARADO,1884,447,1397,31,9
+Scott,B100,U.S. House,6,DEM,Zach DEMBO,1280,441,779,50,10
+Scott,B100,U.S. House,6,IND,Jay J BOWMAN,85,16,66,3,0
+Scott,B100,U.S. House,6,KY,Pete LYNCH,44,6,38,0,0
+Scott,B100,U.S. House,6,,Robert QUIGLEY (W),6,1,5,0,0
+Scott,B100,U.S. House,6,,Under Votes,33,6,24,2,1
+Scott,B100,U.S. House,6,,Over Votes,1,0,1,0,0
+Scott,B100,State Representative,62,REP,Tony HAMPTON,2164,492,1616,43,13
+Scott,B100,State Representative,62,DEM,Randy Jackson SIMPKINS,1103,405,650,41,7
+Scott,B100,State Representative,62,,Under Votes,66,20,44,2,0
+Scott,B100,State Representative,62,,Over Votes,0,0,0,0,0
+Scott,B100,Property Valuation Administrator,,REP,John BURKE,2383,565,1761,45,12
+Scott,B100,Property Valuation Administrator,,,Under Votes,949,352,548,41,8
+Scott,B100,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Scott,B100,County Judge/Executive,,REP,Joe Pat COVINGTON,2435,580,1797,44,14
+Scott,B100,County Judge/Executive,,,Under Votes,897,337,512,42,6
+Scott,B100,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Scott,B100,County Attorney,,REP,Cam CULBERTSON,2406,579,1770,44,13
+Scott,B100,County Attorney,,,Under Votes,926,338,539,42,7
+Scott,B100,County Attorney,,,Over Votes,1,0,1,0,0
+Scott,B100,County Clerk,,REP,Rebecca M. JOHNSON,2495,611,1820,51,13
+Scott,B100,County Clerk,,,Under Votes,838,306,490,35,7
+Scott,B100,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,B100,Sheriff,,REP,Jeremy NETTLES,2443,586,1799,45,13
+Scott,B100,Sheriff,,,Under Votes,890,331,511,41,7
+Scott,B100,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,B100,Jailer,,REP,Derran C. BROYLES,2388,572,1756,47,13
+Scott,B100,Jailer,,,Under Votes,945,345,554,39,7
+Scott,B100,Jailer,,,Over Votes,0,0,0,0,0
+Scott,B100,Coroner,,REP,Mark SUTTON,2417,568,1790,46,13
+Scott,B100,Coroner,,,Under Votes,916,349,520,40,7
+Scott,B100,Coroner,,,Over Votes,0,0,0,0,0
+Scott,B100,County Surveyor,,REP,Barry BROCK,2324,550,1718,43,13
+Scott,B100,County Surveyor,,,Under Votes,1007,367,591,42,7
+Scott,B100,County Surveyor,,,Over Votes,2,0,1,1,0
+Scott,B100,Magistrate,,REP,"Robert ""Rob"" JONES",2347,560,1729,44,14
+Scott,B100,Magistrate,,,Under Votes,986,357,581,42,6
+Scott,B100,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,B100,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Scott,B100,Constable,,,Under Votes,3333,917,2310,86,20
+Scott,B100,Constable,,,Over Votes,0,0,0,0,0
+Scott,B100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,1491,381,1068,35,7
+Scott,B100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,815,255,530,22,8
+Scott,B100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,1026,281,711,29,5
+Scott,B100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,1,0,1,0,0
+Scott,B100,"District Judge, 14th Judicial District",1,,Bolton BEVINS,1708,412,1249,37,10
+Scott,B100,"District Judge, 14th Judicial District",1,,Under Votes,1625,505,1061,49,10
+Scott,B100,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Scott,B100,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,1666,398,1222,36,10
+Scott,B100,"District Judge, 14th Judicial District",2,,Under Votes,1667,519,1088,50,10
+Scott,B100,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Scott,B100,Member Board OF Education 4th Educational District,,,Carolyn WEDEL,522,91,408,22,1
+Scott,B100,Member Board OF Education 4th Educational District,,,Becky B. NELSON,691,153,515,19,4
+Scott,B100,Member Board OF Education 4th Educational District,,,Under Votes,782,186,572,18,6
+Scott,B100,Member Board OF Education 4th Educational District,,,Over Votes,3,0,3,0,0
+Scott,B100,Mayor City OF Corinth,,,Charles Dalaney BISHOP,1,0,1,0,0
+Scott,B100,Mayor City OF Corinth,,,Under Votes,0,0,0,0,0
+Scott,B100,Mayor City OF Corinth,,,Over Votes,0,0,0,0,0
+Scott,B100,City Commissioners City OF Corinth,,,Darren BILLITER,1,0,1,0,0
+Scott,B100,City Commissioners City OF Corinth,,,Paul D. OLLBERDING,0,0,0,0,0
+Scott,B100,City Commissioners City OF Corinth,,,Barbara COOK,0,0,0,0,0
+Scott,B100,City Commissioners City OF Corinth,,,Jessica BEACH,0,0,0,0,0
+Scott,B100,City Commissioners City OF Corinth,,,Under Votes,3,0,3,0,0
+Scott,B100,City Commissioners City OF Corinth,,,Over Votes,0,0,0,0,0
+Scott,B100,Mayor City OF Georgetown,,,Burney JENKINS,127,40,86,1,0
+Scott,B100,Mayor City OF Georgetown,,,Kim MENKE,108,32,76,0,0
+Scott,B100,Mayor City OF Georgetown,,,Under Votes,18,8,10,0,0
+Scott,B100,Mayor City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,B100,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,95,32,63,0,0
+Scott,B100,City Council City OF Georgetown,,,Sonja Wilkins BRENT,71,28,42,1,0
+Scott,B100,City Council City OF Georgetown,,,Theta VINEGAR,59,19,39,1,0
+Scott,B100,City Council City OF Georgetown,,,Donnie BLACK,53,12,40,1,0
+Scott,B100,City Council City OF Georgetown,,,Stephen D. PRICE,59,13,46,0,0
+Scott,B100,City Council City OF Georgetown,,,Tony HALL,93,21,71,1,0
+Scott,B100,City Council City OF Georgetown,,,Karen TINGLE SAMES,103,37,66,0,0
+Scott,B100,City Council City OF Georgetown,,,Greg HAMPTON,82,25,56,1,0
+Scott,B100,City Council City OF Georgetown,,,Kevin JOHNSON,43,5,38,0,0
+Scott,B100,City Council City OF Georgetown,,,Michael JAMES,51,17,34,0,0
+Scott,B100,City Council City OF Georgetown,,,Connie K. TACKETT,75,19,56,0,0
+Scott,B100,City Council City OF Georgetown,,,Willow HAMBRICK,88,35,52,1,0
+Scott,B100,City Council City OF Georgetown,,,Michael CRISP,93,30,62,1,0
+Scott,B100,City Council City OF Georgetown,,,Todd STONE,119,40,78,1,0
+Scott,B100,City Council City OF Georgetown,,,Under Votes,885,293,592,0,0
+Scott,B100,City Council City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,B100,Mayor City OF Sadieville,,,Jennifer C. HALSEY,0,0,0,0,0
+Scott,B100,Mayor City OF Sadieville,,,Mike MIZELL,0,0,0,0,0
+Scott,B100,Mayor City OF Sadieville,,,Under Votes,0,0,0,0,0
+Scott,B100,Mayor City OF Sadieville,,,Over Votes,0,0,0,0,0
+Scott,B100,City Commissioners City OF Sadieville,,,Debra A. STAMPER,0,0,0,0,0
+Scott,B100,City Commissioners City OF Sadieville,,,Christopher J. TOTH,0,0,0,0,0
+Scott,B100,City Commissioners City OF Sadieville,,,Jessica BLEVINS,0,0,0,0,0
+Scott,B100,City Commissioners City OF Sadieville,,,Randy F. KAPLAN,0,0,0,0,0
+Scott,B100,City Commissioners City OF Sadieville,,,Under Votes,0,0,0,0,0
+Scott,B100,City Commissioners City OF Sadieville,,,Over Votes,0,0,0,0,0
+Scott,B100,Mayor City OF Stamping Ground,,,Ashleigh PERRY,97,13,75,9,0
+Scott,B100,Mayor City OF Stamping Ground,,,Cody MEADOWS,127,13,114,0,0
+Scott,B100,Mayor City OF Stamping Ground,,,Under Votes,22,3,14,5,0
+Scott,B100,Mayor City OF Stamping Ground,,,Over Votes,0,0,0,0,0
+Scott,B100,City Commissioners City OF Stamping Ground,,,Megan BROWN,147,20,121,6,0
+Scott,B100,City Commissioners City OF Stamping Ground,,,Douglas JONES,102,17,81,4,0
+Scott,B100,City Commissioners City OF Stamping Ground,,,Jennifer MURPHY JONES,113,19,87,7,0
+Scott,B100,City Commissioners City OF Stamping Ground,,,Under Votes,622,60,523,39,0
+Scott,B100,City Commissioners City OF Stamping Ground,,,Over Votes,0,0,0,0,0
+Scott,C101,Straight Party,,REP,Republican Party,619,235,363,17,4
+Scott,C101,Straight Party,,DEM,Democratic Party,377,153,196,25,3
+Scott,C101,Straight Party,,KY,Kentucky Party,14,3,10,1,0
+Scott,C101,Straight Party,,,Under Votes,1078,440,604,27,7
+Scott,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Scott,C101,U.S. Senate,,REP,Andy BARR,1172,433,709,22,8
+Scott,C101,U.S. Senate,,DEM,Charles BOOKER,874,385,435,48,6
+Scott,C101,U.S. Senate,,KY,Christopher CAMPBELL,37,10,27,0,0
+Scott,C101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,C101,U.S. Senate,,,Under Votes,4,3,1,0,0
+Scott,C101,U.S. Senate,,,Over Votes,1,0,1,0,0
+Scott,C101,Ballots Cast,,,,2088,,,,
+Scott,C101,U.S. House,6,REP,Ralph ALVARADO,1065,400,636,22,7
+Scott,C101,U.S. House,6,DEM,Zach DEMBO,943,412,477,48,6
+Scott,C101,U.S. House,6,IND,Jay J BOWMAN,45,11,34,0,0
+Scott,C101,U.S. House,6,KY,Pete LYNCH,20,5,14,0,1
+Scott,C101,U.S. House,6,,Robert QUIGLEY (W),3,2,1,0,0
+Scott,C101,U.S. House,6,,Under Votes,12,1,11,0,0
+Scott,C101,U.S. House,6,,Over Votes,0,0,0,0,0
+Scott,C101,State Representative,62,REP,Tony HAMPTON,1269,467,764,30,8
+Scott,C101,State Representative,62,DEM,Randy Jackson SIMPKINS,787,348,393,40,6
+Scott,C101,State Representative,62,,Under Votes,31,15,16,0,0
+Scott,C101,State Representative,62,,Over Votes,1,1,0,0,0
+Scott,C101,Property Valuation Administrator,,REP,John BURKE,1433,535,855,35,8
+Scott,C101,Property Valuation Administrator,,,Under Votes,655,296,318,35,6
+Scott,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Scott,C101,County Judge/Executive,,REP,Joe Pat COVINGTON,1466,558,864,36,8
+Scott,C101,County Judge/Executive,,,Under Votes,621,273,308,34,6
+Scott,C101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Scott,C101,County Attorney,,REP,Cam CULBERTSON,1431,535,856,33,7
+Scott,C101,County Attorney,,,Under Votes,657,296,317,37,7
+Scott,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,C101,County Clerk,,REP,Rebecca M. JOHNSON,1493,560,887,38,8
+Scott,C101,County Clerk,,,Under Votes,595,271,286,32,6
+Scott,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,C101,Sheriff,,REP,Jeremy NETTLES,1443,538,863,34,8
+Scott,C101,Sheriff,,,Under Votes,645,293,310,36,6
+Scott,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,C101,Jailer,,REP,Derran C. BROYLES,1415,528,846,33,8
+Scott,C101,Jailer,,,Under Votes,673,303,327,37,6
+Scott,C101,Jailer,,,Over Votes,0,0,0,0,0
+Scott,C101,Coroner,,REP,Mark SUTTON,1417,532,844,33,8
+Scott,C101,Coroner,,,Under Votes,671,299,329,37,6
+Scott,C101,Coroner,,,Over Votes,0,0,0,0,0
+Scott,C101,County Surveyor,,REP,Barry BROCK,1383,514,828,34,7
+Scott,C101,County Surveyor,,,Under Votes,705,317,345,36,7
+Scott,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,C101,Magistrate,,REP,Chad WALLACE,1449,547,862,33,7
+Scott,C101,Magistrate,,,Under Votes,639,284,311,37,7
+Scott,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,C101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Scott,C101,Constable,,,Under Votes,2088,831,1173,70,14
+Scott,C101,Constable,,,Over Votes,0,0,0,0,0
+Scott,C101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,945,357,558,27,3
+Scott,C101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,543,241,279,18,5
+Scott,C101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,596,232,333,25,6
+Scott,C101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,4,1,3,0,0
+Scott,C101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,1020,376,614,25,5
+Scott,C101,"District Judge, 14th Judicial District",1,,Under Votes,1068,455,559,45,9
+Scott,C101,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Scott,C101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,1011,379,602,27,3
+Scott,C101,"District Judge, 14th Judicial District",2,,Under Votes,1076,452,570,43,11
+Scott,C101,"District Judge, 14th Judicial District",2,,Over Votes,1,0,1,0,0
+Scott,C101,Member Board OF Education 5th Educational District,,,Eleanor RATLIFF,344,111,226,7,0
+Scott,C101,Member Board OF Education 5th Educational District,,,Under Votes,282,118,138,25,1
+Scott,C101,Member Board OF Education 5th Educational District,,,Over Votes,1,0,0,1,0
+Scott,C101,Mayor City OF Georgetown,,,Burney JENKINS,167,62,99,4,2
+Scott,C101,Mayor City OF Georgetown,,,Kim MENKE,159,56,96,6,1
+Scott,C101,Mayor City OF Georgetown,,,Under Votes,58,17,36,5,0
+Scott,C101,Mayor City OF Georgetown,,,Over Votes,1,0,1,0,0
+Scott,C101,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,121,54,65,1,1
+Scott,C101,City Council City OF Georgetown,,,Sonja Wilkins BRENT,112,38,72,2,0
+Scott,C101,City Council City OF Georgetown,,,Theta VINEGAR,145,57,83,3,2
+Scott,C101,City Council City OF Georgetown,,,Donnie BLACK,57,24,33,0,0
+Scott,C101,City Council City OF Georgetown,,,Stephen D. PRICE,78,28,49,0,1
+Scott,C101,City Council City OF Georgetown,,,Tony HALL,91,40,51,0,0
+Scott,C101,City Council City OF Georgetown,,,Karen TINGLE SAMES,132,54,74,3,1
+Scott,C101,City Council City OF Georgetown,,,Greg HAMPTON,113,52,56,3,2
+Scott,C101,City Council City OF Georgetown,,,Kevin JOHNSON,78,31,43,2,2
+Scott,C101,City Council City OF Georgetown,,,Michael JAMES,44,14,29,0,1
+Scott,C101,City Council City OF Georgetown,,,Connie K. TACKETT,121,44,71,5,1
+Scott,C101,City Council City OF Georgetown,,,Willow HAMBRICK,128,58,68,2,0
+Scott,C101,City Council City OF Georgetown,,,Michael CRISP,122,45,75,1,1
+Scott,C101,City Council City OF Georgetown,,,Todd STONE,133,53,73,5,2
+Scott,C101,City Council City OF Georgetown,,,Under Votes,1534,458,975,93,8
+Scott,C101,City Council City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,C103,Straight Party,,REP,Republican Party,293,64,223,6,0
+Scott,C103,Straight Party,,DEM,Democratic Party,325,85,229,11,0
+Scott,C103,Straight Party,,KY,Kentucky Party,9,0,9,0,0
+Scott,C103,Straight Party,,,Under Votes,584,136,436,9,3
+Scott,C103,Straight Party,,,Over Votes,0,0,0,0,0
+Scott,C103,U.S. Senate,,REP,Andy BARR,516,110,398,8,0
+Scott,C103,U.S. Senate,,DEM,Charles BOOKER,647,170,458,16,3
+Scott,C103,U.S. Senate,,KY,Christopher CAMPBELL,41,4,35,2,0
+Scott,C103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,C103,U.S. Senate,,,Under Votes,6,1,5,0,0
+Scott,C103,U.S. Senate,,,Over Votes,1,0,1,0,0
+Scott,C103,Ballots Cast,,,,1211,,,,
+Scott,C103,U.S. House,6,REP,Ralph ALVARADO,483,102,374,7,0
+Scott,C103,U.S. House,6,DEM,Zach DEMBO,642,174,446,19,3
+Scott,C103,U.S. House,6,IND,Jay J BOWMAN,39,5,34,0,0
+Scott,C103,U.S. House,6,KY,Pete LYNCH,33,4,29,0,0
+Scott,C103,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Scott,C103,U.S. House,6,,Under Votes,10,0,10,0,0
+Scott,C103,U.S. House,6,,Over Votes,3,0,3,0,0
+Scott,C103,State Representative,88,REP,Vanessa GROSSL,548,111,429,8,0
+Scott,C103,State Representative,88,IND,L. Scott MILLER,497,117,362,15,3
+Scott,C103,State Representative,88,,Under Votes,166,57,106,3,0
+Scott,C103,State Representative,88,,Over Votes,0,0,0,0,0
+Scott,C103,Property Valuation Administrator,,REP,John BURKE,794,161,617,16,0
+Scott,C103,Property Valuation Administrator,,,Under Votes,416,124,279,10,3
+Scott,C103,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Scott,C103,County Judge/Executive,,REP,Joe Pat COVINGTON,813,169,627,16,1
+Scott,C103,County Judge/Executive,,,Under Votes,398,116,270,10,2
+Scott,C103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Scott,C103,County Attorney,,REP,Cam CULBERTSON,793,157,620,16,0
+Scott,C103,County Attorney,,,Under Votes,418,128,277,10,3
+Scott,C103,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,C103,County Clerk,,REP,Rebecca M. JOHNSON,822,174,632,16,0
+Scott,C103,County Clerk,,,Under Votes,389,111,265,10,3
+Scott,C103,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,C103,Sheriff,,REP,Jeremy NETTLES,806,166,625,15,0
+Scott,C103,Sheriff,,,Under Votes,404,119,271,11,3
+Scott,C103,Sheriff,,,Over Votes,1,0,1,0,0
+Scott,C103,Jailer,,REP,Derran C. BROYLES,788,158,614,16,0
+Scott,C103,Jailer,,,Under Votes,423,127,283,10,3
+Scott,C103,Jailer,,,Over Votes,0,0,0,0,0
+Scott,C103,Coroner,,REP,Mark SUTTON,793,161,616,16,0
+Scott,C103,Coroner,,,Under Votes,418,124,281,10,3
+Scott,C103,Coroner,,,Over Votes,0,0,0,0,0
+Scott,C103,County Surveyor,,REP,Barry BROCK,784,158,610,16,0
+Scott,C103,County Surveyor,,,Under Votes,427,127,287,10,3
+Scott,C103,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,C103,Magistrate,,REP,Chad WALLACE,787,160,612,15,0
+Scott,C103,Magistrate,,,Under Votes,424,125,285,11,3
+Scott,C103,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,C103,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Scott,C103,Constable,,,Under Votes,1211,285,897,26,3
+Scott,C103,Constable,,,Over Votes,0,0,0,0,0
+Scott,C103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,543,118,415,8,2
+Scott,C103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,329,86,229,13,1
+Scott,C103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,339,81,253,5,0
+Scott,C103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,0,0,0,0,0
+Scott,C103,"District Judge, 14th Judicial District",1,,Bolton BEVINS,650,132,504,13,1
+Scott,C103,"District Judge, 14th Judicial District",1,,Under Votes,561,153,393,13,2
+Scott,C103,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Scott,C103,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,659,141,499,17,2
+Scott,C103,"District Judge, 14th Judicial District",2,,Under Votes,550,143,397,9,1
+Scott,C103,"District Judge, 14th Judicial District",2,,Over Votes,2,1,1,0,0
+Scott,C103,Mayor City OF Georgetown,,,Burney JENKINS,537,132,391,14,0
+Scott,C103,Mayor City OF Georgetown,,,Kim MENKE,501,111,376,11,3
+Scott,C103,Mayor City OF Georgetown,,,Under Votes,136,31,105,0,0
+Scott,C103,Mayor City OF Georgetown,,,Over Votes,2,0,2,0,0
+Scott,C103,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,360,84,262,13,1
+Scott,C103,City Council City OF Georgetown,,,Sonja Wilkins BRENT,377,102,261,12,2
+Scott,C103,City Council City OF Georgetown,,,Theta VINEGAR,431,119,298,11,3
+Scott,C103,City Council City OF Georgetown,,,Donnie BLACK,213,53,152,7,1
+Scott,C103,City Council City OF Georgetown,,,Stephen D. PRICE,205,41,155,8,1
+Scott,C103,City Council City OF Georgetown,,,Tony HALL,275,67,195,11,2
+Scott,C103,City Council City OF Georgetown,,,Karen TINGLE SAMES,364,94,258,9,3
+Scott,C103,City Council City OF Georgetown,,,Greg HAMPTON,303,74,217,11,1
+Scott,C103,City Council City OF Georgetown,,,Kevin JOHNSON,195,37,148,9,1
+Scott,C103,City Council City OF Georgetown,,,Michael JAMES,182,45,132,4,1
+Scott,C103,City Council City OF Georgetown,,,Connie K. TACKETT,338,80,246,12,0
+Scott,C103,City Council City OF Georgetown,,,Willow HAMBRICK,381,105,267,8,1
+Scott,C103,City Council City OF Georgetown,,,Michael CRISP,354,103,242,8,1
+Scott,C103,City Council City OF Georgetown,,,Todd STONE,416,101,300,14,1
+Scott,C103,City Council City OF Georgetown,,,Under Votes,4747,1035,3655,53,4
+Scott,C103,City Council City OF Georgetown,,,Over Votes,5,1,4,0,0
+Scott,D100,Straight Party,,REP,Republican Party,408,158,232,13,5
+Scott,D100,Straight Party,,DEM,Democratic Party,259,108,138,13,0
+Scott,D100,Straight Party,,KY,Kentucky Party,4,3,1,0,0
+Scott,D100,Straight Party,,,Under Votes,756,283,450,20,3
+Scott,D100,Straight Party,,,Over Votes,1,1,0,0,0
+Scott,D100,U.S. Senate,,REP,Andy BARR,798,295,478,18,7
+Scott,D100,U.S. Senate,,DEM,Charles BOOKER,608,252,328,27,1
+Scott,D100,U.S. Senate,,KY,Christopher CAMPBELL,18,5,12,1,0
+Scott,D100,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,D100,U.S. Senate,,,Under Votes,4,1,3,0,0
+Scott,D100,U.S. Senate,,,Over Votes,0,0,0,0,0
+Scott,D100,Ballots Cast,,,,1428,,,,
+Scott,D100,U.S. House,6,REP,Ralph ALVARADO,723,267,433,16,7
+Scott,D100,U.S. House,6,DEM,Zach DEMBO,644,269,347,27,1
+Scott,D100,U.S. House,6,IND,Jay J BOWMAN,30,8,20,2,0
+Scott,D100,U.S. House,6,KY,Pete LYNCH,16,3,12,1,0
+Scott,D100,U.S. House,6,,Robert QUIGLEY (W),5,1,4,0,0
+Scott,D100,U.S. House,6,,Under Votes,10,5,5,0,0
+Scott,D100,U.S. House,6,,Over Votes,0,0,0,0,0
+Scott,D100,State Representative,62,REP,Tony HAMPTON,825,310,485,23,7
+Scott,D100,State Representative,62,DEM,Randy Jackson SIMPKINS,571,230,319,21,1
+Scott,D100,State Representative,62,,Under Votes,32,13,17,2,0
+Scott,D100,State Representative,62,,Over Votes,0,0,0,0,0
+Scott,D100,Property Valuation Administrator,,REP,John BURKE,948,331,589,21,7
+Scott,D100,Property Valuation Administrator,,,Under Votes,480,222,232,25,1
+Scott,D100,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Scott,D100,County Judge/Executive,,REP,Joe Pat COVINGTON,975,354,592,22,7
+Scott,D100,County Judge/Executive,,,Under Votes,453,199,229,24,1
+Scott,D100,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Scott,D100,County Attorney,,REP,Cam CULBERTSON,949,332,588,22,7
+Scott,D100,County Attorney,,,Under Votes,479,221,233,24,1
+Scott,D100,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,D100,County Clerk,,REP,Rebecca M. JOHNSON,978,350,598,23,7
+Scott,D100,County Clerk,,,Under Votes,450,203,223,23,1
+Scott,D100,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,D100,Sheriff,,REP,Jeremy NETTLES,968,348,592,21,7
+Scott,D100,Sheriff,,,Under Votes,460,205,229,25,1
+Scott,D100,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,D100,Jailer,,REP,Derran C. BROYLES,960,342,590,21,7
+Scott,D100,Jailer,,,Under Votes,467,210,231,25,1
+Scott,D100,Jailer,,,Over Votes,1,1,0,0,0
+Scott,D100,Coroner,,REP,Mark SUTTON,947,338,584,18,7
+Scott,D100,Coroner,,,Under Votes,481,215,237,28,1
+Scott,D100,Coroner,,,Over Votes,0,0,0,0,0
+Scott,D100,County Surveyor,,REP,Barry BROCK,914,320,569,18,7
+Scott,D100,County Surveyor,,,Under Votes,514,233,252,28,1
+Scott,D100,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,D100,Magistrate,,REP,Kelly CORMAN,937,330,577,23,7
+Scott,D100,Magistrate,,,Under Votes,491,223,244,23,1
+Scott,D100,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,D100,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Scott,D100,Constable,,,Under Votes,1428,553,821,46,8
+Scott,D100,Constable,,,Over Votes,0,0,0,0,0
+Scott,D100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,640,249,368,19,4
+Scott,D100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,333,132,197,4,0
+Scott,D100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,455,172,256,23,4
+Scott,D100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,0,0,0,0,0
+Scott,D100,"District Judge, 14th Judicial District",1,,Bolton BEVINS,687,248,423,15,1
+Scott,D100,"District Judge, 14th Judicial District",1,,Under Votes,740,305,397,31,7
+Scott,D100,"District Judge, 14th Judicial District",1,,Over Votes,1,0,1,0,0
+Scott,D100,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,673,244,415,13,1
+Scott,D100,"District Judge, 14th Judicial District",2,,Under Votes,755,309,406,33,7
+Scott,D100,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Scott,D100,Mayor City OF Georgetown,,,Burney JENKINS,604,252,332,18,2
+Scott,D100,Mayor City OF Georgetown,,,Kim MENKE,663,244,397,19,3
+Scott,D100,Mayor City OF Georgetown,,,Under Votes,157,57,88,9,3
+Scott,D100,Mayor City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,D100,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,488,207,264,17,0
+Scott,D100,City Council City OF Georgetown,,,Sonja Wilkins BRENT,363,154,196,12,1
+Scott,D100,City Council City OF Georgetown,,,Theta VINEGAR,376,174,194,8,0
+Scott,D100,City Council City OF Georgetown,,,Donnie BLACK,247,107,133,6,1
+Scott,D100,City Council City OF Georgetown,,,Stephen D. PRICE,223,87,130,5,1
+Scott,D100,City Council City OF Georgetown,,,Tony HALL,386,147,229,9,1
+Scott,D100,City Council City OF Georgetown,,,Karen TINGLE SAMES,456,184,250,19,3
+Scott,D100,City Council City OF Georgetown,,,Greg HAMPTON,418,182,225,9,2
+Scott,D100,City Council City OF Georgetown,,,Kevin JOHNSON,254,110,138,4,2
+Scott,D100,City Council City OF Georgetown,,,Michael JAMES,188,84,99,4,1
+Scott,D100,City Council City OF Georgetown,,,Connie K. TACKETT,405,165,221,17,2
+Scott,D100,City Council City OF Georgetown,,,Willow HAMBRICK,414,168,230,14,2
+Scott,D100,City Council City OF Georgetown,,,Michael CRISP,532,226,290,12,4
+Scott,D100,City Council City OF Georgetown,,,Todd STONE,455,170,271,12,2
+Scott,D100,City Council City OF Georgetown,,,Under Votes,5833,2114,3466,212,41
+Scott,D100,City Council City OF Georgetown,,,Over Votes,1,1,0,0,0
+Scott,D102,Straight Party,,REP,Republican Party,428,128,277,22,1
+Scott,D102,Straight Party,,DEM,Democratic Party,402,121,252,28,1
+Scott,D102,Straight Party,,KY,Kentucky Party,16,2,13,1,0
+Scott,D102,Straight Party,,,Under Votes,906,293,581,27,5
+Scott,D102,Straight Party,,,Over Votes,3,1,2,0,0
+Scott,D102,U.S. Senate,,REP,Andy BARR,834,240,559,30,5
+Scott,D102,U.S. Senate,,DEM,Charles BOOKER,870,291,535,42,2
+Scott,D102,U.S. Senate,,KY,Christopher CAMPBELL,36,8,25,3,0
+Scott,D102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,D102,U.S. Senate,,,Under Votes,12,5,5,2,0
+Scott,D102,U.S. Senate,,,Over Votes,3,1,1,1,0
+Scott,D102,Ballots Cast,,,,1755,,,,
+Scott,D102,U.S. House,6,REP,Ralph ALVARADO,763,227,506,25,5
+Scott,D102,U.S. House,6,DEM,Zach DEMBO,873,286,536,49,2
+Scott,D102,U.S. House,6,IND,Jay J BOWMAN,73,15,56,2,0
+Scott,D102,U.S. House,6,KY,Pete LYNCH,28,8,18,2,0
+Scott,D102,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Scott,D102,U.S. House,6,,Under Votes,17,9,8,0,0
+Scott,D102,U.S. House,6,,Over Votes,1,0,1,0,0
+Scott,D102,State Representative,88,REP,Vanessa GROSSL,857,249,570,34,4
+Scott,D102,State Representative,88,IND,L. Scott MILLER,604,191,387,24,2
+Scott,D102,State Representative,88,,Under Votes,293,105,167,20,1
+Scott,D102,State Representative,88,,Over Votes,1,0,1,0,0
+Scott,D102,Property Valuation Administrator,,REP,John BURKE,1083,309,728,42,4
+Scott,D102,Property Valuation Administrator,,,Under Votes,672,236,397,36,3
+Scott,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Scott,D102,County Judge/Executive,,REP,Joe Pat COVINGTON,1131,333,752,42,4
+Scott,D102,County Judge/Executive,,,Under Votes,622,212,372,35,3
+Scott,D102,County Judge/Executive,,,Over Votes,2,0,1,1,0
+Scott,D102,County Attorney,,REP,Cam CULBERTSON,1088,307,733,44,4
+Scott,D102,County Attorney,,,Under Votes,667,238,392,34,3
+Scott,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,D102,County Clerk,,REP,Rebecca M. JOHNSON,1156,340,767,45,4
+Scott,D102,County Clerk,,,Under Votes,599,205,358,33,3
+Scott,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,D102,Sheriff,,REP,Jeremy NETTLES,1105,322,734,45,4
+Scott,D102,Sheriff,,,Under Votes,650,223,391,33,3
+Scott,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,D102,Jailer,,REP,Derran C. BROYLES,1083,311,726,42,4
+Scott,D102,Jailer,,,Under Votes,671,233,399,36,3
+Scott,D102,Jailer,,,Over Votes,1,1,0,0,0
+Scott,D102,Coroner,,REP,Mark SUTTON,1086,312,727,43,4
+Scott,D102,Coroner,,,Under Votes,669,233,398,35,3
+Scott,D102,Coroner,,,Over Votes,0,0,0,0,0
+Scott,D102,County Surveyor,,REP,Barry BROCK,1055,301,708,42,4
+Scott,D102,County Surveyor,,,Under Votes,700,244,417,36,3
+Scott,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,D102,Magistrate,,REP,Kelly CORMAN,1086,311,732,40,3
+Scott,D102,Magistrate,,,Under Votes,668,233,393,38,4
+Scott,D102,Magistrate,,,Over Votes,1,1,0,0,0
+Scott,D102,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Scott,D102,Constable,,,Under Votes,1755,545,1125,78,7
+Scott,D102,Constable,,,Over Votes,0,0,0,0,0
+Scott,D102,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,806,234,533,36,3
+Scott,D102,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,426,139,269,16,2
+Scott,D102,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,522,172,322,26,2
+Scott,D102,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,1,0,1,0,0
+Scott,D102,"District Judge, 14th Judicial District",1,,Bolton BEVINS,877,258,576,37,6
+Scott,D102,"District Judge, 14th Judicial District",1,,Under Votes,878,287,549,41,1
+Scott,D102,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Scott,D102,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,859,246,569,39,5
+Scott,D102,"District Judge, 14th Judicial District",2,,Under Votes,896,299,556,39,2
+Scott,D102,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Scott,D102,Mayor City OF Georgetown,,,Burney JENKINS,415,126,272,17,0
+Scott,D102,Mayor City OF Georgetown,,,Kim MENKE,266,76,168,22,0
+Scott,D102,Mayor City OF Georgetown,,,Under Votes,84,27,49,8,0
+Scott,D102,Mayor City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,D102,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,238,75,148,15,0
+Scott,D102,City Council City OF Georgetown,,,Sonja Wilkins BRENT,261,69,178,14,0
+Scott,D102,City Council City OF Georgetown,,,Theta VINEGAR,263,80,164,19,0
+Scott,D102,City Council City OF Georgetown,,,Donnie BLACK,134,40,76,18,0
+Scott,D102,City Council City OF Georgetown,,,Stephen D. PRICE,145,52,83,10,0
+Scott,D102,City Council City OF Georgetown,,,Tony HALL,184,63,110,11,0
+Scott,D102,City Council City OF Georgetown,,,Karen TINGLE SAMES,236,66,151,19,0
+Scott,D102,City Council City OF Georgetown,,,Greg HAMPTON,189,54,124,11,0
+Scott,D102,City Council City OF Georgetown,,,Kevin JOHNSON,118,27,73,18,0
+Scott,D102,City Council City OF Georgetown,,,Michael JAMES,105,31,68,6,0
+Scott,D102,City Council City OF Georgetown,,,Connie K. TACKETT,231,63,149,19,0
+Scott,D102,City Council City OF Georgetown,,,Willow HAMBRICK,293,87,191,15,0
+Scott,D102,City Council City OF Georgetown,,,Michael CRISP,214,68,137,9,0
+Scott,D102,City Council City OF Georgetown,,,Todd STONE,246,72,162,12,0
+Scott,D102,City Council City OF Georgetown,,,Under Votes,3101,938,1996,167,0
+Scott,D102,City Council City OF Georgetown,,,Over Votes,2,0,2,0,0
+Scott,E101,Straight Party,,REP,Republican Party,319,93,214,8,4
+Scott,E101,Straight Party,,DEM,Democratic Party,427,123,279,23,2
+Scott,E101,Straight Party,,KY,Kentucky Party,17,3,13,1,0
+Scott,E101,Straight Party,,,Under Votes,651,206,410,31,4
+Scott,E101,Straight Party,,,Over Votes,0,0,0,0,0
+Scott,E101,U.S. Senate,,REP,Andy BARR,581,167,391,18,5
+Scott,E101,U.S. Senate,,DEM,Charles BOOKER,776,243,485,43,5
+Scott,E101,U.S. Senate,,KY,Christopher CAMPBELL,40,8,30,2,0
+Scott,E101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,E101,U.S. Senate,,,Under Votes,14,6,8,0,0
+Scott,E101,U.S. Senate,,,Over Votes,3,1,2,0,0
+Scott,E101,Ballots Cast,,,,1414,,,,
+Scott,E101,U.S. House,6,REP,Ralph ALVARADO,526,157,348,16,5
+Scott,E101,U.S. House,6,DEM,Zach DEMBO,778,243,485,46,4
+Scott,E101,U.S. House,6,IND,Jay J BOWMAN,45,9,35,0,1
+Scott,E101,U.S. House,6,KY,Pete LYNCH,39,8,30,1,0
+Scott,E101,U.S. House,6,,Robert QUIGLEY (W),3,1,2,0,0
+Scott,E101,U.S. House,6,,Under Votes,23,7,16,0,0
+Scott,E101,U.S. House,6,,Over Votes,0,0,0,0,0
+Scott,E101,State Representative,62,REP,Tony HAMPTON,629,184,418,22,5
+Scott,E101,State Representative,62,DEM,Randy Jackson SIMPKINS,756,234,477,40,5
+Scott,E101,State Representative,62,,Under Votes,29,7,21,1,0
+Scott,E101,State Representative,62,,Over Votes,0,0,0,0,0
+Scott,E101,Property Valuation Administrator,,REP,John BURKE,833,221,579,27,6
+Scott,E101,Property Valuation Administrator,,,Under Votes,581,204,337,36,4
+Scott,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Scott,E101,County Judge/Executive,,REP,Joe Pat COVINGTON,873,239,597,30,7
+Scott,E101,County Judge/Executive,,,Under Votes,540,185,319,33,3
+Scott,E101,County Judge/Executive,,,Over Votes,1,1,0,0,0
+Scott,E101,County Attorney,,REP,Cam CULBERTSON,848,228,581,32,7
+Scott,E101,County Attorney,,,Under Votes,566,197,335,31,3
+Scott,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,E101,County Clerk,,REP,Rebecca M. JOHNSON,887,241,603,36,7
+Scott,E101,County Clerk,,,Under Votes,527,184,313,27,3
+Scott,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,E101,Sheriff,,REP,Jeremy NETTLES,857,226,593,31,7
+Scott,E101,Sheriff,,,Under Votes,557,199,323,32,3
+Scott,E101,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,E101,Jailer,,REP,Derran C. BROYLES,834,218,579,30,7
+Scott,E101,Jailer,,,Under Votes,580,207,337,33,3
+Scott,E101,Jailer,,,Over Votes,0,0,0,0,0
+Scott,E101,Coroner,,REP,Mark SUTTON,845,228,582,29,6
+Scott,E101,Coroner,,,Under Votes,568,197,333,34,4
+Scott,E101,Coroner,,,Over Votes,1,0,1,0,0
+Scott,E101,County Surveyor,,REP,Barry BROCK,809,211,565,27,6
+Scott,E101,County Surveyor,,,Under Votes,605,214,351,36,4
+Scott,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,E101,Magistrate,,REP,Dwayne ELLISON,814,212,569,26,7
+Scott,E101,Magistrate,,,Under Votes,600,213,347,37,3
+Scott,E101,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,E101,Constable,,DEM,William E. MASON,898,265,583,45,5
+Scott,E101,Constable,,,Under Votes,515,160,332,18,5
+Scott,E101,Constable,,,Over Votes,1,0,1,0,0
+Scott,E101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,596,178,394,22,2
+Scott,E101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,353,111,221,18,3
+Scott,E101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,461,136,297,23,5
+Scott,E101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,4,0,4,0,0
+Scott,E101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,671,176,461,30,4
+Scott,E101,"District Judge, 14th Judicial District",1,,Under Votes,743,249,455,33,6
+Scott,E101,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Scott,E101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,650,167,451,26,6
+Scott,E101,"District Judge, 14th Judicial District",2,,Under Votes,764,258,465,37,4
+Scott,E101,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Scott,E101,Mayor City OF Georgetown,,,Burney JENKINS,755,236,487,29,3
+Scott,E101,Mayor City OF Georgetown,,,Kim MENKE,509,141,338,26,4
+Scott,E101,Mayor City OF Georgetown,,,Under Votes,142,44,89,7,2
+Scott,E101,Mayor City OF Georgetown,,,Over Votes,3,2,1,0,0
+Scott,E101,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,394,126,240,24,4
+Scott,E101,City Council City OF Georgetown,,,Sonja Wilkins BRENT,539,181,328,27,3
+Scott,E101,City Council City OF Georgetown,,,Theta VINEGAR,536,187,319,28,2
+Scott,E101,City Council City OF Georgetown,,,Donnie BLACK,331,109,208,12,2
+Scott,E101,City Council City OF Georgetown,,,Stephen D. PRICE,288,82,190,11,5
+Scott,E101,City Council City OF Georgetown,,,Tony HALL,337,94,230,13,0
+Scott,E101,City Council City OF Georgetown,,,Karen TINGLE SAMES,455,138,286,26,5
+Scott,E101,City Council City OF Georgetown,,,Greg HAMPTON,359,111,235,10,3
+Scott,E101,City Council City OF Georgetown,,,Kevin JOHNSON,198,65,122,8,3
+Scott,E101,City Council City OF Georgetown,,,Michael JAMES,201,66,129,5,1
+Scott,E101,City Council City OF Georgetown,,,Connie K. TACKETT,355,98,229,23,5
+Scott,E101,City Council City OF Georgetown,,,Willow HAMBRICK,511,148,327,30,6
+Scott,E101,City Council City OF Georgetown,,,Michael CRISP,454,132,297,23,2
+Scott,E101,City Council City OF Georgetown,,,Todd STONE,602,190,376,32,4
+Scott,E101,City Council City OF Georgetown,,,Under Votes,5430,1579,3621,207,23
+Scott,E101,City Council City OF Georgetown,,,Over Votes,3,0,3,0,0
+Scott,E103,Straight Party,,REP,Republican Party,277,89,177,9,2
+Scott,E103,Straight Party,,DEM,Democratic Party,247,93,142,11,1
+Scott,E103,Straight Party,,KY,Kentucky Party,4,1,3,0,0
+Scott,E103,Straight Party,,,Under Votes,486,169,295,14,8
+Scott,E103,Straight Party,,,Over Votes,0,0,0,0,0
+Scott,E103,U.S. Senate,,REP,Andy BARR,472,148,308,12,4
+Scott,E103,U.S. Senate,,DEM,Charles BOOKER,519,197,295,21,6
+Scott,E103,U.S. Senate,,KY,Christopher CAMPBELL,16,4,10,1,1
+Scott,E103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,E103,U.S. Senate,,,Under Votes,7,3,4,0,0
+Scott,E103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Scott,E103,Ballots Cast,,,,1014,,,,
+Scott,E103,U.S. House,6,REP,Ralph ALVARADO,434,143,277,10,4
+Scott,E103,U.S. House,6,DEM,Zach DEMBO,527,188,310,23,6
+Scott,E103,U.S. House,6,IND,Jay J BOWMAN,28,10,17,0,1
+Scott,E103,U.S. House,6,KY,Pete LYNCH,16,7,8,1,0
+Scott,E103,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Scott,E103,U.S. House,6,,Under Votes,9,4,5,0,0
+Scott,E103,U.S. House,6,,Over Votes,0,0,0,0,0
+Scott,E103,State Representative,88,REP,Vanessa GROSSL,480,158,302,15,5
+Scott,E103,State Representative,88,IND,L. Scott MILLER,389,131,240,12,6
+Scott,E103,State Representative,88,,Under Votes,145,63,75,7,0
+Scott,E103,State Representative,88,,Over Votes,0,0,0,0,0
+Scott,E103,Property Valuation Administrator,,REP,John BURKE,633,200,407,19,7
+Scott,E103,Property Valuation Administrator,,,Under Votes,381,152,210,15,4
+Scott,E103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Scott,E103,County Judge/Executive,,REP,Joe Pat COVINGTON,651,204,421,19,7
+Scott,E103,County Judge/Executive,,,Under Votes,363,148,196,15,4
+Scott,E103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Scott,E103,County Attorney,,REP,Cam CULBERTSON,644,202,416,19,7
+Scott,E103,County Attorney,,,Under Votes,370,150,201,15,4
+Scott,E103,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,E103,County Clerk,,REP,Rebecca M. JOHNSON,673,213,435,19,6
+Scott,E103,County Clerk,,,Under Votes,341,139,182,15,5
+Scott,E103,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,E103,Sheriff,,REP,Jeremy NETTLES,650,205,420,19,6
+Scott,E103,Sheriff,,,Under Votes,364,147,197,15,5
+Scott,E103,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,E103,Jailer,,REP,Derran C. BROYLES,640,203,412,19,6
+Scott,E103,Jailer,,,Under Votes,374,149,205,15,5
+Scott,E103,Jailer,,,Over Votes,0,0,0,0,0
+Scott,E103,Coroner,,REP,Mark SUTTON,642,198,418,19,7
+Scott,E103,Coroner,,,Under Votes,372,154,199,15,4
+Scott,E103,Coroner,,,Over Votes,0,0,0,0,0
+Scott,E103,County Surveyor,,REP,Barry BROCK,624,196,405,18,5
+Scott,E103,County Surveyor,,,Under Votes,390,156,212,16,6
+Scott,E103,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,E103,Magistrate,,REP,Dwayne ELLISON,633,196,413,18,6
+Scott,E103,Magistrate,,,Under Votes,381,156,204,16,5
+Scott,E103,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,E103,Constable,,DEM,William E. MASON,588,195,364,26,3
+Scott,E103,Constable,,,Under Votes,426,157,253,8,8
+Scott,E103,Constable,,,Over Votes,0,0,0,0,0
+Scott,E103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,429,126,282,17,4
+Scott,E103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,272,124,139,5,4
+Scott,E103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,313,102,196,12,3
+Scott,E103,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,0,0,0,0,0
+Scott,E103,"District Judge, 14th Judicial District",1,,Bolton BEVINS,475,153,306,14,2
+Scott,E103,"District Judge, 14th Judicial District",1,,Under Votes,539,199,311,20,9
+Scott,E103,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Scott,E103,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,474,151,305,15,3
+Scott,E103,"District Judge, 14th Judicial District",2,,Under Votes,540,201,312,19,8
+Scott,E103,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Scott,E103,Mayor City OF Georgetown,,,Burney JENKINS,483,178,285,14,6
+Scott,E103,Mayor City OF Georgetown,,,Kim MENKE,401,137,249,14,1
+Scott,E103,Mayor City OF Georgetown,,,Under Votes,115,32,73,6,4
+Scott,E103,Mayor City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,E103,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,336,121,201,13,1
+Scott,E103,City Council City OF Georgetown,,,Sonja Wilkins BRENT,331,128,182,16,5
+Scott,E103,City Council City OF Georgetown,,,Theta VINEGAR,353,150,189,12,2
+Scott,E103,City Council City OF Georgetown,,,Donnie BLACK,198,80,111,7,0
+Scott,E103,City Council City OF Georgetown,,,Stephen D. PRICE,187,67,108,9,3
+Scott,E103,City Council City OF Georgetown,,,Tony HALL,252,86,156,8,2
+Scott,E103,City Council City OF Georgetown,,,Karen TINGLE SAMES,371,147,205,15,4
+Scott,E103,City Council City OF Georgetown,,,Greg HAMPTON,283,103,169,10,1
+Scott,E103,City Council City OF Georgetown,,,Kevin JOHNSON,191,68,110,10,3
+Scott,E103,City Council City OF Georgetown,,,Michael JAMES,142,52,86,2,2
+Scott,E103,City Council City OF Georgetown,,,Connie K. TACKETT,297,94,189,12,2
+Scott,E103,City Council City OF Georgetown,,,Willow HAMBRICK,385,141,218,21,5
+Scott,E103,City Council City OF Georgetown,,,Michael CRISP,351,129,204,12,6
+Scott,E103,City Council City OF Georgetown,,,Todd STONE,342,135,187,15,5
+Scott,E103,City Council City OF Georgetown,,,Under Votes,3782,1220,2413,103,46
+Scott,E103,City Council City OF Georgetown,,,Over Votes,1,0,1,0,0
+Scott,F100,Straight Party,,REP,Republican Party,706,263,399,38,6
+Scott,F100,Straight Party,,DEM,Democratic Party,561,217,295,39,10
+Scott,F100,Straight Party,,KY,Kentucky Party,17,2,15,0,0
+Scott,F100,Straight Party,,,Under Votes,1605,652,879,58,16
+Scott,F100,Straight Party,,,Over Votes,1,0,1,0,0
+Scott,F100,U.S. Senate,,REP,Andy BARR,1466,536,856,60,14
+Scott,F100,U.S. Senate,,DEM,Charles BOOKER,1351,577,686,71,17
+Scott,F100,U.S. Senate,,KY,Christopher CAMPBELL,51,13,34,3,1
+Scott,F100,U.S. Senate,,,Thomas Michael MURPHY (W),1,1,0,0,0
+Scott,F100,U.S. Senate,,,Under Votes,21,7,13,1,0
+Scott,F100,U.S. Senate,,,Over Votes,0,0,0,0,0
+Scott,F100,Ballots Cast,,,,2890,,,,
+Scott,F100,U.S. House,6,REP,Ralph ALVARADO,1320,482,768,59,11
+Scott,F100,U.S. House,6,DEM,Zach DEMBO,1428,612,723,72,21
+Scott,F100,U.S. House,6,IND,Jay J BOWMAN,61,20,40,1,0
+Scott,F100,U.S. House,6,KY,Pete LYNCH,40,10,30,0,0
+Scott,F100,U.S. House,6,,Robert QUIGLEY (W),2,1,1,0,0
+Scott,F100,U.S. House,6,,Under Votes,39,9,27,3,0
+Scott,F100,U.S. House,6,,Over Votes,0,0,0,0,0
+Scott,F100,State Representative,62,REP,Tony HAMPTON,1583,571,930,67,15
+Scott,F100,State Representative,62,DEM,Randy Jackson SIMPKINS,1231,539,611,66,15
+Scott,F100,State Representative,62,,Under Votes,74,24,46,2,2
+Scott,F100,State Representative,62,,Over Votes,2,0,2,0,0
+Scott,F100,Property Valuation Administrator,,REP,John BURKE,1809,657,1062,71,19
+Scott,F100,Property Valuation Administrator,,,Under Votes,1078,477,525,63,13
+Scott,F100,Property Valuation Administrator,,,Over Votes,3,0,2,1,0
+Scott,F100,County Judge/Executive,,REP,Joe Pat COVINGTON,1904,698,1116,73,17
+Scott,F100,County Judge/Executive,,,Under Votes,986,436,473,62,15
+Scott,F100,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Scott,F100,County Attorney,,REP,Cam CULBERTSON,1877,689,1095,74,19
+Scott,F100,County Attorney,,,Under Votes,1013,445,494,61,13
+Scott,F100,County Attorney,,,Over Votes,0,0,0,0,0
+Scott,F100,County Clerk,,REP,Rebecca M. JOHNSON,1918,717,1110,74,17
+Scott,F100,County Clerk,,,Under Votes,972,417,479,61,15
+Scott,F100,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,F100,Sheriff,,REP,Jeremy NETTLES,1868,689,1089,71,19
+Scott,F100,Sheriff,,,Under Votes,1022,445,500,64,13
+Scott,F100,Sheriff,,,Over Votes,0,0,0,0,0
+Scott,F100,Jailer,,REP,Derran C. BROYLES,1817,668,1062,70,17
+Scott,F100,Jailer,,,Under Votes,1073,466,527,65,15
+Scott,F100,Jailer,,,Over Votes,0,0,0,0,0
+Scott,F100,Coroner,,REP,Mark SUTTON,1790,655,1051,68,16
+Scott,F100,Coroner,,,Under Votes,1100,479,538,67,16
+Scott,F100,Coroner,,,Over Votes,0,0,0,0,0
+Scott,F100,County Surveyor,,REP,Barry BROCK,1732,626,1020,70,16
+Scott,F100,County Surveyor,,,Under Votes,1158,508,569,65,16
+Scott,F100,County Surveyor,,,Over Votes,0,0,0,0,0
+Scott,F100,Magistrate,,REP,Ryan PRATT,1783,647,1050,69,17
+Scott,F100,Magistrate,,,Under Votes,1107,487,539,66,15
+Scott,F100,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,F100,Constable,,REP,Donald Brice ERNEST,1349,482,801,54,12
+Scott,F100,Constable,,DEM,Matthew ELAM,1308,552,672,69,15
+Scott,F100,Constable,,,Under Votes,233,100,116,12,5
+Scott,F100,Constable,,,Over Votes,0,0,0,0,0
+Scott,F100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,1322,509,751,51,11
+Scott,F100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,803,347,394,49,13
+Scott,F100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,764,277,444,35,8
+Scott,F100,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,1,1,0,0,0
+Scott,F100,"District Judge, 14th Judicial District",1,,Bolton BEVINS,1417,503,847,53,14
+Scott,F100,"District Judge, 14th Judicial District",1,,Under Votes,1473,631,742,82,18
+Scott,F100,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Scott,F100,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,1355,488,796,58,13
+Scott,F100,"District Judge, 14th Judicial District",2,,Under Votes,1535,646,793,77,19
+Scott,F100,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Scott,F100,Member Board OF Education 5th Educational District,,,Eleanor RATLIFF,388,166,201,18,3
+Scott,F100,Member Board OF Education 5th Educational District,,,Under Votes,323,143,161,16,3
+Scott,F100,Member Board OF Education 5th Educational District,,,Over Votes,0,0,0,0,0
+Scott,F100,Mayor City OF Georgetown,,,Burney JENKINS,1479,566,823,75,15
+Scott,F100,Mayor City OF Georgetown,,,Kim MENKE,1185,471,653,50,11
+Scott,F100,Mayor City OF Georgetown,,,Under Votes,216,90,110,10,6
+Scott,F100,Mayor City OF Georgetown,,,Over Votes,0,0,0,0,0
+Scott,F100,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,1093,490,533,57,13
+Scott,F100,City Council City OF Georgetown,,,Sonja Wilkins BRENT,867,386,413,54,14
+Scott,F100,City Council City OF Georgetown,,,Theta VINEGAR,1097,456,574,59,8
+Scott,F100,City Council City OF Georgetown,,,Donnie BLACK,472,199,239,31,3
+Scott,F100,City Council City OF Georgetown,,,Stephen D. PRICE,543,182,329,29,3
+Scott,F100,City Council City OF Georgetown,,,Tony HALL,679,262,378,32,7
+Scott,F100,City Council City OF Georgetown,,,Karen TINGLE SAMES,1060,418,577,52,13
+Scott,F100,City Council City OF Georgetown,,,Greg HAMPTON,1005,386,566,39,14
+Scott,F100,City Council City OF Georgetown,,,Kevin JOHNSON,417,153,236,24,4
+Scott,F100,City Council City OF Georgetown,,,Michael JAMES,458,180,246,29,3
+Scott,F100,City Council City OF Georgetown,,,Connie K. TACKETT,773,292,439,29,13
+Scott,F100,City Council City OF Georgetown,,,Willow HAMBRICK,1145,513,555,63,14
+Scott,F100,City Council City OF Georgetown,,,Michael CRISP,1092,433,585,59,15
+Scott,F100,City Council City OF Georgetown,,,Todd STONE,1162,470,619,55,18
+Scott,F100,City Council City OF Georgetown,,,Under Votes,10581,3987,6046,440,108
+Scott,F100,City Council City OF Georgetown,,,Over Votes,1,0,1,0,0
+Scott,G101,Straight Party,,REP,Republican Party,542,194,328,17,3
+Scott,G101,Straight Party,,DEM,Democratic Party,625,222,375,27,1
+Scott,G101,Straight Party,,KY,Kentucky Party,18,3,14,1,0
+Scott,G101,Straight Party,,,Under Votes,1253,448,762,37,6
+Scott,G101,Straight Party,,,Over Votes,0,0,0,0,0
+Scott,G101,U.S. Senate,,REP,Andy BARR,1106,388,686,28,4
+Scott,G101,U.S. Senate,,DEM,Charles BOOKER,1264,458,747,53,6
+Scott,G101,U.S. Senate,,KY,Christopher CAMPBELL,45,10,34,1,0
+Scott,G101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Scott,G101,U.S. Senate,,,Under Votes,21,11,10,0,0
+Scott,G101,U.S. Senate,,,Over Votes,2,0,2,0,0
+Scott,G101,Ballots Cast,,,,2438,,,,
+Scott,G101,U.S. House,6,REP,Ralph ALVARADO,992,351,614,23,4
+Scott,G101,U.S. House,6,DEM,Zach DEMBO,1283,464,756,57,6
+Scott,G101,U.S. House,6,IND,Jay J BOWMAN,92,25,66,1,0
+Scott,G101,U.S. House,6,KY,Pete LYNCH,35,13,22,0,0
+Scott,G101,U.S. House,6,,Robert QUIGLEY (W),2,0,2,0,0
+Scott,G101,U.S. House,6,,Under Votes,34,14,19,1,0
+Scott,G101,U.S. House,6,,Over Votes,0,0,0,0,0
+Scott,G101,State Representative,62,REP,Tony HAMPTON,1216,421,761,28,6
+Scott,G101,State Representative,62,DEM,Randy Jackson SIMPKINS,1173,427,689,53,4
+Scott,G101,State Representative,62,,Under Votes,48,18,29,1,0
+Scott,G101,State Representative,62,,Over Votes,1,1,0,0,0
+Scott,G101,Property Valuation Administrator,,REP,John BURKE,1477,492,937,39,9
+Scott,G101,Property Valuation Administrator,,,Under Votes,960,374,542,43,1
+Scott,G101,Property Valuation Administrator,,,Over Votes,1,1,0,0,0
+Scott,G101,County Judge/Executive,,REP,Joe Pat COVINGTON,1556,530,973,44,9
+Scott,G101,County Judge/Executive,,,Under Votes,881,337,505,38,1
+Scott,G101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Scott,G101,County Attorney,,REP,Cam CULBERTSON,1514,511,950,43,10
+Scott,G101,County Attorney,,,Under Votes,923,356,528,39,0
+Scott,G101,County Attorney,,,Over Votes,1,0,1,0,0
+Scott,G101,County Clerk,,REP,Rebecca M. JOHNSON,1559,536,968,45,10
+Scott,G101,County Clerk,,,Under Votes,879,331,511,37,0
+Scott,G101,County Clerk,,,Over Votes,0,0,0,0,0
+Scott,G101,Sheriff,,REP,Jeremy NETTLES,1512,511,951,41,9
+Scott,G101,Sheriff,,,Under Votes,924,356,526,41,1
+Scott,G101,Sheriff,,,Over Votes,2,0,2,0,0
+Scott,G101,Jailer,,REP,Derran C. BROYLES,1482,492,942,39,9
+Scott,G101,Jailer,,,Under Votes,954,373,537,43,1
+Scott,G101,Jailer,,,Over Votes,2,2,0,0,0
+Scott,G101,Coroner,,REP,Mark SUTTON,1484,490,941,44,9
+Scott,G101,Coroner,,,Under Votes,953,377,537,38,1
+Scott,G101,Coroner,,,Over Votes,1,0,1,0,0
+Scott,G101,County Surveyor,,REP,Barry BROCK,1412,468,898,38,8
+Scott,G101,County Surveyor,,,Under Votes,1024,399,579,44,2
+Scott,G101,County Surveyor,,,Over Votes,2,0,2,0,0
+Scott,G101,Magistrate,,REP,David LIVINGSTON,1450,487,916,38,9
+Scott,G101,Magistrate,,,Under Votes,988,380,563,44,1
+Scott,G101,Magistrate,,,Over Votes,0,0,0,0,0
+Scott,G101,Constable,,REP,Tim FRYE,1376,454,878,36,8
+Scott,G101,Constable,,,Under Votes,1062,413,601,46,2
+Scott,G101,Constable,,,Over Votes,0,0,0,0,0
+Scott,G101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,1070,366,670,29,5
+Scott,G101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,634,233,374,22,5
+Scott,G101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,731,268,432,31,0
+Scott,G101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,3,0,3,0,0
+Scott,G101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,1207,379,788,30,10
+Scott,G101,"District Judge, 14th Judicial District",1,,Under Votes,1230,487,691,52,0
+Scott,G101,"District Judge, 14th Judicial District",1,,Over Votes,1,1,0,0,0
+Scott,G101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,1183,374,773,28,8
+Scott,G101,"District Judge, 14th Judicial District",2,,Under Votes,1255,493,706,54,2
+Scott,G101,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Scott,G101,Member Board OF Education 5th Educational District,,,Eleanor RATLIFF,1253,415,797,34,7
+Scott,G101,Member Board OF Education 5th Educational District,,,Under Votes,1128,436,643,46,3
+Scott,G101,Member Board OF Education 5th Educational District,,,Over Votes,1,0,1,0,0
+Scott,G101,Mayor City OF Georgetown,,,Burney JENKINS,1316,459,803,49,5
+Scott,G101,Mayor City OF Georgetown,,,Kim MENKE,874,320,527,22,5
+Scott,G101,Mayor City OF Georgetown,,,Under Votes,247,87,149,11,0
+Scott,G101,Mayor City OF Georgetown,,,Over Votes,1,1,0,0,0
+Scott,G101,City Council City OF Georgetown,,,Tammy LUSBY MITCHELL,781,287,456,32,6
+Scott,G101,City Council City OF Georgetown,,,Sonja Wilkins BRENT,752,295,422,33,2
+Scott,G101,City Council City OF Georgetown,,,Theta VINEGAR,910,359,521,26,4
+Scott,G101,City Council City OF Georgetown,,,Donnie BLACK,416,151,252,11,2
+Scott,G101,City Council City OF Georgetown,,,Stephen D. PRICE,534,168,352,10,4
+Scott,G101,City Council City OF Georgetown,,,Tony HALL,545,202,327,14,2
+Scott,G101,City Council City OF Georgetown,,,Karen TINGLE SAMES,883,324,523,31,5
+Scott,G101,City Council City OF Georgetown,,,Greg HAMPTON,658,229,407,17,5
+Scott,G101,City Council City OF Georgetown,,,Kevin JOHNSON,366,134,218,10,4
+Scott,G101,City Council City OF Georgetown,,,Michael JAMES,311,112,192,5,2
+Scott,G101,City Council City OF Georgetown,,,Connie K. TACKETT,648,218,405,20,5
+Scott,G101,City Council City OF Georgetown,,,Willow HAMBRICK,904,345,508,42,9
+Scott,G101,City Council City OF Georgetown,,,Michael CRISP,727,277,426,19,5
+Scott,G101,City Council City OF Georgetown,,,Todd STONE,1025,380,604,37,4
+Scott,G101,City Council City OF Georgetown,,,Under Votes,9505,3275,5883,330,17
+Scott,G101,City Council City OF Georgetown,,,Over Votes,3,2,1,0,0

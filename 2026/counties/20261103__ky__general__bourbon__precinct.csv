@@ -1,0 +1,624 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Bourbon,A101,Straight Party,,REP,Republican Party,270,92,168,4,6
+Bourbon,A101,Straight Party,,DEM,Democratic Party,193,71,106,12,4
+Bourbon,A101,Straight Party,,KY,Kentucky Party,6,1,5,0,0
+Bourbon,A101,Straight Party,,,Under Votes,737,297,399,26,15
+Bourbon,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Bourbon,A101,U.S. Senate,,REP,Andy BARR,727,274,418,16,19
+Bourbon,A101,U.S. Senate,,DEM,Charles BOOKER,443,180,232,26,5
+Bourbon,A101,U.S. Senate,,KY,Christopher CAMPBELL,25,4,21,0,0
+Bourbon,A101,U.S. Senate,,,Under Votes,11,3,7,0,1
+Bourbon,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bourbon,A101,Ballots Cast,,,,1206,,,,
+Bourbon,A101,U.S. House,6,REP,Ralph ALVARADO,626,225,375,13,13
+Bourbon,A101,U.S. House,6,DEM,Zach DEMBO,502,208,255,28,11
+Bourbon,A101,U.S. House,6,IND,Jay J BOWMAN,43,16,27,0,0
+Bourbon,A101,U.S. House,6,KY,Pete LYNCH,19,5,14,0,0
+Bourbon,A101,U.S. House,6,,Robert QUIGLEY (W),1,1,0,0,0
+Bourbon,A101,U.S. House,6,,Under Votes,15,6,7,1,1
+Bourbon,A101,U.S. House,6,,Over Votes,0,0,0,0,0
+Bourbon,A101,State Representative,72,REP,Matthew R. KOCH,914,331,538,25,20
+Bourbon,A101,State Representative,72,,Under Votes,292,130,140,17,5
+Bourbon,A101,State Representative,72,,Over Votes,0,0,0,0,0
+Bourbon,A101,Property Valuation Administrator,,DEM,Andrew SOSBY,779,304,435,27,13
+Bourbon,A101,Property Valuation Administrator,,,Under Votes,427,157,243,15,12
+Bourbon,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bourbon,A101,County Judge/Executive,,REP,Tony ASBURY,701,262,404,21,14
+Bourbon,A101,County Judge/Executive,,DEM,Allison COX,494,197,267,20,10
+Bourbon,A101,County Judge/Executive,,,Under Votes,10,2,6,1,1
+Bourbon,A101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Bourbon,A101,County Attorney,,DEM,G. Davis WILSON,837,322,465,31,19
+Bourbon,A101,County Attorney,,,Under Votes,369,139,213,11,6
+Bourbon,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Bourbon,A101,County Clerk,,REP,Cynthia Santana WILSON,928,344,537,27,20
+Bourbon,A101,County Clerk,,,Under Votes,278,117,141,15,5
+Bourbon,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Bourbon,A101,Sheriff,,REP,Brent WILSON,724,277,412,16,19
+Bourbon,A101,Sheriff,,DEM,Michael A. JONES,454,176,250,24,4
+Bourbon,A101,Sheriff,,,Under Votes,27,8,15,2,2
+Bourbon,A101,Sheriff,,,Over Votes,1,0,1,0,0
+Bourbon,A101,Jailer,,REP,"Jacob A. ""Jake"" ADKINS",866,312,514,23,17
+Bourbon,A101,Jailer,,,Under Votes,340,149,164,19,8
+Bourbon,A101,Jailer,,,Over Votes,0,0,0,0,0
+Bourbon,A101,Coroner,,REP,DeeGee Ison ROE,891,332,516,24,19
+Bourbon,A101,Coroner,,,Under Votes,314,129,161,18,6
+Bourbon,A101,Coroner,,,Over Votes,1,0,1,0,0
+Bourbon,A101,County Surveyor,,,Under Votes,1206,461,678,42,25
+Bourbon,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bourbon,A101,Magistrate,,REP,Travis EARLYWINE,878,311,526,22,19
+Bourbon,A101,Magistrate,,,Under Votes,328,150,152,20,6
+Bourbon,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Bourbon,A101,Constable,,REP,Don TURNER,854,308,508,20,18
+Bourbon,A101,Constable,,,Under Votes,352,153,170,22,7
+Bourbon,A101,Constable,,,Over Votes,0,0,0,0,0
+Bourbon,A101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,744,289,411,28,16
+Bourbon,A101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,229,97,125,5,2
+Bourbon,A101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,232,75,141,9,7
+Bourbon,A101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,1,0,1,0,0
+Bourbon,A101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,664,243,390,21,10
+Bourbon,A101,"District Judge, 14th Judicial District",1,,Under Votes,542,218,288,21,15
+Bourbon,A101,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Bourbon,A101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,667,242,394,20,11
+Bourbon,A101,"District Judge, 14th Judicial District",2,,Under Votes,539,219,284,22,14
+Bourbon,A101,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Bourbon,A101,Soil and Water Conservation District Supervisors,,,Clayton McALMOND,530,193,311,17,9
+Bourbon,A101,Soil and Water Conservation District Supervisors,,,Nelson PAUL,502,177,299,16,10
+Bourbon,A101,Soil and Water Conservation District Supervisors,,,Under Votes,2586,1013,1424,93,56
+Bourbon,A101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Bourbon,A101,Member Board OF Education 3rd Educational District,,,Shane BUCKLER,47,17,26,2,2
+Bourbon,A101,Member Board OF Education 3rd Educational District,,,Under Votes,37,11,24,0,2
+Bourbon,A101,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Bourbon,A101,Mayor City OF Paris,,,John Alan PLUMMER,439,162,258,14,5
+Bourbon,A101,Mayor City OF Paris,,,Richard E. DUMPHORD,137,51,72,9,5
+Bourbon,A101,Mayor City OF Paris,,,Under Votes,89,36,45,3,5
+Bourbon,A101,Mayor City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,A101,City Commissioners City OF Paris,,,Stan GALBRAITH,307,105,179,12,11
+Bourbon,A101,City Commissioners City OF Paris,,,Cynthia CRISWELL,226,95,119,8,4
+Bourbon,A101,City Commissioners City OF Paris,,,Mike WITHROW,179,54,108,10,7
+Bourbon,A101,City Commissioners City OF Paris,,,Sharon B. FIELDS,216,90,114,7,5
+Bourbon,A101,City Commissioners City OF Paris,,,Tim GRAY,219,71,135,9,4
+Bourbon,A101,City Commissioners City OF Paris,,,Wallis C. BROOKS,257,91,153,9,4
+Bourbon,A101,City Commissioners City OF Paris,,,Nicholas LEER,213,89,114,6,4
+Bourbon,A101,City Commissioners City OF Paris,,,Zack JONES,326,114,196,9,7
+Bourbon,A101,City Commissioners City OF Paris,,,Under Votes,713,283,382,34,14
+Bourbon,A101,City Commissioners City OF Paris,,,Over Votes,1,1,0,0,0
+Bourbon,B101,Straight Party,,REP,Republican Party,201,47,144,8,2
+Bourbon,B101,Straight Party,,DEM,Democratic Party,142,44,91,6,1
+Bourbon,B101,Straight Party,,KY,Kentucky Party,13,1,12,0,0
+Bourbon,B101,Straight Party,,,Under Votes,584,204,338,32,10
+Bourbon,B101,Straight Party,,,Over Votes,2,0,2,0,0
+Bourbon,B101,U.S. Senate,,REP,Andy BARR,524,138,351,26,9
+Bourbon,B101,U.S. Senate,,DEM,Charles BOOKER,380,146,211,19,4
+Bourbon,B101,U.S. Senate,,KY,Christopher CAMPBELL,31,10,21,0,0
+Bourbon,B101,U.S. Senate,,,Under Votes,7,2,4,1,0
+Bourbon,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Ballots Cast,,,,942,,,,
+Bourbon,B101,U.S. House,6,REP,Ralph ALVARADO,436,111,296,22,7
+Bourbon,B101,U.S. House,6,DEM,Zach DEMBO,437,173,235,23,6
+Bourbon,B101,U.S. House,6,IND,Jay J BOWMAN,28,4,24,0,0
+Bourbon,B101,U.S. House,6,KY,Pete LYNCH,20,5,15,0,0
+Bourbon,B101,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Bourbon,B101,U.S. House,6,,Under Votes,21,3,17,1,0
+Bourbon,B101,U.S. House,6,,Over Votes,0,0,0,0,0
+Bourbon,B101,State Representative,72,REP,Matthew R. KOCH,664,187,438,30,9
+Bourbon,B101,State Representative,72,,Under Votes,278,109,149,16,4
+Bourbon,B101,State Representative,72,,Over Votes,0,0,0,0,0
+Bourbon,B101,Property Valuation Administrator,,DEM,Andrew SOSBY,568,185,351,25,7
+Bourbon,B101,Property Valuation Administrator,,,Under Votes,374,111,236,21,6
+Bourbon,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bourbon,B101,County Judge/Executive,,REP,Tony ASBURY,501,137,330,24,10
+Bourbon,B101,County Judge/Executive,,DEM,Allison COX,433,159,249,22,3
+Bourbon,B101,County Judge/Executive,,,Under Votes,8,0,8,0,0
+Bourbon,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bourbon,B101,County Attorney,,DEM,G. Davis WILSON,617,197,385,28,7
+Bourbon,B101,County Attorney,,,Under Votes,325,99,202,18,6
+Bourbon,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Bourbon,B101,County Clerk,,REP,Cynthia Santana WILSON,679,193,445,32,9
+Bourbon,B101,County Clerk,,,Under Votes,263,103,142,14,4
+Bourbon,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Sheriff,,REP,Brent WILSON,573,156,381,27,9
+Bourbon,B101,Sheriff,,DEM,Michael A. JONES,350,132,196,18,4
+Bourbon,B101,Sheriff,,,Under Votes,19,8,10,1,0
+Bourbon,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Jailer,,REP,"Jacob A. ""Jake"" ADKINS",619,174,413,26,6
+Bourbon,B101,Jailer,,,Under Votes,323,122,174,20,7
+Bourbon,B101,Jailer,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Coroner,,REP,DeeGee Ison ROE,681,197,444,32,8
+Bourbon,B101,Coroner,,,Under Votes,261,99,143,14,5
+Bourbon,B101,Coroner,,,Over Votes,0,0,0,0,0
+Bourbon,B101,County Surveyor,,,Under Votes,942,296,587,46,13
+Bourbon,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Magistrate,,REP,"William ""Squire"" GAMBILL",498,138,332,19,9
+Bourbon,B101,Magistrate,,DEM,"Eugene ""Chuck"" KISER JR.",413,153,232,24,4
+Bourbon,B101,Magistrate,,,Under Votes,31,5,23,3,0
+Bourbon,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Constable,,DEM,Ralph K. TOBIN,544,184,329,24,7
+Bourbon,B101,Constable,,,Under Votes,398,112,258,22,6
+Bourbon,B101,Constable,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,573,191,343,31,8
+Bourbon,B101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,178,58,113,5,2
+Bourbon,B101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,191,47,131,10,3
+Bourbon,B101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,0,0,0,0,0
+Bourbon,B101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,475,143,304,23,5
+Bourbon,B101,"District Judge, 14th Judicial District",1,,Under Votes,467,153,283,23,8
+Bourbon,B101,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Bourbon,B101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,471,149,294,24,4
+Bourbon,B101,"District Judge, 14th Judicial District",2,,Under Votes,470,147,292,22,9
+Bourbon,B101,"District Judge, 14th Judicial District",2,,Over Votes,1,0,1,0,0
+Bourbon,B101,Soil and Water Conservation District Supervisors,,,Clayton McALMOND,398,123,248,25,2
+Bourbon,B101,Soil and Water Conservation District Supervisors,,,Nelson PAUL,376,114,238,22,2
+Bourbon,B101,Soil and Water Conservation District Supervisors,,,Under Votes,2052,651,1275,91,35
+Bourbon,B101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Member Board OF Education 1st Educational District,,,Jonathan OTT,176,49,120,7,0
+Bourbon,B101,Member Board OF Education 1st Educational District,,,Under Votes,160,43,107,6,4
+Bourbon,B101,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Member Board OF Education Paris Independent School District,,,Jennifer FRANSEN,243,81,149,11,2
+Bourbon,B101,Member Board OF Education Paris Independent School District,,,James COWAN,254,86,156,10,2
+Bourbon,B101,Member Board OF Education Paris Independent School District,,,Bruce McDONALD,244,78,154,10,2
+Bourbon,B101,Member Board OF Education Paris Independent School District,,,Under Votes,1077,367,621,68,21
+Bourbon,B101,Member Board OF Education Paris Independent School District,,,Over Votes,0,0,0,0,0
+Bourbon,B101,Mayor City OF Paris,,,John Alan PLUMMER,402,138,237,21,6
+Bourbon,B101,Mayor City OF Paris,,,Richard E. DUMPHORD,138,45,84,7,2
+Bourbon,B101,Mayor City OF Paris,,,Under Votes,66,21,39,5,1
+Bourbon,B101,Mayor City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,B101,City Commissioners City OF Paris,,,Stan GALBRAITH,201,80,103,16,2
+Bourbon,B101,City Commissioners City OF Paris,,,Cynthia CRISWELL,272,105,142,20,5
+Bourbon,B101,City Commissioners City OF Paris,,,Mike WITHROW,173,71,90,8,4
+Bourbon,B101,City Commissioners City OF Paris,,,Sharon B. FIELDS,230,90,121,14,5
+Bourbon,B101,City Commissioners City OF Paris,,,Tim GRAY,172,58,104,8,2
+Bourbon,B101,City Commissioners City OF Paris,,,Wallis C. BROOKS,211,71,121,14,5
+Bourbon,B101,City Commissioners City OF Paris,,,Nicholas LEER,176,58,106,11,1
+Bourbon,B101,City Commissioners City OF Paris,,,Zack JONES,295,87,188,17,3
+Bourbon,B101,City Commissioners City OF Paris,,,Under Votes,682,188,461,24,9
+Bourbon,B101,City Commissioners City OF Paris,,,Over Votes,3,2,1,0,0
+Bourbon,C101,Straight Party,,REP,Republican Party,227,71,143,9,4
+Bourbon,C101,Straight Party,,DEM,Democratic Party,172,68,85,19,0
+Bourbon,C101,Straight Party,,KY,Kentucky Party,6,0,3,3,0
+Bourbon,C101,Straight Party,,,Under Votes,675,258,367,41,9
+Bourbon,C101,Straight Party,,,Over Votes,1,0,1,0,0
+Bourbon,C101,U.S. Senate,,REP,Andy BARR,636,228,367,31,10
+Bourbon,C101,U.S. Senate,,DEM,Charles BOOKER,401,155,208,35,3
+Bourbon,C101,U.S. Senate,,KY,Christopher CAMPBELL,36,10,21,5,0
+Bourbon,C101,U.S. Senate,,,Under Votes,8,4,3,1,0
+Bourbon,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Ballots Cast,,,,1081,,,,
+Bourbon,C101,U.S. House,6,REP,Ralph ALVARADO,553,197,327,22,7
+Bourbon,C101,U.S. House,6,DEM,Zach DEMBO,459,176,237,41,5
+Bourbon,C101,U.S. House,6,IND,Jay J BOWMAN,30,10,17,3,0
+Bourbon,C101,U.S. House,6,KY,Pete LYNCH,25,9,11,5,0
+Bourbon,C101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Bourbon,C101,U.S. House,6,,Under Votes,13,5,6,1,1
+Bourbon,C101,U.S. House,6,,Over Votes,0,0,0,0,0
+Bourbon,C101,State Representative,72,REP,Matthew R. KOCH,784,267,460,45,12
+Bourbon,C101,State Representative,72,,Under Votes,297,130,139,27,1
+Bourbon,C101,State Representative,72,,Over Votes,0,0,0,0,0
+Bourbon,C101,Property Valuation Administrator,,DEM,Andrew SOSBY,705,254,388,55,8
+Bourbon,C101,Property Valuation Administrator,,,Under Votes,376,143,211,17,5
+Bourbon,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bourbon,C101,County Judge/Executive,,REP,Tony ASBURY,597,199,357,33,8
+Bourbon,C101,County Judge/Executive,,DEM,Allison COX,479,196,239,39,5
+Bourbon,C101,County Judge/Executive,,,Under Votes,5,2,3,0,0
+Bourbon,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bourbon,C101,County Attorney,,DEM,G. Davis WILSON,735,266,399,61,9
+Bourbon,C101,County Attorney,,,Under Votes,346,131,200,11,4
+Bourbon,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Bourbon,C101,County Clerk,,REP,Cynthia Santana WILSON,813,277,468,55,13
+Bourbon,C101,County Clerk,,,Under Votes,268,120,131,17,0
+Bourbon,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Sheriff,,REP,Brent WILSON,640,230,359,39,12
+Bourbon,C101,Sheriff,,DEM,Michael A. JONES,421,159,228,33,1
+Bourbon,C101,Sheriff,,,Under Votes,20,8,12,0,0
+Bourbon,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Jailer,,REP,"Jacob A. ""Jake"" ADKINS",757,252,446,48,11
+Bourbon,C101,Jailer,,,Under Votes,324,145,153,24,2
+Bourbon,C101,Jailer,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Coroner,,REP,DeeGee Ison ROE,802,277,463,50,12
+Bourbon,C101,Coroner,,,Under Votes,279,120,136,22,1
+Bourbon,C101,Coroner,,,Over Votes,0,0,0,0,0
+Bourbon,C101,County Surveyor,,,Under Votes,1081,397,599,72,13
+Bourbon,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Magistrate,,DEM,Mark OFFUTT,700,253,385,54,8
+Bourbon,C101,Magistrate,,,Under Votes,381,144,214,18,5
+Bourbon,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Constable,,DEM,Timmy SOSBY,668,240,368,53,7
+Bourbon,C101,Constable,,,Under Votes,413,157,231,19,6
+Bourbon,C101,Constable,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,663,254,359,45,5
+Bourbon,C101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,209,69,123,14,3
+Bourbon,C101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,209,74,117,13,5
+Bourbon,C101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,0,0,0,0,0
+Bourbon,C101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,542,173,326,37,6
+Bourbon,C101,"District Judge, 14th Judicial District",1,,Under Votes,539,224,273,35,7
+Bourbon,C101,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Bourbon,C101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,554,174,333,41,6
+Bourbon,C101,"District Judge, 14th Judicial District",2,,Under Votes,527,223,266,31,7
+Bourbon,C101,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Bourbon,C101,Soil and Water Conservation District Supervisors,,,Clayton McALMOND,465,152,274,33,6
+Bourbon,C101,Soil and Water Conservation District Supervisors,,,Nelson PAUL,447,141,260,41,5
+Bourbon,C101,Soil and Water Conservation District Supervisors,,,Under Votes,2331,898,1263,142,28
+Bourbon,C101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Member Board OF Education 3rd Educational District,,,Shane BUCKLER,437,141,279,10,7
+Bourbon,C101,Member Board OF Education 3rd Educational District,,,Under Votes,373,161,193,14,5
+Bourbon,C101,Member Board OF Education 3rd Educational District,,,Over Votes,1,1,0,0,0
+Bourbon,C101,Member Board OF Education Paris Independent School District,,,Jennifer FRANSEN,48,13,15,20,0
+Bourbon,C101,Member Board OF Education Paris Independent School District,,,James COWAN,51,16,15,20,0
+Bourbon,C101,Member Board OF Education Paris Independent School District,,,Bruce McDONALD,55,15,18,22,0
+Bourbon,C101,Member Board OF Education Paris Independent School District,,,Under Votes,167,52,78,37,0
+Bourbon,C101,Member Board OF Education Paris Independent School District,,,Over Votes,0,0,0,0,0
+Bourbon,C101,Mayor City OF Paris,,,John Alan PLUMMER,274,82,156,32,4
+Bourbon,C101,Mayor City OF Paris,,,Richard E. DUMPHORD,95,33,52,9,1
+Bourbon,C101,Mayor City OF Paris,,,Under Votes,54,13,36,2,3
+Bourbon,C101,Mayor City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,C101,City Commissioners City OF Paris,,,Stan GALBRAITH,148,54,76,17,1
+Bourbon,C101,City Commissioners City OF Paris,,,Cynthia CRISWELL,154,50,87,15,2
+Bourbon,C101,City Commissioners City OF Paris,,,Mike WITHROW,122,40,66,15,1
+Bourbon,C101,City Commissioners City OF Paris,,,Sharon B. FIELDS,151,57,71,22,1
+Bourbon,C101,City Commissioners City OF Paris,,,Tim GRAY,187,58,116,11,2
+Bourbon,C101,City Commissioners City OF Paris,,,Wallis C. BROOKS,174,55,96,21,2
+Bourbon,C101,City Commissioners City OF Paris,,,Nicholas LEER,109,31,69,7,2
+Bourbon,C101,City Commissioners City OF Paris,,,Zack JONES,198,59,118,16,5
+Bourbon,C101,City Commissioners City OF Paris,,,Under Votes,449,108,277,48,16
+Bourbon,C101,City Commissioners City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Straight Party,,REP,Republican Party,222,48,166,7,1
+Bourbon,D101,Straight Party,,DEM,Democratic Party,144,46,80,18,0
+Bourbon,D101,Straight Party,,KY,Kentucky Party,11,1,9,1,0
+Bourbon,D101,Straight Party,,,Under Votes,513,133,348,25,7
+Bourbon,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Bourbon,D101,U.S. Senate,,REP,Andy BARR,529,119,391,16,3
+Bourbon,D101,U.S. Senate,,DEM,Charles BOOKER,322,101,184,33,4
+Bourbon,D101,U.S. Senate,,KY,Christopher CAMPBELL,29,4,23,1,1
+Bourbon,D101,U.S. Senate,,,Under Votes,9,4,4,1,0
+Bourbon,D101,U.S. Senate,,,Over Votes,1,0,1,0,0
+Bourbon,D101,Ballots Cast,,,,890,,,,
+Bourbon,D101,U.S. House,6,REP,Ralph ALVARADO,476,108,351,14,3
+Bourbon,D101,U.S. House,6,DEM,Zach DEMBO,343,110,195,35,3
+Bourbon,D101,U.S. House,6,IND,Jay J BOWMAN,36,5,30,0,1
+Bourbon,D101,U.S. House,6,KY,Pete LYNCH,19,1,16,2,0
+Bourbon,D101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Bourbon,D101,U.S. House,6,,Under Votes,14,4,9,0,1
+Bourbon,D101,U.S. House,6,,Over Votes,1,0,1,0,0
+Bourbon,D101,State Representative,72,REP,Matthew R. KOCH,648,149,467,26,6
+Bourbon,D101,State Representative,72,,Under Votes,242,79,136,25,2
+Bourbon,D101,State Representative,72,,Over Votes,0,0,0,0,0
+Bourbon,D101,Property Valuation Administrator,,DEM,Andrew SOSBY,561,144,372,40,5
+Bourbon,D101,Property Valuation Administrator,,,Under Votes,329,84,231,11,3
+Bourbon,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bourbon,D101,County Judge/Executive,,REP,Tony ASBURY,531,109,400,16,6
+Bourbon,D101,County Judge/Executive,,DEM,Allison COX,353,117,199,35,2
+Bourbon,D101,County Judge/Executive,,,Under Votes,3,1,2,0,0
+Bourbon,D101,County Judge/Executive,,,Over Votes,3,1,2,0,0
+Bourbon,D101,County Attorney,,DEM,G. Davis WILSON,600,155,397,43,5
+Bourbon,D101,County Attorney,,,Under Votes,290,73,206,8,3
+Bourbon,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Bourbon,D101,County Clerk,,REP,Cynthia Santana WILSON,657,153,469,29,6
+Bourbon,D101,County Clerk,,,Under Votes,233,75,134,22,2
+Bourbon,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Sheriff,,REP,Brent WILSON,552,126,401,19,6
+Bourbon,D101,Sheriff,,DEM,Michael A. JONES,324,96,197,30,1
+Bourbon,D101,Sheriff,,,Under Votes,14,6,5,2,1
+Bourbon,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Jailer,,REP,"Jacob A. ""Jake"" ADKINS",606,136,440,25,5
+Bourbon,D101,Jailer,,,Under Votes,284,92,163,26,3
+Bourbon,D101,Jailer,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Coroner,,REP,DeeGee Ison ROE,645,148,463,28,6
+Bourbon,D101,Coroner,,,Under Votes,245,80,140,23,2
+Bourbon,D101,Coroner,,,Over Votes,0,0,0,0,0
+Bourbon,D101,County Surveyor,,,Under Votes,890,228,603,51,8
+Bourbon,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Magistrate,,REP,Scott WELLS,639,148,458,26,7
+Bourbon,D101,Magistrate,,,Under Votes,250,80,145,24,1
+Bourbon,D101,Magistrate,,,Over Votes,1,0,0,1,0
+Bourbon,D101,Constable,,DEM,Rebecca S. KELLY,542,143,355,39,5
+Bourbon,D101,Constable,,,Under Votes,348,85,248,12,3
+Bourbon,D101,Constable,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,572,145,390,31,6
+Bourbon,D101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,150,38,103,9,0
+Bourbon,D101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,168,45,110,11,2
+Bourbon,D101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,0,0,0,0,0
+Bourbon,D101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,452,102,326,19,5
+Bourbon,D101,"District Judge, 14th Judicial District",1,,Under Votes,438,126,277,32,3
+Bourbon,D101,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Bourbon,D101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,457,103,326,23,5
+Bourbon,D101,"District Judge, 14th Judicial District",2,,Under Votes,433,125,277,28,3
+Bourbon,D101,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Bourbon,D101,Soil and Water Conservation District Supervisors,,,Clayton McALMOND,386,94,267,20,5
+Bourbon,D101,Soil and Water Conservation District Supervisors,,,Nelson PAUL,334,75,243,15,1
+Bourbon,D101,Soil and Water Conservation District Supervisors,,,Under Votes,1950,515,1299,118,18
+Bourbon,D101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Member Board OF Education 1st Educational District,,,Jonathan OTT,411,94,290,25,2
+Bourbon,D101,Member Board OF Education 1st Educational District,,,Under Votes,257,67,176,11,3
+Bourbon,D101,Member Board OF Education 1st Educational District,,,Over Votes,1,0,1,0,0
+Bourbon,D101,Member Board OF Education Paris Independent School District,,,Jennifer FRANSEN,86,22,58,6,0
+Bourbon,D101,Member Board OF Education Paris Independent School District,,,James COWAN,85,20,57,7,1
+Bourbon,D101,Member Board OF Education Paris Independent School District,,,Bruce McDONALD,94,23,63,7,1
+Bourbon,D101,Member Board OF Education Paris Independent School District,,,Under Votes,398,136,230,25,7
+Bourbon,D101,Member Board OF Education Paris Independent School District,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Mayor City OF Millersburg,,,Juliet HOPKINS,133,19,103,11,0
+Bourbon,D101,Mayor City OF Millersburg,,,Under Votes,82,13,58,11,0
+Bourbon,D101,Mayor City OF Millersburg,,,Over Votes,0,0,0,0,0
+Bourbon,D101,City Council City OF Millersburg,,,Tyler Blake NICKELL,111,17,84,10,0
+Bourbon,D101,City Council City OF Millersburg,,,Lee HOPKINS,93,15,71,7,0
+Bourbon,D101,City Council City OF Millersburg,,,Terry R. SMITH,103,15,78,10,0
+Bourbon,D101,City Council City OF Millersburg,,,Tom RANDOLPH,71,11,53,7,0
+Bourbon,D101,City Council City OF Millersburg,,,Arlo PENDRAGON,106,15,81,10,0
+Bourbon,D101,City Council City OF Millersburg,,,Kevin HOPKINS,97,11,77,9,0
+Bourbon,D101,City Council City OF Millersburg,,,Penny BARBEE,132,23,95,14,0
+Bourbon,D101,City Council City OF Millersburg,,,Lora H. IRVIN,117,19,86,12,0
+Bourbon,D101,City Council City OF Millersburg,,,Under Votes,460,66,341,53,0
+Bourbon,D101,City Council City OF Millersburg,,,Over Votes,0,0,0,0,0
+Bourbon,D101,Mayor City OF Paris,,,John Alan PLUMMER,161,43,107,8,3
+Bourbon,D101,Mayor City OF Paris,,,Richard E. DUMPHORD,85,31,47,7,0
+Bourbon,D101,Mayor City OF Paris,,,Under Votes,41,11,26,2,2
+Bourbon,D101,Mayor City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,D101,City Commissioners City OF Paris,,,Stan GALBRAITH,111,38,64,6,3
+Bourbon,D101,City Commissioners City OF Paris,,,Cynthia CRISWELL,105,36,58,9,2
+Bourbon,D101,City Commissioners City OF Paris,,,Mike WITHROW,88,29,53,5,1
+Bourbon,D101,City Commissioners City OF Paris,,,Sharon B. FIELDS,116,40,67,8,1
+Bourbon,D101,City Commissioners City OF Paris,,,Tim GRAY,84,20,57,5,2
+Bourbon,D101,City Commissioners City OF Paris,,,Wallis C. BROOKS,101,25,67,5,4
+Bourbon,D101,City Commissioners City OF Paris,,,Nicholas LEER,70,21,45,3,1
+Bourbon,D101,City Commissioners City OF Paris,,,Zack JONES,132,44,79,7,2
+Bourbon,D101,City Commissioners City OF Paris,,,Under Votes,341,87,230,20,4
+Bourbon,D101,City Commissioners City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Straight Party,,REP,Republican Party,228,73,144,11,0
+Bourbon,E101,Straight Party,,DEM,Democratic Party,165,53,99,11,2
+Bourbon,E101,Straight Party,,KY,Kentucky Party,12,2,10,0,0
+Bourbon,E101,Straight Party,,,Under Votes,601,255,310,33,3
+Bourbon,E101,Straight Party,,,Over Votes,0,0,0,0,0
+Bourbon,E101,U.S. Senate,,REP,Andy BARR,546,204,316,24,2
+Bourbon,E101,U.S. Senate,,DEM,Charles BOOKER,413,165,217,29,2
+Bourbon,E101,U.S. Senate,,KY,Christopher CAMPBELL,35,11,22,2,0
+Bourbon,E101,U.S. Senate,,,Under Votes,12,3,8,0,1
+Bourbon,E101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Ballots Cast,,,,1006,,,,
+Bourbon,E101,U.S. House,6,REP,Ralph ALVARADO,494,183,288,20,3
+Bourbon,E101,U.S. House,6,DEM,Zach DEMBO,449,182,231,34,2
+Bourbon,E101,U.S. House,6,IND,Jay J BOWMAN,32,14,17,1,0
+Bourbon,E101,U.S. House,6,KY,Pete LYNCH,16,1,15,0,0
+Bourbon,E101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Bourbon,E101,U.S. House,6,,Under Votes,14,3,11,0,0
+Bourbon,E101,U.S. House,6,,Over Votes,0,0,0,0,0
+Bourbon,E101,State Representative,72,REP,Matthew R. KOCH,717,264,416,33,4
+Bourbon,E101,State Representative,72,,Under Votes,289,119,147,22,1
+Bourbon,E101,State Representative,72,,Over Votes,0,0,0,0,0
+Bourbon,E101,Property Valuation Administrator,,DEM,Andrew SOSBY,623,238,347,33,5
+Bourbon,E101,Property Valuation Administrator,,,Under Votes,383,145,216,22,0
+Bourbon,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bourbon,E101,County Judge/Executive,,REP,Tony ASBURY,576,216,331,26,3
+Bourbon,E101,County Judge/Executive,,DEM,Allison COX,421,165,227,27,2
+Bourbon,E101,County Judge/Executive,,,Under Votes,9,2,5,2,0
+Bourbon,E101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bourbon,E101,County Attorney,,DEM,G. Davis WILSON,668,255,373,35,5
+Bourbon,E101,County Attorney,,,Under Votes,338,128,190,20,0
+Bourbon,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Bourbon,E101,County Clerk,,REP,Cynthia Santana WILSON,739,276,419,39,5
+Bourbon,E101,County Clerk,,,Under Votes,267,107,144,16,0
+Bourbon,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Sheriff,,REP,Brent WILSON,602,234,339,26,3
+Bourbon,E101,Sheriff,,DEM,Michael A. JONES,389,144,215,28,2
+Bourbon,E101,Sheriff,,,Under Votes,15,5,9,1,0
+Bourbon,E101,Sheriff,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Jailer,,REP,"Jacob A. ""Jake"" ADKINS",694,258,398,34,4
+Bourbon,E101,Jailer,,,Under Votes,312,125,165,21,1
+Bourbon,E101,Jailer,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Coroner,,REP,DeeGee Ison ROE,738,276,422,37,3
+Bourbon,E101,Coroner,,,Under Votes,268,107,141,18,2
+Bourbon,E101,Coroner,,,Over Votes,0,0,0,0,0
+Bourbon,E101,County Surveyor,,,Under Votes,1006,383,563,55,5
+Bourbon,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Magistrate,,REP,Henry LOVELL,695,260,396,35,4
+Bourbon,E101,Magistrate,,,Under Votes,311,123,167,20,1
+Bourbon,E101,Magistrate,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Constable,,REP,Aaron WELSH,689,254,396,35,4
+Bourbon,E101,Constable,,,Under Votes,317,129,167,20,1
+Bourbon,E101,Constable,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,592,238,320,30,4
+Bourbon,E101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,187,73,104,9,1
+Bourbon,E101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,226,72,138,16,0
+Bourbon,E101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,1,0,1,0,0
+Bourbon,E101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,533,199,306,23,5
+Bourbon,E101,"District Judge, 14th Judicial District",1,,Under Votes,473,184,257,32,0
+Bourbon,E101,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Bourbon,E101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,524,195,302,23,4
+Bourbon,E101,"District Judge, 14th Judicial District",2,,Under Votes,481,187,261,32,1
+Bourbon,E101,"District Judge, 14th Judicial District",2,,Over Votes,1,1,0,0,0
+Bourbon,E101,Soil and Water Conservation District Supervisors,,,Clayton McALMOND,432,160,248,21,3
+Bourbon,E101,Soil and Water Conservation District Supervisors,,,Nelson PAUL,424,157,242,21,4
+Bourbon,E101,Soil and Water Conservation District Supervisors,,,Under Votes,2162,832,1199,123,8
+Bourbon,E101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Member Board OF Education Paris Independent School District,,,Jennifer FRANSEN,158,56,99,3,0
+Bourbon,E101,Member Board OF Education Paris Independent School District,,,James COWAN,152,57,91,4,0
+Bourbon,E101,Member Board OF Education Paris Independent School District,,,Bruce McDONALD,166,62,99,5,0
+Bourbon,E101,Member Board OF Education Paris Independent School District,,,Under Votes,592,206,347,39,0
+Bourbon,E101,Member Board OF Education Paris Independent School District,,,Over Votes,0,0,0,0,0
+Bourbon,E101,Mayor City OF Paris,,,John Alan PLUMMER,280,93,169,18,0
+Bourbon,E101,Mayor City OF Paris,,,Richard E. DUMPHORD,130,52,71,6,1
+Bourbon,E101,Mayor City OF Paris,,,Under Votes,78,29,44,5,0
+Bourbon,E101,Mayor City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,E101,City Commissioners City OF Paris,,,Stan GALBRAITH,128,45,74,9,0
+Bourbon,E101,City Commissioners City OF Paris,,,Cynthia CRISWELL,176,75,89,11,1
+Bourbon,E101,City Commissioners City OF Paris,,,Mike WITHROW,109,42,60,7,0
+Bourbon,E101,City Commissioners City OF Paris,,,Sharon B. FIELDS,179,70,88,20,1
+Bourbon,E101,City Commissioners City OF Paris,,,Tim GRAY,169,57,102,10,0
+Bourbon,E101,City Commissioners City OF Paris,,,Wallis C. BROOKS,151,55,88,7,1
+Bourbon,E101,City Commissioners City OF Paris,,,Nicholas LEER,131,44,74,12,1
+Bourbon,E101,City Commissioners City OF Paris,,,Zack JONES,279,99,169,11,0
+Bourbon,E101,City Commissioners City OF Paris,,,Under Votes,630,209,392,29,0
+Bourbon,E101,City Commissioners City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Straight Party,,REP,Republican Party,211,64,139,6,2
+Bourbon,F101,Straight Party,,DEM,Democratic Party,200,56,125,19,0
+Bourbon,F101,Straight Party,,KY,Kentucky Party,10,0,9,1,0
+Bourbon,F101,Straight Party,,,Under Votes,517,187,295,29,6
+Bourbon,F101,Straight Party,,,Over Votes,1,1,0,0,0
+Bourbon,F101,U.S. Senate,,REP,Andy BARR,514,169,326,15,4
+Bourbon,F101,U.S. Senate,,DEM,Charles BOOKER,391,132,220,37,2
+Bourbon,F101,U.S. Senate,,KY,Christopher CAMPBELL,25,2,20,3,0
+Bourbon,F101,U.S. Senate,,,Under Votes,9,5,2,0,2
+Bourbon,F101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Ballots Cast,,,,939,,,,
+Bourbon,F101,U.S. House,6,REP,Ralph ALVARADO,441,149,279,9,4
+Bourbon,F101,U.S. House,6,DEM,Zach DEMBO,439,146,246,43,4
+Bourbon,F101,U.S. House,6,IND,Jay J BOWMAN,34,7,27,0,0
+Bourbon,F101,U.S. House,6,KY,Pete LYNCH,17,3,11,3,0
+Bourbon,F101,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Bourbon,F101,U.S. House,6,,Under Votes,8,3,5,0,0
+Bourbon,F101,U.S. House,6,,Over Votes,0,0,0,0,0
+Bourbon,F101,State Representative,72,REP,Matthew R. KOCH,679,229,412,32,6
+Bourbon,F101,State Representative,72,,Under Votes,260,79,156,23,2
+Bourbon,F101,State Representative,72,,Over Votes,0,0,0,0,0
+Bourbon,F101,Property Valuation Administrator,,DEM,Andrew SOSBY,608,194,367,43,4
+Bourbon,F101,Property Valuation Administrator,,,Under Votes,331,114,201,12,4
+Bourbon,F101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bourbon,F101,County Judge/Executive,,REP,Tony ASBURY,509,167,320,17,5
+Bourbon,F101,County Judge/Executive,,DEM,Allison COX,427,138,248,38,3
+Bourbon,F101,County Judge/Executive,,,Under Votes,3,3,0,0,0
+Bourbon,F101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bourbon,F101,County Attorney,,DEM,G. Davis WILSON,667,219,396,47,5
+Bourbon,F101,County Attorney,,,Under Votes,272,89,172,8,3
+Bourbon,F101,County Attorney,,,Over Votes,0,0,0,0,0
+Bourbon,F101,County Clerk,,REP,Cynthia Santana WILSON,691,230,417,37,7
+Bourbon,F101,County Clerk,,,Under Votes,248,78,151,18,1
+Bourbon,F101,County Clerk,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Sheriff,,REP,Brent WILSON,549,187,339,17,6
+Bourbon,F101,Sheriff,,DEM,Michael A. JONES,376,117,221,36,2
+Bourbon,F101,Sheriff,,,Under Votes,13,4,7,2,0
+Bourbon,F101,Sheriff,,,Over Votes,1,0,1,0,0
+Bourbon,F101,Jailer,,REP,"Jacob A. ""Jake"" ADKINS",644,204,403,30,7
+Bourbon,F101,Jailer,,,Under Votes,295,104,165,25,1
+Bourbon,F101,Jailer,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Coroner,,REP,DeeGee Ison ROE,682,223,423,31,5
+Bourbon,F101,Coroner,,,Under Votes,257,85,145,24,3
+Bourbon,F101,Coroner,,,Over Votes,0,0,0,0,0
+Bourbon,F101,County Surveyor,,,Under Votes,939,308,568,55,8
+Bourbon,F101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Magistrate,,REP,Jeremy WIGGLESWORTH,647,214,402,25,6
+Bourbon,F101,Magistrate,,,Under Votes,292,94,166,30,2
+Bourbon,F101,Magistrate,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Constable,,REP,Mark L. MATTHEWS,648,205,407,31,5
+Bourbon,F101,Constable,,,Under Votes,291,103,161,24,3
+Bourbon,F101,Constable,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,574,197,342,31,4
+Bourbon,F101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,145,48,86,9,2
+Bourbon,F101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,218,61,140,15,2
+Bourbon,F101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,2,2,0,0,0
+Bourbon,F101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,509,157,325,23,4
+Bourbon,F101,"District Judge, 14th Judicial District",1,,Under Votes,429,151,242,32,4
+Bourbon,F101,"District Judge, 14th Judicial District",1,,Over Votes,1,0,1,0,0
+Bourbon,F101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,502,155,317,25,5
+Bourbon,F101,"District Judge, 14th Judicial District",2,,Under Votes,437,153,251,30,3
+Bourbon,F101,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Bourbon,F101,Soil and Water Conservation District Supervisors,,,Clayton McALMOND,408,132,252,20,4
+Bourbon,F101,Soil and Water Conservation District Supervisors,,,Nelson PAUL,397,124,246,24,3
+Bourbon,F101,Soil and Water Conservation District Supervisors,,,Under Votes,2012,668,1206,121,17
+Bourbon,F101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Member Board OF Education Paris Independent School District,,,Jennifer FRANSEN,132,39,88,5,0
+Bourbon,F101,Member Board OF Education Paris Independent School District,,,James COWAN,117,41,69,5,2
+Bourbon,F101,Member Board OF Education Paris Independent School District,,,Bruce McDONALD,112,31,72,8,1
+Bourbon,F101,Member Board OF Education Paris Independent School District,,,Under Votes,383,105,242,33,3
+Bourbon,F101,Member Board OF Education Paris Independent School District,,,Over Votes,0,0,0,0,0
+Bourbon,F101,Mayor City OF Paris,,,John Alan PLUMMER,123,39,73,10,1
+Bourbon,F101,Mayor City OF Paris,,,Richard E. DUMPHORD,125,33,86,5,1
+Bourbon,F101,Mayor City OF Paris,,,Under Votes,20,4,14,2,0
+Bourbon,F101,Mayor City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,F101,City Commissioners City OF Paris,,,Stan GALBRAITH,91,41,45,5,0
+Bourbon,F101,City Commissioners City OF Paris,,,Cynthia CRISWELL,91,25,61,5,0
+Bourbon,F101,City Commissioners City OF Paris,,,Mike WITHROW,65,24,35,5,1
+Bourbon,F101,City Commissioners City OF Paris,,,Sharon B. FIELDS,149,46,90,12,1
+Bourbon,F101,City Commissioners City OF Paris,,,Tim GRAY,80,17,56,7,0
+Bourbon,F101,City Commissioners City OF Paris,,,Wallis C. BROOKS,113,39,66,6,2
+Bourbon,F101,City Commissioners City OF Paris,,,Nicholas LEER,50,12,33,3,2
+Bourbon,F101,City Commissioners City OF Paris,,,Zack JONES,107,22,77,6,2
+Bourbon,F101,City Commissioners City OF Paris,,,Under Votes,322,78,225,19,0
+Bourbon,F101,City Commissioners City OF Paris,,,Over Votes,1,0,1,0,0
+Bourbon,G101,Straight Party,,REP,Republican Party,259,47,205,6,1
+Bourbon,G101,Straight Party,,DEM,Democratic Party,135,30,96,5,4
+Bourbon,G101,Straight Party,,KY,Kentucky Party,16,2,14,0,0
+Bourbon,G101,Straight Party,,,Under Votes,484,118,338,22,6
+Bourbon,G101,Straight Party,,,Over Votes,0,0,0,0,0
+Bourbon,G101,U.S. Senate,,REP,Andy BARR,564,121,425,13,5
+Bourbon,G101,U.S. Senate,,DEM,Charles BOOKER,295,68,201,20,6
+Bourbon,G101,U.S. Senate,,KY,Christopher CAMPBELL,27,6,21,0,0
+Bourbon,G101,U.S. Senate,,,Under Votes,8,2,6,0,0
+Bourbon,G101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Ballots Cast,,,,894,,,,
+Bourbon,G101,U.S. House,6,REP,Ralph ALVARADO,504,106,383,10,5
+Bourbon,G101,U.S. House,6,DEM,Zach DEMBO,330,75,227,22,6
+Bourbon,G101,U.S. House,6,IND,Jay J BOWMAN,27,6,20,1,0
+Bourbon,G101,U.S. House,6,KY,Pete LYNCH,20,6,14,0,0
+Bourbon,G101,U.S. House,6,,Robert QUIGLEY (W),1,1,0,0,0
+Bourbon,G101,U.S. House,6,,Under Votes,12,3,9,0,0
+Bourbon,G101,U.S. House,6,,Over Votes,0,0,0,0,0
+Bourbon,G101,State Representative,72,REP,Matthew R. KOCH,665,149,488,23,5
+Bourbon,G101,State Representative,72,,Under Votes,229,48,165,10,6
+Bourbon,G101,State Representative,72,,Over Votes,0,0,0,0,0
+Bourbon,G101,Property Valuation Administrator,,DEM,Andrew SOSBY,534,121,380,23,10
+Bourbon,G101,Property Valuation Administrator,,,Under Votes,358,76,271,10,1
+Bourbon,G101,Property Valuation Administrator,,,Over Votes,2,0,2,0,0
+Bourbon,G101,County Judge/Executive,,REP,Tony ASBURY,571,120,432,15,4
+Bourbon,G101,County Judge/Executive,,DEM,Allison COX,318,77,216,18,7
+Bourbon,G101,County Judge/Executive,,,Under Votes,5,0,5,0,0
+Bourbon,G101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bourbon,G101,County Attorney,,DEM,G. Davis WILSON,557,134,389,27,7
+Bourbon,G101,County Attorney,,,Under Votes,337,63,264,6,4
+Bourbon,G101,County Attorney,,,Over Votes,0,0,0,0,0
+Bourbon,G101,County Clerk,,REP,Cynthia Santana WILSON,684,151,502,25,6
+Bourbon,G101,County Clerk,,,Under Votes,210,46,151,8,5
+Bourbon,G101,County Clerk,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Sheriff,,REP,Brent WILSON,583,133,430,15,5
+Bourbon,G101,Sheriff,,DEM,Michael A. JONES,294,63,207,18,6
+Bourbon,G101,Sheriff,,,Under Votes,17,1,16,0,0
+Bourbon,G101,Sheriff,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Jailer,,REP,"Jacob A. ""Jake"" ADKINS",646,148,470,23,5
+Bourbon,G101,Jailer,,,Under Votes,248,49,183,10,6
+Bourbon,G101,Jailer,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Coroner,,REP,DeeGee Ison ROE,678,156,494,23,5
+Bourbon,G101,Coroner,,,Under Votes,216,41,159,10,6
+Bourbon,G101,Coroner,,,Over Votes,0,0,0,0,0
+Bourbon,G101,County Surveyor,,,Under Votes,894,197,653,33,11
+Bourbon,G101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Magistrate,,REP,Greg BARNETT,675,144,505,21,5
+Bourbon,G101,Magistrate,,,Under Votes,219,53,148,12,6
+Bourbon,G101,Magistrate,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Constable,,,Under Votes,894,197,653,33,11
+Bourbon,G101,Constable,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Lucy Ferguson VanMETER,526,123,383,17,3
+Bourbon,G101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Will MOYNAHAN,157,34,110,8,5
+Bourbon,G101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Under Votes,211,40,160,8,3
+Bourbon,G101,Judge OF THE Court OF Appeals 5th Appellate District 1st Division (unexpired Term),1,,Over Votes,0,0,0,0,0
+Bourbon,G101,"District Judge, 14th Judicial District",1,,Bolton BEVINS,448,103,325,15,5
+Bourbon,G101,"District Judge, 14th Judicial District",1,,Under Votes,446,94,328,18,6
+Bourbon,G101,"District Judge, 14th Judicial District",1,,Over Votes,0,0,0,0,0
+Bourbon,G101,"District Judge, 14th Judicial District",2,,Sarah Hays SPEDDING,453,101,330,15,7
+Bourbon,G101,"District Judge, 14th Judicial District",2,,Under Votes,441,96,323,18,4
+Bourbon,G101,"District Judge, 14th Judicial District",2,,Over Votes,0,0,0,0,0
+Bourbon,G101,Soil and Water Conservation District Supervisors,,,Clayton McALMOND,453,93,341,15,4
+Bourbon,G101,Soil and Water Conservation District Supervisors,,,Nelson PAUL,327,79,231,14,3
+Bourbon,G101,Soil and Water Conservation District Supervisors,,,Under Votes,1902,419,1387,70,26
+Bourbon,G101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Member Board OF Education Paris Independent School District,,,Jennifer FRANSEN,13,3,10,0,0
+Bourbon,G101,Member Board OF Education Paris Independent School District,,,James COWAN,11,3,8,0,0
+Bourbon,G101,Member Board OF Education Paris Independent School District,,,Bruce McDONALD,14,5,9,0,0
+Bourbon,G101,Member Board OF Education Paris Independent School District,,,Under Votes,34,10,15,9,0
+Bourbon,G101,Member Board OF Education Paris Independent School District,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Mayor City OF North Middletown,,,Jeffrey David McFARLAND,121,11,103,7,0
+Bourbon,G101,Mayor City OF North Middletown,,,Under Votes,56,3,46,4,3
+Bourbon,G101,Mayor City OF North Middletown,,,Over Votes,0,0,0,0,0
+Bourbon,G101,City Commissioners City OF North Middletown,,,Diana STEVENSON,99,12,78,7,2
+Bourbon,G101,City Commissioners City OF North Middletown,,,Larry STEVENSON,100,13,79,6,2
+Bourbon,G101,City Commissioners City OF North Middletown,,,Laurie WORTHINGTON,91,9,73,7,2
+Bourbon,G101,City Commissioners City OF North Middletown,,,Under Votes,418,22,366,24,6
+Bourbon,G101,City Commissioners City OF North Middletown,,,Over Votes,0,0,0,0,0
+Bourbon,G101,Mayor City OF Paris,,,John Alan PLUMMER,166,48,109,9,0
+Bourbon,G101,Mayor City OF Paris,,,Richard E. DUMPHORD,72,25,44,3,0
+Bourbon,G101,Mayor City OF Paris,,,Under Votes,50,11,36,3,0
+Bourbon,G101,Mayor City OF Paris,,,Over Votes,0,0,0,0,0
+Bourbon,G101,City Commissioners City OF Paris,,,Stan GALBRAITH,99,27,64,8,0
+Bourbon,G101,City Commissioners City OF Paris,,,Cynthia CRISWELL,78,26,47,5,0
+Bourbon,G101,City Commissioners City OF Paris,,,Mike WITHROW,80,27,46,7,0
+Bourbon,G101,City Commissioners City OF Paris,,,Sharon B. FIELDS,89,29,55,5,0
+Bourbon,G101,City Commissioners City OF Paris,,,Tim GRAY,107,27,76,4,0
+Bourbon,G101,City Commissioners City OF Paris,,,Wallis C. BROOKS,108,33,70,5,0
+Bourbon,G101,City Commissioners City OF Paris,,,Nicholas LEER,77,29,47,1,0
+Bourbon,G101,City Commissioners City OF Paris,,,Zack JONES,146,46,91,9,0
+Bourbon,G101,City Commissioners City OF Paris,,,Under Votes,356,88,252,16,0
+Bourbon,G101,City Commissioners City OF Paris,,,Over Votes,3,1,2,0,0

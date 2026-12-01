@@ -1,0 +1,428 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Nicholas,A101,Straight Party,,REP,Republican Party,88,14,66,8,0
+Nicholas,A101,Straight Party,,DEM,Democratic Party,57,16,36,4,1
+Nicholas,A101,Straight Party,,KY,Kentucky Party,10,1,7,2,0
+Nicholas,A101,Straight Party,,,Under Votes,396,116,248,30,2
+Nicholas,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Nicholas,A101,U.S. Senate,,REP,Andy BARR,372,82,257,32,1
+Nicholas,A101,U.S. Senate,,DEM,Charles BOOKER,147,55,81,9,2
+Nicholas,A101,U.S. Senate,,KY,Christopher CAMPBELL,21,5,14,2,0
+Nicholas,A101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Nicholas,A101,U.S. Senate,,,Under Votes,11,5,5,1,0
+Nicholas,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Nicholas,A101,Ballots Cast,,,,551,,,,
+Nicholas,A101,U.S. House,6,REP,Ralph ALVARADO,301,62,216,22,1
+Nicholas,A101,U.S. House,6,DEM,Zach DEMBO,197,68,110,17,2
+Nicholas,A101,U.S. House,6,IND,Jay J BOWMAN,21,9,12,0,0
+Nicholas,A101,U.S. House,6,KY,Pete LYNCH,12,1,9,2,0
+Nicholas,A101,U.S. House,6,,Robert QUIGLEY (W),1,0,1,0,0
+Nicholas,A101,U.S. House,6,,Under Votes,19,7,9,3,0
+Nicholas,A101,U.S. House,6,,Over Votes,0,0,0,0,0
+Nicholas,A101,State Representative,72,REP,Matthew R. KOCH,400,94,274,31,1
+Nicholas,A101,State Representative,72,,Under Votes,151,53,83,13,2
+Nicholas,A101,State Representative,72,,Over Votes,0,0,0,0,0
+Nicholas,A101,Property Valuation Administrator,,DEM,Jackie Fredrick EARLYWINE,403,111,257,33,2
+Nicholas,A101,Property Valuation Administrator,,,Under Votes,148,36,100,11,1
+Nicholas,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Nicholas,A101,County Judge/Executive,,REP,Jeff RANDOLPH,278,64,190,22,2
+Nicholas,A101,County Judge/Executive,,DEM,Steve HAMILTON,269,80,166,22,1
+Nicholas,A101,County Judge/Executive,,,Under Votes,4,3,1,0,0
+Nicholas,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Nicholas,A101,County Attorney,,DEM,Dawn Curran LETCHER,392,100,259,31,2
+Nicholas,A101,County Attorney,,,Under Votes,159,47,98,13,1
+Nicholas,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Nicholas,A101,County Clerk,,REP,Kaitlyn Wells LEWIS,389,100,262,26,1
+Nicholas,A101,County Clerk,,DEM,Amanda KENNEY,153,46,88,17,2
+Nicholas,A101,County Clerk,,,Under Votes,9,1,7,1,0
+Nicholas,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Nicholas,A101,Sheriff,,REP,Johnnie PARTON,243,52,170,19,2
+Nicholas,A101,Sheriff,,DEM,"Jeff ""Bubba"" SIDLES",305,94,185,25,1
+Nicholas,A101,Sheriff,,,Under Votes,3,1,2,0,0
+Nicholas,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Nicholas,A101,Jailer,,REP,Jarred BUCKLER,268,61,182,25,0
+Nicholas,A101,Jailer,,DEM,Robert SOSBY,260,77,163,18,2
+Nicholas,A101,Jailer,,,Under Votes,22,9,11,1,1
+Nicholas,A101,Jailer,,,Over Votes,1,0,1,0,0
+Nicholas,A101,Coroner,,REP,Emily P. GAUNCE,424,109,285,29,1
+Nicholas,A101,Coroner,,DEM,Jeremy HUGHES,120,36,67,15,2
+Nicholas,A101,Coroner,,,Under Votes,7,2,5,0,0
+Nicholas,A101,Coroner,,,Over Votes,0,0,0,0,0
+Nicholas,A101,County Surveyor,,,Under Votes,551,147,357,44,3
+Nicholas,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Nicholas,A101,Magistrate,,REP,"Rodney ""Robbie"" MATTHEWS",347,87,233,25,2
+Nicholas,A101,Magistrate,,DEM,Mike WEBB,195,57,119,18,1
+Nicholas,A101,Magistrate,,,Under Votes,8,3,4,1,0
+Nicholas,A101,Magistrate,,,Over Votes,1,0,1,0,0
+Nicholas,A101,Constable,,,Jerry Lee PATRICK (W),20,4,14,2,0
+Nicholas,A101,Constable,,,Under Votes,531,143,343,42,3
+Nicholas,A101,Constable,,,Over Votes,0,0,0,0,0
+Nicholas,A101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",282,70,193,19,0
+Nicholas,A101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,269,77,164,25,3
+Nicholas,A101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Nicholas,A101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,194,54,122,18,0
+Nicholas,A101,District Judge 18th Judicial District,,,Brian T. CANUPP,270,71,176,21,2
+Nicholas,A101,District Judge 18th Judicial District,,,Under Votes,87,22,59,5,1
+Nicholas,A101,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Nicholas,A101,Soil and Water Conservation District Supervisors,,,"Andrea ""Page"" McCARTY",349,82,244,22,1
+Nicholas,A101,Soil and Water Conservation District Supervisors,,,Under Votes,1304,359,827,110,8
+Nicholas,A101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Nicholas,A101,Mayor City OF Carlisle,,,Ronnie CLARK,19,4,10,5,0
+Nicholas,A101,Mayor City OF Carlisle,,,Chris COMPTON (W),0,0,0,0,0
+Nicholas,A101,Mayor City OF Carlisle,,,Under Votes,18,3,9,6,0
+Nicholas,A101,Mayor City OF Carlisle,,,Over Votes,0,0,0,0,0
+Nicholas,A101,City Council City OF Carlisle,,,James KENNEY,12,4,6,2,0
+Nicholas,A101,City Council City OF Carlisle,,,Robbie BIDDLE,10,1,7,2,0
+Nicholas,A101,City Council City OF Carlisle,,,"Darrell ""Baha"" FAULCONER",15,1,10,4,0
+Nicholas,A101,City Council City OF Carlisle,,,Erica BUSSELL,25,5,15,5,0
+Nicholas,A101,City Council City OF Carlisle,,,Timmy JEFFERSON,11,1,9,1,0
+Nicholas,A101,City Council City OF Carlisle,,,Guy TURNER,9,2,7,0,0
+Nicholas,A101,City Council City OF Carlisle,,,Timothy Layne WILSON,4,0,3,1,0
+Nicholas,A101,City Council City OF Carlisle,,,"Kenneth ""Smootie"" SMOOT",12,4,3,5,0
+Nicholas,A101,City Council City OF Carlisle,,,Dennis ALLISON,15,2,5,8,0
+Nicholas,A101,City Council City OF Carlisle,,,Doug GARRETT,27,5,15,7,0
+Nicholas,A101,City Council City OF Carlisle,,,Debby ECTON,25,5,14,6,0
+Nicholas,A101,City Council City OF Carlisle,,,Under Votes,57,12,20,25,0
+Nicholas,A101,City Council City OF Carlisle,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Straight Party,,REP,Republican Party,93,29,61,3,0
+Nicholas,B101,Straight Party,,DEM,Democratic Party,64,28,26,10,0
+Nicholas,B101,Straight Party,,KY,Kentucky Party,10,4,6,0,0
+Nicholas,B101,Straight Party,,,Under Votes,448,173,250,24,1
+Nicholas,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Nicholas,B101,U.S. Senate,,REP,Andy BARR,417,148,255,13,1
+Nicholas,B101,U.S. Senate,,DEM,Charles BOOKER,169,73,72,24,0
+Nicholas,B101,U.S. Senate,,KY,Christopher CAMPBELL,22,7,15,0,0
+Nicholas,B101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Nicholas,B101,U.S. Senate,,,Under Votes,7,6,1,0,0
+Nicholas,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Ballots Cast,,,,615,,,,
+Nicholas,B101,U.S. House,6,REP,Ralph ALVARADO,324,110,205,8,1
+Nicholas,B101,U.S. House,6,DEM,Zach DEMBO,226,100,99,27,0
+Nicholas,B101,U.S. House,6,IND,Jay J BOWMAN,25,3,22,0,0
+Nicholas,B101,U.S. House,6,KY,Pete LYNCH,17,8,9,0,0
+Nicholas,B101,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Nicholas,B101,U.S. House,6,,Under Votes,23,13,8,2,0
+Nicholas,B101,U.S. House,6,,Over Votes,0,0,0,0,0
+Nicholas,B101,State Representative,72,REP,Matthew R. KOCH,427,138,269,19,1
+Nicholas,B101,State Representative,72,,Under Votes,188,96,74,18,0
+Nicholas,B101,State Representative,72,,Over Votes,0,0,0,0,0
+Nicholas,B101,Property Valuation Administrator,,DEM,Jackie Fredrick EARLYWINE,471,181,257,32,1
+Nicholas,B101,Property Valuation Administrator,,,Under Votes,144,53,86,5,0
+Nicholas,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Nicholas,B101,County Judge/Executive,,REP,Jeff RANDOLPH,331,125,188,17,1
+Nicholas,B101,County Judge/Executive,,DEM,Steve HAMILTON,281,107,154,20,0
+Nicholas,B101,County Judge/Executive,,,Under Votes,3,2,1,0,0
+Nicholas,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Nicholas,B101,County Attorney,,DEM,Dawn Curran LETCHER,426,165,231,29,1
+Nicholas,B101,County Attorney,,,Under Votes,189,69,112,8,0
+Nicholas,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Nicholas,B101,County Clerk,,REP,Kaitlyn Wells LEWIS,402,155,227,20,0
+Nicholas,B101,County Clerk,,DEM,Amanda KENNEY,197,72,107,17,1
+Nicholas,B101,County Clerk,,,Under Votes,15,7,8,0,0
+Nicholas,B101,County Clerk,,,Over Votes,1,0,1,0,0
+Nicholas,B101,Sheriff,,REP,Johnnie PARTON,300,107,174,19,0
+Nicholas,B101,Sheriff,,DEM,"Jeff ""Bubba"" SIDLES",312,126,167,18,1
+Nicholas,B101,Sheriff,,,Under Votes,3,1,2,0,0
+Nicholas,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Jailer,,REP,Jarred BUCKLER,239,86,148,5,0
+Nicholas,B101,Jailer,,DEM,Robert SOSBY,342,134,176,31,1
+Nicholas,B101,Jailer,,,Under Votes,34,14,19,1,0
+Nicholas,B101,Jailer,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Coroner,,REP,Emily P. GAUNCE,449,174,250,24,1
+Nicholas,B101,Coroner,,DEM,Jeremy HUGHES,151,55,83,13,0
+Nicholas,B101,Coroner,,,Under Votes,15,5,10,0,0
+Nicholas,B101,Coroner,,,Over Votes,0,0,0,0,0
+Nicholas,B101,County Surveyor,,,Under Votes,615,234,343,37,1
+Nicholas,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Magistrate,,REP,Andrew FUGITT,286,99,178,8,1
+Nicholas,B101,Magistrate,,DEM,Matt HUGHES,317,131,158,28,0
+Nicholas,B101,Magistrate,,,Under Votes,12,4,7,1,0
+Nicholas,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Constable,,,Under Votes,615,234,343,37,1
+Nicholas,B101,Constable,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",300,102,178,19,1
+Nicholas,B101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,315,132,165,18,0
+Nicholas,B101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Nicholas,B101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,269,92,158,19,0
+Nicholas,B101,District Judge 18th Judicial District,,,Brian T. CANUPP,257,106,138,12,1
+Nicholas,B101,District Judge 18th Judicial District,,,Under Votes,89,36,47,6,0
+Nicholas,B101,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Soil and Water Conservation District Supervisors,,,"Andrea ""Page"" McCARTY",372,130,217,25,0
+Nicholas,B101,Soil and Water Conservation District Supervisors,,,Under Votes,1473,572,812,86,3
+Nicholas,B101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Member Board OF Education 2nd Educational District,,,Cheryl H. RAWLINGS,393,139,228,26,0
+Nicholas,B101,Member Board OF Education 2nd Educational District,,,Under Votes,222,95,115,11,1
+Nicholas,B101,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Nicholas,B101,Mayor City OF Carlisle,,,Ronnie CLARK,81,32,41,8,0
+Nicholas,B101,Mayor City OF Carlisle,,,Chris COMPTON (W),2,1,1,0,0
+Nicholas,B101,Mayor City OF Carlisle,,,Under Votes,72,34,35,3,0
+Nicholas,B101,Mayor City OF Carlisle,,,Over Votes,0,0,0,0,0
+Nicholas,B101,City Council City OF Carlisle,,,James KENNEY,80,31,41,8,0
+Nicholas,B101,City Council City OF Carlisle,,,Robbie BIDDLE,38,13,20,5,0
+Nicholas,B101,City Council City OF Carlisle,,,"Darrell ""Baha"" FAULCONER",73,31,36,6,0
+Nicholas,B101,City Council City OF Carlisle,,,Erica BUSSELL,108,47,53,8,0
+Nicholas,B101,City Council City OF Carlisle,,,Timmy JEFFERSON,54,24,27,3,0
+Nicholas,B101,City Council City OF Carlisle,,,Guy TURNER,59,20,34,5,0
+Nicholas,B101,City Council City OF Carlisle,,,Timothy Layne WILSON,30,10,17,3,0
+Nicholas,B101,City Council City OF Carlisle,,,"Kenneth ""Smootie"" SMOOT",72,35,30,7,0
+Nicholas,B101,City Council City OF Carlisle,,,Dennis ALLISON,36,15,19,2,0
+Nicholas,B101,City Council City OF Carlisle,,,Doug GARRETT,71,32,34,5,0
+Nicholas,B101,City Council City OF Carlisle,,,Debby ECTON,80,37,36,7,0
+Nicholas,B101,City Council City OF Carlisle,,,Under Votes,229,107,115,7,0
+Nicholas,B101,City Council City OF Carlisle,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Straight Party,,REP,Republican Party,72,27,45,0,0
+Nicholas,C101,Straight Party,,DEM,Democratic Party,45,21,22,2,0
+Nicholas,C101,Straight Party,,KY,Kentucky Party,6,0,6,0,0
+Nicholas,C101,Straight Party,,,Under Votes,401,140,207,52,2
+Nicholas,C101,Straight Party,,,Over Votes,1,0,1,0,0
+Nicholas,C101,U.S. Senate,,REP,Andy BARR,378,137,204,35,2
+Nicholas,C101,U.S. Senate,,DEM,Charles BOOKER,107,42,55,10,0
+Nicholas,C101,U.S. Senate,,KY,Christopher CAMPBELL,19,3,13,3,0
+Nicholas,C101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Nicholas,C101,U.S. Senate,,,Under Votes,21,6,9,6,0
+Nicholas,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Ballots Cast,,,,525,,,,
+Nicholas,C101,U.S. House,6,REP,Ralph ALVARADO,282,100,155,25,2
+Nicholas,C101,U.S. House,6,DEM,Zach DEMBO,169,70,82,17,0
+Nicholas,C101,U.S. House,6,IND,Jay J BOWMAN,28,6,17,5,0
+Nicholas,C101,U.S. House,6,KY,Pete LYNCH,9,1,7,1,0
+Nicholas,C101,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Nicholas,C101,U.S. House,6,,Under Votes,37,11,20,6,0
+Nicholas,C101,U.S. House,6,,Over Votes,0,0,0,0,0
+Nicholas,C101,State Representative,72,REP,Matthew R. KOCH,383,137,206,38,2
+Nicholas,C101,State Representative,72,,Under Votes,142,51,75,16,0
+Nicholas,C101,State Representative,72,,Over Votes,0,0,0,0,0
+Nicholas,C101,Property Valuation Administrator,,DEM,Jackie Fredrick EARLYWINE,384,137,202,43,2
+Nicholas,C101,Property Valuation Administrator,,,Under Votes,141,51,79,11,0
+Nicholas,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Nicholas,C101,County Judge/Executive,,REP,Jeff RANDOLPH,279,103,157,19,0
+Nicholas,C101,County Judge/Executive,,DEM,Steve HAMILTON,242,84,121,35,2
+Nicholas,C101,County Judge/Executive,,,Under Votes,4,1,3,0,0
+Nicholas,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Nicholas,C101,County Attorney,,DEM,Dawn Curran LETCHER,370,130,196,42,2
+Nicholas,C101,County Attorney,,,Under Votes,155,58,85,12,0
+Nicholas,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Nicholas,C101,County Clerk,,REP,Kaitlyn Wells LEWIS,374,138,190,46,0
+Nicholas,C101,County Clerk,,DEM,Amanda KENNEY,137,46,81,8,2
+Nicholas,C101,County Clerk,,,Under Votes,14,4,10,0,0
+Nicholas,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Sheriff,,REP,Johnnie PARTON,267,99,153,15,0
+Nicholas,C101,Sheriff,,DEM,"Jeff ""Bubba"" SIDLES",252,88,125,37,2
+Nicholas,C101,Sheriff,,,Under Votes,6,1,3,2,0
+Nicholas,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Jailer,,REP,Jarred BUCKLER,244,96,127,21,0
+Nicholas,C101,Jailer,,DEM,Robert SOSBY,254,85,140,27,2
+Nicholas,C101,Jailer,,,Under Votes,27,7,14,6,0
+Nicholas,C101,Jailer,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Coroner,,REP,Emily P. GAUNCE,380,139,201,38,2
+Nicholas,C101,Coroner,,DEM,Jeremy HUGHES,126,45,69,12,0
+Nicholas,C101,Coroner,,,Under Votes,19,4,11,4,0
+Nicholas,C101,Coroner,,,Over Votes,0,0,0,0,0
+Nicholas,C101,County Surveyor,,,Under Votes,525,188,281,54,2
+Nicholas,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Magistrate,,REP,Christina C. HUMPHRIES,191,72,104,14,1
+Nicholas,C101,Magistrate,,DEM,Kenny HOLBROOK,315,112,162,40,1
+Nicholas,C101,Magistrate,,,Under Votes,18,4,14,0,0
+Nicholas,C101,Magistrate,,,Over Votes,1,0,1,0,0
+Nicholas,C101,Constable,,DEM,Nelson Dwayne SEWELL,315,107,163,43,2
+Nicholas,C101,Constable,,,Under Votes,210,81,118,11,0
+Nicholas,C101,Constable,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",273,92,144,35,2
+Nicholas,C101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,252,96,137,19,0
+Nicholas,C101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Nicholas,C101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,199,66,112,19,2
+Nicholas,C101,District Judge 18th Judicial District,,,Brian T. CANUPP,246,92,123,31,0
+Nicholas,C101,District Judge 18th Judicial District,,,Under Votes,80,30,46,4,0
+Nicholas,C101,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Soil and Water Conservation District Supervisors,,,"Andrea ""Page"" McCARTY",304,110,168,24,2
+Nicholas,C101,Soil and Water Conservation District Supervisors,,,Under Votes,1271,454,675,138,4
+Nicholas,C101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Member Board OF Education 3rd Educational District,,,Shania Mitchell SEXTON,178,62,93,22,1
+Nicholas,C101,Member Board OF Education 3rd Educational District,,,Heather ANDERSON,227,78,124,24,1
+Nicholas,C101,Member Board OF Education 3rd Educational District,,,Under Votes,120,48,64,8,0
+Nicholas,C101,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Nicholas,C101,Mayor City OF Carlisle,,,Ronnie CLARK,8,4,4,0,0
+Nicholas,C101,Mayor City OF Carlisle,,,Chris COMPTON (W),1,0,0,1,0
+Nicholas,C101,Mayor City OF Carlisle,,,Under Votes,4,2,2,0,0
+Nicholas,C101,Mayor City OF Carlisle,,,Over Votes,0,0,0,0,0
+Nicholas,C101,City Council City OF Carlisle,,,James KENNEY,8,4,3,1,0
+Nicholas,C101,City Council City OF Carlisle,,,Robbie BIDDLE,6,2,4,0,0
+Nicholas,C101,City Council City OF Carlisle,,,"Darrell ""Baha"" FAULCONER",7,2,4,1,0
+Nicholas,C101,City Council City OF Carlisle,,,Erica BUSSELL,6,2,4,0,0
+Nicholas,C101,City Council City OF Carlisle,,,Timmy JEFFERSON,5,4,0,1,0
+Nicholas,C101,City Council City OF Carlisle,,,Guy TURNER,4,2,2,0,0
+Nicholas,C101,City Council City OF Carlisle,,,Timothy Layne WILSON,5,2,3,0,0
+Nicholas,C101,City Council City OF Carlisle,,,"Kenneth ""Smootie"" SMOOT",10,6,3,1,0
+Nicholas,C101,City Council City OF Carlisle,,,Dennis ALLISON,3,1,2,0,0
+Nicholas,C101,City Council City OF Carlisle,,,Doug GARRETT,7,4,3,0,0
+Nicholas,C101,City Council City OF Carlisle,,,Debby ECTON,5,0,4,1,0
+Nicholas,C101,City Council City OF Carlisle,,,Under Votes,12,7,4,1,0
+Nicholas,C101,City Council City OF Carlisle,,,Over Votes,0,0,0,0,0
+Nicholas,D101,Straight Party,,REP,Republican Party,73,26,45,2,0
+Nicholas,D101,Straight Party,,DEM,Democratic Party,69,34,32,3,0
+Nicholas,D101,Straight Party,,KY,Kentucky Party,8,1,7,0,0
+Nicholas,D101,Straight Party,,,Under Votes,426,182,210,34,0
+Nicholas,D101,Straight Party,,,Over Votes,1,0,1,0,0
+Nicholas,D101,U.S. Senate,,REP,Andy BARR,346,150,177,19,0
+Nicholas,D101,U.S. Senate,,DEM,Charles BOOKER,204,88,98,18,0
+Nicholas,D101,U.S. Senate,,KY,Christopher CAMPBELL,14,2,10,2,0
+Nicholas,D101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Nicholas,D101,U.S. Senate,,,Under Votes,12,3,9,0,0
+Nicholas,D101,U.S. Senate,,,Over Votes,1,0,1,0,0
+Nicholas,D101,Ballots Cast,,,,577,,,,
+Nicholas,D101,U.S. House,6,REP,Ralph ALVARADO,267,114,141,12,0
+Nicholas,D101,U.S. House,6,DEM,Zach DEMBO,238,106,109,23,0
+Nicholas,D101,U.S. House,6,IND,Jay J BOWMAN,29,6,22,1,0
+Nicholas,D101,U.S. House,6,KY,Pete LYNCH,17,5,10,2,0
+Nicholas,D101,U.S. House,6,,Robert QUIGLEY (W),0,0,0,0,0
+Nicholas,D101,U.S. House,6,,Under Votes,26,12,13,1,0
+Nicholas,D101,U.S. House,6,,Over Votes,0,0,0,0,0
+Nicholas,D101,State Representative,72,REP,Matthew R. KOCH,355,134,197,24,0
+Nicholas,D101,State Representative,72,,Under Votes,220,108,98,14,0
+Nicholas,D101,State Representative,72,,Over Votes,2,1,0,1,0
+Nicholas,D101,Property Valuation Administrator,,DEM,Jackie Fredrick EARLYWINE,430,176,224,30,0
+Nicholas,D101,Property Valuation Administrator,,,Under Votes,147,67,71,9,0
+Nicholas,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Nicholas,D101,County Judge/Executive,,REP,Jeff RANDOLPH,296,119,162,15,0
+Nicholas,D101,County Judge/Executive,,DEM,Steve HAMILTON,276,121,131,24,0
+Nicholas,D101,County Judge/Executive,,,Under Votes,5,3,2,0,0
+Nicholas,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Nicholas,D101,County Attorney,,DEM,Dawn Curran LETCHER,406,170,203,33,0
+Nicholas,D101,County Attorney,,,Under Votes,171,73,92,6,0
+Nicholas,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Nicholas,D101,County Clerk,,REP,Kaitlyn Wells LEWIS,384,169,185,30,0
+Nicholas,D101,County Clerk,,DEM,Amanda KENNEY,189,73,107,9,0
+Nicholas,D101,County Clerk,,,Under Votes,4,1,3,0,0
+Nicholas,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Nicholas,D101,Sheriff,,REP,Johnnie PARTON,242,87,145,10,0
+Nicholas,D101,Sheriff,,DEM,"Jeff ""Bubba"" SIDLES",324,152,144,28,0
+Nicholas,D101,Sheriff,,,Under Votes,11,4,6,1,0
+Nicholas,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Nicholas,D101,Jailer,,REP,Jarred BUCKLER,233,90,125,18,0
+Nicholas,D101,Jailer,,DEM,Robert SOSBY,307,136,153,18,0
+Nicholas,D101,Jailer,,,Under Votes,37,17,17,3,0
+Nicholas,D101,Jailer,,,Over Votes,0,0,0,0,0
+Nicholas,D101,Coroner,,REP,Emily P. GAUNCE,395,162,204,29,0
+Nicholas,D101,Coroner,,DEM,Jeremy HUGHES,169,75,85,9,0
+Nicholas,D101,Coroner,,,Under Votes,13,6,6,1,0
+Nicholas,D101,Coroner,,,Over Votes,0,0,0,0,0
+Nicholas,D101,County Surveyor,,,Under Votes,577,243,295,39,0
+Nicholas,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Nicholas,D101,Magistrate,,REP,Tommy CRAWFORD,390,157,207,26,0
+Nicholas,D101,Magistrate,,,Under Votes,187,86,88,13,0
+Nicholas,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Nicholas,D101,Constable,,,Under Votes,577,243,295,39,0
+Nicholas,D101,Constable,,,Over Votes,0,0,0,0,0
+Nicholas,D101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",249,78,150,21,0
+Nicholas,D101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,328,165,145,18,0
+Nicholas,D101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Nicholas,D101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,229,103,113,13,0
+Nicholas,D101,District Judge 18th Judicial District,,,Brian T. CANUPP,277,112,144,21,0
+Nicholas,D101,District Judge 18th Judicial District,,,Under Votes,70,28,37,5,0
+Nicholas,D101,District Judge 18th Judicial District,,,Over Votes,1,0,1,0,0
+Nicholas,D101,Soil and Water Conservation District Supervisors,,,"Andrea ""Page"" McCARTY",313,112,174,27,0
+Nicholas,D101,Soil and Water Conservation District Supervisors,,,Under Votes,1418,617,711,90,0
+Nicholas,D101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Nicholas,D101,Member Board OF Education 4th Educational District,,,Sharon WILSON,364,145,188,31,0
+Nicholas,D101,Member Board OF Education 4th Educational District,,,Under Votes,212,97,107,8,0
+Nicholas,D101,Member Board OF Education 4th Educational District,,,Over Votes,1,1,0,0,0
+Nicholas,D101,Mayor City OF Carlisle,,,Ronnie CLARK,215,89,109,17,0
+Nicholas,D101,Mayor City OF Carlisle,,,Chris COMPTON (W),13,5,7,1,0
+Nicholas,D101,Mayor City OF Carlisle,,,Under Votes,165,73,81,11,0
+Nicholas,D101,Mayor City OF Carlisle,,,Over Votes,0,0,0,0,0
+Nicholas,D101,City Council City OF Carlisle,,,James KENNEY,169,55,104,10,0
+Nicholas,D101,City Council City OF Carlisle,,,Robbie BIDDLE,105,42,54,9,0
+Nicholas,D101,City Council City OF Carlisle,,,"Darrell ""Baha"" FAULCONER",198,93,86,19,0
+Nicholas,D101,City Council City OF Carlisle,,,Erica BUSSELL,225,105,102,18,0
+Nicholas,D101,City Council City OF Carlisle,,,Timmy JEFFERSON,117,51,58,8,0
+Nicholas,D101,City Council City OF Carlisle,,,Guy TURNER,142,64,65,13,0
+Nicholas,D101,City Council City OF Carlisle,,,Timothy Layne WILSON,73,28,38,7,0
+Nicholas,D101,City Council City OF Carlisle,,,"Kenneth ""Smootie"" SMOOT",179,71,94,14,0
+Nicholas,D101,City Council City OF Carlisle,,,Dennis ALLISON,76,28,40,8,0
+Nicholas,D101,City Council City OF Carlisle,,,Doug GARRETT,181,79,83,19,0
+Nicholas,D101,City Council City OF Carlisle,,,Debby ECTON,208,102,86,20,0
+Nicholas,D101,City Council City OF Carlisle,,,Under Votes,679,284,366,29,0
+Nicholas,D101,City Council City OF Carlisle,,,Over Votes,1,0,1,0,0
+Nicholas,E101,Straight Party,,REP,Republican Party,71,17,50,4,0
+Nicholas,E101,Straight Party,,DEM,Democratic Party,53,16,29,8,0
+Nicholas,E101,Straight Party,,KY,Kentucky Party,15,3,10,2,0
+Nicholas,E101,Straight Party,,,Under Votes,387,144,210,31,2
+Nicholas,E101,Straight Party,,,Over Votes,0,0,0,0,0
+Nicholas,E101,U.S. Senate,,REP,Andy BARR,356,109,227,20,0
+Nicholas,E101,U.S. Senate,,DEM,Charles BOOKER,134,63,46,23,2
+Nicholas,E101,U.S. Senate,,KY,Christopher CAMPBELL,21,2,19,0,0
+Nicholas,E101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Nicholas,E101,U.S. Senate,,,Under Votes,15,6,7,2,0
+Nicholas,E101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Ballots Cast,,,,526,,,,
+Nicholas,E101,U.S. House,6,REP,Ralph ALVARADO,260,87,161,12,0
+Nicholas,E101,U.S. House,6,DEM,Zach DEMBO,192,73,90,28,1
+Nicholas,E101,U.S. House,6,IND,Jay J BOWMAN,31,8,23,0,0
+Nicholas,E101,U.S. House,6,KY,Pete LYNCH,17,3,11,2,1
+Nicholas,E101,U.S. House,6,,Robert QUIGLEY (W),2,1,1,0,0
+Nicholas,E101,U.S. House,6,,Under Votes,24,8,13,3,0
+Nicholas,E101,U.S. House,6,,Over Votes,0,0,0,0,0
+Nicholas,E101,State Representative,72,REP,Matthew R. KOCH,374,107,243,23,1
+Nicholas,E101,State Representative,72,,Under Votes,152,73,56,22,1
+Nicholas,E101,State Representative,72,,Over Votes,0,0,0,0,0
+Nicholas,E101,Property Valuation Administrator,,DEM,Jackie Fredrick EARLYWINE,424,131,255,36,2
+Nicholas,E101,Property Valuation Administrator,,,Under Votes,102,49,44,9,0
+Nicholas,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Nicholas,E101,County Judge/Executive,,REP,Jeff RANDOLPH,217,72,125,19,1
+Nicholas,E101,County Judge/Executive,,DEM,Steve HAMILTON,296,99,171,25,1
+Nicholas,E101,County Judge/Executive,,,Under Votes,13,9,3,1,0
+Nicholas,E101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Nicholas,E101,County Attorney,,DEM,Dawn Curran LETCHER,381,118,228,34,1
+Nicholas,E101,County Attorney,,,Under Votes,145,62,71,11,1
+Nicholas,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Nicholas,E101,County Clerk,,REP,Kaitlyn Wells LEWIS,359,127,208,24,0
+Nicholas,E101,County Clerk,,DEM,Amanda KENNEY,156,48,85,21,2
+Nicholas,E101,County Clerk,,,Under Votes,11,5,6,0,0
+Nicholas,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Sheriff,,REP,Johnnie PARTON,240,69,148,22,1
+Nicholas,E101,Sheriff,,DEM,"Jeff ""Bubba"" SIDLES",281,110,149,21,1
+Nicholas,E101,Sheriff,,,Under Votes,5,1,2,2,0
+Nicholas,E101,Sheriff,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Jailer,,REP,Jarred BUCKLER,237,72,144,21,0
+Nicholas,E101,Jailer,,DEM,Robert SOSBY,269,96,149,22,2
+Nicholas,E101,Jailer,,,Under Votes,20,12,6,2,0
+Nicholas,E101,Jailer,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Coroner,,REP,Emily P. GAUNCE,393,129,234,29,1
+Nicholas,E101,Coroner,,DEM,Jeremy HUGHES,127,45,65,16,1
+Nicholas,E101,Coroner,,,Under Votes,6,6,0,0,0
+Nicholas,E101,Coroner,,,Over Votes,0,0,0,0,0
+Nicholas,E101,County Surveyor,,,Under Votes,526,180,299,45,2
+Nicholas,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Magistrate,,REP,Holly C. BECKER,210,66,131,13,0
+Nicholas,E101,Magistrate,,DEM,Ross HANEY,302,107,162,31,2
+Nicholas,E101,Magistrate,,,Under Votes,14,7,6,1,0
+Nicholas,E101,Magistrate,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Constable,,REP,Kim R. LYONS,341,89,227,25,0
+Nicholas,E101,Constable,,,Under Votes,185,91,72,20,2
+Nicholas,E101,Constable,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,"William ""Joey"" VERAX IV.",292,76,192,23,1
+Nicholas,E101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Under Votes,234,104,107,22,1
+Nicholas,E101,Circuit Judge 18th Judicial Circuit 1st Division (unexpired Term),,,Over Votes,0,0,0,0,0
+Nicholas,E101,District Judge 18th Judicial District,,,Gregory E. J. COULSON,197,59,122,15,1
+Nicholas,E101,District Judge 18th Judicial District,,,Brian T. CANUPP,264,96,146,22,0
+Nicholas,E101,District Judge 18th Judicial District,,,Under Votes,65,25,31,8,1
+Nicholas,E101,District Judge 18th Judicial District,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Soil and Water Conservation District Supervisors,,,"Andrea ""Page"" McCARTY",351,91,234,25,1
+Nicholas,E101,Soil and Water Conservation District Supervisors,,,Under Votes,1227,449,663,110,5
+Nicholas,E101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Nicholas,E101,Mayor City OF Carlisle,,,Ronnie CLARK,70,30,30,10,0
+Nicholas,E101,Mayor City OF Carlisle,,,Chris COMPTON (W),3,0,3,0,0
+Nicholas,E101,Mayor City OF Carlisle,,,Under Votes,43,19,19,5,0
+Nicholas,E101,Mayor City OF Carlisle,,,Over Votes,0,0,0,0,0
+Nicholas,E101,City Council City OF Carlisle,,,James KENNEY,41,17,19,5,0
+Nicholas,E101,City Council City OF Carlisle,,,Robbie BIDDLE,24,14,8,2,0
+Nicholas,E101,City Council City OF Carlisle,,,"Darrell ""Baha"" FAULCONER",58,22,27,9,0
+Nicholas,E101,City Council City OF Carlisle,,,Erica BUSSELL,61,28,23,10,0
+Nicholas,E101,City Council City OF Carlisle,,,Timmy JEFFERSON,44,16,24,4,0
+Nicholas,E101,City Council City OF Carlisle,,,Guy TURNER,47,25,19,3,0
+Nicholas,E101,City Council City OF Carlisle,,,Timothy Layne WILSON,17,3,11,3,0
+Nicholas,E101,City Council City OF Carlisle,,,"Kenneth ""Smootie"" SMOOT",66,25,31,10,0
+Nicholas,E101,City Council City OF Carlisle,,,Dennis ALLISON,32,16,10,6,0
+Nicholas,E101,City Council City OF Carlisle,,,Doug GARRETT,54,23,22,9,0
+Nicholas,E101,City Council City OF Carlisle,,,Debby ECTON,41,21,15,5,0
+Nicholas,E101,City Council City OF Carlisle,,,Under Votes,205,84,103,18,0
+Nicholas,E101,City Council City OF Carlisle,,,Over Votes,1,0,0,1,0

@@ -1,0 +1,556 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Bracken,A101,Straight Party,,REP,Republican Party,96,0,59,4,33
+Bracken,A101,Straight Party,,DEM,Democratic Party,46,0,21,5,20
+Bracken,A101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Bracken,A101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Bracken,A101,Straight Party,,,Under Votes,215,0,143,6,66
+Bracken,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Bracken,A101,U.S. Senate,,REP,Andy BARR,246,0,166,8,72
+Bracken,A101,U.S. Senate,,DEM,Charles BOOKER,98,0,48,7,43
+Bracken,A101,U.S. Senate,,KY,Christopher CAMPBELL,11,0,8,0,3
+Bracken,A101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Bracken,A101,U.S. Senate,,,Under Votes,2,0,1,0,1
+Bracken,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bracken,A101,Ballots Cast,,,,357,,,,
+Bracken,A101,U.S. House,4,REP,Ed GALLREIN,235,0,158,8,69
+Bracken,A101,U.S. House,4,DEM,Melissa Claire STRANGE,110,0,54,7,49
+Bracken,A101,U.S. House,4,LIB,Jeremy TODD,9,0,8,0,1
+Bracken,A101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Bracken,A101,U.S. House,4,,Under Votes,3,0,3,0,0
+Bracken,A101,U.S. House,4,,Over Votes,0,0,0,0,0
+Bracken,A101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",253,0,169,9,75
+Bracken,A101,State Senate,24,DEM,Joshua BAKER,100,0,51,6,43
+Bracken,A101,State Senate,24,,Under Votes,4,0,3,0,1
+Bracken,A101,State Senate,24,,Over Votes,0,0,0,0,0
+Bracken,A101,State Representative,70,REP,Mike FISHER,249,0,170,8,71
+Bracken,A101,State Representative,70,DEM,Charlotte HARRIS,105,0,50,7,48
+Bracken,A101,State Representative,70,,Under Votes,3,0,3,0,0
+Bracken,A101,State Representative,70,,Over Votes,0,0,0,0,0
+Bracken,A101,Property Valuation Administrator,,DEM,Tracey R. FLORER,256,0,162,13,81
+Bracken,A101,Property Valuation Administrator,,,Under Votes,101,0,61,2,38
+Bracken,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bracken,A101,County Judge/Executive,,REP,Christie Holleran TARVIN,193,0,129,7,57
+Bracken,A101,County Judge/Executive,,DEM,Craig MILLER,163,0,93,8,62
+Bracken,A101,County Judge/Executive,,,Under Votes,1,0,1,0,0
+Bracken,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bracken,A101,County Attorney,,DEM,Beth MOORE,240,0,146,13,81
+Bracken,A101,County Attorney,,,Under Votes,117,0,77,2,38
+Bracken,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Bracken,A101,County Clerk,,REP,Jennifer FREE,312,0,207,11,94
+Bracken,A101,County Clerk,,,Under Votes,45,0,16,4,25
+Bracken,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Bracken,A101,Sheriff,,REP,"Robert ""Bobby"" BOODY",297,0,196,11,90
+Bracken,A101,Sheriff,,,Under Votes,60,0,27,4,29
+Bracken,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Bracken,A101,Jailer,,DEM,Charlie CLOS,245,0,151,13,81
+Bracken,A101,Jailer,,,Under Votes,112,0,72,2,38
+Bracken,A101,Jailer,,,Over Votes,0,0,0,0,0
+Bracken,A101,Coroner,,REP,Christopher Ford CUMMINS,304,0,196,11,97
+Bracken,A101,Coroner,,,Under Votes,53,0,27,4,22
+Bracken,A101,Coroner,,,Over Votes,0,0,0,0,0
+Bracken,A101,County Surveyor,,,Under Votes,357,0,223,15,119
+Bracken,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bracken,A101,Magistrate,,REP,Sandy RUF,292,0,193,10,89
+Bracken,A101,Magistrate,,,Under Votes,65,0,30,5,30
+Bracken,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Bracken,A101,Constable,,,Gary NORTON (W),4,0,2,0,2
+Bracken,A101,Constable,,,Under Votes,353,0,221,15,117
+Bracken,A101,Constable,,,Over Votes,0,0,0,0,0
+Bracken,A101,District Judge 19th Judicial District,,,Kim Leet RAZOR,210,0,142,7,61
+Bracken,A101,District Judge 19th Judicial District,,,Under Votes,147,0,81,8,58
+Bracken,A101,District Judge 19th Judicial District,,,Over Votes,0,0,0,0,0
+Bracken,A101,Member Board OF Education 4th Educational District,,,Joshua G. JONES,209,0,143,8,58
+Bracken,A101,Member Board OF Education 4th Educational District,,,Under Votes,148,0,80,7,61
+Bracken,A101,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Bracken,B101,Straight Party,,REP,Republican Party,65,0,47,1,17
+Bracken,B101,Straight Party,,DEM,Democratic Party,41,0,28,2,11
+Bracken,B101,Straight Party,,KY,Kentucky Party,4,0,2,1,1
+Bracken,B101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Bracken,B101,Straight Party,,,Under Votes,234,0,160,10,64
+Bracken,B101,Straight Party,,,Over Votes,1,0,1,0,0
+Bracken,B101,U.S. Senate,,REP,Andy BARR,223,0,158,4,61
+Bracken,B101,U.S. Senate,,DEM,Charles BOOKER,108,0,68,9,31
+Bracken,B101,U.S. Senate,,KY,Christopher CAMPBELL,8,0,7,1,0
+Bracken,B101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Bracken,B101,U.S. Senate,,,Under Votes,6,0,5,0,1
+Bracken,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bracken,B101,Ballots Cast,,,,345,,,,
+Bracken,B101,U.S. House,4,REP,Ed GALLREIN,212,0,153,4,55
+Bracken,B101,U.S. House,4,DEM,Melissa Claire STRANGE,108,0,65,10,33
+Bracken,B101,U.S. House,4,LIB,Jeremy TODD,16,0,12,0,4
+Bracken,B101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Bracken,B101,U.S. House,4,,Under Votes,9,0,8,0,1
+Bracken,B101,U.S. House,4,,Over Votes,0,0,0,0,0
+Bracken,B101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",227,0,163,6,58
+Bracken,B101,State Senate,24,DEM,Joshua BAKER,107,0,67,7,33
+Bracken,B101,State Senate,24,,Under Votes,11,0,8,1,2
+Bracken,B101,State Senate,24,,Over Votes,0,0,0,0,0
+Bracken,B101,State Representative,70,REP,Mike FISHER,224,0,157,6,61
+Bracken,B101,State Representative,70,DEM,Charlotte HARRIS,109,0,71,7,31
+Bracken,B101,State Representative,70,,Under Votes,12,0,10,1,1
+Bracken,B101,State Representative,70,,Over Votes,0,0,0,0,0
+Bracken,B101,Property Valuation Administrator,,DEM,Tracey R. FLORER,260,0,181,12,67
+Bracken,B101,Property Valuation Administrator,,,Under Votes,85,0,57,2,26
+Bracken,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bracken,B101,County Judge/Executive,,REP,Christie Holleran TARVIN,134,0,88,2,44
+Bracken,B101,County Judge/Executive,,DEM,Craig MILLER,209,0,148,12,49
+Bracken,B101,County Judge/Executive,,,Under Votes,1,0,1,0,0
+Bracken,B101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Bracken,B101,County Attorney,,DEM,Beth MOORE,231,0,156,12,63
+Bracken,B101,County Attorney,,,Under Votes,114,0,82,2,30
+Bracken,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Bracken,B101,County Clerk,,REP,Jennifer FREE,295,0,208,10,77
+Bracken,B101,County Clerk,,,Under Votes,50,0,30,4,16
+Bracken,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Bracken,B101,Sheriff,,REP,"Robert ""Bobby"" BOODY",268,0,192,8,68
+Bracken,B101,Sheriff,,,Under Votes,77,0,46,6,25
+Bracken,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Bracken,B101,Jailer,,DEM,Charlie CLOS,242,0,164,13,65
+Bracken,B101,Jailer,,,Under Votes,103,0,74,1,28
+Bracken,B101,Jailer,,,Over Votes,0,0,0,0,0
+Bracken,B101,Coroner,,REP,Christopher Ford CUMMINS,284,0,206,8,70
+Bracken,B101,Coroner,,,Under Votes,61,0,32,6,23
+Bracken,B101,Coroner,,,Over Votes,0,0,0,0,0
+Bracken,B101,County Surveyor,,,Under Votes,345,0,238,14,93
+Bracken,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bracken,B101,Magistrate,,REP,Scott MILLER,230,0,166,4,60
+Bracken,B101,Magistrate,,DEM,Rita R. THOMAS,108,0,67,10,31
+Bracken,B101,Magistrate,,,Under Votes,7,0,5,0,2
+Bracken,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Bracken,B101,Constable,,,Under Votes,345,0,238,14,93
+Bracken,B101,Constable,,,Over Votes,0,0,0,0,0
+Bracken,B101,District Judge 19th Judicial District,,,Kim Leet RAZOR,214,0,152,8,54
+Bracken,B101,District Judge 19th Judicial District,,,Under Votes,130,0,85,6,39
+Bracken,B101,District Judge 19th Judicial District,,,Over Votes,1,0,1,0,0
+Bracken,B101,Member Board OF Education 2nd Educational District (unexpired Term),,,Samantha JONES,81,0,55,2,24
+Bracken,B101,Member Board OF Education 2nd Educational District (unexpired Term),,,Under Votes,61,0,42,2,17
+Bracken,B101,Member Board OF Education 2nd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Bracken,B101,Member Board OF Education 4th Educational District,,,Joshua G. JONES,2,0,2,0,0
+Bracken,B101,Member Board OF Education 4th Educational District,,,Under Votes,7,0,5,1,1
+Bracken,B101,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Bracken,B101,Member Board OF Education Augusta Independent School District,,,Matthew J. McCANE,120,0,86,4,30
+Bracken,B101,Member Board OF Education Augusta Independent School District,,,Robert SNAPP,116,0,82,6,28
+Bracken,B101,Member Board OF Education Augusta Independent School District,,,Joe GOECKE,110,0,78,4,28
+Bracken,B101,Member Board OF Education Augusta Independent School District,,,Under Votes,236,0,156,13,67
+Bracken,B101,Member Board OF Education Augusta Independent School District,,,Over Votes,0,0,0,0,0
+Bracken,B101,Mayor City OF Augusta,,,"James ""Chris"" ROBINSON",46,0,28,2,16
+Bracken,B101,Mayor City OF Augusta,,,Michael C. TAYLOR,64,0,52,5,7
+Bracken,B101,Mayor City OF Augusta,,,Wendell HIGH (W),36,0,27,0,9
+Bracken,B101,Mayor City OF Augusta,,,Under Votes,12,0,7,1,4
+Bracken,B101,Mayor City OF Augusta,,,Over Votes,0,0,0,0,0
+Bracken,B101,City Council City OF Augusta,,,David MEFFORD,84,0,61,4,19
+Bracken,B101,City Council City OF Augusta,,,Joshua M. WHITE,84,0,62,4,18
+Bracken,B101,City Council City OF Augusta,,,Peggy KELSCH,93,0,68,5,20
+Bracken,B101,City Council City OF Augusta,,,Tina STICKLEN,79,0,59,5,15
+Bracken,B101,City Council City OF Augusta,,,Under Votes,608,0,434,30,144
+Bracken,B101,City Council City OF Augusta,,,Over Votes,0,0,0,0,0
+Bracken,C101,Straight Party,,REP,Republican Party,79,0,60,6,13
+Bracken,C101,Straight Party,,DEM,Democratic Party,35,0,27,5,3
+Bracken,C101,Straight Party,,KY,Kentucky Party,4,0,2,1,1
+Bracken,C101,Straight Party,,LIB,Libertarian Party,3,0,3,0,0
+Bracken,C101,Straight Party,,,Under Votes,254,0,201,8,45
+Bracken,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Bracken,C101,U.S. Senate,,REP,Andy BARR,239,0,186,9,44
+Bracken,C101,U.S. Senate,,DEM,Charles BOOKER,108,0,82,10,16
+Bracken,C101,U.S. Senate,,KY,Christopher CAMPBELL,13,0,11,1,1
+Bracken,C101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Bracken,C101,U.S. Senate,,,Under Votes,14,0,13,0,1
+Bracken,C101,U.S. Senate,,,Over Votes,1,0,1,0,0
+Bracken,C101,Ballots Cast,,,,375,,,,
+Bracken,C101,U.S. House,4,REP,Ed GALLREIN,225,0,177,9,39
+Bracken,C101,U.S. House,4,DEM,Melissa Claire STRANGE,115,0,87,10,18
+Bracken,C101,U.S. House,4,LIB,Jeremy TODD,15,0,12,1,2
+Bracken,C101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Bracken,C101,U.S. House,4,,Under Votes,20,0,17,0,3
+Bracken,C101,U.S. House,4,,Over Votes,0,0,0,0,0
+Bracken,C101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",236,0,184,10,42
+Bracken,C101,State Senate,24,DEM,Joshua BAKER,114,0,90,9,15
+Bracken,C101,State Senate,24,,Under Votes,24,0,18,1,5
+Bracken,C101,State Senate,24,,Over Votes,1,0,1,0,0
+Bracken,C101,State Representative,70,REP,Mike FISHER,244,0,191,12,41
+Bracken,C101,State Representative,70,DEM,Charlotte HARRIS,117,0,90,8,19
+Bracken,C101,State Representative,70,,Under Votes,14,0,12,0,2
+Bracken,C101,State Representative,70,,Over Votes,0,0,0,0,0
+Bracken,C101,Property Valuation Administrator,,DEM,Tracey R. FLORER,257,0,199,14,44
+Bracken,C101,Property Valuation Administrator,,,Under Votes,118,0,94,6,18
+Bracken,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bracken,C101,County Judge/Executive,,REP,Christie Holleran TARVIN,143,0,114,4,25
+Bracken,C101,County Judge/Executive,,DEM,Craig MILLER,224,0,173,16,35
+Bracken,C101,County Judge/Executive,,,Under Votes,8,0,6,0,2
+Bracken,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bracken,C101,County Attorney,,DEM,Beth MOORE,238,0,183,13,42
+Bracken,C101,County Attorney,,,Under Votes,137,0,110,7,20
+Bracken,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Bracken,C101,County Clerk,,REP,Jennifer FREE,313,0,250,12,51
+Bracken,C101,County Clerk,,,Under Votes,62,0,43,8,11
+Bracken,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Bracken,C101,Sheriff,,REP,"Robert ""Bobby"" BOODY",287,0,228,12,47
+Bracken,C101,Sheriff,,,Under Votes,88,0,65,8,15
+Bracken,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Bracken,C101,Jailer,,DEM,Charlie CLOS,265,0,205,14,46
+Bracken,C101,Jailer,,,Under Votes,110,0,88,6,16
+Bracken,C101,Jailer,,,Over Votes,0,0,0,0,0
+Bracken,C101,Coroner,,REP,Christopher Ford CUMMINS,299,0,234,13,52
+Bracken,C101,Coroner,,,Under Votes,76,0,59,7,10
+Bracken,C101,Coroner,,,Over Votes,0,0,0,0,0
+Bracken,C101,County Surveyor,,,Under Votes,375,0,293,20,62
+Bracken,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bracken,C101,Magistrate,,REP,Victor McELFRESH,253,0,200,12,41
+Bracken,C101,Magistrate,,DEM,Lois A. GARRISON,119,0,91,7,21
+Bracken,C101,Magistrate,,,Under Votes,3,0,2,1,0
+Bracken,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Bracken,C101,Constable,,,Under Votes,375,0,293,20,62
+Bracken,C101,Constable,,,Over Votes,0,0,0,0,0
+Bracken,C101,District Judge 19th Judicial District,,,Kim Leet RAZOR,213,0,171,7,35
+Bracken,C101,District Judge 19th Judicial District,,,Under Votes,162,0,122,13,27
+Bracken,C101,District Judge 19th Judicial District,,,Over Votes,0,0,0,0,0
+Bracken,C101,Member Board OF Education Augusta Independent School District,,,Matthew J. McCANE,143,0,116,6,21
+Bracken,C101,Member Board OF Education Augusta Independent School District,,,Robert SNAPP,150,0,123,5,22
+Bracken,C101,Member Board OF Education Augusta Independent School District,,,Joe GOECKE,139,0,113,5,21
+Bracken,C101,Member Board OF Education Augusta Independent School District,,,Under Votes,264,0,227,11,26
+Bracken,C101,Member Board OF Education Augusta Independent School District,,,Over Votes,0,0,0,0,0
+Bracken,C101,Mayor City OF Augusta,,,"James ""Chris"" ROBINSON",57,0,42,2,13
+Bracken,C101,Mayor City OF Augusta,,,Michael C. TAYLOR,115,0,102,3,10
+Bracken,C101,Mayor City OF Augusta,,,Wendell HIGH (W),39,0,35,2,2
+Bracken,C101,Mayor City OF Augusta,,,Under Votes,15,0,10,1,4
+Bracken,C101,Mayor City OF Augusta,,,Over Votes,0,0,0,0,0
+Bracken,C101,City Council City OF Augusta,,,David MEFFORD,138,0,115,6,17
+Bracken,C101,City Council City OF Augusta,,,Joshua M. WHITE,129,0,109,3,17
+Bracken,C101,City Council City OF Augusta,,,Peggy KELSCH,143,0,119,5,19
+Bracken,C101,City Council City OF Augusta,,,Tina STICKLEN,123,0,102,3,18
+Bracken,C101,City Council City OF Augusta,,,Under Votes,823,0,689,31,103
+Bracken,C101,City Council City OF Augusta,,,Over Votes,0,0,0,0,0
+Bracken,D101,Straight Party,,REP,Republican Party,129,0,77,5,47
+Bracken,D101,Straight Party,,DEM,Democratic Party,21,0,12,1,8
+Bracken,D101,Straight Party,,KY,Kentucky Party,4,0,2,0,2
+Bracken,D101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Bracken,D101,Straight Party,,,Under Votes,274,0,161,12,101
+Bracken,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Bracken,D101,U.S. Senate,,REP,Andy BARR,335,0,207,12,116
+Bracken,D101,U.S. Senate,,DEM,Charles BOOKER,79,0,40,6,33
+Bracken,D101,U.S. Senate,,KY,Christopher CAMPBELL,10,0,5,0,5
+Bracken,D101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Bracken,D101,U.S. Senate,,,Under Votes,4,0,0,0,4
+Bracken,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bracken,D101,Ballots Cast,,,,428,,,,
+Bracken,D101,U.S. House,4,REP,Ed GALLREIN,316,0,193,13,110
+Bracken,D101,U.S. House,4,DEM,Melissa Claire STRANGE,98,0,50,5,43
+Bracken,D101,U.S. House,4,LIB,Jeremy TODD,12,0,9,0,3
+Bracken,D101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Bracken,D101,U.S. House,4,,Under Votes,2,0,0,0,2
+Bracken,D101,U.S. House,4,,Over Votes,0,0,0,0,0
+Bracken,D101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",346,0,209,14,123
+Bracken,D101,State Senate,24,DEM,Joshua BAKER,81,0,42,4,35
+Bracken,D101,State Senate,24,,Under Votes,1,0,1,0,0
+Bracken,D101,State Senate,24,,Over Votes,0,0,0,0,0
+Bracken,D101,State Representative,70,REP,Mike FISHER,341,0,210,12,119
+Bracken,D101,State Representative,70,DEM,Charlotte HARRIS,85,0,42,6,37
+Bracken,D101,State Representative,70,,Under Votes,2,0,0,0,2
+Bracken,D101,State Representative,70,,Over Votes,0,0,0,0,0
+Bracken,D101,Property Valuation Administrator,,DEM,Tracey R. FLORER,300,0,175,16,109
+Bracken,D101,Property Valuation Administrator,,,Under Votes,128,0,77,2,49
+Bracken,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bracken,D101,County Judge/Executive,,REP,Christie Holleran TARVIN,287,0,175,10,102
+Bracken,D101,County Judge/Executive,,DEM,Craig MILLER,136,0,76,7,53
+Bracken,D101,County Judge/Executive,,,Under Votes,5,0,1,1,3
+Bracken,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bracken,D101,County Attorney,,DEM,Beth MOORE,276,0,162,14,100
+Bracken,D101,County Attorney,,,Under Votes,152,0,90,4,58
+Bracken,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Bracken,D101,County Clerk,,REP,Jennifer FREE,390,0,230,16,144
+Bracken,D101,County Clerk,,,Under Votes,38,0,22,2,14
+Bracken,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Bracken,D101,Sheriff,,REP,"Robert ""Bobby"" BOODY",372,0,223,15,134
+Bracken,D101,Sheriff,,,Under Votes,56,0,29,3,24
+Bracken,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Bracken,D101,Jailer,,DEM,Charlie CLOS,282,0,166,16,100
+Bracken,D101,Jailer,,,Under Votes,146,0,86,2,58
+Bracken,D101,Jailer,,,Over Votes,0,0,0,0,0
+Bracken,D101,Coroner,,REP,Christopher Ford CUMMINS,387,0,227,16,144
+Bracken,D101,Coroner,,,Under Votes,41,0,25,2,14
+Bracken,D101,Coroner,,,Over Votes,0,0,0,0,0
+Bracken,D101,County Surveyor,,,Under Votes,428,0,252,18,158
+Bracken,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bracken,D101,Magistrate,,REP,"Daniel ""Danny"" HOLLERAN",255,0,149,13,93
+Bracken,D101,Magistrate,,DEM,Mark RATH,168,0,102,5,61
+Bracken,D101,Magistrate,,,Under Votes,5,0,1,0,4
+Bracken,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Bracken,D101,Constable,,REP,Jonathan GALLOWAY,368,0,221,15,132
+Bracken,D101,Constable,,,Under Votes,60,0,31,3,26
+Bracken,D101,Constable,,,Over Votes,0,0,0,0,0
+Bracken,D101,District Judge 19th Judicial District,,,Kim Leet RAZOR,272,0,167,12,93
+Bracken,D101,District Judge 19th Judicial District,,,Under Votes,156,0,85,6,65
+Bracken,D101,District Judge 19th Judicial District,,,Over Votes,0,0,0,0,0
+Bracken,D101,Member Board OF Education 3rd Educational District,,,"Terry ""T. J."" BURTON",99,0,57,10,32
+Bracken,D101,Member Board OF Education 3rd Educational District,,,Under Votes,84,0,44,3,37
+Bracken,D101,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Bracken,D101,Member Board OF Education 4th Educational District,,,Joshua G. JONES,104,0,58,1,45
+Bracken,D101,Member Board OF Education 4th Educational District,,,Under Votes,38,0,24,0,14
+Bracken,D101,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Bracken,E101,Straight Party,,REP,Republican Party,90,0,61,7,22
+Bracken,E101,Straight Party,,DEM,Democratic Party,30,0,14,1,15
+Bracken,E101,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Bracken,E101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Bracken,E101,Straight Party,,,Under Votes,264,0,175,9,80
+Bracken,E101,Straight Party,,,Over Votes,1,0,1,0,0
+Bracken,E101,U.S. Senate,,REP,Andy BARR,267,0,190,11,66
+Bracken,E101,U.S. Senate,,DEM,Charles BOOKER,101,0,51,4,46
+Bracken,E101,U.S. Senate,,KY,Christopher CAMPBELL,10,0,7,1,2
+Bracken,E101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Bracken,E101,U.S. Senate,,,Under Votes,8,0,4,1,3
+Bracken,E101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bracken,E101,Ballots Cast,,,,386,,,,
+Bracken,E101,U.S. House,4,REP,Ed GALLREIN,253,0,186,10,57
+Bracken,E101,U.S. House,4,DEM,Melissa Claire STRANGE,113,0,56,4,53
+Bracken,E101,U.S. House,4,LIB,Jeremy TODD,12,0,7,2,3
+Bracken,E101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Bracken,E101,U.S. House,4,,Under Votes,8,0,3,1,4
+Bracken,E101,U.S. House,4,,Over Votes,0,0,0,0,0
+Bracken,E101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",269,0,190,11,68
+Bracken,E101,State Senate,24,DEM,Joshua BAKER,109,0,59,5,45
+Bracken,E101,State Senate,24,,Under Votes,8,0,3,1,4
+Bracken,E101,State Senate,24,,Over Votes,0,0,0,0,0
+Bracken,E101,State Representative,70,REP,Mike FISHER,272,0,192,9,71
+Bracken,E101,State Representative,70,DEM,Charlotte HARRIS,107,0,55,7,45
+Bracken,E101,State Representative,70,,Under Votes,7,0,5,1,1
+Bracken,E101,State Representative,70,,Over Votes,0,0,0,0,0
+Bracken,E101,Property Valuation Administrator,,DEM,Tracey R. FLORER,282,0,184,14,84
+Bracken,E101,Property Valuation Administrator,,,Under Votes,104,0,68,3,33
+Bracken,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bracken,E101,County Judge/Executive,,REP,Christie Holleran TARVIN,192,0,135,7,50
+Bracken,E101,County Judge/Executive,,DEM,Craig MILLER,194,0,117,10,67
+Bracken,E101,County Judge/Executive,,,Under Votes,0,0,0,0,0
+Bracken,E101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bracken,E101,County Attorney,,DEM,Beth MOORE,259,0,167,12,80
+Bracken,E101,County Attorney,,,Under Votes,127,0,85,5,37
+Bracken,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Bracken,E101,County Clerk,,REP,Jennifer FREE,331,0,224,15,92
+Bracken,E101,County Clerk,,,Under Votes,55,0,28,2,25
+Bracken,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Bracken,E101,Sheriff,,REP,"Robert ""Bobby"" BOODY",309,0,214,12,83
+Bracken,E101,Sheriff,,,Under Votes,77,0,38,5,34
+Bracken,E101,Sheriff,,,Over Votes,0,0,0,0,0
+Bracken,E101,Jailer,,DEM,Charlie CLOS,273,0,180,13,80
+Bracken,E101,Jailer,,,Under Votes,113,0,72,4,37
+Bracken,E101,Jailer,,,Over Votes,0,0,0,0,0
+Bracken,E101,Coroner,,REP,Christopher Ford CUMMINS,322,0,220,14,88
+Bracken,E101,Coroner,,,Under Votes,64,0,32,3,29
+Bracken,E101,Coroner,,,Over Votes,0,0,0,0,0
+Bracken,E101,County Surveyor,,,Under Votes,386,0,252,17,117
+Bracken,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bracken,E101,Magistrate,,REP,Tyler D. RUF,293,0,210,8,75
+Bracken,E101,Magistrate,,,Under Votes,93,0,42,9,42
+Bracken,E101,Magistrate,,,Over Votes,0,0,0,0,0
+Bracken,E101,Constable,,,Under Votes,386,0,252,17,117
+Bracken,E101,Constable,,,Over Votes,0,0,0,0,0
+Bracken,E101,District Judge 19th Judicial District,,,Kim Leet RAZOR,245,0,164,9,72
+Bracken,E101,District Judge 19th Judicial District,,,Under Votes,141,0,88,8,45
+Bracken,E101,District Judge 19th Judicial District,,,Over Votes,0,0,0,0,0
+Bracken,E101,Member Board OF Education 2nd Educational District (unexpired Term),,,Samantha JONES,180,0,123,6,51
+Bracken,E101,Member Board OF Education 2nd Educational District (unexpired Term),,,Under Votes,134,0,76,7,51
+Bracken,E101,Member Board OF Education 2nd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Bracken,E101,Member Board OF Education 4th Educational District,,,Joshua G. JONES,1,0,1,0,0
+Bracken,E101,Member Board OF Education 4th Educational District,,,Under Votes,1,0,1,0,0
+Bracken,E101,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Bracken,F101,Straight Party,,REP,Republican Party,83,0,52,6,25
+Bracken,F101,Straight Party,,DEM,Democratic Party,46,0,30,8,8
+Bracken,F101,Straight Party,,KY,Kentucky Party,3,0,1,1,1
+Bracken,F101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Bracken,F101,Straight Party,,,Under Votes,244,0,152,9,83
+Bracken,F101,Straight Party,,,Over Votes,0,0,0,0,0
+Bracken,F101,U.S. Senate,,REP,Andy BARR,266,0,169,14,83
+Bracken,F101,U.S. Senate,,DEM,Charles BOOKER,87,0,52,9,26
+Bracken,F101,U.S. Senate,,KY,Christopher CAMPBELL,12,0,8,1,3
+Bracken,F101,U.S. Senate,,,Thomas Michael MURPHY (W),2,0,1,0,1
+Bracken,F101,U.S. Senate,,,Under Votes,9,0,5,0,4
+Bracken,F101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bracken,F101,Ballots Cast,,,,376,,,,
+Bracken,F101,U.S. House,4,REP,Ed GALLREIN,244,0,154,11,79
+Bracken,F101,U.S. House,4,DEM,Melissa Claire STRANGE,106,0,63,12,31
+Bracken,F101,U.S. House,4,LIB,Jeremy TODD,14,0,11,0,3
+Bracken,F101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Bracken,F101,U.S. House,4,,Under Votes,12,0,7,1,4
+Bracken,F101,U.S. House,4,,Over Votes,0,0,0,0,0
+Bracken,F101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",278,0,173,12,93
+Bracken,F101,State Senate,24,DEM,Joshua BAKER,88,0,55,12,21
+Bracken,F101,State Senate,24,,Under Votes,10,0,7,0,3
+Bracken,F101,State Senate,24,,Over Votes,0,0,0,0,0
+Bracken,F101,State Representative,70,REP,Mike FISHER,272,0,169,13,90
+Bracken,F101,State Representative,70,DEM,Charlotte HARRIS,99,0,62,11,26
+Bracken,F101,State Representative,70,,Under Votes,5,0,4,0,1
+Bracken,F101,State Representative,70,,Over Votes,0,0,0,0,0
+Bracken,F101,Property Valuation Administrator,,DEM,Tracey R. FLORER,298,0,185,22,91
+Bracken,F101,Property Valuation Administrator,,,Under Votes,78,0,50,2,26
+Bracken,F101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bracken,F101,County Judge/Executive,,REP,Christie Holleran TARVIN,191,0,122,6,63
+Bracken,F101,County Judge/Executive,,DEM,Craig MILLER,185,0,113,18,54
+Bracken,F101,County Judge/Executive,,,Under Votes,0,0,0,0,0
+Bracken,F101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bracken,F101,County Attorney,,DEM,Beth MOORE,278,0,179,18,81
+Bracken,F101,County Attorney,,,Under Votes,98,0,56,6,36
+Bracken,F101,County Attorney,,,Over Votes,0,0,0,0,0
+Bracken,F101,County Clerk,,REP,Jennifer FREE,328,0,207,17,104
+Bracken,F101,County Clerk,,,Under Votes,48,0,28,7,13
+Bracken,F101,County Clerk,,,Over Votes,0,0,0,0,0
+Bracken,F101,Sheriff,,REP,"Robert ""Bobby"" BOODY",284,0,179,15,90
+Bracken,F101,Sheriff,,,Under Votes,92,0,56,9,27
+Bracken,F101,Sheriff,,,Over Votes,0,0,0,0,0
+Bracken,F101,Jailer,,DEM,Charlie CLOS,290,0,184,20,86
+Bracken,F101,Jailer,,,Under Votes,86,0,51,4,31
+Bracken,F101,Jailer,,,Over Votes,0,0,0,0,0
+Bracken,F101,Coroner,,REP,Christopher Ford CUMMINS,318,0,200,15,103
+Bracken,F101,Coroner,,,Under Votes,58,0,35,9,14
+Bracken,F101,Coroner,,,Over Votes,0,0,0,0,0
+Bracken,F101,County Surveyor,,,Under Votes,376,0,235,24,117
+Bracken,F101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bracken,F101,Magistrate,,REP,John T. SCOTT,219,0,138,11,70
+Bracken,F101,Magistrate,,DEM,Jarrod W. LUCAS,157,0,97,13,47
+Bracken,F101,Magistrate,,,Under Votes,0,0,0,0,0
+Bracken,F101,Magistrate,,,Over Votes,0,0,0,0,0
+Bracken,F101,Constable,,DEM,Kenny CARL,261,0,168,17,76
+Bracken,F101,Constable,,,Under Votes,115,0,67,7,41
+Bracken,F101,Constable,,,Over Votes,0,0,0,0,0
+Bracken,F101,District Judge 19th Judicial District,,,Kim Leet RAZOR,247,0,163,12,72
+Bracken,F101,District Judge 19th Judicial District,,,Under Votes,129,0,72,12,45
+Bracken,F101,District Judge 19th Judicial District,,,Over Votes,0,0,0,0,0
+Bracken,F101,Mayor City OF Brooksville,,,Craig HESTER,134,0,89,10,35
+Bracken,F101,Mayor City OF Brooksville,,,Under Votes,52,0,30,7,15
+Bracken,F101,Mayor City OF Brooksville,,,Over Votes,0,0,0,0,0
+Bracken,F101,City Council City OF Brooksville,,,Sarah Power CARL,122,0,81,9,32
+Bracken,F101,City Council City OF Brooksville,,,Melinda Rudd KURTZ,119,0,80,7,32
+Bracken,F101,City Council City OF Brooksville,,,Christian Matthew SHROLL,113,0,74,7,32
+Bracken,F101,City Council City OF Brooksville,,,Roger KING,77,0,53,2,22
+Bracken,F101,City Council City OF Brooksville,,,Tim BOYD,115,0,74,9,32
+Bracken,F101,City Council City OF Brooksville,,,Under Votes,570,0,352,68,150
+Bracken,F101,City Council City OF Brooksville,,,Over Votes,0,0,0,0,0
+Bracken,G101,Straight Party,,REP,Republican Party,101,0,69,2,30
+Bracken,G101,Straight Party,,DEM,Democratic Party,34,0,24,1,9
+Bracken,G101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Bracken,G101,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Bracken,G101,Straight Party,,,Under Votes,187,0,127,6,54
+Bracken,G101,Straight Party,,,Over Votes,0,0,0,0,0
+Bracken,G101,U.S. Senate,,REP,Andy BARR,225,0,154,5,66
+Bracken,G101,U.S. Senate,,DEM,Charles BOOKER,74,0,45,4,25
+Bracken,G101,U.S. Senate,,KY,Christopher CAMPBELL,14,0,14,0,0
+Bracken,G101,U.S. Senate,,,Thomas Michael MURPHY (W),3,0,3,0,0
+Bracken,G101,U.S. Senate,,,Under Votes,9,0,7,0,2
+Bracken,G101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bracken,G101,Ballots Cast,,,,325,,,,
+Bracken,G101,U.S. House,4,REP,Ed GALLREIN,218,0,152,5,61
+Bracken,G101,U.S. House,4,DEM,Melissa Claire STRANGE,77,0,50,1,26
+Bracken,G101,U.S. House,4,LIB,Jeremy TODD,20,0,13,3,4
+Bracken,G101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Bracken,G101,U.S. House,4,,Under Votes,10,0,8,0,2
+Bracken,G101,U.S. House,4,,Over Votes,0,0,0,0,0
+Bracken,G101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",238,0,165,4,69
+Bracken,G101,State Senate,24,DEM,Joshua BAKER,74,0,49,3,22
+Bracken,G101,State Senate,24,,Under Votes,13,0,9,2,2
+Bracken,G101,State Senate,24,,Over Votes,0,0,0,0,0
+Bracken,G101,State Representative,70,REP,Mike FISHER,244,0,169,5,70
+Bracken,G101,State Representative,70,DEM,Charlotte HARRIS,78,0,52,4,22
+Bracken,G101,State Representative,70,,Under Votes,3,0,2,0,1
+Bracken,G101,State Representative,70,,Over Votes,0,0,0,0,0
+Bracken,G101,Property Valuation Administrator,,DEM,Tracey R. FLORER,219,0,149,6,64
+Bracken,G101,Property Valuation Administrator,,,Under Votes,106,0,74,3,29
+Bracken,G101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bracken,G101,County Judge/Executive,,REP,Christie Holleran TARVIN,194,0,136,4,54
+Bracken,G101,County Judge/Executive,,DEM,Craig MILLER,128,0,84,5,39
+Bracken,G101,County Judge/Executive,,,Under Votes,3,0,3,0,0
+Bracken,G101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bracken,G101,County Attorney,,DEM,Beth MOORE,211,0,144,5,62
+Bracken,G101,County Attorney,,,Under Votes,114,0,79,4,31
+Bracken,G101,County Attorney,,,Over Votes,0,0,0,0,0
+Bracken,G101,County Clerk,,REP,Jennifer FREE,285,0,199,7,79
+Bracken,G101,County Clerk,,,Under Votes,40,0,24,2,14
+Bracken,G101,County Clerk,,,Over Votes,0,0,0,0,0
+Bracken,G101,Sheriff,,REP,"Robert ""Bobby"" BOODY",255,0,179,3,73
+Bracken,G101,Sheriff,,,Under Votes,70,0,44,6,20
+Bracken,G101,Sheriff,,,Over Votes,0,0,0,0,0
+Bracken,G101,Jailer,,DEM,Charlie CLOS,200,0,140,5,55
+Bracken,G101,Jailer,,,Under Votes,125,0,83,4,38
+Bracken,G101,Jailer,,,Over Votes,0,0,0,0,0
+Bracken,G101,Coroner,,REP,Christopher Ford CUMMINS,277,0,195,7,75
+Bracken,G101,Coroner,,,Under Votes,48,0,28,2,18
+Bracken,G101,Coroner,,,Over Votes,0,0,0,0,0
+Bracken,G101,County Surveyor,,,Under Votes,325,0,223,9,93
+Bracken,G101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bracken,G101,Magistrate,,REP,Heather Free BRUMLEY,261,0,184,5,72
+Bracken,G101,Magistrate,,,Under Votes,64,0,39,4,21
+Bracken,G101,Magistrate,,,Over Votes,0,0,0,0,0
+Bracken,G101,Constable,,DEM,Darrel PERSINGER,203,0,139,5,59
+Bracken,G101,Constable,,,Under Votes,122,0,84,4,34
+Bracken,G101,Constable,,,Over Votes,0,0,0,0,0
+Bracken,G101,District Judge 19th Judicial District,,,Kim Leet RAZOR,185,0,130,5,50
+Bracken,G101,District Judge 19th Judicial District,,,Under Votes,140,0,93,4,43
+Bracken,G101,District Judge 19th Judicial District,,,Over Votes,0,0,0,0,0
+Bracken,G101,Member Board OF Education 3rd Educational District,,,"Terry ""T. J."" BURTON",150,0,106,5,39
+Bracken,G101,Member Board OF Education 3rd Educational District,,,Under Votes,140,0,92,4,44
+Bracken,G101,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Bracken,H101,Straight Party,,REP,Republican Party,104,0,81,4,19
+Bracken,H101,Straight Party,,DEM,Democratic Party,28,0,22,0,6
+Bracken,H101,Straight Party,,KY,Kentucky Party,8,0,8,0,0
+Bracken,H101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Bracken,H101,Straight Party,,,Under Votes,195,0,150,3,42
+Bracken,H101,Straight Party,,,Over Votes,0,0,0,0,0
+Bracken,H101,U.S. Senate,,REP,Andy BARR,230,0,185,7,38
+Bracken,H101,U.S. Senate,,DEM,Charles BOOKER,83,0,60,0,23
+Bracken,H101,U.S. Senate,,KY,Christopher CAMPBELL,14,0,12,0,2
+Bracken,H101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Bracken,H101,U.S. Senate,,,Under Votes,8,0,4,0,4
+Bracken,H101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Bracken,H101,Ballots Cast,,,,335,,,,
+Bracken,H101,U.S. House,4,REP,Ed GALLREIN,218,0,176,5,37
+Bracken,H101,U.S. House,4,DEM,Melissa Claire STRANGE,91,0,65,0,26
+Bracken,H101,U.S. House,4,LIB,Jeremy TODD,11,0,10,0,1
+Bracken,H101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Bracken,H101,U.S. House,4,,Under Votes,15,0,10,2,3
+Bracken,H101,U.S. House,4,,Over Votes,0,0,0,0,0
+Bracken,H101,State Senate,24,REP,"Shelley ""Funke"" FROMMEYER",238,0,192,7,39
+Bracken,H101,State Senate,24,DEM,Joshua BAKER,89,0,64,0,25
+Bracken,H101,State Senate,24,,Under Votes,8,0,5,0,3
+Bracken,H101,State Senate,24,,Over Votes,0,0,0,0,0
+Bracken,H101,State Representative,70,REP,Mike FISHER,237,0,193,7,37
+Bracken,H101,State Representative,70,DEM,Charlotte HARRIS,90,0,63,0,27
+Bracken,H101,State Representative,70,,Under Votes,8,0,5,0,3
+Bracken,H101,State Representative,70,,Over Votes,0,0,0,0,0
+Bracken,H101,Property Valuation Administrator,,DEM,Tracey R. FLORER,232,0,180,4,48
+Bracken,H101,Property Valuation Administrator,,,Under Votes,103,0,81,3,19
+Bracken,H101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Bracken,H101,County Judge/Executive,,REP,Christie Holleran TARVIN,179,0,136,5,38
+Bracken,H101,County Judge/Executive,,DEM,Craig MILLER,156,0,125,2,29
+Bracken,H101,County Judge/Executive,,,Under Votes,0,0,0,0,0
+Bracken,H101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Bracken,H101,County Attorney,,DEM,Beth MOORE,227,0,177,4,46
+Bracken,H101,County Attorney,,,Under Votes,108,0,84,3,21
+Bracken,H101,County Attorney,,,Over Votes,0,0,0,0,0
+Bracken,H101,County Clerk,,REP,Jennifer FREE,301,0,239,7,55
+Bracken,H101,County Clerk,,,Under Votes,34,0,22,0,12
+Bracken,H101,County Clerk,,,Over Votes,0,0,0,0,0
+Bracken,H101,Sheriff,,REP,"Robert ""Bobby"" BOODY",287,0,230,6,51
+Bracken,H101,Sheriff,,,Under Votes,48,0,31,1,16
+Bracken,H101,Sheriff,,,Over Votes,0,0,0,0,0
+Bracken,H101,Jailer,,DEM,Charlie CLOS,230,0,177,4,49
+Bracken,H101,Jailer,,,Under Votes,105,0,84,3,18
+Bracken,H101,Jailer,,,Over Votes,0,0,0,0,0
+Bracken,H101,Coroner,,REP,Christopher Ford CUMMINS,287,0,231,6,50
+Bracken,H101,Coroner,,,Under Votes,48,0,30,1,17
+Bracken,H101,Coroner,,,Over Votes,0,0,0,0,0
+Bracken,H101,County Surveyor,,,Under Votes,335,0,261,7,67
+Bracken,H101,County Surveyor,,,Over Votes,0,0,0,0,0
+Bracken,H101,Magistrate,,REP,Kevin JARRELLS,269,0,216,6,47
+Bracken,H101,Magistrate,,,Under Votes,66,0,45,1,20
+Bracken,H101,Magistrate,,,Over Votes,0,0,0,0,0
+Bracken,H101,Constable,,,Under Votes,335,0,261,7,67
+Bracken,H101,Constable,,,Over Votes,0,0,0,0,0
+Bracken,H101,District Judge 19th Judicial District,,,Kim Leet RAZOR,203,0,160,3,40
+Bracken,H101,District Judge 19th Judicial District,,,Under Votes,132,0,101,4,27
+Bracken,H101,District Judge 19th Judicial District,,,Over Votes,0,0,0,0,0
+Bracken,H101,Mayor City OF Germantown,,,Dwayne SHARP,32,0,23,0,9
+Bracken,H101,Mayor City OF Germantown,,,Beverly APPLEMAN,6,0,6,0,0
+Bracken,H101,Mayor City OF Germantown,,,Under Votes,4,0,4,0,0
+Bracken,H101,Mayor City OF Germantown,,,Over Votes,0,0,0,0,0
+Bracken,H101,City Commissioners City OF Germantown,,,Jeanene GILL,30,0,25,0,5
+Bracken,H101,City Commissioners City OF Germantown,,,Jeffery . ALLISON (W),1,0,0,0,1
+Bracken,H101,City Commissioners City OF Germantown,,,John E. GORDLEY (W),1,0,0,0,1
+Bracken,H101,City Commissioners City OF Germantown,,,Under Votes,136,0,107,0,29
+Bracken,H101,City Commissioners City OF Germantown,,,Over Votes,0,0,0,0,0

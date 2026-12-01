@@ -1,0 +1,342 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Hart,A100,Straight Party,,REP,Republican Party,224,26,182,8,8
+Hart,A100,Straight Party,,DEM,Democratic Party,166,46,105,13,2
+Hart,A100,Straight Party,,KY,Kentucky Party,10,3,5,2,0
+Hart,A100,Straight Party,,,Under Votes,565,112,410,22,21
+Hart,A100,Straight Party,,,Over Votes,0,0,0,0,0
+Hart,A100,U.S. Senate,,REP,Andy BARR,588,86,462,14,26
+Hart,A100,U.S. Senate,,DEM,Charles BOOKER,323,86,203,29,5
+Hart,A100,U.S. Senate,,KY,Christopher CAMPBELL,32,6,26,0,0
+Hart,A100,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Hart,A100,U.S. Senate,,,Under Votes,22,9,11,2,0
+Hart,A100,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hart,A100,Ballots Cast,,,,965,,,,
+Hart,A100,U.S. House,2,REP,S. Brett GUTHRIE,631,90,497,17,27
+Hart,A100,U.S. House,2,DEM,Megan WINGFIELD,281,82,172,24,3
+Hart,A100,U.S. House,2,IND,Thomas A. LOECKEN,30,6,21,2,1
+Hart,A100,U.S. House,2,,Under Votes,22,9,12,1,0
+Hart,A100,U.S. House,2,,Over Votes,1,0,0,1,0
+Hart,A100,State Representative,24,REP,Ryan Dale BIVENS,617,92,484,16,25
+Hart,A100,State Representative,24,DEM,Johnny PENNINGTON,307,84,195,23,5
+Hart,A100,State Representative,24,,Under Votes,41,11,23,6,1
+Hart,A100,State Representative,24,,Over Votes,0,0,0,0,0
+Hart,A100,Property Valuation Administrator,,REP,Cindy L. ATWELL,718,120,550,22,26
+Hart,A100,Property Valuation Administrator,,,Under Votes,247,67,152,23,5
+Hart,A100,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hart,A100,County Judge/Executive,,REP,Asa L. T. WAGGONER,429,67,335,13,14
+Hart,A100,County Judge/Executive,,DEM,Joe CHOATE,515,116,356,26,17
+Hart,A100,County Judge/Executive,,,Under Votes,21,4,11,6,0
+Hart,A100,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hart,A100,County Attorney,,DEM,Justin BAIRD,626,131,448,28,19
+Hart,A100,County Attorney,,,Under Votes,339,56,254,17,12
+Hart,A100,County Attorney,,,Over Votes,0,0,0,0,0
+Hart,A100,County Clerk,,REP,Felicia SHELTON,733,121,560,25,27
+Hart,A100,County Clerk,,,Under Votes,232,66,142,20,4
+Hart,A100,County Clerk,,,Over Votes,0,0,0,0,0
+Hart,A100,Sheriff,,REP,Jeff WILSON,728,119,560,23,26
+Hart,A100,Sheriff,,,Under Votes,237,68,142,22,5
+Hart,A100,Sheriff,,,Over Votes,0,0,0,0,0
+Hart,A100,Jailer,,DEM,"Israel ""Brown"" BERGENSON",638,131,457,30,20
+Hart,A100,Jailer,,,Under Votes,327,56,245,15,11
+Hart,A100,Jailer,,,Over Votes,0,0,0,0,0
+Hart,A100,Coroner,,REP,"Anthony ""Tony"" ROBERTS",671,105,521,19,26
+Hart,A100,Coroner,,,Under Votes,294,82,181,26,5
+Hart,A100,Coroner,,,Over Votes,0,0,0,0,0
+Hart,A100,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Hart,A100,County Surveyor,,,Under Votes,965,187,702,45,31
+Hart,A100,County Surveyor,,,Over Votes,0,0,0,0,0
+Hart,A100,Magistrate,,REP,Kate KENNY,453,58,368,13,14
+Hart,A100,Magistrate,,DEM,"James ""Gary"" PUCKETT",494,124,325,28,17
+Hart,A100,Magistrate,,,Under Votes,18,5,9,4,0
+Hart,A100,Magistrate,,,Over Votes,0,0,0,0,0
+Hart,A100,Constable,,DEM,Billy Buck MINTON,580,126,408,28,18
+Hart,A100,Constable,,,Under Votes,385,61,294,17,13
+Hart,A100,Constable,,,Over Votes,0,0,0,0,0
+Hart,A100,District Judge 10th Judicial District,,,David C. PERKINS,276,43,219,6,8
+Hart,A100,District Judge 10th Judicial District,,,Teresa R. McMAHAN-MILLER,379,83,268,16,12
+Hart,A100,District Judge 10th Judicial District,,,Under Votes,310,61,215,23,11
+Hart,A100,District Judge 10th Judicial District,,,Over Votes,0,0,0,0,0
+Hart,A100,Member Board OF Education 1st Educational District,,,Tina RUTLEDGE,443,75,341,13,14
+Hart,A100,Member Board OF Education 1st Educational District,,,Under Votes,385,80,274,20,11
+Hart,A100,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Hart,A100,Member Board OF Education 5th Educational District (unexpired Term),,,Thomas HOCKENSMITH,32,10,21,0,1
+Hart,A100,Member Board OF Education 5th Educational District (unexpired Term),,,Under Votes,27,9,14,2,2
+Hart,A100,Member Board OF Education 5th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Hart,A100,Mayor City OF Munfordville,,,Ricky D. LINE,259,47,193,15,4
+Hart,A100,Mayor City OF Munfordville,,,Under Votes,127,26,88,5,8
+Hart,A100,Mayor City OF Munfordville,,,Over Votes,0,0,0,0,0
+Hart,A100,City Council City OF Munfordville,,,Tara McCubbins WILSON,247,47,176,16,8
+Hart,A100,City Council City OF Munfordville,,,Martha Line TAYLOR,202,39,143,14,6
+Hart,A100,City Council City OF Munfordville,,,Cassie ELDRIDGE,161,29,117,11,4
+Hart,A100,City Council City OF Munfordville,,,William BELT,200,36,146,12,6
+Hart,A100,City Council City OF Munfordville,,,Jessica NUNN,204,36,153,11,4
+Hart,A100,City Council City OF Munfordville,,,John SHOULDERS,217,37,165,8,7
+Hart,A100,City Council City OF Munfordville,,,Austin GRANT,111,15,84,9,3
+Hart,A100,City Council City OF Munfordville,,,Under Votes,974,199,702,39,34
+Hart,A100,City Council City OF Munfordville,,,Over Votes,0,0,0,0,0
+Hart,B200,Straight Party,,REP,Republican Party,235,15,208,5,7
+Hart,B200,Straight Party,,DEM,Democratic Party,190,14,152,18,6
+Hart,B200,Straight Party,,KY,Kentucky Party,9,0,8,1,0
+Hart,B200,Straight Party,,,Under Votes,498,57,405,22,14
+Hart,B200,Straight Party,,,Over Votes,0,0,0,0,0
+Hart,B200,U.S. Senate,,REP,Andy BARR,529,41,458,13,17
+Hart,B200,U.S. Senate,,DEM,Charles BOOKER,363,42,280,31,10
+Hart,B200,U.S. Senate,,KY,Christopher CAMPBELL,28,1,25,2,0
+Hart,B200,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Hart,B200,U.S. Senate,,,Under Votes,12,2,10,0,0
+Hart,B200,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hart,B200,Ballots Cast,,,,932,,,,
+Hart,B200,U.S. House,2,REP,S. Brett GUTHRIE,564,45,485,17,17
+Hart,B200,U.S. House,2,DEM,Megan WINGFIELD,327,36,255,27,9
+Hart,B200,U.S. House,2,IND,Thomas A. LOECKEN,28,3,23,2,0
+Hart,B200,U.S. House,2,,Under Votes,13,2,10,0,1
+Hart,B200,U.S. House,2,,Over Votes,0,0,0,0,0
+Hart,B200,State Representative,24,REP,Ryan Dale BIVENS,541,40,469,15,17
+Hart,B200,State Representative,24,DEM,Johnny PENNINGTON,368,44,287,28,9
+Hart,B200,State Representative,24,,Under Votes,23,2,17,3,1
+Hart,B200,State Representative,24,,Over Votes,0,0,0,0,0
+Hart,B200,Property Valuation Administrator,,REP,Cindy L. ATWELL,687,54,587,30,16
+Hart,B200,Property Valuation Administrator,,,Under Votes,245,32,186,16,11
+Hart,B200,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hart,B200,County Judge/Executive,,REP,Asa L. T. WAGGONER,427,29,371,12,15
+Hart,B200,County Judge/Executive,,DEM,Joe CHOATE,491,53,394,32,12
+Hart,B200,County Judge/Executive,,,Under Votes,13,4,7,2,0
+Hart,B200,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Hart,B200,County Attorney,,DEM,Justin BAIRD,596,54,494,36,12
+Hart,B200,County Attorney,,,Under Votes,336,32,279,10,15
+Hart,B200,County Attorney,,,Over Votes,0,0,0,0,0
+Hart,B200,County Clerk,,REP,Felicia SHELTON,705,65,593,29,18
+Hart,B200,County Clerk,,,Under Votes,227,21,180,17,9
+Hart,B200,County Clerk,,,Over Votes,0,0,0,0,0
+Hart,B200,Sheriff,,REP,Jeff WILSON,699,58,596,29,16
+Hart,B200,Sheriff,,,Under Votes,233,28,177,17,11
+Hart,B200,Sheriff,,,Over Votes,0,0,0,0,0
+Hart,B200,Jailer,,DEM,"Israel ""Brown"" BERGENSON",588,55,485,36,12
+Hart,B200,Jailer,,,Under Votes,344,31,288,10,15
+Hart,B200,Jailer,,,Over Votes,0,0,0,0,0
+Hart,B200,Coroner,,REP,"Anthony ""Tony"" ROBERTS",662,53,568,27,14
+Hart,B200,Coroner,,,Under Votes,270,33,205,19,13
+Hart,B200,Coroner,,,Over Votes,0,0,0,0,0
+Hart,B200,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Hart,B200,County Surveyor,,,Under Votes,932,86,773,46,27
+Hart,B200,County Surveyor,,,Over Votes,0,0,0,0,0
+Hart,B200,Magistrate,,DEM,Ricky ALVEY,593,53,493,35,12
+Hart,B200,Magistrate,,,Under Votes,339,33,280,11,15
+Hart,B200,Magistrate,,,Over Votes,0,0,0,0,0
+Hart,B200,Constable,,DEM,Walter BUSH,547,51,447,37,12
+Hart,B200,Constable,,,Under Votes,385,35,326,9,15
+Hart,B200,Constable,,,Over Votes,0,0,0,0,0
+Hart,B200,District Judge 10th Judicial District,,,David C. PERKINS,267,27,220,10,10
+Hart,B200,District Judge 10th Judicial District,,,Teresa R. McMAHAN-MILLER,358,38,293,20,7
+Hart,B200,District Judge 10th Judicial District,,,Under Votes,307,21,260,16,10
+Hart,B200,District Judge 10th Judicial District,,,Over Votes,0,0,0,0,0
+Hart,B200,Member Board OF Education 1st Educational District,,,Tina RUTLEDGE,19,1,16,0,2
+Hart,B200,Member Board OF Education 1st Educational District,,,Under Votes,17,5,12,0,0
+Hart,B200,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Hart,B200,Member Board OF Education Caverna Independent School District,,,Bronson HAMILTON,244,29,195,14,6
+Hart,B200,Member Board OF Education Caverna Independent School District,,,Jennifer Page BALLARD,328,32,272,17,7
+Hart,B200,Member Board OF Education Caverna Independent School District,,,Allison DENNISON,387,40,314,23,10
+Hart,B200,Member Board OF Education Caverna Independent School District,,,Under Votes,879,57,755,49,18
+Hart,B200,Member Board OF Education Caverna Independent School District,,,Over Votes,2,0,2,0,0
+Hart,B200,Mayor City OF Horse Cave,,,John B. BUCKINGHAM,281,27,230,18,6
+Hart,B200,Mayor City OF Horse Cave,,,Randall CURRY,280,21,234,17,8
+Hart,B200,Mayor City OF Horse Cave,,,Under Votes,17,2,12,3,0
+Hart,B200,Mayor City OF Horse Cave,,,Over Votes,0,0,0,0,0
+Hart,B200,City Council City OF Horse Cave,,,Velpha HATCHETT,328,32,268,19,9
+Hart,B200,City Council City OF Horse Cave,,,Spencer WALTERS,241,20,205,13,3
+Hart,B200,City Council City OF Horse Cave,,,Vickie ROGERS,303,32,245,20,6
+Hart,B200,City Council City OF Horse Cave,,,"Miranda ""Mandy"" HATCHER",295,30,245,17,3
+Hart,B200,City Council City OF Horse Cave,,,Allen POYNTER,261,19,223,15,4
+Hart,B200,City Council City OF Horse Cave,,,Larry M. BUNCH,307,23,258,20,6
+Hart,B200,City Council City OF Horse Cave,,,Under Votes,1703,144,1382,124,53
+Hart,B200,City Council City OF Horse Cave,,,Over Votes,5,0,5,0,0
+Hart,C300,Straight Party,,REP,Republican Party,283,34,240,3,6
+Hart,C300,Straight Party,,DEM,Democratic Party,136,38,85,10,3
+Hart,C300,Straight Party,,KY,Kentucky Party,8,1,7,0,0
+Hart,C300,Straight Party,,,Under Votes,733,96,593,26,18
+Hart,C300,Straight Party,,,Over Votes,0,0,0,0,0
+Hart,C300,U.S. Senate,,REP,Andy BARR,812,88,686,16,22
+Hart,C300,U.S. Senate,,DEM,Charles BOOKER,304,73,203,23,5
+Hart,C300,U.S. Senate,,KY,Christopher CAMPBELL,31,6,25,0,0
+Hart,C300,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Hart,C300,U.S. Senate,,,Under Votes,12,2,10,0,0
+Hart,C300,U.S. Senate,,,Over Votes,1,0,1,0,0
+Hart,C300,Ballots Cast,,,,1160,,,,
+Hart,C300,U.S. House,2,REP,S. Brett GUTHRIE,842,99,703,19,21
+Hart,C300,U.S. House,2,DEM,Megan WINGFIELD,276,64,189,19,4
+Hart,C300,U.S. House,2,IND,Thomas A. LOECKEN,25,4,20,1,0
+Hart,C300,U.S. House,2,,Under Votes,17,2,13,0,2
+Hart,C300,U.S. House,2,,Over Votes,0,0,0,0,0
+Hart,C300,State Representative,24,REP,Ryan Dale BIVENS,826,94,692,18,22
+Hart,C300,State Representative,24,DEM,Johnny PENNINGTON,304,70,210,20,4
+Hart,C300,State Representative,24,,Under Votes,30,5,23,1,1
+Hart,C300,State Representative,24,,Over Votes,0,0,0,0,0
+Hart,C300,Property Valuation Administrator,,REP,Cindy L. ATWELL,897,102,750,26,19
+Hart,C300,Property Valuation Administrator,,,Under Votes,263,67,175,13,8
+Hart,C300,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hart,C300,County Judge/Executive,,REP,Asa L. T. WAGGONER,517,58,444,6,9
+Hart,C300,County Judge/Executive,,DEM,Joe CHOATE,621,110,462,31,18
+Hart,C300,County Judge/Executive,,,Under Votes,22,1,19,2,0
+Hart,C300,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hart,C300,County Attorney,,DEM,Justin BAIRD,703,118,540,31,14
+Hart,C300,County Attorney,,,Under Votes,456,51,384,8,13
+Hart,C300,County Attorney,,,Over Votes,1,0,1,0,0
+Hart,C300,County Clerk,,REP,Felicia SHELTON,917,110,759,28,20
+Hart,C300,County Clerk,,,Under Votes,243,59,166,11,7
+Hart,C300,County Clerk,,,Over Votes,0,0,0,0,0
+Hart,C300,Sheriff,,REP,Jeff WILSON,899,100,756,25,18
+Hart,C300,Sheriff,,,Under Votes,261,69,169,14,9
+Hart,C300,Sheriff,,,Over Votes,0,0,0,0,0
+Hart,C300,Jailer,,DEM,"Israel ""Brown"" BERGENSON",716,119,552,32,13
+Hart,C300,Jailer,,,Under Votes,444,50,373,7,14
+Hart,C300,Jailer,,,Over Votes,0,0,0,0,0
+Hart,C300,Coroner,,REP,"Anthony ""Tony"" ROBERTS",834,93,695,26,20
+Hart,C300,Coroner,,,Under Votes,326,76,230,13,7
+Hart,C300,Coroner,,,Over Votes,0,0,0,0,0
+Hart,C300,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Hart,C300,County Surveyor,,,Under Votes,1160,169,925,39,27
+Hart,C300,County Surveyor,,,Over Votes,0,0,0,0,0
+Hart,C300,Magistrate,,REP,Ashley PUCKETT,774,88,651,17,18
+Hart,C300,Magistrate,,DEM,Todd JEFFRIES,361,74,258,20,9
+Hart,C300,Magistrate,,,Under Votes,25,7,16,2,0
+Hart,C300,Magistrate,,,Over Votes,0,0,0,0,0
+Hart,C300,Constable,,REP,William E. TWEEDY,752,89,628,16,19
+Hart,C300,Constable,,DEM,Russell Shane BURD,359,74,258,21,6
+Hart,C300,Constable,,,Under Votes,49,6,39,2,2
+Hart,C300,Constable,,,Over Votes,0,0,0,0,0
+Hart,C300,District Judge 10th Judicial District,,,David C. PERKINS,376,52,305,13,6
+Hart,C300,District Judge 10th Judicial District,,,Teresa R. McMAHAN-MILLER,452,57,367,16,12
+Hart,C300,District Judge 10th Judicial District,,,Under Votes,332,60,253,10,9
+Hart,C300,District Judge 10th Judicial District,,,Over Votes,0,0,0,0,0
+Hart,C300,Member Board OF Education 1st Educational District,,,Tina RUTLEDGE,9,0,8,1,0
+Hart,C300,Member Board OF Education 1st Educational District,,,Under Votes,7,1,6,0,0
+Hart,C300,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Hart,D400,Straight Party,,REP,Republican Party,458,49,401,5,3
+Hart,D400,Straight Party,,DEM,Democratic Party,129,30,94,5,0
+Hart,D400,Straight Party,,KY,Kentucky Party,7,1,6,0,0
+Hart,D400,Straight Party,,,Under Votes,653,93,542,12,6
+Hart,D400,Straight Party,,,Over Votes,0,0,0,0,0
+Hart,D400,U.S. Senate,,REP,Andy BARR,930,104,805,14,7
+Hart,D400,U.S. Senate,,DEM,Charles BOOKER,265,61,194,8,2
+Hart,D400,U.S. Senate,,KY,Christopher CAMPBELL,38,7,31,0,0
+Hart,D400,U.S. Senate,,,Thomas Michael MURPHY (W),1,0,1,0,0
+Hart,D400,U.S. Senate,,,Under Votes,13,1,12,0,0
+Hart,D400,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hart,D400,Ballots Cast,,,,1247,,,,
+Hart,D400,U.S. House,2,REP,S. Brett GUTHRIE,956,108,827,13,8
+Hart,D400,U.S. House,2,DEM,Megan WINGFIELD,254,61,184,8,1
+Hart,D400,U.S. House,2,IND,Thomas A. LOECKEN,26,3,23,0,0
+Hart,D400,U.S. House,2,,Under Votes,11,1,9,1,0
+Hart,D400,U.S. House,2,,Over Votes,0,0,0,0,0
+Hart,D400,State Representative,24,REP,Ryan Dale BIVENS,945,110,812,15,8
+Hart,D400,State Representative,24,DEM,Johnny PENNINGTON,285,60,217,7,1
+Hart,D400,State Representative,24,,Under Votes,17,3,14,0,0
+Hart,D400,State Representative,24,,Over Votes,0,0,0,0,0
+Hart,D400,Property Valuation Administrator,,REP,Cindy L. ATWELL,1020,120,879,12,9
+Hart,D400,Property Valuation Administrator,,,Under Votes,227,53,164,10,0
+Hart,D400,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hart,D400,County Judge/Executive,,REP,Asa L. T. WAGGONER,714,77,619,13,5
+Hart,D400,County Judge/Executive,,DEM,Joe CHOATE,509,93,403,9,4
+Hart,D400,County Judge/Executive,,,Under Votes,24,3,21,0,0
+Hart,D400,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hart,D400,County Attorney,,DEM,Justin BAIRD,624,100,507,12,5
+Hart,D400,County Attorney,,,Under Votes,623,73,536,10,4
+Hart,D400,County Attorney,,,Over Votes,0,0,0,0,0
+Hart,D400,County Clerk,,REP,Felicia SHELTON,1044,131,890,14,9
+Hart,D400,County Clerk,,,Under Votes,203,42,153,8,0
+Hart,D400,County Clerk,,,Over Votes,0,0,0,0,0
+Hart,D400,Sheriff,,REP,Jeff WILSON,1017,123,872,13,9
+Hart,D400,Sheriff,,,Under Votes,230,50,171,9,0
+Hart,D400,Sheriff,,,Over Votes,0,0,0,0,0
+Hart,D400,Jailer,,DEM,"Israel ""Brown"" BERGENSON",643,102,524,12,5
+Hart,D400,Jailer,,,Under Votes,604,71,519,10,4
+Hart,D400,Jailer,,,Over Votes,0,0,0,0,0
+Hart,D400,Coroner,,REP,"Anthony ""Tony"" ROBERTS",993,118,852,14,9
+Hart,D400,Coroner,,,Under Votes,254,55,191,8,0
+Hart,D400,Coroner,,,Over Votes,0,0,0,0,0
+Hart,D400,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Hart,D400,County Surveyor,,,Under Votes,1247,173,1043,22,9
+Hart,D400,County Surveyor,,,Over Votes,0,0,0,0,0
+Hart,D400,Magistrate,,REP,Doug WELLS,996,119,856,13,8
+Hart,D400,Magistrate,,,Under Votes,251,54,187,9,1
+Hart,D400,Magistrate,,,Over Votes,0,0,0,0,0
+Hart,D400,Constable,,REP,Dennis AMOS,942,111,809,14,8
+Hart,D400,Constable,,DEM,Terry L. PRICE,261,58,194,8,1
+Hart,D400,Constable,,,Under Votes,44,4,40,0,0
+Hart,D400,Constable,,,Over Votes,0,0,0,0,0
+Hart,D400,District Judge 10th Judicial District,,,David C. PERKINS,436,49,376,8,3
+Hart,D400,District Judge 10th Judicial District,,,Teresa R. McMAHAN-MILLER,411,65,333,9,4
+Hart,D400,District Judge 10th Judicial District,,,Under Votes,400,59,334,5,2
+Hart,D400,District Judge 10th Judicial District,,,Over Votes,0,0,0,0,0
+Hart,D400,Member Board OF Education 1st Educational District,,,Tina RUTLEDGE,26,4,21,0,1
+Hart,D400,Member Board OF Education 1st Educational District,,,Under Votes,20,1,19,0,0
+Hart,D400,Member Board OF Education 1st Educational District,,,Over Votes,0,0,0,0,0
+Hart,D400,Member Board OF Education 4th Educational District,,,Allen Thomas SEXTON,92,12,78,1,1
+Hart,D400,Member Board OF Education 4th Educational District,,,Michael A. SAWIN,35,4,30,1,0
+Hart,D400,Member Board OF Education 4th Educational District,,,Wesley HODGES,330,50,275,3,2
+Hart,D400,Member Board OF Education 4th Educational District,,,Under Votes,191,33,154,3,1
+Hart,D400,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Hart,E500,Straight Party,,REP,Republican Party,313,37,269,4,3
+Hart,E500,Straight Party,,DEM,Democratic Party,96,19,59,12,6
+Hart,E500,Straight Party,,KY,Kentucky Party,3,1,2,0,0
+Hart,E500,Straight Party,,,Under Votes,501,69,403,21,8
+Hart,E500,Straight Party,,,Over Votes,0,0,0,0,0
+Hart,E500,U.S. Senate,,REP,Andy BARR,655,75,563,11,6
+Hart,E500,U.S. Senate,,DEM,Charles BOOKER,232,45,150,26,11
+Hart,E500,U.S. Senate,,KY,Christopher CAMPBELL,16,5,11,0,0
+Hart,E500,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Hart,E500,U.S. Senate,,,Under Votes,10,1,9,0,0
+Hart,E500,U.S. Senate,,,Over Votes,0,0,0,0,0
+Hart,E500,Ballots Cast,,,,913,,,,
+Hart,E500,U.S. House,2,REP,S. Brett GUTHRIE,655,80,558,11,6
+Hart,E500,U.S. House,2,DEM,Megan WINGFIELD,230,42,151,26,11
+Hart,E500,U.S. House,2,IND,Thomas A. LOECKEN,20,3,17,0,0
+Hart,E500,U.S. House,2,,Under Votes,8,1,7,0,0
+Hart,E500,U.S. House,2,,Over Votes,0,0,0,0,0
+Hart,E500,State Representative,24,REP,Ryan Dale BIVENS,655,80,558,11,6
+Hart,E500,State Representative,24,DEM,Johnny PENNINGTON,241,45,159,26,11
+Hart,E500,State Representative,24,,Under Votes,17,1,16,0,0
+Hart,E500,State Representative,24,,Over Votes,0,0,0,0,0
+Hart,E500,Property Valuation Administrator,,REP,Cindy L. ATWELL,699,93,584,14,8
+Hart,E500,Property Valuation Administrator,,,Under Votes,214,33,149,23,9
+Hart,E500,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Hart,E500,County Judge/Executive,,REP,Asa L. T. WAGGONER,468,63,391,10,4
+Hart,E500,County Judge/Executive,,DEM,Joe CHOATE,430,60,333,24,13
+Hart,E500,County Judge/Executive,,,Under Votes,15,3,9,3,0
+Hart,E500,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Hart,E500,County Attorney,,DEM,Justin BAIRD,483,74,366,28,15
+Hart,E500,County Attorney,,,Under Votes,430,52,367,9,2
+Hart,E500,County Attorney,,,Over Votes,0,0,0,0,0
+Hart,E500,County Clerk,,REP,Felicia SHELTON,728,96,603,19,10
+Hart,E500,County Clerk,,,Under Votes,185,30,130,18,7
+Hart,E500,County Clerk,,,Over Votes,0,0,0,0,0
+Hart,E500,Sheriff,,REP,Jeff WILSON,716,86,606,14,10
+Hart,E500,Sheriff,,,Under Votes,197,40,127,23,7
+Hart,E500,Sheriff,,,Over Votes,0,0,0,0,0
+Hart,E500,Jailer,,DEM,"Israel ""Brown"" BERGENSON",507,79,383,30,15
+Hart,E500,Jailer,,,Under Votes,406,47,350,7,2
+Hart,E500,Jailer,,,Over Votes,0,0,0,0,0
+Hart,E500,Coroner,,REP,"Anthony ""Tony"" ROBERTS",689,84,581,15,9
+Hart,E500,Coroner,,,Under Votes,224,42,152,22,8
+Hart,E500,Coroner,,,Over Votes,0,0,0,0,0
+Hart,E500,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Hart,E500,County Surveyor,,,Under Votes,913,126,733,37,17
+Hart,E500,County Surveyor,,,Over Votes,0,0,0,0,0
+Hart,E500,Magistrate,,REP,Lee MILES,703,86,591,16,10
+Hart,E500,Magistrate,,,Under Votes,210,40,142,21,7
+Hart,E500,Magistrate,,,Over Votes,0,0,0,0,0
+Hart,E500,Constable,,DEM,"Joseph ""Joey"" THOMPSON",447,65,340,28,14
+Hart,E500,Constable,,,Under Votes,466,61,393,9,3
+Hart,E500,Constable,,,Over Votes,0,0,0,0,0
+Hart,E500,District Judge 10th Judicial District,,,David C. PERKINS,237,23,196,11,7
+Hart,E500,District Judge 10th Judicial District,,,Teresa R. McMAHAN-MILLER,302,56,226,13,7
+Hart,E500,District Judge 10th Judicial District,,,Under Votes,374,47,311,13,3
+Hart,E500,District Judge 10th Judicial District,,,Over Votes,0,0,0,0,0
+Hart,E500,Member Board OF Education 4th Educational District,,,Allen Thomas SEXTON,44,5,38,0,1
+Hart,E500,Member Board OF Education 4th Educational District,,,Michael A. SAWIN,8,0,8,0,0
+Hart,E500,Member Board OF Education 4th Educational District,,,Wesley HODGES,90,14,68,3,5
+Hart,E500,Member Board OF Education 4th Educational District,,,Under Votes,98,14,80,4,0
+Hart,E500,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Hart,E500,Member Board OF Education 5th Educational District (unexpired Term),,,Thomas HOCKENSMITH,342,50,273,13,6
+Hart,E500,Member Board OF Education 5th Educational District (unexpired Term),,,Under Votes,331,43,266,17,5
+Hart,E500,Member Board OF Education 5th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0

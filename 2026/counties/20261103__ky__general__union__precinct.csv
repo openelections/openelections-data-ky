@@ -1,0 +1,818 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Union,A101,Straight Party,,REP,Republican Party,252,83,160,6,3
+Union,A101,Straight Party,,DEM,Democratic Party,157,54,94,5,4
+Union,A101,Straight Party,,KY,Kentucky Party,6,1,5,0,0
+Union,A101,Straight Party,,,Under Votes,548,175,350,18,5
+Union,A101,Straight Party,,,Over Votes,1,1,0,0,0
+Union,A101,U.S. Senate,,REP,Andy BARR,636,202,414,15,5
+Union,A101,U.S. Senate,,DEM,Charles BOOKER,284,101,163,13,7
+Union,A101,U.S. Senate,,KY,Christopher CAMPBELL,20,6,14,0,0
+Union,A101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,A101,U.S. Senate,,,Under Votes,24,5,18,1,0
+Union,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,A101,Ballots Cast,,,,964,,,,
+Union,A101,U.S. House,1,REP,James R. COMER,650,204,426,15,5
+Union,A101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",290,104,165,14,7
+Union,A101,U.S. House,1,,Under Votes,24,6,18,0,0
+Union,A101,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,A101,State Senate,4,REP,"Robert M. ""Robby"" MILLS",720,224,473,16,7
+Union,A101,State Senate,4,,Janyna Lynn Russelburg (W),12,5,4,3,0
+Union,A101,State Senate,4,,Under Votes,232,85,132,10,5
+Union,A101,State Senate,4,,Over Votes,0,0,0,0,0
+Union,A101,State Representative,12,REP,Jim GOOCH JR.,701,217,461,16,7
+Union,A101,State Representative,12,,Under Votes,263,97,148,13,5
+Union,A101,State Representative,12,,Over Votes,0,0,0,0,0
+Union,A101,Property Valuation Administrator,,REP,Clay WELLS,760,238,494,18,10
+Union,A101,Property Valuation Administrator,,,Under Votes,204,76,115,11,2
+Union,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,A101,County Judge/Executive,,REP,Adam R. O'NAN,741,236,478,17,10
+Union,A101,County Judge/Executive,,,Under Votes,223,78,131,12,2
+Union,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,A101,County Attorney,,REP,Megan RANDOLPH,731,230,475,18,8
+Union,A101,County Attorney,,,Under Votes,233,84,134,11,4
+Union,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Union,A101,County Clerk,,REP,Garrick THOMPSON,761,242,491,19,9
+Union,A101,County Clerk,,,Under Votes,203,72,118,10,3
+Union,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Union,A101,Sheriff,,REP,Jason O. THOMAS,757,238,492,17,10
+Union,A101,Sheriff,,,Under Votes,207,76,117,12,2
+Union,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Union,A101,Jailer,,REP,Jason L. NEWTON,707,224,458,17,8
+Union,A101,Jailer,,,Under Votes,257,90,151,12,4
+Union,A101,Jailer,,,Over Votes,0,0,0,0,0
+Union,A101,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,A101,Coroner,,,Under Votes,372,145,207,12,8
+Union,A101,Coroner,,,Over Votes,0,0,0,0,0
+Union,A101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,A101,County Surveyor,,,Under Votes,964,314,609,29,12
+Union,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,A101,Magistrate,,REP,Leo REDNOUR,719,228,468,16,7
+Union,A101,Magistrate,,,Under Votes,245,86,141,13,5
+Union,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Union,A101,Constable,,REP,Michael W. WILLETT,529,158,356,11,4
+Union,A101,Constable,,DEM,Sam V. McLEOD,394,141,229,16,8
+Union,A101,Constable,,,Under Votes,40,14,24,2,0
+Union,A101,Constable,,,Over Votes,1,1,0,0,0
+Union,A101,District Judge 5th Judicial District,,,Ben LEONARD,600,191,391,11,7
+Union,A101,District Judge 5th Judicial District,,,Under Votes,364,123,218,18,5
+Union,A101,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,A101,Member Board OF Education 2nd Educational District,,,Chad HAGAN,597,189,389,14,5
+Union,A101,Member Board OF Education 2nd Educational District,,,Under Votes,295,99,175,14,7
+Union,A101,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Union,A101,Mayor City OF Morganfield,,,Geoffrey DEIBLER,181,46,130,5,0
+Union,A101,Mayor City OF Morganfield,,,J. Randy GREENWELL,461,153,278,21,9
+Union,A101,Mayor City OF Morganfield,,,Under Votes,58,12,45,0,1
+Union,A101,Mayor City OF Morganfield,,,Over Votes,0,0,0,0,0
+Union,A101,City Council City OF Morganfield,,,Ronnie BURKINS,381,127,237,12,5
+Union,A101,City Council City OF Morganfield,,,Jeremy COLLINS,458,143,294,16,5
+Union,A101,City Council City OF Morganfield,,,Brian HUMPHREY,445,136,284,19,6
+Union,A101,City Council City OF Morganfield,,,Tommy BERRY,402,121,258,18,5
+Union,A101,City Council City OF Morganfield,,,Matthew ARNETT,338,97,228,10,3
+Union,A101,City Council City OF Morganfield,,,Brittany FRENCH,452,136,291,19,6
+Union,A101,City Council City OF Morganfield,,,Rick WYATT,431,139,270,19,3
+Union,A101,City Council City OF Morganfield,,,Under Votes,1287,361,856,43,27
+Union,A101,City Council City OF Morganfield,,,Over Votes,1,1,0,0,0
+Union,B101,Straight Party,,REP,Republican Party,248,47,198,1,2
+Union,B101,Straight Party,,DEM,Democratic Party,125,28,89,6,2
+Union,B101,Straight Party,,KY,Kentucky Party,7,2,5,0,0
+Union,B101,Straight Party,,,Under Votes,441,81,350,6,4
+Union,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Union,B101,U.S. Senate,,REP,Andy BARR,563,91,464,2,6
+Union,B101,U.S. Senate,,DEM,Charles BOOKER,226,60,153,11,2
+Union,B101,U.S. Senate,,KY,Christopher CAMPBELL,19,4,15,0,0
+Union,B101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,B101,U.S. Senate,,,Under Votes,13,3,10,0,0
+Union,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,B101,Ballots Cast,,,,821,,,,
+Union,B101,U.S. House,1,REP,James R. COMER,581,95,478,2,6
+Union,B101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",223,59,152,10,2
+Union,B101,U.S. House,1,,Under Votes,17,4,12,1,0
+Union,B101,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,B101,State Senate,4,REP,"Robert M. ""Robby"" MILLS",626,105,512,4,5
+Union,B101,State Senate,4,,Janyna Lynn Russelburg (W),13,4,6,3,0
+Union,B101,State Senate,4,,Under Votes,182,49,124,6,3
+Union,B101,State Senate,4,,Over Votes,0,0,0,0,0
+Union,B101,State Representative,12,REP,Jim GOOCH JR.,623,104,509,5,5
+Union,B101,State Representative,12,,Under Votes,197,54,132,8,3
+Union,B101,State Representative,12,,Over Votes,1,0,1,0,0
+Union,B101,Property Valuation Administrator,,REP,Clay WELLS,632,108,513,5,6
+Union,B101,Property Valuation Administrator,,,Under Votes,189,50,129,8,2
+Union,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,B101,County Judge/Executive,,REP,Adam R. O'NAN,638,110,518,6,4
+Union,B101,County Judge/Executive,,,Under Votes,183,48,124,7,4
+Union,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,B101,County Attorney,,REP,Megan RANDOLPH,623,106,506,6,5
+Union,B101,County Attorney,,,Under Votes,198,52,136,7,3
+Union,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Union,B101,County Clerk,,REP,Garrick THOMPSON,654,110,530,8,6
+Union,B101,County Clerk,,,Under Votes,167,48,112,5,2
+Union,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Union,B101,Sheriff,,REP,Jason O. THOMAS,651,111,528,6,6
+Union,B101,Sheriff,,,Under Votes,169,47,113,7,2
+Union,B101,Sheriff,,,Over Votes,1,0,1,0,0
+Union,B101,Jailer,,REP,Jason L. NEWTON,608,98,499,5,6
+Union,B101,Jailer,,,Under Votes,213,60,143,8,2
+Union,B101,Jailer,,,Over Votes,0,0,0,0,0
+Union,B101,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,B101,Coroner,,,Under Votes,299,79,208,7,5
+Union,B101,Coroner,,,Over Votes,0,0,0,0,0
+Union,B101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,B101,County Surveyor,,,Under Votes,821,158,642,13,8
+Union,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,B101,Magistrate,,REP,Darrell WEDDING,384,85,294,1,4
+Union,B101,Magistrate,,DEM,Jerri FLOYD,432,71,345,12,4
+Union,B101,Magistrate,,,Under Votes,5,2,3,0,0
+Union,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Union,B101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,B101,Constable,,,Under Votes,821,158,642,13,8
+Union,B101,Constable,,,Over Votes,0,0,0,0,0
+Union,B101,District Judge 5th Judicial District,,,Ben LEONARD,473,85,377,6,5
+Union,B101,District Judge 5th Judicial District,,,Under Votes,348,73,265,7,3
+Union,B101,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,B101,Member Board OF Education 2nd Educational District,,,Chad HAGAN,0,0,0,0,0
+Union,B101,Member Board OF Education 2nd Educational District,,,Under Votes,0,0,0,0,0
+Union,B101,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Union,B101,Member Board OF Education 3rd Educational District (unexpired Term),,,Susan DUNCAN,58,15,43,0,0
+Union,B101,Member Board OF Education 3rd Educational District (unexpired Term),,,Under Votes,46,21,24,1,0
+Union,B101,Member Board OF Education 3rd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Union,B101,Mayor City OF Morganfield,,,Geoffrey DEIBLER,62,18,42,2,0
+Union,B101,Mayor City OF Morganfield,,,J. Randy GREENWELL,52,24,26,1,1
+Union,B101,Mayor City OF Morganfield,,,Under Votes,20,7,12,1,0
+Union,B101,Mayor City OF Morganfield,,,Over Votes,0,0,0,0,0
+Union,B101,City Council City OF Morganfield,,,Ronnie BURKINS,78,33,42,2,1
+Union,B101,City Council City OF Morganfield,,,Jeremy COLLINS,81,32,45,3,1
+Union,B101,City Council City OF Morganfield,,,Brian HUMPHREY,75,28,44,2,1
+Union,B101,City Council City OF Morganfield,,,Tommy BERRY,81,29,49,2,1
+Union,B101,City Council City OF Morganfield,,,Matthew ARNETT,69,26,41,2,0
+Union,B101,City Council City OF Morganfield,,,Brittany FRENCH,70,29,39,1,1
+Union,B101,City Council City OF Morganfield,,,Rick WYATT,88,33,53,2,0
+Union,B101,City Council City OF Morganfield,,,Under Votes,262,84,167,10,1
+Union,B101,City Council City OF Morganfield,,,Over Votes,0,0,0,0,0
+Union,B101,Mayor City OF Uniontown,,,LaDonna N. TAPP,136,13,117,3,3
+Union,B101,Mayor City OF Uniontown,,,Terry Joe COKER,56,6,49,1,0
+Union,B101,Mayor City OF Uniontown,,,Under Votes,9,1,8,0,0
+Union,B101,Mayor City OF Uniontown,,,Over Votes,0,0,0,0,0
+Union,B101,City Council City OF Uniontown,,,Kara VAUGHN,128,10,113,4,1
+Union,B101,City Council City OF Uniontown,,,Trudy HOWARD,129,9,115,4,1
+Union,B101,City Council City OF Uniontown,,,Tamara JACKSON,122,11,106,4,1
+Union,B101,City Council City OF Uniontown,,,Karen CLEVIDENCE,140,12,123,4,1
+Union,B101,City Council City OF Uniontown,,,"D. ""BARBWIRE"" CLEVIDENCE",146,11,129,4,2
+Union,B101,City Council City OF Uniontown,,,Under Votes,541,67,458,4,12
+Union,B101,City Council City OF Uniontown,,,Over Votes,0,0,0,0,0
+Union,C101,Straight Party,,REP,Republican Party,118,12,104,1,1
+Union,C101,Straight Party,,DEM,Democratic Party,32,7,23,2,0
+Union,C101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Union,C101,Straight Party,,,Under Votes,140,29,102,5,4
+Union,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Union,C101,U.S. Senate,,REP,Andy BARR,228,33,186,5,4
+Union,C101,U.S. Senate,,DEM,Charles BOOKER,55,14,39,2,0
+Union,C101,U.S. Senate,,KY,Christopher CAMPBELL,7,0,6,1,0
+Union,C101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,C101,U.S. Senate,,,Under Votes,2,1,0,0,1
+Union,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,C101,Ballots Cast,,,,292,,,,
+Union,C101,U.S. House,1,REP,James R. COMER,230,32,187,6,5
+Union,C101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",58,16,40,2,0
+Union,C101,U.S. House,1,,Under Votes,3,0,3,0,0
+Union,C101,U.S. House,1,,Over Votes,1,0,1,0,0
+Union,C101,State Senate,4,REP,"Robert M. ""Robby"" MILLS",242,31,201,6,4
+Union,C101,State Senate,4,,Janyna Lynn Russelburg (W),6,2,3,0,1
+Union,C101,State Senate,4,,Under Votes,44,15,27,2,0
+Union,C101,State Senate,4,,Over Votes,0,0,0,0,0
+Union,C101,State Representative,12,REP,Jim GOOCH JR.,237,30,198,4,5
+Union,C101,State Representative,12,,Under Votes,55,18,33,4,0
+Union,C101,State Representative,12,,Over Votes,0,0,0,0,0
+Union,C101,Property Valuation Administrator,,REP,Clay WELLS,254,37,206,6,5
+Union,C101,Property Valuation Administrator,,,Under Votes,38,11,25,2,0
+Union,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,C101,County Judge/Executive,,REP,Adam R. O'NAN,249,36,202,6,5
+Union,C101,County Judge/Executive,,,Under Votes,43,12,29,2,0
+Union,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,C101,County Attorney,,REP,Megan RANDOLPH,250,34,205,6,5
+Union,C101,County Attorney,,,Under Votes,42,14,26,2,0
+Union,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Union,C101,County Clerk,,REP,Garrick THOMPSON,258,40,207,6,5
+Union,C101,County Clerk,,,Under Votes,34,8,24,2,0
+Union,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Union,C101,Sheriff,,REP,Jason O. THOMAS,248,35,203,6,4
+Union,C101,Sheriff,,,Under Votes,44,13,28,2,1
+Union,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Union,C101,Jailer,,REP,Jason L. NEWTON,242,32,199,6,5
+Union,C101,Jailer,,,Under Votes,50,16,32,2,0
+Union,C101,Jailer,,,Over Votes,0,0,0,0,0
+Union,C101,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,C101,Coroner,,,Under Votes,94,28,63,2,1
+Union,C101,Coroner,,,Over Votes,0,0,0,0,0
+Union,C101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,C101,County Surveyor,,,Under Votes,292,48,231,8,5
+Union,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,C101,Magistrate,,REP,Derek W. JOHNS,253,38,204,6,5
+Union,C101,Magistrate,,,Under Votes,39,10,27,2,0
+Union,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Union,C101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,C101,Constable,,,Under Votes,292,48,231,8,5
+Union,C101,Constable,,,Over Votes,0,0,0,0,0
+Union,C101,District Judge 5th Judicial District,,,Ben LEONARD,174,27,138,5,4
+Union,C101,District Judge 5th Judicial District,,,Under Votes,118,21,93,3,1
+Union,C101,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,C101,Member Board OF Education 2nd Educational District,,,Chad HAGAN,78,17,53,5,3
+Union,C101,Member Board OF Education 2nd Educational District,,,Under Votes,30,7,21,2,0
+Union,C101,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Union,C102,Straight Party,,REP,Republican Party,165,14,145,4,2
+Union,C102,Straight Party,,DEM,Democratic Party,60,14,45,1,0
+Union,C102,Straight Party,,KY,Kentucky Party,6,1,4,1,0
+Union,C102,Straight Party,,,Under Votes,227,34,186,3,4
+Union,C102,Straight Party,,,Over Votes,0,0,0,0,0
+Union,C102,U.S. Senate,,REP,Andy BARR,321,32,281,5,3
+Union,C102,U.S. Senate,,DEM,Charles BOOKER,117,29,82,3,3
+Union,C102,U.S. Senate,,KY,Christopher CAMPBELL,18,2,15,1,0
+Union,C102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,C102,U.S. Senate,,,Under Votes,2,0,2,0,0
+Union,C102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,C102,Ballots Cast,,,,458,,,,
+Union,C102,U.S. House,1,REP,James R. COMER,347,35,303,5,4
+Union,C102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",107,27,75,3,2
+Union,C102,U.S. House,1,,Under Votes,4,1,2,1,0
+Union,C102,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,C102,State Senate,4,REP,"Robert M. ""Robby"" MILLS",360,41,307,7,5
+Union,C102,State Senate,4,,Janyna Lynn Russelburg (W),9,4,4,1,0
+Union,C102,State Senate,4,,Under Votes,89,18,69,1,1
+Union,C102,State Senate,4,,Over Votes,0,0,0,0,0
+Union,C102,State Representative,12,REP,Jim GOOCH JR.,353,41,300,7,5
+Union,C102,State Representative,12,,Under Votes,105,22,80,2,1
+Union,C102,State Representative,12,,Over Votes,0,0,0,0,0
+Union,C102,Property Valuation Administrator,,REP,Clay WELLS,376,43,319,8,6
+Union,C102,Property Valuation Administrator,,,Under Votes,82,20,61,1,0
+Union,C102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,C102,County Judge/Executive,,REP,Adam R. O'NAN,355,42,300,7,6
+Union,C102,County Judge/Executive,,,Under Votes,103,21,80,2,0
+Union,C102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,C102,County Attorney,,REP,Megan RANDOLPH,366,42,310,8,6
+Union,C102,County Attorney,,,Under Votes,92,21,70,1,0
+Union,C102,County Attorney,,,Over Votes,0,0,0,0,0
+Union,C102,County Clerk,,REP,Garrick THOMPSON,374,45,315,8,6
+Union,C102,County Clerk,,,Under Votes,84,18,65,1,0
+Union,C102,County Clerk,,,Over Votes,0,0,0,0,0
+Union,C102,Sheriff,,REP,Jason O. THOMAS,362,42,307,7,6
+Union,C102,Sheriff,,,Under Votes,96,21,73,2,0
+Union,C102,Sheriff,,,Over Votes,0,0,0,0,0
+Union,C102,Jailer,,REP,Jason L. NEWTON,345,40,293,7,5
+Union,C102,Jailer,,,Under Votes,113,23,87,2,1
+Union,C102,Jailer,,,Over Votes,0,0,0,0,0
+Union,C102,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,C102,Coroner,,,Under Votes,181,38,139,1,3
+Union,C102,Coroner,,,Over Votes,0,0,0,0,0
+Union,C102,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,C102,County Surveyor,,,Under Votes,458,63,380,9,6
+Union,C102,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,C102,Magistrate,,REP,Derek W. JOHNS,370,43,313,8,6
+Union,C102,Magistrate,,,Under Votes,88,20,67,1,0
+Union,C102,Magistrate,,,Over Votes,0,0,0,0,0
+Union,C102,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,C102,Constable,,,Under Votes,458,63,380,9,6
+Union,C102,Constable,,,Over Votes,0,0,0,0,0
+Union,C102,District Judge 5th Judicial District,,,Ben LEONARD,247,34,201,7,5
+Union,C102,District Judge 5th Judicial District,,,Under Votes,211,29,179,2,1
+Union,C102,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,C102,Member Board OF Education 2nd Educational District,,,Chad HAGAN,4,0,3,0,1
+Union,C102,Member Board OF Education 2nd Educational District,,,Under Votes,8,2,5,1,0
+Union,C102,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Union,C102,Mayor City OF Sturgis,,,Michael A. LEHMAN JR.,54,8,45,1,0
+Union,C102,Mayor City OF Sturgis,,,Billy ADAMS,103,12,87,3,1
+Union,C102,Mayor City OF Sturgis,,,Under Votes,17,1,16,0,0
+Union,C102,Mayor City OF Sturgis,,,Over Votes,0,0,0,0,0
+Union,C102,City Council City OF Sturgis,,,Pete VAN,61,7,54,0,0
+Union,C102,City Council City OF Sturgis,,,Allan COLLINS,94,8,82,3,1
+Union,C102,City Council City OF Sturgis,,,Charles GARNETT,118,14,100,3,1
+Union,C102,City Council City OF Sturgis,,,Theresa GREER,101,11,87,3,0
+Union,C102,City Council City OF Sturgis,,,Chad Pryor LAMB,92,15,76,0,1
+Union,C102,City Council City OF Sturgis,,,John K. DEIBLER,123,13,106,3,1
+Union,C102,City Council City OF Sturgis,,,R. Hunter DAVIS,98,9,85,3,1
+Union,C102,City Council City OF Sturgis,,,Dennis ODOM,117,14,99,3,1
+Union,C102,City Council City OF Sturgis,,,Under Votes,240,35,199,6,0
+Union,C102,City Council City OF Sturgis,,,Over Votes,0,0,0,0,0
+Union,E101,Straight Party,,REP,Republican Party,190,23,160,6,1
+Union,E101,Straight Party,,DEM,Democratic Party,71,11,54,6,0
+Union,E101,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Union,E101,Straight Party,,,Under Votes,217,31,180,3,3
+Union,E101,Straight Party,,,Over Votes,0,0,0,0,0
+Union,E101,U.S. Senate,,REP,Andy BARR,339,42,286,7,4
+Union,E101,U.S. Senate,,DEM,Charles BOOKER,128,22,98,8,0
+Union,E101,U.S. Senate,,KY,Christopher CAMPBELL,11,1,10,0,0
+Union,E101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,E101,U.S. Senate,,,Under Votes,3,0,3,0,0
+Union,E101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,E101,Ballots Cast,,,,481,,,,
+Union,E101,U.S. House,1,REP,James R. COMER,347,42,294,7,4
+Union,E101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",126,22,96,8,0
+Union,E101,U.S. House,1,,Under Votes,8,1,7,0,0
+Union,E101,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,E101,State Senate,4,REP,"Robert M. ""Robby"" MILLS",376,46,318,8,4
+Union,E101,State Senate,4,,Janyna Lynn Russelburg (W),7,1,6,0,0
+Union,E101,State Senate,4,,Under Votes,98,18,73,7,0
+Union,E101,State Senate,4,,Over Votes,0,0,0,0,0
+Union,E101,State Representative,12,REP,Jim GOOCH JR.,376,47,317,8,4
+Union,E101,State Representative,12,,Under Votes,105,18,80,7,0
+Union,E101,State Representative,12,,Over Votes,0,0,0,0,0
+Union,E101,Property Valuation Administrator,,REP,Clay WELLS,393,48,334,7,4
+Union,E101,Property Valuation Administrator,,,Under Votes,88,17,63,8,0
+Union,E101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,E101,County Judge/Executive,,REP,Adam R. O'NAN,381,49,320,8,4
+Union,E101,County Judge/Executive,,,Under Votes,100,16,77,7,0
+Union,E101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,E101,County Attorney,,REP,Megan RANDOLPH,386,50,323,9,4
+Union,E101,County Attorney,,,Under Votes,95,15,74,6,0
+Union,E101,County Attorney,,,Over Votes,0,0,0,0,0
+Union,E101,County Clerk,,REP,Garrick THOMPSON,393,50,331,8,4
+Union,E101,County Clerk,,,Under Votes,88,15,66,7,0
+Union,E101,County Clerk,,,Over Votes,0,0,0,0,0
+Union,E101,Sheriff,,REP,Jason O. THOMAS,389,48,330,7,4
+Union,E101,Sheriff,,,Under Votes,91,16,67,8,0
+Union,E101,Sheriff,,,Over Votes,1,1,0,0,0
+Union,E101,Jailer,,REP,Jason L. NEWTON,364,45,308,7,4
+Union,E101,Jailer,,,Under Votes,117,20,89,8,0
+Union,E101,Jailer,,,Over Votes,0,0,0,0,0
+Union,E101,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,E101,Coroner,,,Under Votes,185,27,148,7,3
+Union,E101,Coroner,,,Over Votes,0,0,0,0,0
+Union,E101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,E101,County Surveyor,,,Under Votes,481,65,397,15,4
+Union,E101,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,E101,Magistrate,,REP,Ehren SCHAFFTER,380,47,323,6,4
+Union,E101,Magistrate,,,Under Votes,101,18,74,9,0
+Union,E101,Magistrate,,,Over Votes,0,0,0,0,0
+Union,E101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,E101,Constable,,,Under Votes,481,65,397,15,4
+Union,E101,Constable,,,Over Votes,0,0,0,0,0
+Union,E101,District Judge 5th Judicial District,,,Ben LEONARD,281,32,239,6,4
+Union,E101,District Judge 5th Judicial District,,,Under Votes,200,33,158,9,0
+Union,E101,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,E101,Member Board OF Education 4th Educational District,,,Greg CLIFTON,272,29,232,7,4
+Union,E101,Member Board OF Education 4th Educational District,,,Under Votes,209,36,165,8,0
+Union,E101,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Union,E101,Mayor City OF Sturgis,,,Michael A. LEHMAN JR.,82,9,70,3,0
+Union,E101,Mayor City OF Sturgis,,,Billy ADAMS,154,21,126,6,1
+Union,E101,Mayor City OF Sturgis,,,Under Votes,26,3,22,1,0
+Union,E101,Mayor City OF Sturgis,,,Over Votes,0,0,0,0,0
+Union,E101,City Council City OF Sturgis,,,Pete VAN,98,7,89,1,1
+Union,E101,City Council City OF Sturgis,,,Allan COLLINS,140,15,118,6,1
+Union,E101,City Council City OF Sturgis,,,Charles GARNETT,173,23,144,6,0
+Union,E101,City Council City OF Sturgis,,,Theresa GREER,147,19,122,6,0
+Union,E101,City Council City OF Sturgis,,,Chad Pryor LAMB,123,15,104,3,1
+Union,E101,City Council City OF Sturgis,,,John K. DEIBLER,166,21,137,7,1
+Union,E101,City Council City OF Sturgis,,,R. Hunter DAVIS,164,19,136,8,1
+Union,E101,City Council City OF Sturgis,,,Dennis ODOM,158,22,129,6,1
+Union,E101,City Council City OF Sturgis,,,Under Votes,397,57,323,17,0
+Union,E101,City Council City OF Sturgis,,,Over Votes,1,0,1,0,0
+Union,E102,Straight Party,,REP,Republican Party,108,9,99,0,0
+Union,E102,Straight Party,,DEM,Democratic Party,14,3,10,1,0
+Union,E102,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Union,E102,Straight Party,,,Under Votes,93,9,82,1,1
+Union,E102,Straight Party,,,Over Votes,0,0,0,0,0
+Union,E102,U.S. Senate,,REP,Andy BARR,175,16,158,0,1
+Union,E102,U.S. Senate,,DEM,Charles BOOKER,35,5,28,2,0
+Union,E102,U.S. Senate,,KY,Christopher CAMPBELL,6,0,6,0,0
+Union,E102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,E102,U.S. Senate,,,Under Votes,0,0,0,0,0
+Union,E102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,E102,Ballots Cast,,,,216,,,,
+Union,E102,U.S. House,1,REP,James R. COMER,181,16,164,0,1
+Union,E102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",34,5,27,2,0
+Union,E102,U.S. House,1,,Under Votes,1,0,1,0,0
+Union,E102,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,E102,State Senate,4,REP,"Robert M. ""Robby"" MILLS",192,19,172,0,1
+Union,E102,State Senate,4,,Janyna Lynn Russelburg (W),0,0,0,0,0
+Union,E102,State Senate,4,,Under Votes,24,2,20,2,0
+Union,E102,State Senate,4,,Over Votes,0,0,0,0,0
+Union,E102,State Representative,12,REP,Jim GOOCH JR.,190,19,170,0,1
+Union,E102,State Representative,12,,Under Votes,26,2,22,2,0
+Union,E102,State Representative,12,,Over Votes,0,0,0,0,0
+Union,E102,Property Valuation Administrator,,REP,Clay WELLS,199,19,179,0,1
+Union,E102,Property Valuation Administrator,,,Under Votes,17,2,13,2,0
+Union,E102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,E102,County Judge/Executive,,REP,Adam R. O'NAN,190,19,170,0,1
+Union,E102,County Judge/Executive,,,Under Votes,26,2,22,2,0
+Union,E102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,E102,County Attorney,,REP,Megan RANDOLPH,191,18,172,0,1
+Union,E102,County Attorney,,,Under Votes,25,3,20,2,0
+Union,E102,County Attorney,,,Over Votes,0,0,0,0,0
+Union,E102,County Clerk,,REP,Garrick THOMPSON,197,18,178,0,1
+Union,E102,County Clerk,,,Under Votes,19,3,14,2,0
+Union,E102,County Clerk,,,Over Votes,0,0,0,0,0
+Union,E102,Sheriff,,REP,Jason O. THOMAS,196,18,177,0,1
+Union,E102,Sheriff,,,Under Votes,20,3,15,2,0
+Union,E102,Sheriff,,,Over Votes,0,0,0,0,0
+Union,E102,Jailer,,REP,Jason L. NEWTON,191,18,172,0,1
+Union,E102,Jailer,,,Under Votes,25,3,20,2,0
+Union,E102,Jailer,,,Over Votes,0,0,0,0,0
+Union,E102,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,E102,Coroner,,,Under Votes,57,6,48,2,1
+Union,E102,Coroner,,,Over Votes,0,0,0,0,0
+Union,E102,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,E102,County Surveyor,,,Under Votes,216,21,192,2,1
+Union,E102,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,E102,Magistrate,,REP,Ehren SCHAFFTER,189,17,171,0,1
+Union,E102,Magistrate,,,Under Votes,26,4,20,2,0
+Union,E102,Magistrate,,,Over Votes,1,0,1,0,0
+Union,E102,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,E102,Constable,,,Under Votes,216,21,192,2,1
+Union,E102,Constable,,,Over Votes,0,0,0,0,0
+Union,E102,District Judge 5th Judicial District,,,Ben LEONARD,120,10,109,0,1
+Union,E102,District Judge 5th Judicial District,,,Under Votes,96,11,83,2,0
+Union,E102,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,E102,Member Board OF Education 4th Educational District,,,Greg CLIFTON,123,10,112,0,1
+Union,E102,Member Board OF Education 4th Educational District,,,Under Votes,93,11,80,2,0
+Union,E102,Member Board OF Education 4th Educational District,,,Over Votes,0,0,0,0,0
+Union,E103,Straight Party,,REP,Republican Party,12,2,10,0,0
+Union,E103,Straight Party,,DEM,Democratic Party,7,0,7,0,0
+Union,E103,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Union,E103,Straight Party,,,Under Votes,18,1,17,0,0
+Union,E103,Straight Party,,,Over Votes,0,0,0,0,0
+Union,E103,U.S. Senate,,REP,Andy BARR,26,3,23,0,0
+Union,E103,U.S. Senate,,DEM,Charles BOOKER,11,0,11,0,0
+Union,E103,U.S. Senate,,KY,Christopher CAMPBELL,0,0,0,0,0
+Union,E103,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,E103,U.S. Senate,,,Under Votes,0,0,0,0,0
+Union,E103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,E103,Ballots Cast,,,,37,,,,
+Union,E103,U.S. House,1,REP,James R. COMER,25,3,22,0,0
+Union,E103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",12,0,12,0,0
+Union,E103,U.S. House,1,,Under Votes,0,0,0,0,0
+Union,E103,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,E103,State Senate,4,REP,"Robert M. ""Robby"" MILLS",29,3,26,0,0
+Union,E103,State Senate,4,,Janyna Lynn Russelburg (W),0,0,0,0,0
+Union,E103,State Senate,4,,Under Votes,8,0,8,0,0
+Union,E103,State Senate,4,,Over Votes,0,0,0,0,0
+Union,E103,State Representative,12,REP,Jim GOOCH JR.,27,2,25,0,0
+Union,E103,State Representative,12,,Under Votes,10,1,9,0,0
+Union,E103,State Representative,12,,Over Votes,0,0,0,0,0
+Union,E103,Property Valuation Administrator,,REP,Clay WELLS,28,2,26,0,0
+Union,E103,Property Valuation Administrator,,,Under Votes,9,1,8,0,0
+Union,E103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,E103,County Judge/Executive,,REP,Adam R. O'NAN,27,3,24,0,0
+Union,E103,County Judge/Executive,,,Under Votes,10,0,10,0,0
+Union,E103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,E103,County Attorney,,REP,Megan RANDOLPH,26,3,23,0,0
+Union,E103,County Attorney,,,Under Votes,11,0,11,0,0
+Union,E103,County Attorney,,,Over Votes,0,0,0,0,0
+Union,E103,County Clerk,,REP,Garrick THOMPSON,27,2,25,0,0
+Union,E103,County Clerk,,,Under Votes,10,1,9,0,0
+Union,E103,County Clerk,,,Over Votes,0,0,0,0,0
+Union,E103,Sheriff,,REP,Jason O. THOMAS,29,2,27,0,0
+Union,E103,Sheriff,,,Under Votes,8,1,7,0,0
+Union,E103,Sheriff,,,Over Votes,0,0,0,0,0
+Union,E103,Jailer,,REP,Jason L. NEWTON,26,2,24,0,0
+Union,E103,Jailer,,,Under Votes,11,1,10,0,0
+Union,E103,Jailer,,,Over Votes,0,0,0,0,0
+Union,E103,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,E103,Coroner,,,Under Votes,13,0,13,0,0
+Union,E103,Coroner,,,Over Votes,0,0,0,0,0
+Union,E103,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,E103,County Surveyor,,,Under Votes,37,3,34,0,0
+Union,E103,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,E103,Magistrate,,REP,Ehren SCHAFFTER,28,3,25,0,0
+Union,E103,Magistrate,,,Under Votes,9,0,9,0,0
+Union,E103,Magistrate,,,Over Votes,0,0,0,0,0
+Union,E103,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,E103,Constable,,,Under Votes,37,3,34,0,0
+Union,E103,Constable,,,Over Votes,0,0,0,0,0
+Union,E103,District Judge 5th Judicial District,,,Ben LEONARD,25,1,24,0,0
+Union,E103,District Judge 5th Judicial District,,,Under Votes,12,2,10,0,0
+Union,E103,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,E103,Member Board OF Education 3rd Educational District (unexpired Term),,,Susan DUNCAN,25,2,23,0,0
+Union,E103,Member Board OF Education 3rd Educational District (unexpired Term),,,Under Votes,12,1,11,0,0
+Union,E103,Member Board OF Education 3rd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Union,E104,Straight Party,,REP,Republican Party,18,2,14,2,0
+Union,E104,Straight Party,,DEM,Democratic Party,8,4,4,0,0
+Union,E104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Union,E104,Straight Party,,,Under Votes,18,5,13,0,0
+Union,E104,Straight Party,,,Over Votes,0,0,0,0,0
+Union,E104,U.S. Senate,,REP,Andy BARR,31,5,24,2,0
+Union,E104,U.S. Senate,,DEM,Charles BOOKER,11,5,6,0,0
+Union,E104,U.S. Senate,,KY,Christopher CAMPBELL,2,1,1,0,0
+Union,E104,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,E104,U.S. Senate,,,Under Votes,0,0,0,0,0
+Union,E104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,E104,Ballots Cast,,,,44,,,,
+Union,E104,U.S. House,1,REP,James R. COMER,32,5,25,2,0
+Union,E104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",12,6,6,0,0
+Union,E104,U.S. House,1,,Under Votes,0,0,0,0,0
+Union,E104,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,E104,State Senate,4,REP,"Robert M. ""Robby"" MILLS",34,6,26,2,0
+Union,E104,State Senate,4,,Janyna Lynn Russelburg (W),2,1,1,0,0
+Union,E104,State Senate,4,,Under Votes,8,4,4,0,0
+Union,E104,State Senate,4,,Over Votes,0,0,0,0,0
+Union,E104,State Representative,12,REP,Jim GOOCH JR.,30,6,22,2,0
+Union,E104,State Representative,12,,Under Votes,14,5,9,0,0
+Union,E104,State Representative,12,,Over Votes,0,0,0,0,0
+Union,E104,Property Valuation Administrator,,REP,Clay WELLS,34,6,26,2,0
+Union,E104,Property Valuation Administrator,,,Under Votes,10,5,5,0,0
+Union,E104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,E104,County Judge/Executive,,REP,Adam R. O'NAN,33,6,25,2,0
+Union,E104,County Judge/Executive,,,Under Votes,11,5,6,0,0
+Union,E104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,E104,County Attorney,,REP,Megan RANDOLPH,33,6,25,2,0
+Union,E104,County Attorney,,,Under Votes,11,5,6,0,0
+Union,E104,County Attorney,,,Over Votes,0,0,0,0,0
+Union,E104,County Clerk,,REP,Garrick THOMPSON,34,6,26,2,0
+Union,E104,County Clerk,,,Under Votes,10,5,5,0,0
+Union,E104,County Clerk,,,Over Votes,0,0,0,0,0
+Union,E104,Sheriff,,REP,Jason O. THOMAS,34,6,26,2,0
+Union,E104,Sheriff,,,Under Votes,10,5,5,0,0
+Union,E104,Sheriff,,,Over Votes,0,0,0,0,0
+Union,E104,Jailer,,REP,Jason L. NEWTON,33,6,25,2,0
+Union,E104,Jailer,,,Under Votes,11,5,6,0,0
+Union,E104,Jailer,,,Over Votes,0,0,0,0,0
+Union,E104,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,E104,Coroner,,,Under Votes,15,7,8,0,0
+Union,E104,Coroner,,,Over Votes,0,0,0,0,0
+Union,E104,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,E104,County Surveyor,,,Under Votes,44,11,31,2,0
+Union,E104,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,E104,Magistrate,,REP,Ehren SCHAFFTER,34,6,26,2,0
+Union,E104,Magistrate,,,Under Votes,10,5,5,0,0
+Union,E104,Magistrate,,,Over Votes,0,0,0,0,0
+Union,E104,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,E104,Constable,,,Under Votes,44,11,31,2,0
+Union,E104,Constable,,,Over Votes,0,0,0,0,0
+Union,E104,District Judge 5th Judicial District,,,Ben LEONARD,26,6,20,0,0
+Union,E104,District Judge 5th Judicial District,,,Under Votes,18,5,11,2,0
+Union,E104,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,E104,Member Board OF Education 3rd Educational District (unexpired Term),,,Susan DUNCAN,21,6,15,0,0
+Union,E104,Member Board OF Education 3rd Educational District (unexpired Term),,,Under Votes,23,5,16,2,0
+Union,E104,Member Board OF Education 3rd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Union,F101,Straight Party,,REP,Republican Party,103,21,81,1,0
+Union,F101,Straight Party,,DEM,Democratic Party,53,7,46,0,0
+Union,F101,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Union,F101,Straight Party,,,Under Votes,202,35,160,3,4
+Union,F101,Straight Party,,,Over Votes,0,0,0,0,0
+Union,F101,U.S. Senate,,REP,Andy BARR,236,41,193,2,0
+Union,F101,U.S. Senate,,DEM,Charles BOOKER,109,22,82,1,4
+Union,F101,U.S. Senate,,KY,Christopher CAMPBELL,10,0,10,0,0
+Union,F101,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,F101,U.S. Senate,,,Under Votes,6,0,5,1,0
+Union,F101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,F101,Ballots Cast,,,,361,,,,
+Union,F101,U.S. House,1,REP,James R. COMER,237,40,193,1,3
+Union,F101,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",113,21,90,1,1
+Union,F101,U.S. House,1,,Under Votes,11,2,7,2,0
+Union,F101,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,F101,State Senate,4,REP,"Robert M. ""Robby"" MILLS",271,45,224,1,1
+Union,F101,State Senate,4,,Janyna Lynn Russelburg (W),2,0,1,1,0
+Union,F101,State Senate,4,,Under Votes,88,18,65,2,3
+Union,F101,State Senate,4,,Over Votes,0,0,0,0,0
+Union,F101,State Representative,12,REP,Jim GOOCH JR.,265,44,219,1,1
+Union,F101,State Representative,12,,Under Votes,96,19,71,3,3
+Union,F101,State Representative,12,,Over Votes,0,0,0,0,0
+Union,F101,Property Valuation Administrator,,REP,Clay WELLS,282,49,229,2,2
+Union,F101,Property Valuation Administrator,,,Under Votes,79,14,61,2,2
+Union,F101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,F101,County Judge/Executive,,REP,Adam R. O'NAN,272,46,222,2,2
+Union,F101,County Judge/Executive,,,Under Votes,89,17,68,2,2
+Union,F101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,F101,County Attorney,,REP,Megan RANDOLPH,267,45,219,2,1
+Union,F101,County Attorney,,,Under Votes,94,18,71,2,3
+Union,F101,County Attorney,,,Over Votes,0,0,0,0,0
+Union,F101,County Clerk,,REP,Garrick THOMPSON,285,49,233,2,1
+Union,F101,County Clerk,,,Under Votes,76,14,57,2,3
+Union,F101,County Clerk,,,Over Votes,0,0,0,0,0
+Union,F101,Sheriff,,REP,Jason O. THOMAS,291,51,236,2,2
+Union,F101,Sheriff,,,Under Votes,70,12,54,2,2
+Union,F101,Sheriff,,,Over Votes,0,0,0,0,0
+Union,F101,Jailer,,REP,Jason L. NEWTON,265,44,218,2,1
+Union,F101,Jailer,,,Under Votes,96,19,72,2,3
+Union,F101,Jailer,,,Over Votes,0,0,0,0,0
+Union,F101,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,F101,Coroner,,,Under Votes,103,22,76,2,3
+Union,F101,Coroner,,,Over Votes,0,0,0,0,0
+Union,F101,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,F101,County Surveyor,,,Under Votes,361,63,290,4,4
+Union,F101,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,F101,Magistrate,,REP,Michael TURNER,226,40,183,1,2
+Union,F101,Magistrate,,DEM,Joe CLEMENTS,134,23,106,3,2
+Union,F101,Magistrate,,,Under Votes,1,0,1,0,0
+Union,F101,Magistrate,,,Over Votes,0,0,0,0,0
+Union,F101,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,F101,Constable,,,Under Votes,361,63,290,4,4
+Union,F101,Constable,,,Over Votes,0,0,0,0,0
+Union,F101,District Judge 5th Judicial District,,,Ben LEONARD,210,38,169,2,1
+Union,F101,District Judge 5th Judicial District,,,Under Votes,151,25,121,2,3
+Union,F101,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,F101,Member Board OF Education 3rd Educational District (unexpired Term),,,Susan DUNCAN,211,37,171,2,1
+Union,F101,Member Board OF Education 3rd Educational District (unexpired Term),,,Under Votes,150,26,119,2,3
+Union,F101,Member Board OF Education 3rd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Union,F101,Mayor City OF Waverly,,,Cris PAYNE,75,10,65,0,0
+Union,F101,Mayor City OF Waverly,,,"Thomas E. ""Ed"" BUCKMAN",58,14,43,1,0
+Union,F101,Mayor City OF Waverly,,,Under Votes,6,1,5,0,0
+Union,F101,Mayor City OF Waverly,,,Over Votes,0,0,0,0,0
+Union,F101,City Council City OF Waverly,,,Chris HOUSEHOLDER,73,15,58,0,0
+Union,F101,City Council City OF Waverly,,,Mike WOLFE,95,19,76,0,0
+Union,F101,City Council City OF Waverly,,,Logan WILLETT,98,17,81,0,0
+Union,F101,City Council City OF Waverly,,,Under Votes,290,49,237,4,0
+Union,F101,City Council City OF Waverly,,,Over Votes,0,0,0,0,0
+Union,F102,Straight Party,,REP,Republican Party,4,2,2,0,0
+Union,F102,Straight Party,,DEM,Democratic Party,0,0,0,0,0
+Union,F102,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Union,F102,Straight Party,,,Under Votes,3,1,2,0,0
+Union,F102,Straight Party,,,Over Votes,0,0,0,0,0
+Union,F102,U.S. Senate,,REP,Andy BARR,4,2,2,0,0
+Union,F102,U.S. Senate,,DEM,Charles BOOKER,3,1,2,0,0
+Union,F102,U.S. Senate,,KY,Christopher CAMPBELL,0,0,0,0,0
+Union,F102,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,F102,U.S. Senate,,,Under Votes,0,0,0,0,0
+Union,F102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,F102,Ballots Cast,,,,7,,,,
+Union,F102,U.S. House,1,REP,James R. COMER,4,2,2,0,0
+Union,F102,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",3,1,2,0,0
+Union,F102,U.S. House,1,,Under Votes,0,0,0,0,0
+Union,F102,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,F102,State Senate,4,REP,"Robert M. ""Robby"" MILLS",5,3,2,0,0
+Union,F102,State Senate,4,,Janyna Lynn Russelburg (W),0,0,0,0,0
+Union,F102,State Senate,4,,Under Votes,2,0,2,0,0
+Union,F102,State Senate,4,,Over Votes,0,0,0,0,0
+Union,F102,State Representative,12,REP,Jim GOOCH JR.,5,3,2,0,0
+Union,F102,State Representative,12,,Under Votes,2,0,2,0,0
+Union,F102,State Representative,12,,Over Votes,0,0,0,0,0
+Union,F102,Property Valuation Administrator,,REP,Clay WELLS,5,3,2,0,0
+Union,F102,Property Valuation Administrator,,,Under Votes,2,0,2,0,0
+Union,F102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,F102,County Judge/Executive,,REP,Adam R. O'NAN,5,3,2,0,0
+Union,F102,County Judge/Executive,,,Under Votes,2,0,2,0,0
+Union,F102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,F102,County Attorney,,REP,Megan RANDOLPH,5,3,2,0,0
+Union,F102,County Attorney,,,Under Votes,2,0,2,0,0
+Union,F102,County Attorney,,,Over Votes,0,0,0,0,0
+Union,F102,County Clerk,,REP,Garrick THOMPSON,5,3,2,0,0
+Union,F102,County Clerk,,,Under Votes,2,0,2,0,0
+Union,F102,County Clerk,,,Over Votes,0,0,0,0,0
+Union,F102,Sheriff,,REP,Jason O. THOMAS,6,3,3,0,0
+Union,F102,Sheriff,,,Under Votes,1,0,1,0,0
+Union,F102,Sheriff,,,Over Votes,0,0,0,0,0
+Union,F102,Jailer,,REP,Jason L. NEWTON,5,3,2,0,0
+Union,F102,Jailer,,,Under Votes,2,0,2,0,0
+Union,F102,Jailer,,,Over Votes,0,0,0,0,0
+Union,F102,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,F102,Coroner,,,Under Votes,2,0,2,0,0
+Union,F102,Coroner,,,Over Votes,0,0,0,0,0
+Union,F102,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,F102,County Surveyor,,,Under Votes,7,3,4,0,0
+Union,F102,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,F102,Magistrate,,REP,Michael TURNER,4,2,2,0,0
+Union,F102,Magistrate,,DEM,Joe CLEMENTS,3,1,2,0,0
+Union,F102,Magistrate,,,Under Votes,0,0,0,0,0
+Union,F102,Magistrate,,,Over Votes,0,0,0,0,0
+Union,F102,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,F102,Constable,,,Under Votes,7,3,4,0,0
+Union,F102,Constable,,,Over Votes,0,0,0,0,0
+Union,F102,District Judge 5th Judicial District,,,Ben LEONARD,3,1,2,0,0
+Union,F102,District Judge 5th Judicial District,,,Under Votes,4,2,2,0,0
+Union,F102,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,F102,Member Board OF Education 3rd Educational District (unexpired Term),,,Susan DUNCAN,2,1,1,0,0
+Union,F102,Member Board OF Education 3rd Educational District (unexpired Term),,,Under Votes,5,2,3,0,0
+Union,F102,Member Board OF Education 3rd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Union,F102,Mayor City OF Morganfield,,,Geoffrey DEIBLER,2,2,0,0,0
+Union,F102,Mayor City OF Morganfield,,,J. Randy GREENWELL,4,1,3,0,0
+Union,F102,Mayor City OF Morganfield,,,Under Votes,0,0,0,0,0
+Union,F102,Mayor City OF Morganfield,,,Over Votes,0,0,0,0,0
+Union,F102,City Council City OF Morganfield,,,Ronnie BURKINS,5,3,2,0,0
+Union,F102,City Council City OF Morganfield,,,Jeremy COLLINS,4,3,1,0,0
+Union,F102,City Council City OF Morganfield,,,Brian HUMPHREY,2,2,0,0,0
+Union,F102,City Council City OF Morganfield,,,Tommy BERRY,4,3,1,0,0
+Union,F102,City Council City OF Morganfield,,,Matthew ARNETT,4,3,1,0,0
+Union,F102,City Council City OF Morganfield,,,Brittany FRENCH,4,1,3,0,0
+Union,F102,City Council City OF Morganfield,,,Rick WYATT,3,1,2,0,0
+Union,F102,City Council City OF Morganfield,,,Under Votes,10,2,8,0,0
+Union,F102,City Council City OF Morganfield,,,Over Votes,0,0,0,0,0
+Union,F103,Straight Party,,REP,Republican Party,71,11,59,0,1
+Union,F103,Straight Party,,DEM,Democratic Party,66,18,44,4,0
+Union,F103,Straight Party,,KY,Kentucky Party,7,2,5,0,0
+Union,F103,Straight Party,,,Under Votes,146,40,103,2,1
+Union,F103,Straight Party,,,Over Votes,0,0,0,0,0
+Union,F103,U.S. Senate,,REP,Andy BARR,169,39,128,1,1
+Union,F103,U.S. Senate,,DEM,Charles BOOKER,101,28,67,5,1
+Union,F103,U.S. Senate,,KY,Christopher CAMPBELL,14,3,11,0,0
+Union,F103,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,F103,U.S. Senate,,,Under Votes,6,1,5,0,0
+Union,F103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,F103,Ballots Cast,,,,290,,,,
+Union,F103,U.S. House,1,REP,James R. COMER,174,37,134,2,1
+Union,F103,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",111,32,74,4,1
+Union,F103,U.S. House,1,,Under Votes,5,2,3,0,0
+Union,F103,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,F103,State Senate,4,REP,"Robert M. ""Robby"" MILLS",201,41,156,3,1
+Union,F103,State Senate,4,,Janyna Lynn Russelburg (W),3,1,2,0,0
+Union,F103,State Senate,4,,Under Votes,86,29,53,3,1
+Union,F103,State Senate,4,,Over Votes,0,0,0,0,0
+Union,F103,State Representative,12,REP,Jim GOOCH JR.,195,42,149,3,1
+Union,F103,State Representative,12,,Under Votes,95,29,62,3,1
+Union,F103,State Representative,12,,Over Votes,0,0,0,0,0
+Union,F103,Property Valuation Administrator,,REP,Clay WELLS,206,46,156,3,1
+Union,F103,Property Valuation Administrator,,,Under Votes,84,25,55,3,1
+Union,F103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,F103,County Judge/Executive,,REP,Adam R. O'NAN,208,47,157,3,1
+Union,F103,County Judge/Executive,,,Under Votes,82,24,54,3,1
+Union,F103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,F103,County Attorney,,REP,Megan RANDOLPH,215,49,162,3,1
+Union,F103,County Attorney,,,Under Votes,75,22,49,3,1
+Union,F103,County Attorney,,,Over Votes,0,0,0,0,0
+Union,F103,County Clerk,,REP,Garrick THOMPSON,218,50,164,3,1
+Union,F103,County Clerk,,,Under Votes,72,21,47,3,1
+Union,F103,County Clerk,,,Over Votes,0,0,0,0,0
+Union,F103,Sheriff,,REP,Jason O. THOMAS,211,48,159,3,1
+Union,F103,Sheriff,,,Under Votes,78,23,51,3,1
+Union,F103,Sheriff,,,Over Votes,1,0,1,0,0
+Union,F103,Jailer,,REP,Jason L. NEWTON,206,47,155,3,1
+Union,F103,Jailer,,,Under Votes,84,24,56,3,1
+Union,F103,Jailer,,,Over Votes,0,0,0,0,0
+Union,F103,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,F103,Coroner,,,Under Votes,121,40,77,3,1
+Union,F103,Coroner,,,Over Votes,0,0,0,0,0
+Union,F103,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,F103,County Surveyor,,,Under Votes,290,71,211,6,2
+Union,F103,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,F103,Magistrate,,REP,Michael TURNER,149,36,112,0,1
+Union,F103,Magistrate,,DEM,Joe CLEMENTS,139,35,97,6,1
+Union,F103,Magistrate,,,Under Votes,2,0,2,0,0
+Union,F103,Magistrate,,,Over Votes,0,0,0,0,0
+Union,F103,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,F103,Constable,,,Under Votes,290,71,211,6,2
+Union,F103,Constable,,,Over Votes,0,0,0,0,0
+Union,F103,District Judge 5th Judicial District,,,Ben LEONARD,185,42,139,3,1
+Union,F103,District Judge 5th Judicial District,,,Under Votes,105,29,72,3,1
+Union,F103,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,F103,Member Board OF Education 3rd Educational District (unexpired Term),,,Susan DUNCAN,177,38,135,3,1
+Union,F103,Member Board OF Education 3rd Educational District (unexpired Term),,,Under Votes,113,33,76,3,1
+Union,F103,Member Board OF Education 3rd Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Union,F103,Mayor City OF Morganfield,,,Geoffrey DEIBLER,49,16,32,0,1
+Union,F103,Mayor City OF Morganfield,,,J. Randy GREENWELL,113,28,79,5,1
+Union,F103,Mayor City OF Morganfield,,,Under Votes,14,1,13,0,0
+Union,F103,Mayor City OF Morganfield,,,Over Votes,0,0,0,0,0
+Union,F103,City Council City OF Morganfield,,,Ronnie BURKINS,99,23,73,1,2
+Union,F103,City Council City OF Morganfield,,,Jeremy COLLINS,109,26,79,2,2
+Union,F103,City Council City OF Morganfield,,,Brian HUMPHREY,91,24,64,2,1
+Union,F103,City Council City OF Morganfield,,,Tommy BERRY,108,25,79,3,1
+Union,F103,City Council City OF Morganfield,,,Matthew ARNETT,83,19,61,2,1
+Union,F103,City Council City OF Morganfield,,,Brittany FRENCH,116,32,80,3,1
+Union,F103,City Council City OF Morganfield,,,Rick WYATT,96,22,71,2,1
+Union,F103,City Council City OF Morganfield,,,Under Votes,354,99,237,15,3
+Union,F103,City Council City OF Morganfield,,,Over Votes,0,0,0,0,0
+Union,F104,Straight Party,,REP,Republican Party,5,0,5,0,0
+Union,F104,Straight Party,,DEM,Democratic Party,0,0,0,0,0
+Union,F104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Union,F104,Straight Party,,,Under Votes,3,0,3,0,0
+Union,F104,Straight Party,,,Over Votes,0,0,0,0,0
+Union,F104,U.S. Senate,,REP,Andy BARR,8,0,8,0,0
+Union,F104,U.S. Senate,,DEM,Charles BOOKER,0,0,0,0,0
+Union,F104,U.S. Senate,,KY,Christopher CAMPBELL,0,0,0,0,0
+Union,F104,U.S. Senate,,,Thomas Michael Murphy (W),0,0,0,0,0
+Union,F104,U.S. Senate,,,Under Votes,0,0,0,0,0
+Union,F104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Union,F104,Ballots Cast,,,,8,,,,
+Union,F104,U.S. House,1,REP,James R. COMER,7,0,7,0,0
+Union,F104,U.S. House,1,DEM,"John ""Drew"" WILLIAMS",1,0,1,0,0
+Union,F104,U.S. House,1,,Under Votes,0,0,0,0,0
+Union,F104,U.S. House,1,,Over Votes,0,0,0,0,0
+Union,F104,State Senate,4,REP,"Robert M. ""Robby"" MILLS",8,0,8,0,0
+Union,F104,State Senate,4,,Janyna Lynn Russelburg (W),0,0,0,0,0
+Union,F104,State Senate,4,,Under Votes,0,0,0,0,0
+Union,F104,State Senate,4,,Over Votes,0,0,0,0,0
+Union,F104,State Representative,12,REP,Jim GOOCH JR.,8,0,8,0,0
+Union,F104,State Representative,12,,Under Votes,0,0,0,0,0
+Union,F104,State Representative,12,,Over Votes,0,0,0,0,0
+Union,F104,Property Valuation Administrator,,REP,Clay WELLS,8,0,8,0,0
+Union,F104,Property Valuation Administrator,,,Under Votes,0,0,0,0,0
+Union,F104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Union,F104,County Judge/Executive,,REP,Adam R. O'NAN,8,0,8,0,0
+Union,F104,County Judge/Executive,,,Under Votes,0,0,0,0,0
+Union,F104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Union,F104,County Attorney,,REP,Megan RANDOLPH,8,0,8,0,0
+Union,F104,County Attorney,,,Under Votes,0,0,0,0,0
+Union,F104,County Attorney,,,Over Votes,0,0,0,0,0
+Union,F104,County Clerk,,REP,Garrick THOMPSON,8,0,8,0,0
+Union,F104,County Clerk,,,Under Votes,0,0,0,0,0
+Union,F104,County Clerk,,,Over Votes,0,0,0,0,0
+Union,F104,Sheriff,,REP,Jason O. THOMAS,8,0,8,0,0
+Union,F104,Sheriff,,,Under Votes,0,0,0,0,0
+Union,F104,Sheriff,,,Over Votes,0,0,0,0,0
+Union,F104,Jailer,,REP,Jason L. NEWTON,8,0,8,0,0
+Union,F104,Jailer,,,Under Votes,0,0,0,0,0
+Union,F104,Jailer,,,Over Votes,0,0,0,0,0
+Union,F104,Coroner,,,Your filtered search found no results.,0,0,0,0,0
+Union,F104,Coroner,,,Under Votes,2,0,2,0,0
+Union,F104,Coroner,,,Over Votes,0,0,0,0,0
+Union,F104,County Surveyor,,,Your filtered search found no results.,0,0,0,0,0
+Union,F104,County Surveyor,,,Under Votes,8,0,8,0,0
+Union,F104,County Surveyor,,,Over Votes,0,0,0,0,0
+Union,F104,Magistrate,,REP,Michael TURNER,8,0,8,0,0
+Union,F104,Magistrate,,DEM,Joe CLEMENTS,0,0,0,0,0
+Union,F104,Magistrate,,,Under Votes,0,0,0,0,0
+Union,F104,Magistrate,,,Over Votes,0,0,0,0,0
+Union,F104,Constable,,,Your filtered search found no results.,0,0,0,0,0
+Union,F104,Constable,,,Under Votes,8,0,8,0,0
+Union,F104,Constable,,,Over Votes,0,0,0,0,0
+Union,F104,District Judge 5th Judicial District,,,Ben LEONARD,5,0,5,0,0
+Union,F104,District Judge 5th Judicial District,,,Under Votes,3,0,3,0,0
+Union,F104,District Judge 5th Judicial District,,,Over Votes,0,0,0,0,0
+Union,F104,Member Board OF Education 2nd Educational District,,,Chad HAGAN,6,0,6,0,0
+Union,F104,Member Board OF Education 2nd Educational District,,,Under Votes,2,0,2,0,0
+Union,F104,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0

@@ -1,0 +1,819 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Ohio,A101,Straight Party,,REP,Republican Party,130,30,99,1,0
+Ohio,A101,Straight Party,,DEM,Democratic Party,53,21,30,2,0
+Ohio,A101,Straight Party,,KY,Kentucky Party,2,1,1,0,0
+Ohio,A101,Straight Party,,,Under Votes,166,61,99,4,2
+Ohio,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,A101,U.S. Senate,,REP,Andy BARR,230,66,161,3,0
+Ohio,A101,U.S. Senate,,DEM,Charles BOOKER,106,45,55,4,2
+Ohio,A101,U.S. Senate,,KY,Christopher CAMPBELL,7,0,7,0,0
+Ohio,A101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,A101,U.S. Senate,,,Under Votes,8,2,6,0,0
+Ohio,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,A101,Ballots Cast,,,,37,,,,
+Ohio,A101,U.S. House,2,REP,S. Brett GUTHRIE,236,62,170,4,0
+Ohio,A101,U.S. House,2,DEM,Megan WINGFIELD,102,46,52,2,2
+Ohio,A101,U.S. House,2,IND,Thomas A. LOECKEN,5,1,3,1,0
+Ohio,A101,U.S. House,2,,Under Votes,8,4,4,0,0
+Ohio,A101,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,A101,State Representative,14,REP,Wes PATE,240,66,171,3,0
+Ohio,A101,State Representative,14,DEM,Donna HAYNES,104,46,52,4,2
+Ohio,A101,State Representative,14,,Under Votes,7,1,6,0,0
+Ohio,A101,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,A101,Property Valuation Administrator,,REP,Arthur LEACH,280,83,190,6,1
+Ohio,A101,Property Valuation Administrator,,,Under Votes,71,30,39,1,1
+Ohio,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,A101,County Judge/Executive,,REP,Tracy BEATTY,272,80,185,6,1
+Ohio,A101,County Judge/Executive,,,Under Votes,79,33,44,1,1
+Ohio,A101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,A101,County Attorney,,REP,Justin S. KEOWN,284,79,198,6,1
+Ohio,A101,County Attorney,,,Under Votes,67,34,31,1,1
+Ohio,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,A101,County Clerk,,REP,Christina SHEPHARD,279,79,193,6,1
+Ohio,A101,County Clerk,,,Under Votes,72,34,36,1,1
+Ohio,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,A101,Sheriff,,REP,Adam L. WRIGHT,288,83,198,6,1
+Ohio,A101,Sheriff,,,Under Votes,63,30,31,1,1
+Ohio,A101,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,A101,Jailer,,REP,Landon Ross SPURLOCK,278,76,195,6,1
+Ohio,A101,Jailer,,,Under Votes,73,37,34,1,1
+Ohio,A101,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,A101,Coroner,,REP,Donald K. PEARSON,269,72,191,5,1
+Ohio,A101,Coroner,,,Under Votes,82,41,38,2,1
+Ohio,A101,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,A101,County Surveyor,,REP,William T. CRUME,268,70,191,6,1
+Ohio,A101,County Surveyor,,,Under Votes,83,43,38,1,1
+Ohio,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,A101,Magistrate,,REP,Michael R. McKENNEY,256,69,181,5,1
+Ohio,A101,Magistrate,,,Under Votes,94,44,47,2,1
+Ohio,A101,Magistrate,,,Over Votes,1,0,1,0,0
+Ohio,A101,Constable,,REP,Jeff ASHBY,252,65,180,6,1
+Ohio,A101,Constable,,,Under Votes,98,48,48,1,1
+Ohio,A101,Constable,,,Over Votes,1,0,1,0,0
+Ohio,A101,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,191,57,126,7,1
+Ohio,A101,"District Judge, 38th Judicial District",1,,Under Votes,160,56,103,0,1
+Ohio,A101,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Ohio,A101,"District Judge, 38th Judicial District",2,,Daniel BOLING,184,53,123,7,1
+Ohio,A101,"District Judge, 38th Judicial District",2,,Under Votes,167,60,106,0,1
+Ohio,A101,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,A101,Mayor City OF Hartford,,,Beau WRIGHT,200,58,134,7,1
+Ohio,A101,Mayor City OF Hartford,,,Under Votes,114,44,70,0,0
+Ohio,A101,Mayor City OF Hartford,,,Over Votes,0,0,0,0,0
+Ohio,A101,City Council City OF Hartford,,,Tony RENFROW,158,50,101,6,1
+Ohio,A101,City Council City OF Hartford,,,David C. COLEMAN,158,48,103,6,1
+Ohio,A101,City Council City OF Hartford,,,James LAMMERS,87,26,58,2,1
+Ohio,A101,City Council City OF Hartford,,,Sue PUCKETT,174,63,104,6,1
+Ohio,A101,City Council City OF Hartford,,,Deanna G. RENFROW,167,50,111,5,1
+Ohio,A101,City Council City OF Hartford,,,Jason ROBERTS,146,45,96,4,1
+Ohio,A101,City Council City OF Hartford,,,Jonathan PETERSON,125,37,84,4,0
+Ohio,A101,City Council City OF Hartford,,,Under Votes,863,293,561,9,0
+Ohio,A101,City Council City OF Hartford,,,Over Votes,1,0,1,0,0
+Ohio,A102,Straight Party,,REP,Republican Party,112,31,75,4,2
+Ohio,A102,Straight Party,,DEM,Democratic Party,52,14,35,3,0
+Ohio,A102,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Ohio,A102,Straight Party,,,Under Votes,156,57,94,5,0
+Ohio,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,A102,U.S. Senate,,REP,Andy BARR,196,57,132,5,2
+Ohio,A102,U.S. Senate,,DEM,Charles BOOKER,113,40,66,7,0
+Ohio,A102,U.S. Senate,,KY,Christopher CAMPBELL,8,3,5,0,0
+Ohio,A102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,A102,U.S. Senate,,,Under Votes,5,2,3,0,0
+Ohio,A102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,A102,Ballots Cast,,,,0,,,,
+Ohio,A102,U.S. House,2,REP,S. Brett GUTHRIE,192,56,129,5,2
+Ohio,A102,U.S. House,2,DEM,Megan WINGFIELD,117,42,68,7,0
+Ohio,A102,U.S. House,2,IND,Thomas A. LOECKEN,6,1,5,0,0
+Ohio,A102,U.S. House,2,,Under Votes,7,3,4,0,0
+Ohio,A102,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,A102,State Representative,14,REP,Wes PATE,202,59,136,5,2
+Ohio,A102,State Representative,14,DEM,Donna HAYNES,115,40,68,7,0
+Ohio,A102,State Representative,14,,Under Votes,5,3,2,0,0
+Ohio,A102,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,A102,Property Valuation Administrator,,REP,Arthur LEACH,261,77,172,10,2
+Ohio,A102,Property Valuation Administrator,,,Under Votes,60,25,33,2,0
+Ohio,A102,Property Valuation Administrator,,,Over Votes,1,0,1,0,0
+Ohio,A102,County Judge/Executive,,REP,Tracy BEATTY,251,78,162,9,2
+Ohio,A102,County Judge/Executive,,,Under Votes,71,24,44,3,0
+Ohio,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,A102,County Attorney,,REP,Justin S. KEOWN,258,78,169,9,2
+Ohio,A102,County Attorney,,,Under Votes,64,24,37,3,0
+Ohio,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,A102,County Clerk,,REP,Christina SHEPHARD,262,82,169,9,2
+Ohio,A102,County Clerk,,,Under Votes,60,20,37,3,0
+Ohio,A102,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,A102,Sheriff,,REP,Adam L. WRIGHT,267,80,176,9,2
+Ohio,A102,Sheriff,,,Under Votes,55,22,30,3,0
+Ohio,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,A102,Jailer,,REP,Landon Ross SPURLOCK,257,75,170,10,2
+Ohio,A102,Jailer,,,Under Votes,65,27,36,2,0
+Ohio,A102,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,A102,Coroner,,REP,Donald K. PEARSON,250,75,165,8,2
+Ohio,A102,Coroner,,,Under Votes,72,27,41,4,0
+Ohio,A102,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,A102,County Surveyor,,REP,William T. CRUME,240,70,160,8,2
+Ohio,A102,County Surveyor,,,Under Votes,82,32,46,4,0
+Ohio,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,A102,Magistrate,,REP,Michael R. McKENNEY,239,73,156,8,2
+Ohio,A102,Magistrate,,,Under Votes,83,29,50,4,0
+Ohio,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,A102,Constable,,REP,Jeff ASHBY,228,66,152,8,2
+Ohio,A102,Constable,,,Under Votes,94,36,54,4,0
+Ohio,A102,Constable,,,Over Votes,0,0,0,0,0
+Ohio,A102,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,193,55,130,7,1
+Ohio,A102,"District Judge, 38th Judicial District",1,,Under Votes,128,47,75,5,1
+Ohio,A102,"District Judge, 38th Judicial District",1,,Over Votes,1,0,1,0,0
+Ohio,A102,"District Judge, 38th Judicial District",2,,Daniel BOLING,193,56,129,7,1
+Ohio,A102,"District Judge, 38th Judicial District",2,,Under Votes,129,46,77,5,1
+Ohio,A102,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,A102,Mayor City OF Hartford,,,Beau WRIGHT,219,67,144,7,1
+Ohio,A102,Mayor City OF Hartford,,,Under Votes,103,35,62,5,1
+Ohio,A102,Mayor City OF Hartford,,,Over Votes,0,0,0,0,0
+Ohio,A102,City Council City OF Hartford,,,Tony RENFROW,150,49,93,7,1
+Ohio,A102,City Council City OF Hartford,,,David C. COLEMAN,152,48,99,4,1
+Ohio,A102,City Council City OF Hartford,,,James LAMMERS,95,29,61,3,2
+Ohio,A102,City Council City OF Hartford,,,Sue PUCKETT,166,57,99,8,2
+Ohio,A102,City Council City OF Hartford,,,Deanna G. RENFROW,164,49,105,8,2
+Ohio,A102,City Council City OF Hartford,,,Jason ROBERTS,146,49,89,7,1
+Ohio,A102,City Council City OF Hartford,,,Jonathan PETERSON,124,41,76,5,2
+Ohio,A102,City Council City OF Hartford,,,Under Votes,911,266,614,30,1
+Ohio,A102,City Council City OF Hartford,,,Over Votes,4,4,0,0,0
+Ohio,A104,Straight Party,,REP,Republican Party,39,5,34,0,0
+Ohio,A104,Straight Party,,DEM,Democratic Party,5,0,5,0,0
+Ohio,A104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Ohio,A104,Straight Party,,,Under Votes,32,5,25,2,0
+Ohio,A104,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,A104,U.S. Senate,,REP,Andy BARR,66,9,57,0,0
+Ohio,A104,U.S. Senate,,DEM,Charles BOOKER,9,1,6,2,0
+Ohio,A104,U.S. Senate,,KY,Christopher CAMPBELL,1,0,1,0,0
+Ohio,A104,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,A104,U.S. Senate,,,Under Votes,0,0,0,0,0
+Ohio,A104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,A104,Ballots Cast,,,,76,,,,
+Ohio,A104,U.S. House,2,REP,S. Brett GUTHRIE,67,9,58,0,0
+Ohio,A104,U.S. House,2,DEM,Megan WINGFIELD,8,1,5,2,0
+Ohio,A104,U.S. House,2,IND,Thomas A. LOECKEN,0,0,0,0,0
+Ohio,A104,U.S. House,2,,Under Votes,1,0,1,0,0
+Ohio,A104,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,A104,State Representative,14,REP,Wes PATE,65,9,56,0,0
+Ohio,A104,State Representative,14,DEM,Donna HAYNES,11,1,8,2,0
+Ohio,A104,State Representative,14,,Under Votes,0,0,0,0,0
+Ohio,A104,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,A104,Property Valuation Administrator,,REP,Arthur LEACH,67,10,57,0,0
+Ohio,A104,Property Valuation Administrator,,,Under Votes,9,0,7,2,0
+Ohio,A104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,A104,County Judge/Executive,,REP,Tracy BEATTY,66,10,56,0,0
+Ohio,A104,County Judge/Executive,,,Under Votes,10,0,8,2,0
+Ohio,A104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,A104,County Attorney,,REP,Justin S. KEOWN,66,10,56,0,0
+Ohio,A104,County Attorney,,,Under Votes,10,0,8,2,0
+Ohio,A104,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,A104,County Clerk,,REP,Christina SHEPHARD,65,10,55,0,0
+Ohio,A104,County Clerk,,,Under Votes,11,0,9,2,0
+Ohio,A104,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,A104,Sheriff,,REP,Adam L. WRIGHT,67,10,57,0,0
+Ohio,A104,Sheriff,,,Under Votes,9,0,7,2,0
+Ohio,A104,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,A104,Jailer,,REP,Landon Ross SPURLOCK,65,10,55,0,0
+Ohio,A104,Jailer,,,Under Votes,11,0,9,2,0
+Ohio,A104,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,A104,Coroner,,REP,Donald K. PEARSON,63,10,53,0,0
+Ohio,A104,Coroner,,,Under Votes,13,0,11,2,0
+Ohio,A104,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,A104,County Surveyor,,REP,William T. CRUME,64,10,54,0,0
+Ohio,A104,County Surveyor,,,Under Votes,12,0,10,2,0
+Ohio,A104,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,A104,Magistrate,,REP,Michael R. McKENNEY,65,10,55,0,0
+Ohio,A104,Magistrate,,,Under Votes,11,0,9,2,0
+Ohio,A104,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,A104,Constable,,REP,Jeff ASHBY,64,10,54,0,0
+Ohio,A104,Constable,,,Under Votes,12,0,10,2,0
+Ohio,A104,Constable,,,Over Votes,0,0,0,0,0
+Ohio,A104,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,34,5,29,0,0
+Ohio,A104,"District Judge, 38th Judicial District",1,,Under Votes,42,5,35,2,0
+Ohio,A104,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Ohio,A104,"District Judge, 38th Judicial District",2,,Daniel BOLING,34,5,29,0,0
+Ohio,A104,"District Judge, 38th Judicial District",2,,Under Votes,42,5,35,2,0
+Ohio,A104,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,A105,Straight Party,,REP,Republican Party,124,18,106,0,0
+Ohio,A105,Straight Party,,DEM,Democratic Party,40,10,29,1,0
+Ohio,A105,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Ohio,A105,Straight Party,,,Under Votes,91,19,70,2,0
+Ohio,A105,Straight Party,,,Over Votes,1,0,1,0,0
+Ohio,A105,U.S. Senate,,REP,Andy BARR,183,28,154,1,0
+Ohio,A105,U.S. Senate,,DEM,Charles BOOKER,67,19,46,2,0
+Ohio,A105,U.S. Senate,,KY,Christopher CAMPBELL,6,0,6,0,0
+Ohio,A105,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,A105,U.S. Senate,,,Under Votes,3,0,3,0,0
+Ohio,A105,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,A105,Ballots Cast,,,,259,,,,
+Ohio,A105,U.S. House,2,REP,S. Brett GUTHRIE,181,27,153,1,0
+Ohio,A105,U.S. House,2,DEM,Megan WINGFIELD,69,20,47,2,0
+Ohio,A105,U.S. House,2,IND,Thomas A. LOECKEN,6,0,6,0,0
+Ohio,A105,U.S. House,2,,Under Votes,3,0,3,0,0
+Ohio,A105,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,A105,State Representative,14,REP,Wes PATE,179,27,151,1,0
+Ohio,A105,State Representative,14,DEM,Donna HAYNES,75,20,53,2,0
+Ohio,A105,State Representative,14,,Under Votes,5,0,5,0,0
+Ohio,A105,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,A105,Property Valuation Administrator,,REP,Arthur LEACH,208,33,173,2,0
+Ohio,A105,Property Valuation Administrator,,,Under Votes,51,14,36,1,0
+Ohio,A105,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,A105,County Judge/Executive,,REP,Tracy BEATTY,206,34,171,1,0
+Ohio,A105,County Judge/Executive,,,Under Votes,53,13,38,2,0
+Ohio,A105,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,A105,County Attorney,,REP,Justin S. KEOWN,212,34,176,2,0
+Ohio,A105,County Attorney,,,Under Votes,47,13,33,1,0
+Ohio,A105,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,A105,County Clerk,,REP,Christina SHEPHARD,211,35,175,1,0
+Ohio,A105,County Clerk,,,Under Votes,48,12,34,2,0
+Ohio,A105,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,A105,Sheriff,,REP,Adam L. WRIGHT,213,34,178,1,0
+Ohio,A105,Sheriff,,,Under Votes,46,13,31,2,0
+Ohio,A105,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,A105,Jailer,,REP,Landon Ross SPURLOCK,207,34,172,1,0
+Ohio,A105,Jailer,,,Under Votes,52,13,37,2,0
+Ohio,A105,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,A105,Coroner,,REP,Donald K. PEARSON,207,33,172,2,0
+Ohio,A105,Coroner,,,Under Votes,52,14,37,1,0
+Ohio,A105,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,A105,County Surveyor,,REP,William T. CRUME,206,32,173,1,0
+Ohio,A105,County Surveyor,,,Under Votes,53,15,36,2,0
+Ohio,A105,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,A105,Magistrate,,REP,Michael R. McKENNEY,203,34,168,1,0
+Ohio,A105,Magistrate,,,Under Votes,56,13,41,2,0
+Ohio,A105,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,A105,Constable,,REP,Jeff ASHBY,201,32,168,1,0
+Ohio,A105,Constable,,,Under Votes,58,15,41,2,0
+Ohio,A105,Constable,,,Over Votes,0,0,0,0,0
+Ohio,A105,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,132,18,112,2,0
+Ohio,A105,"District Judge, 38th Judicial District",1,,Under Votes,125,29,95,1,0
+Ohio,A105,"District Judge, 38th Judicial District",1,,Over Votes,2,0,2,0,0
+Ohio,A105,"District Judge, 38th Judicial District",2,,Daniel BOLING,139,18,119,2,0
+Ohio,A105,"District Judge, 38th Judicial District",2,,Under Votes,120,29,90,1,0
+Ohio,A105,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,B101,Straight Party,,REP,Republican Party,126,19,105,2,0
+Ohio,B101,Straight Party,,DEM,Democratic Party,52,14,37,1,0
+Ohio,B101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Ohio,B101,Straight Party,,,Under Votes,165,44,114,3,4
+Ohio,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,B101,U.S. Senate,,REP,Andy BARR,234,48,179,4,3
+Ohio,B101,U.S. Senate,,DEM,Charles BOOKER,99,29,67,2,1
+Ohio,B101,U.S. Senate,,KY,Christopher CAMPBELL,9,0,9,0,0
+Ohio,B101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,B101,U.S. Senate,,,Under Votes,3,0,3,0,0
+Ohio,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,B101,Ballots Cast,,,,80,,,,
+Ohio,B101,U.S. House,2,REP,S. Brett GUTHRIE,237,49,181,4,3
+Ohio,B101,U.S. House,2,DEM,Megan WINGFIELD,96,24,69,2,1
+Ohio,B101,U.S. House,2,IND,Thomas A. LOECKEN,7,1,6,0,0
+Ohio,B101,U.S. House,2,,Under Votes,5,3,2,0,0
+Ohio,B101,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,B101,State Representative,14,REP,Wes PATE,244,48,187,5,4
+Ohio,B101,State Representative,14,DEM,Donna HAYNES,96,26,69,1,0
+Ohio,B101,State Representative,14,,Under Votes,5,3,2,0,0
+Ohio,B101,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,B101,Property Valuation Administrator,,REP,Arthur LEACH,279,53,218,4,4
+Ohio,B101,Property Valuation Administrator,,,Under Votes,66,24,40,2,0
+Ohio,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,B101,County Judge/Executive,,REP,Tracy BEATTY,274,56,210,4,4
+Ohio,B101,County Judge/Executive,,,Under Votes,71,21,48,2,0
+Ohio,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,B101,County Attorney,,REP,Justin S. KEOWN,291,57,226,4,4
+Ohio,B101,County Attorney,,,Under Votes,53,20,31,2,0
+Ohio,B101,County Attorney,,,Over Votes,1,0,1,0,0
+Ohio,B101,County Clerk,,REP,Christina SHEPHARD,282,54,220,4,4
+Ohio,B101,County Clerk,,,Under Votes,63,23,38,2,0
+Ohio,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,B101,Sheriff,,REP,Adam L. WRIGHT,286,59,220,4,3
+Ohio,B101,Sheriff,,,Under Votes,59,18,38,2,1
+Ohio,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,B101,Jailer,,REP,Landon Ross SPURLOCK,282,55,219,4,4
+Ohio,B101,Jailer,,,Under Votes,63,22,39,2,0
+Ohio,B101,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,B101,Coroner,,REP,Donald K. PEARSON,278,50,220,4,4
+Ohio,B101,Coroner,,,Under Votes,67,27,38,2,0
+Ohio,B101,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,B101,County Surveyor,,REP,William T. CRUME,272,49,215,4,4
+Ohio,B101,County Surveyor,,,Under Votes,73,28,43,2,0
+Ohio,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,B101,Magistrate,,REP,Jesse Warren CHINN,254,54,191,5,4
+Ohio,B101,Magistrate,,DEM,Robert Oakley HICKS,84,21,62,1,0
+Ohio,B101,Magistrate,,,Alan WESTERFIELD (W),0,0,0,0,0
+Ohio,B101,Magistrate,,,Under Votes,7,2,5,0,0
+Ohio,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,B101,Constable,,REP,Steven W. EPLEY,259,46,206,4,3
+Ohio,B101,Constable,,,Under Votes,86,31,52,2,1
+Ohio,B101,Constable,,,Over Votes,0,0,0,0,0
+Ohio,B101,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,182,27,150,3,2
+Ohio,B101,"District Judge, 38th Judicial District",1,,Under Votes,163,50,108,3,2
+Ohio,B101,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Ohio,B101,"District Judge, 38th Judicial District",2,,Daniel BOLING,187,29,153,3,2
+Ohio,B101,"District Judge, 38th Judicial District",2,,Under Votes,158,48,105,3,2
+Ohio,B101,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,B101,Mayor City OF Beaver Dam,,,Paul SANDEFUR,149,26,119,2,2
+Ohio,B101,Mayor City OF Beaver Dam,,,Under Votes,116,31,81,3,1
+Ohio,B101,Mayor City OF Beaver Dam,,,Over Votes,0,0,0,0,0
+Ohio,B101,City Commissioners City OF Beaver Dam,,,James CRUMP,71,19,50,2,0
+Ohio,B101,City Commissioners City OF Beaver Dam,,,Garrett ADDINGTON,104,24,77,2,1
+Ohio,B101,City Commissioners City OF Beaver Dam,,,Kevin DAVIS,93,24,68,1,0
+Ohio,B101,City Commissioners City OF Beaver Dam,,,James R. LINDSAY,59,8,49,2,0
+Ohio,B101,City Commissioners City OF Beaver Dam,,,Greg DECKER,158,39,116,1,2
+Ohio,B101,City Commissioners City OF Beaver Dam,,,Dwight RAYMOND,95,17,76,2,0
+Ohio,B101,City Commissioners City OF Beaver Dam,,,Charles W. PATTON,98,21,74,2,1
+Ohio,B101,City Commissioners City OF Beaver Dam,,,Under Votes,382,76,290,8,8
+Ohio,B101,City Commissioners City OF Beaver Dam,,,Over Votes,0,0,0,0,0
+Ohio,B102,Straight Party,,REP,Republican Party,220,41,167,8,4
+Ohio,B102,Straight Party,,DEM,Democratic Party,82,29,49,4,0
+Ohio,B102,Straight Party,,KY,Kentucky Party,4,2,2,0,0
+Ohio,B102,Straight Party,,,Under Votes,339,81,249,6,3
+Ohio,B102,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,B102,U.S. Senate,,REP,Andy BARR,421,88,318,8,7
+Ohio,B102,U.S. Senate,,DEM,Charles BOOKER,192,58,126,8,0
+Ohio,B102,U.S. Senate,,KY,Christopher CAMPBELL,17,3,12,2,0
+Ohio,B102,U.S. Senate,,,Thomas Michael MURPHY (W),1,0,1,0,0
+Ohio,B102,U.S. Senate,,,Under Votes,14,4,10,0,0
+Ohio,B102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,B102,Ballots Cast,,,,74,,,,
+Ohio,B102,U.S. House,2,REP,S. Brett GUTHRIE,432,85,331,9,7
+Ohio,B102,U.S. House,2,DEM,Megan WINGFIELD,177,57,112,8,0
+Ohio,B102,U.S. House,2,IND,Thomas A. LOECKEN,14,3,10,1,0
+Ohio,B102,U.S. House,2,,Under Votes,20,7,13,0,0
+Ohio,B102,U.S. House,2,,Over Votes,2,1,1,0,0
+Ohio,B102,State Representative,14,REP,Wes PATE,446,89,340,10,7
+Ohio,B102,State Representative,14,DEM,Donna HAYNES,180,56,116,8,0
+Ohio,B102,State Representative,14,,Under Votes,19,8,11,0,0
+Ohio,B102,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,B102,Property Valuation Administrator,,REP,Arthur LEACH,523,102,401,13,7
+Ohio,B102,Property Valuation Administrator,,,Under Votes,122,51,66,5,0
+Ohio,B102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,B102,County Judge/Executive,,REP,Tracy BEATTY,498,104,377,12,5
+Ohio,B102,County Judge/Executive,,,Under Votes,147,49,90,6,2
+Ohio,B102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,B102,County Attorney,,REP,Justin S. KEOWN,527,105,403,13,6
+Ohio,B102,County Attorney,,,Under Votes,118,48,64,5,1
+Ohio,B102,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,B102,County Clerk,,REP,Christina SHEPHARD,525,103,402,13,7
+Ohio,B102,County Clerk,,,Under Votes,120,50,65,5,0
+Ohio,B102,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,B102,Sheriff,,REP,Adam L. WRIGHT,530,104,407,13,6
+Ohio,B102,Sheriff,,,Under Votes,115,49,60,5,1
+Ohio,B102,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,B102,Jailer,,REP,Landon Ross SPURLOCK,521,103,399,13,6
+Ohio,B102,Jailer,,,Under Votes,124,50,68,5,1
+Ohio,B102,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,B102,Coroner,,REP,Donald K. PEARSON,506,101,387,12,6
+Ohio,B102,Coroner,,,Under Votes,139,52,80,6,1
+Ohio,B102,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,B102,County Surveyor,,REP,William T. CRUME,492,97,377,12,6
+Ohio,B102,County Surveyor,,,Under Votes,153,56,90,6,1
+Ohio,B102,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,B102,Magistrate,,REP,Jesse Warren CHINN,460,98,345,10,7
+Ohio,B102,Magistrate,,DEM,Robert Oakley HICKS,160,43,109,8,0
+Ohio,B102,Magistrate,,,Alan WESTERFIELD (W),0,0,0,0,0
+Ohio,B102,Magistrate,,,Under Votes,24,12,12,0,0
+Ohio,B102,Magistrate,,,Over Votes,1,0,1,0,0
+Ohio,B102,Constable,,REP,Steven W. EPLEY,473,88,368,11,6
+Ohio,B102,Constable,,,Under Votes,172,65,99,7,1
+Ohio,B102,Constable,,,Over Votes,0,0,0,0,0
+Ohio,B102,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,347,56,281,7,3
+Ohio,B102,"District Judge, 38th Judicial District",1,,Under Votes,297,97,185,11,4
+Ohio,B102,"District Judge, 38th Judicial District",1,,Over Votes,1,0,1,0,0
+Ohio,B102,"District Judge, 38th Judicial District",2,,Daniel BOLING,349,57,283,6,3
+Ohio,B102,"District Judge, 38th Judicial District",2,,Under Votes,295,96,183,12,4
+Ohio,B102,"District Judge, 38th Judicial District",2,,Over Votes,1,0,1,0,0
+Ohio,B102,Mayor City OF Beaver Dam,,,Paul SANDEFUR,316,66,236,9,5
+Ohio,B102,Mayor City OF Beaver Dam,,,Under Votes,255,73,171,9,2
+Ohio,B102,Mayor City OF Beaver Dam,,,Over Votes,0,0,0,0,0
+Ohio,B102,City Commissioners City OF Beaver Dam,,,James CRUMP,194,38,147,7,2
+Ohio,B102,City Commissioners City OF Beaver Dam,,,Garrett ADDINGTON,266,56,197,10,3
+Ohio,B102,City Commissioners City OF Beaver Dam,,,Kevin DAVIS,205,46,146,9,4
+Ohio,B102,City Commissioners City OF Beaver Dam,,,James R. LINDSAY,101,24,71,4,2
+Ohio,B102,City Commissioners City OF Beaver Dam,,,Greg DECKER,341,77,245,16,3
+Ohio,B102,City Commissioners City OF Beaver Dam,,,Dwight RAYMOND,212,59,147,4,2
+Ohio,B102,City Commissioners City OF Beaver Dam,,,Charles W. PATTON,229,41,171,13,4
+Ohio,B102,City Commissioners City OF Beaver Dam,,,Under Votes,724,215,492,9,8
+Ohio,B102,City Commissioners City OF Beaver Dam,,,Over Votes,3,0,3,0,0
+Ohio,B103,Straight Party,,REP,Republican Party,92,30,57,2,3
+Ohio,B103,Straight Party,,DEM,Democratic Party,27,7,17,3,0
+Ohio,B103,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Ohio,B103,Straight Party,,,Under Votes,105,36,64,3,2
+Ohio,B103,Straight Party,,,Over Votes,1,0,1,0,0
+Ohio,B103,U.S. Senate,,REP,Andy BARR,158,56,96,3,3
+Ohio,B103,U.S. Senate,,DEM,Charles BOOKER,60,14,39,5,2
+Ohio,B103,U.S. Senate,,KY,Christopher CAMPBELL,2,1,1,0,0
+Ohio,B103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,B103,U.S. Senate,,,Under Votes,5,2,3,0,0
+Ohio,B103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,B103,Ballots Cast,,,,204,,,,
+Ohio,B103,U.S. House,2,REP,S. Brett GUTHRIE,163,56,101,3,3
+Ohio,B103,U.S. House,2,DEM,Megan WINGFIELD,56,14,35,5,2
+Ohio,B103,U.S. House,2,IND,Thomas A. LOECKEN,2,1,1,0,0
+Ohio,B103,U.S. House,2,,Under Votes,4,2,2,0,0
+Ohio,B103,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,B103,State Representative,14,REP,Wes PATE,164,56,103,2,3
+Ohio,B103,State Representative,14,DEM,Donna HAYNES,57,17,33,5,2
+Ohio,B103,State Representative,14,,Under Votes,4,0,3,1,0
+Ohio,B103,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,B103,Property Valuation Administrator,,REP,Arthur LEACH,179,61,110,3,5
+Ohio,B103,Property Valuation Administrator,,,Under Votes,46,12,29,5,0
+Ohio,B103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,B103,County Judge/Executive,,REP,Tracy BEATTY,181,62,111,4,4
+Ohio,B103,County Judge/Executive,,,Under Votes,44,11,28,4,1
+Ohio,B103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,B103,County Attorney,,REP,Justin S. KEOWN,180,61,110,4,5
+Ohio,B103,County Attorney,,,Under Votes,45,12,29,4,0
+Ohio,B103,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,B103,County Clerk,,REP,Christina SHEPHARD,186,64,114,3,5
+Ohio,B103,County Clerk,,,Under Votes,39,9,25,5,0
+Ohio,B103,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,B103,Sheriff,,REP,Adam L. WRIGHT,188,64,115,4,5
+Ohio,B103,Sheriff,,,Under Votes,37,9,24,4,0
+Ohio,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,B103,Jailer,,REP,Landon Ross SPURLOCK,182,62,112,3,5
+Ohio,B103,Jailer,,,Under Votes,43,11,27,5,0
+Ohio,B103,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,B103,Coroner,,REP,Donald K. PEARSON,174,59,108,3,4
+Ohio,B103,Coroner,,,Under Votes,51,14,31,5,1
+Ohio,B103,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,B103,County Surveyor,,REP,William T. CRUME,172,59,106,3,4
+Ohio,B103,County Surveyor,,,Under Votes,53,14,33,5,1
+Ohio,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,B103,Magistrate,,REP,Jesse Warren CHINN,175,60,108,3,4
+Ohio,B103,Magistrate,,DEM,Robert Oakley HICKS,47,13,29,4,1
+Ohio,B103,Magistrate,,,Alan WESTERFIELD (W),0,0,0,0,0
+Ohio,B103,Magistrate,,,Under Votes,3,0,2,1,0
+Ohio,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,B103,Constable,,REP,Steven W. EPLEY,163,55,101,3,4
+Ohio,B103,Constable,,,Under Votes,62,18,38,5,1
+Ohio,B103,Constable,,,Over Votes,0,0,0,0,0
+Ohio,B103,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,106,33,69,2,2
+Ohio,B103,"District Judge, 38th Judicial District",1,,Under Votes,119,40,70,6,3
+Ohio,B103,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Ohio,B103,"District Judge, 38th Judicial District",2,,Daniel BOLING,108,34,69,2,3
+Ohio,B103,"District Judge, 38th Judicial District",2,,Under Votes,116,39,69,6,2
+Ohio,B103,"District Judge, 38th Judicial District",2,,Over Votes,1,0,1,0,0
+Ohio,B103,Mayor City OF Beaver Dam,,,Paul SANDEFUR,10,7,2,1,0
+Ohio,B103,Mayor City OF Beaver Dam,,,Under Votes,10,3,6,1,0
+Ohio,B103,Mayor City OF Beaver Dam,,,Over Votes,1,0,1,0,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,James CRUMP,7,4,2,1,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,Garrett ADDINGTON,4,3,1,0,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,Kevin DAVIS,2,1,1,0,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,James R. LINDSAY,5,1,3,1,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,Greg DECKER,6,4,2,0,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,Dwight RAYMOND,3,2,1,0,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,Charles W. PATTON,5,2,3,0,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,Under Votes,52,23,23,6,0
+Ohio,B103,City Commissioners City OF Beaver Dam,,,Over Votes,0,0,0,0,0
+Ohio,C103,Straight Party,,REP,Republican Party,128,40,87,1,0
+Ohio,C103,Straight Party,,DEM,Democratic Party,47,21,26,0,0
+Ohio,C103,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Ohio,C103,Straight Party,,,Under Votes,123,22,96,3,2
+Ohio,C103,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,C103,U.S. Senate,,REP,Andy BARR,217,57,155,4,1
+Ohio,C103,U.S. Senate,,DEM,Charles BOOKER,75,24,50,0,1
+Ohio,C103,U.S. Senate,,KY,Christopher CAMPBELL,8,2,6,0,0
+Ohio,C103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,C103,U.S. Senate,,,Under Votes,0,0,0,0,0
+Ohio,C103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,C103,Ballots Cast,,,,300,,,,
+Ohio,C103,U.S. House,2,REP,S. Brett GUTHRIE,222,59,159,4,0
+Ohio,C103,U.S. House,2,DEM,Megan WINGFIELD,74,23,49,0,2
+Ohio,C103,U.S. House,2,IND,Thomas A. LOECKEN,4,1,3,0,0
+Ohio,C103,U.S. House,2,,Under Votes,0,0,0,0,0
+Ohio,C103,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,C103,State Representative,14,REP,Wes PATE,222,57,160,4,1
+Ohio,C103,State Representative,14,DEM,Donna HAYNES,76,26,49,0,1
+Ohio,C103,State Representative,14,,Under Votes,2,0,2,0,0
+Ohio,C103,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,C103,Property Valuation Administrator,,REP,Arthur LEACH,248,63,180,4,1
+Ohio,C103,Property Valuation Administrator,,,Under Votes,52,20,31,0,1
+Ohio,C103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,C103,County Judge/Executive,,REP,Tracy BEATTY,244,62,177,4,1
+Ohio,C103,County Judge/Executive,,,Under Votes,56,21,34,0,1
+Ohio,C103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,C103,County Attorney,,REP,Justin S. KEOWN,249,63,181,4,1
+Ohio,C103,County Attorney,,,Under Votes,51,20,30,0,1
+Ohio,C103,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,C103,County Clerk,,REP,Christina SHEPHARD,251,63,183,4,1
+Ohio,C103,County Clerk,,,Under Votes,49,20,28,0,1
+Ohio,C103,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,C103,Sheriff,,REP,Adam L. WRIGHT,254,64,185,4,1
+Ohio,C103,Sheriff,,,Under Votes,46,19,26,0,1
+Ohio,C103,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,C103,Jailer,,REP,Landon Ross SPURLOCK,247,62,179,4,2
+Ohio,C103,Jailer,,,Under Votes,53,21,32,0,0
+Ohio,C103,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,C103,Coroner,,REP,Donald K. PEARSON,241,59,177,4,1
+Ohio,C103,Coroner,,,Under Votes,59,24,34,0,1
+Ohio,C103,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,C103,County Surveyor,,REP,William T. CRUME,240,59,176,4,1
+Ohio,C103,County Surveyor,,,Under Votes,60,24,35,0,1
+Ohio,C103,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,C103,Magistrate,,REP,Scott G. TICHENOR,241,64,172,4,1
+Ohio,C103,Magistrate,,,Under Votes,59,19,39,0,1
+Ohio,C103,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,C103,Constable,,REP,Tim GRIFFIN,236,60,171,4,1
+Ohio,C103,Constable,,,Under Votes,64,23,40,0,1
+Ohio,C103,Constable,,,Over Votes,0,0,0,0,0
+Ohio,C103,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,153,30,119,3,1
+Ohio,C103,"District Judge, 38th Judicial District",1,,Under Votes,146,53,91,1,1
+Ohio,C103,"District Judge, 38th Judicial District",1,,Over Votes,1,0,1,0,0
+Ohio,C103,"District Judge, 38th Judicial District",2,,Daniel BOLING,157,31,122,3,1
+Ohio,C103,"District Judge, 38th Judicial District",2,,Under Votes,143,52,89,1,1
+Ohio,C103,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,D101,Straight Party,,REP,Republican Party,149,9,138,0,2
+Ohio,D101,Straight Party,,DEM,Democratic Party,39,2,36,1,0
+Ohio,D101,Straight Party,,KY,Kentucky Party,6,0,6,0,0
+Ohio,D101,Straight Party,,,Under Votes,149,9,137,3,0
+Ohio,D101,Straight Party,,,Over Votes,2,1,1,0,0
+Ohio,D101,U.S. Senate,,REP,Andy BARR,245,13,229,1,2
+Ohio,D101,U.S. Senate,,DEM,Charles BOOKER,79,7,70,2,0
+Ohio,D101,U.S. Senate,,KY,Christopher CAMPBELL,16,0,15,1,0
+Ohio,D101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,D101,U.S. Senate,,,Under Votes,5,1,4,0,0
+Ohio,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,D101,Ballots Cast,,,,263,,,,
+Ohio,D101,U.S. House,2,REP,S. Brett GUTHRIE,247,12,232,1,2
+Ohio,D101,U.S. House,2,DEM,Megan WINGFIELD,73,8,63,2,0
+Ohio,D101,U.S. House,2,IND,Thomas A. LOECKEN,15,0,14,1,0
+Ohio,D101,U.S. House,2,,Under Votes,10,1,9,0,0
+Ohio,D101,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,D101,State Representative,14,REP,Wes PATE,250,12,235,1,2
+Ohio,D101,State Representative,14,DEM,Donna HAYNES,82,8,73,1,0
+Ohio,D101,State Representative,14,,Under Votes,12,1,10,1,0
+Ohio,D101,State Representative,14,,Over Votes,1,0,0,1,0
+Ohio,D101,Property Valuation Administrator,,REP,Arthur LEACH,277,15,259,1,2
+Ohio,D101,Property Valuation Administrator,,,Under Votes,68,6,59,3,0
+Ohio,D101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,D101,County Judge/Executive,,REP,Tracy BEATTY,291,18,270,1,2
+Ohio,D101,County Judge/Executive,,,Under Votes,54,3,48,3,0
+Ohio,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,D101,County Attorney,,REP,Justin S. KEOWN,285,19,263,1,2
+Ohio,D101,County Attorney,,,Under Votes,60,2,55,3,0
+Ohio,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,D101,County Clerk,,REP,Christina SHEPHARD,281,17,261,1,2
+Ohio,D101,County Clerk,,,Under Votes,64,4,57,3,0
+Ohio,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,D101,Sheriff,,REP,Adam L. WRIGHT,285,18,264,1,2
+Ohio,D101,Sheriff,,,Under Votes,60,3,54,3,0
+Ohio,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,D101,Jailer,,REP,Landon Ross SPURLOCK,277,16,258,1,2
+Ohio,D101,Jailer,,,Under Votes,68,5,60,3,0
+Ohio,D101,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,D101,Coroner,,REP,Donald K. PEARSON,273,15,254,2,2
+Ohio,D101,Coroner,,,Under Votes,72,6,64,2,0
+Ohio,D101,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,D101,County Surveyor,,REP,William T. CRUME,274,16,255,1,2
+Ohio,D101,County Surveyor,,,Under Votes,71,5,63,3,0
+Ohio,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,D101,Magistrate,,REP,Dale BEAVIN,291,17,271,1,2
+Ohio,D101,Magistrate,,,Under Votes,54,4,47,3,0
+Ohio,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,D101,Constable,,REP,Jeff MATTHEWS,274,15,257,0,2
+Ohio,D101,Constable,,,Under Votes,71,6,61,4,0
+Ohio,D101,Constable,,,Over Votes,0,0,0,0,0
+Ohio,D101,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,181,7,170,2,2
+Ohio,D101,"District Judge, 38th Judicial District",1,,Under Votes,164,14,148,2,0
+Ohio,D101,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Ohio,D101,"District Judge, 38th Judicial District",2,,Daniel BOLING,188,7,177,2,2
+Ohio,D101,"District Judge, 38th Judicial District",2,,Under Votes,157,14,141,2,0
+Ohio,D101,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,D101,Mayor City OF Fordsville,,,Jeffrey S. FUQUA,52,3,49,0,0
+Ohio,D101,Mayor City OF Fordsville,,,Under Votes,30,2,28,0,0
+Ohio,D101,Mayor City OF Fordsville,,,Over Votes,0,0,0,0,0
+Ohio,D101,City Commissioners City OF Fordsville,,,Joan EDGE,30,2,28,0,0
+Ohio,D101,City Commissioners City OF Fordsville,,,Carol WOODS,34,1,33,0,0
+Ohio,D101,City Commissioners City OF Fordsville,,,Charles MATTINGLY,63,3,60,0,0
+Ohio,D101,City Commissioners City OF Fordsville,,,Anthony Wayne RUSHER,39,1,38,0,0
+Ohio,D101,City Commissioners City OF Fordsville,,,Jennifer Keown SEATON,36,1,35,0,0
+Ohio,D101,City Commissioners City OF Fordsville,,,Under Votes,126,12,114,0,0
+Ohio,D101,City Commissioners City OF Fordsville,,,Over Votes,0,0,0,0,0
+Ohio,D102,Straight Party,,REP,Republican Party,238,21,214,3,0
+Ohio,D102,Straight Party,,DEM,Democratic Party,55,8,41,6,0
+Ohio,D102,Straight Party,,KY,Kentucky Party,3,0,3,0,0
+Ohio,D102,Straight Party,,,Under Votes,195,24,165,5,1
+Ohio,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,D102,U.S. Senate,,REP,Andy BARR,375,39,330,5,1
+Ohio,D102,U.S. Senate,,DEM,Charles BOOKER,103,13,81,9,0
+Ohio,D102,U.S. Senate,,KY,Christopher CAMPBELL,8,0,8,0,0
+Ohio,D102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,D102,U.S. Senate,,,Under Votes,4,1,3,0,0
+Ohio,D102,U.S. Senate,,,Over Votes,1,0,1,0,0
+Ohio,D102,Ballots Cast,,,,491,,,,
+Ohio,D102,U.S. House,2,REP,S. Brett GUTHRIE,377,40,332,4,1
+Ohio,D102,U.S. House,2,DEM,Megan WINGFIELD,95,10,75,10,0
+Ohio,D102,U.S. House,2,IND,Thomas A. LOECKEN,12,2,10,0,0
+Ohio,D102,U.S. House,2,,Under Votes,7,1,6,0,0
+Ohio,D102,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,D102,State Representative,14,REP,Wes PATE,383,40,338,4,1
+Ohio,D102,State Representative,14,DEM,Donna HAYNES,104,13,81,10,0
+Ohio,D102,State Representative,14,,Under Votes,4,0,4,0,0
+Ohio,D102,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,D102,Property Valuation Administrator,,REP,Arthur LEACH,405,40,356,8,1
+Ohio,D102,Property Valuation Administrator,,,Under Votes,86,13,67,6,0
+Ohio,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,D102,County Judge/Executive,,REP,Tracy BEATTY,431,43,379,9,0
+Ohio,D102,County Judge/Executive,,,Under Votes,60,10,44,5,1
+Ohio,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,D102,County Attorney,,REP,Justin S. KEOWN,419,41,369,9,0
+Ohio,D102,County Attorney,,,Under Votes,72,12,54,5,1
+Ohio,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,D102,County Clerk,,REP,Christina SHEPHARD,409,41,359,8,1
+Ohio,D102,County Clerk,,,Under Votes,81,12,63,6,0
+Ohio,D102,County Clerk,,,Over Votes,1,0,1,0,0
+Ohio,D102,Sheriff,,REP,Adam L. WRIGHT,413,42,363,8,0
+Ohio,D102,Sheriff,,,Under Votes,78,11,60,6,1
+Ohio,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,D102,Jailer,,REP,Landon Ross SPURLOCK,411,41,361,8,1
+Ohio,D102,Jailer,,,Under Votes,80,12,62,6,0
+Ohio,D102,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,D102,Coroner,,REP,Donald K. PEARSON,408,41,358,8,1
+Ohio,D102,Coroner,,,Under Votes,83,12,65,6,0
+Ohio,D102,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,D102,County Surveyor,,REP,William T. CRUME,405,40,356,8,1
+Ohio,D102,County Surveyor,,,Under Votes,85,13,66,6,0
+Ohio,D102,County Surveyor,,,Over Votes,1,0,1,0,0
+Ohio,D102,Magistrate,,REP,Dale BEAVIN,421,42,370,8,1
+Ohio,D102,Magistrate,,,Under Votes,70,11,53,6,0
+Ohio,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,D102,Constable,,REP,Jeff MATTHEWS,409,42,359,7,1
+Ohio,D102,Constable,,,Under Votes,82,11,64,7,0
+Ohio,D102,Constable,,,Over Votes,0,0,0,0,0
+Ohio,D102,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,260,25,229,6,0
+Ohio,D102,"District Judge, 38th Judicial District",1,,Under Votes,231,28,194,8,1
+Ohio,D102,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Ohio,D102,"District Judge, 38th Judicial District",2,,Daniel BOLING,271,25,238,7,1
+Ohio,D102,"District Judge, 38th Judicial District",2,,Under Votes,219,28,184,7,0
+Ohio,D102,"District Judge, 38th Judicial District",2,,Over Votes,1,0,1,0,0
+Ohio,D104,Straight Party,,REP,Republican Party,122,18,104,0,0
+Ohio,D104,Straight Party,,DEM,Democratic Party,44,11,27,4,2
+Ohio,D104,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Ohio,D104,Straight Party,,,Under Votes,95,13,79,3,0
+Ohio,D104,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,D104,U.S. Senate,,REP,Andy BARR,189,26,163,0,0
+Ohio,D104,U.S. Senate,,DEM,Charles BOOKER,63,14,40,7,2
+Ohio,D104,U.S. Senate,,KY,Christopher CAMPBELL,6,0,6,0,0
+Ohio,D104,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,D104,U.S. Senate,,,Under Votes,5,2,3,0,0
+Ohio,D104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,D104,Ballots Cast,,,,263,,,,
+Ohio,D104,U.S. House,2,REP,S. Brett GUTHRIE,189,26,162,1,0
+Ohio,D104,U.S. House,2,DEM,Megan WINGFIELD,64,16,40,6,2
+Ohio,D104,U.S. House,2,IND,Thomas A. LOECKEN,7,0,7,0,0
+Ohio,D104,U.S. House,2,,Under Votes,3,0,3,0,0
+Ohio,D104,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,D104,State Representative,14,REP,Wes PATE,194,25,168,1,0
+Ohio,D104,State Representative,14,DEM,Donna HAYNES,68,17,43,6,2
+Ohio,D104,State Representative,14,,Under Votes,1,0,1,0,0
+Ohio,D104,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,D104,Property Valuation Administrator,,REP,Arthur LEACH,205,30,174,1,0
+Ohio,D104,Property Valuation Administrator,,,Under Votes,58,12,38,6,2
+Ohio,D104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,D104,County Judge/Executive,,REP,Tracy BEATTY,206,34,170,2,0
+Ohio,D104,County Judge/Executive,,,Under Votes,57,8,42,5,2
+Ohio,D104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,D104,County Attorney,,REP,Justin S. KEOWN,202,32,169,1,0
+Ohio,D104,County Attorney,,,Under Votes,61,10,43,6,2
+Ohio,D104,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,D104,County Clerk,,REP,Christina SHEPHARD,203,31,171,1,0
+Ohio,D104,County Clerk,,,Under Votes,59,11,40,6,2
+Ohio,D104,County Clerk,,,Over Votes,1,0,1,0,0
+Ohio,D104,Sheriff,,REP,Adam L. WRIGHT,205,32,172,1,0
+Ohio,D104,Sheriff,,,Under Votes,58,10,40,6,2
+Ohio,D104,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,D104,Jailer,,REP,Landon Ross SPURLOCK,205,32,171,2,0
+Ohio,D104,Jailer,,,Under Votes,58,10,41,5,2
+Ohio,D104,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,D104,Coroner,,REP,Donald K. PEARSON,202,30,171,1,0
+Ohio,D104,Coroner,,,Under Votes,61,12,41,6,2
+Ohio,D104,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,D104,County Surveyor,,REP,William T. CRUME,199,29,169,1,0
+Ohio,D104,County Surveyor,,,Under Votes,64,13,43,6,2
+Ohio,D104,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,D104,Magistrate,,REP,Dale BEAVIN,203,31,170,2,0
+Ohio,D104,Magistrate,,,Under Votes,60,11,42,5,2
+Ohio,D104,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,D104,Constable,,REP,Jeff MATTHEWS,198,30,167,1,0
+Ohio,D104,Constable,,,Under Votes,65,12,45,6,2
+Ohio,D104,Constable,,,Over Votes,0,0,0,0,0
+Ohio,D104,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,118,20,93,5,0
+Ohio,D104,"District Judge, 38th Judicial District",1,,Under Votes,144,22,118,2,2
+Ohio,D104,"District Judge, 38th Judicial District",1,,Over Votes,1,0,1,0,0
+Ohio,D104,"District Judge, 38th Judicial District",2,,Daniel BOLING,123,21,96,6,0
+Ohio,D104,"District Judge, 38th Judicial District",2,,Under Votes,140,21,116,1,2
+Ohio,D104,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,D106,Straight Party,,REP,Republican Party,45,10,34,1,0
+Ohio,D106,Straight Party,,DEM,Democratic Party,25,12,12,1,0
+Ohio,D106,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Ohio,D106,Straight Party,,,Under Votes,49,11,37,1,0
+Ohio,D106,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,D106,U.S. Senate,,REP,Andy BARR,82,18,62,2,0
+Ohio,D106,U.S. Senate,,DEM,Charles BOOKER,36,15,20,1,0
+Ohio,D106,U.S. Senate,,KY,Christopher CAMPBELL,1,0,1,0,0
+Ohio,D106,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,D106,U.S. Senate,,,Under Votes,1,0,1,0,0
+Ohio,D106,U.S. Senate,,,Over Votes,0,0,0,0,0
+Ohio,D106,Ballots Cast,,,,120,,,,
+Ohio,D106,U.S. House,2,REP,S. Brett GUTHRIE,79,15,62,2,0
+Ohio,D106,U.S. House,2,DEM,Megan WINGFIELD,39,17,21,1,0
+Ohio,D106,U.S. House,2,IND,Thomas A. LOECKEN,2,1,1,0,0
+Ohio,D106,U.S. House,2,,Under Votes,0,0,0,0,0
+Ohio,D106,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,D106,State Representative,14,REP,Wes PATE,73,16,55,2,0
+Ohio,D106,State Representative,14,DEM,Donna HAYNES,47,17,29,1,0
+Ohio,D106,State Representative,14,,Under Votes,0,0,0,0,0
+Ohio,D106,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,D106,Property Valuation Administrator,,REP,Arthur LEACH,97,21,74,2,0
+Ohio,D106,Property Valuation Administrator,,,Under Votes,23,12,10,1,0
+Ohio,D106,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,D106,County Judge/Executive,,REP,Tracy BEATTY,99,23,74,2,0
+Ohio,D106,County Judge/Executive,,,Under Votes,21,10,10,1,0
+Ohio,D106,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,D106,County Attorney,,REP,Justin S. KEOWN,96,22,72,2,0
+Ohio,D106,County Attorney,,,Under Votes,24,11,12,1,0
+Ohio,D106,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,D106,County Clerk,,REP,Christina SHEPHARD,93,21,70,2,0
+Ohio,D106,County Clerk,,,Under Votes,27,12,14,1,0
+Ohio,D106,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,D106,Sheriff,,REP,Adam L. WRIGHT,94,22,70,2,0
+Ohio,D106,Sheriff,,,Under Votes,26,11,14,1,0
+Ohio,D106,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,D106,Jailer,,REP,Landon Ross SPURLOCK,94,21,71,2,0
+Ohio,D106,Jailer,,,Under Votes,26,12,13,1,0
+Ohio,D106,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,D106,Coroner,,REP,Donald K. PEARSON,93,22,69,2,0
+Ohio,D106,Coroner,,,Under Votes,27,11,15,1,0
+Ohio,D106,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,D106,County Surveyor,,REP,William T. CRUME,93,21,70,2,0
+Ohio,D106,County Surveyor,,,Under Votes,27,12,14,1,0
+Ohio,D106,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,D106,Magistrate,,REP,Dale BEAVIN,90,20,68,2,0
+Ohio,D106,Magistrate,,,Under Votes,30,13,16,1,0
+Ohio,D106,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,D106,Constable,,REP,Jeff MATTHEWS,85,21,62,2,0
+Ohio,D106,Constable,,,Under Votes,35,12,22,1,0
+Ohio,D106,Constable,,,Over Votes,0,0,0,0,0
+Ohio,D106,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,61,15,44,2,0
+Ohio,D106,"District Judge, 38th Judicial District",1,,Under Votes,59,18,40,1,0
+Ohio,D106,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Ohio,D106,"District Judge, 38th Judicial District",2,,Daniel BOLING,62,14,46,2,0
+Ohio,D106,"District Judge, 38th Judicial District",2,,Under Votes,58,19,38,1,0
+Ohio,D106,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0
+Ohio,E105,Straight Party,,REP,Republican Party,68,8,60,0,0
+Ohio,E105,Straight Party,,DEM,Democratic Party,16,8,8,0,0
+Ohio,E105,Straight Party,,KY,Kentucky Party,4,0,4,0,0
+Ohio,E105,Straight Party,,,Under Votes,75,19,56,0,0
+Ohio,E105,Straight Party,,,Over Votes,0,0,0,0,0
+Ohio,E105,U.S. Senate,,REP,Andy BARR,122,20,102,0,0
+Ohio,E105,U.S. Senate,,DEM,Charles BOOKER,32,13,19,0,0
+Ohio,E105,U.S. Senate,,KY,Christopher CAMPBELL,6,2,4,0,0
+Ohio,E105,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Ohio,E105,U.S. Senate,,,Under Votes,2,0,2,0,0
+Ohio,E105,U.S. Senate,,,Over Votes,1,0,1,0,0
+Ohio,E105,Ballots Cast,,,,163,,,,
+Ohio,E105,U.S. House,2,REP,S. Brett GUTHRIE,125,20,105,0,0
+Ohio,E105,U.S. House,2,DEM,Megan WINGFIELD,30,13,17,0,0
+Ohio,E105,U.S. House,2,IND,Thomas A. LOECKEN,4,1,3,0,0
+Ohio,E105,U.S. House,2,,Under Votes,4,1,3,0,0
+Ohio,E105,U.S. House,2,,Over Votes,0,0,0,0,0
+Ohio,E105,State Representative,14,REP,Wes PATE,125,22,103,0,0
+Ohio,E105,State Representative,14,DEM,Donna HAYNES,33,12,21,0,0
+Ohio,E105,State Representative,14,,Under Votes,5,1,4,0,0
+Ohio,E105,State Representative,14,,Over Votes,0,0,0,0,0
+Ohio,E105,Property Valuation Administrator,,REP,Arthur LEACH,135,23,112,0,0
+Ohio,E105,Property Valuation Administrator,,,Under Votes,28,12,16,0,0
+Ohio,E105,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Ohio,E105,County Judge/Executive,,REP,Tracy BEATTY,127,22,105,0,0
+Ohio,E105,County Judge/Executive,,,Under Votes,36,13,23,0,0
+Ohio,E105,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Ohio,E105,County Attorney,,REP,Justin S. KEOWN,135,24,111,0,0
+Ohio,E105,County Attorney,,,Under Votes,28,11,17,0,0
+Ohio,E105,County Attorney,,,Over Votes,0,0,0,0,0
+Ohio,E105,County Clerk,,REP,Christina SHEPHARD,132,23,109,0,0
+Ohio,E105,County Clerk,,,Under Votes,31,12,19,0,0
+Ohio,E105,County Clerk,,,Over Votes,0,0,0,0,0
+Ohio,E105,Sheriff,,REP,Adam L. WRIGHT,137,24,113,0,0
+Ohio,E105,Sheriff,,,Under Votes,26,11,15,0,0
+Ohio,E105,Sheriff,,,Over Votes,0,0,0,0,0
+Ohio,E105,Jailer,,REP,Landon Ross SPURLOCK,136,24,112,0,0
+Ohio,E105,Jailer,,,Under Votes,27,11,16,0,0
+Ohio,E105,Jailer,,,Over Votes,0,0,0,0,0
+Ohio,E105,Coroner,,REP,Donald K. PEARSON,127,21,106,0,0
+Ohio,E105,Coroner,,,Under Votes,36,14,22,0,0
+Ohio,E105,Coroner,,,Over Votes,0,0,0,0,0
+Ohio,E105,County Surveyor,,REP,William T. CRUME,126,21,105,0,0
+Ohio,E105,County Surveyor,,,Under Votes,37,14,23,0,0
+Ohio,E105,County Surveyor,,,Over Votes,0,0,0,0,0
+Ohio,E105,Magistrate,,REP,Larry Wayne MORPHEW,98,11,87,0,0
+Ohio,E105,Magistrate,,DEM,Phillip Michael KIRTLEY,59,22,37,0,0
+Ohio,E105,Magistrate,,,Under Votes,6,2,4,0,0
+Ohio,E105,Magistrate,,,Over Votes,0,0,0,0,0
+Ohio,E105,Constable,,REP,Nathan GEARY,126,20,106,0,0
+Ohio,E105,Constable,,,Under Votes,37,15,22,0,0
+Ohio,E105,Constable,,,Over Votes,0,0,0,0,0
+Ohio,E105,"District Judge, 38th Judicial District",1,,Gregory R. VINCENT,77,11,66,0,0
+Ohio,E105,"District Judge, 38th Judicial District",1,,Under Votes,86,24,62,0,0
+Ohio,E105,"District Judge, 38th Judicial District",1,,Over Votes,0,0,0,0,0
+Ohio,E105,"District Judge, 38th Judicial District",2,,Daniel BOLING,76,12,64,0,0
+Ohio,E105,"District Judge, 38th Judicial District",2,,Under Votes,87,23,64,0,0
+Ohio,E105,"District Judge, 38th Judicial District",2,,Over Votes,0,0,0,0,0

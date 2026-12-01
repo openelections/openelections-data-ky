@@ -1,0 +1,909 @@
+county,precinct,office,district,party,candidate,votes,early_voting,election_day,absentee_mail,absentee
+Trimble,A101,Straight Party,,REP,Republican Party,30,8,19,2,1
+Trimble,A101,Straight Party,,DEM,Democratic Party,25,7,15,3,0
+Trimble,A101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Trimble,A101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Trimble,A101,Straight Party,,,Under Votes,143,30,105,6,2
+Trimble,A101,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,A101,U.S. Senate,,REP,Andy BARR,119,25,84,7,3
+Trimble,A101,U.S. Senate,,DEM,Charles BOOKER,67,19,44,4,0
+Trimble,A101,U.S. Senate,,KY,Christopher CAMPBELL,7,1,6,0,0
+Trimble,A101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,A101,U.S. Senate,,,Under Votes,5,0,5,0,0
+Trimble,A101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,A101,Ballots Cast,,,,198,,,,
+Trimble,A101,U.S. House,4,REP,Ed GALLREIN,111,23,81,4,3
+Trimble,A101,U.S. House,4,DEM,Melissa Claire STRANGE,77,20,51,6,0
+Trimble,A101,U.S. House,4,LIB,Jeremy TODD,5,2,2,1,0
+Trimble,A101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,A101,U.S. House,4,,Under Votes,5,0,5,0,0
+Trimble,A101,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,A101,State Senate,6,REP,Lindsey TICHENOR,118,25,85,5,3
+Trimble,A101,State Senate,6,DEM,Christian FURMAN,75,19,51,5,0
+Trimble,A101,State Senate,6,,Under Votes,5,1,3,1,0
+Trimble,A101,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,A101,State Representative,47,REP,Felicia RABOURN,145,30,104,8,3
+Trimble,A101,State Representative,47,,Under Votes,53,15,35,3,0
+Trimble,A101,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,A101,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,142,29,102,8,3
+Trimble,A101,Property Valuation Administrator,,,Under Votes,56,16,37,3,0
+Trimble,A101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,A101,County Judge/Executive,,REP,John D. OGBURN JR.,108,24,78,3,3
+Trimble,A101,County Judge/Executive,,DEM,Kenny GREEN,85,19,58,8,0
+Trimble,A101,County Judge/Executive,,,Under Votes,4,2,2,0,0
+Trimble,A101,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Trimble,A101,County Attorney,,REP,Crystal L. HEINZ,143,27,105,8,3
+Trimble,A101,County Attorney,,,Under Votes,55,18,34,3,0
+Trimble,A101,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,A101,County Clerk,,REP,Sarah A. CULL,147,30,106,8,3
+Trimble,A101,County Clerk,,,Under Votes,51,15,33,3,0
+Trimble,A101,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,A101,Sheriff,,REP,Lonnie GULLION,78,22,51,4,1
+Trimble,A101,Sheriff,,DEM,Bob G. TEMPLE,118,23,86,7,2
+Trimble,A101,Sheriff,,,Under Votes,1,0,1,0,0
+Trimble,A101,Sheriff,,,Over Votes,1,0,1,0,0
+Trimble,A101,Jailer,,REP,Will McCOY,72,19,50,2,1
+Trimble,A101,Jailer,,DEM,Travis WEBSTER,125,26,88,9,2
+Trimble,A101,Jailer,,,Under Votes,1,0,1,0,0
+Trimble,A101,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,A101,Coroner,,REP,"Samantha ""Sam"" KIMBLER",139,29,100,8,2
+Trimble,A101,Coroner,,,Under Votes,59,16,39,3,1
+Trimble,A101,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,A101,County Surveyor,,,Under Votes,198,45,139,11,3
+Trimble,A101,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,A101,Magistrate,,REP,Justin OST,65,17,43,4,1
+Trimble,A101,Magistrate,,DEM,Chris LITER,132,28,95,7,2
+Trimble,A101,Magistrate,,,Under Votes,1,0,1,0,0
+Trimble,A101,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,A101,Constable,,REP,Chris WRIGHT,133,27,97,6,3
+Trimble,A101,Constable,,,Under Votes,65,18,42,5,0
+Trimble,A101,Constable,,,Over Votes,0,0,0,0,0
+Trimble,A101,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,118,21,90,5,2
+Trimble,A101,District Judge 12 Judicial District 1st Division,12,,Under Votes,80,24,49,6,1
+Trimble,A101,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,A101,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,124,24,92,7,1
+Trimble,A101,District Judge 12 Judicial District 2nd Division,12,,Under Votes,74,21,47,4,2
+Trimble,A101,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,A101,Soil and Water Conservation District Supervisors,,,Under Votes,594,135,417,33,9
+Trimble,A101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,A101,Member Board OF Education 1st Educational District (unexpired Term),,,Amanda J. WRIGHT,122,26,85,9,2
+Trimble,A101,Member Board OF Education 1st Educational District (unexpired Term),,,Karly A. CODE,26,4,21,1,0
+Trimble,A101,Member Board OF Education 1st Educational District (unexpired Term),,,Under Votes,50,15,33,1,1
+Trimble,A101,Member Board OF Education 1st Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Trimble,A101,Mayor City OF Milton,,,Troy E. ALEXANDER,0,0,0,0,0
+Trimble,A101,Mayor City OF Milton,,,Under Votes,0,0,0,0,0
+Trimble,A101,Mayor City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,A101,City Commissioners City OF Milton,,,Leah R. CARSON,0,0,0,0,0
+Trimble,A101,City Commissioners City OF Milton,,,Denny C. JACKSON,0,0,0,0,0
+Trimble,A101,City Commissioners City OF Milton,,,Rick CULL,0,0,0,0,0
+Trimble,A101,City Commissioners City OF Milton,,,Lynn Jones COMEAUX,0,0,0,0,0
+Trimble,A101,City Commissioners City OF Milton,,,Under Votes,0,0,0,0,0
+Trimble,A101,City Commissioners City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,A102,Straight Party,,REP,Republican Party,48,8,36,4,0
+Trimble,A102,Straight Party,,DEM,Democratic Party,22,4,16,2,0
+Trimble,A102,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Trimble,A102,Straight Party,,LIB,Libertarian Party,3,1,2,0,0
+Trimble,A102,Straight Party,,,Under Votes,156,24,122,8,2
+Trimble,A102,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,A102,U.S. Senate,,REP,Andy BARR,160,21,127,10,2
+Trimble,A102,U.S. Senate,,DEM,Charles BOOKER,54,13,37,4,0
+Trimble,A102,U.S. Senate,,KY,Christopher CAMPBELL,8,2,6,0,0
+Trimble,A102,U.S. Senate,,,Thomas Michael MURPHY (W),1,0,1,0,0
+Trimble,A102,U.S. Senate,,,Under Votes,6,1,5,0,0
+Trimble,A102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,A102,Ballots Cast,,,,229,,,,
+Trimble,A102,U.S. House,4,REP,Ed GALLREIN,146,22,116,7,1
+Trimble,A102,U.S. House,4,DEM,Melissa Claire STRANGE,56,13,37,6,0
+Trimble,A102,U.S. House,4,LIB,Jeremy TODD,15,1,13,0,1
+Trimble,A102,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,A102,U.S. House,4,,Under Votes,12,1,10,1,0
+Trimble,A102,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,A102,State Senate,6,REP,Lindsey TICHENOR,152,23,121,6,2
+Trimble,A102,State Senate,6,DEM,Christian FURMAN,69,13,50,6,0
+Trimble,A102,State Senate,6,,Under Votes,8,1,5,2,0
+Trimble,A102,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,A102,State Representative,47,REP,Felicia RABOURN,178,28,143,6,1
+Trimble,A102,State Representative,47,,Under Votes,51,9,33,8,1
+Trimble,A102,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,A102,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,187,31,146,8,2
+Trimble,A102,Property Valuation Administrator,,,Under Votes,42,6,30,6,0
+Trimble,A102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,A102,County Judge/Executive,,REP,John D. OGBURN JR.,147,21,117,7,2
+Trimble,A102,County Judge/Executive,,DEM,Kenny GREEN,79,16,58,5,0
+Trimble,A102,County Judge/Executive,,,Under Votes,3,0,1,2,0
+Trimble,A102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,A102,County Attorney,,REP,Crystal L. HEINZ,186,33,145,6,2
+Trimble,A102,County Attorney,,,Under Votes,43,4,31,8,0
+Trimble,A102,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,A102,County Clerk,,REP,Sarah A. CULL,187,31,148,6,2
+Trimble,A102,County Clerk,,,Under Votes,42,6,28,8,0
+Trimble,A102,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,A102,Sheriff,,REP,Lonnie GULLION,132,25,101,6,0
+Trimble,A102,Sheriff,,DEM,Bob G. TEMPLE,94,12,73,7,2
+Trimble,A102,Sheriff,,,Under Votes,3,0,2,1,0
+Trimble,A102,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,A102,Jailer,,REP,Will McCOY,107,16,83,7,1
+Trimble,A102,Jailer,,DEM,Travis WEBSTER,120,21,91,7,1
+Trimble,A102,Jailer,,,Under Votes,2,0,2,0,0
+Trimble,A102,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,A102,Coroner,,REP,"Samantha ""Sam"" KIMBLER",183,31,144,6,2
+Trimble,A102,Coroner,,,Under Votes,46,6,32,8,0
+Trimble,A102,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,A102,County Surveyor,,,Under Votes,229,37,176,14,2
+Trimble,A102,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,A102,Magistrate,,REP,Justin OST,97,14,77,5,1
+Trimble,A102,Magistrate,,DEM,Chris LITER,130,23,97,9,1
+Trimble,A102,Magistrate,,,Under Votes,2,0,2,0,0
+Trimble,A102,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,A102,Constable,,REP,Chris WRIGHT,173,29,138,5,1
+Trimble,A102,Constable,,,Under Votes,56,8,38,9,1
+Trimble,A102,Constable,,,Over Votes,0,0,0,0,0
+Trimble,A102,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,147,25,116,5,1
+Trimble,A102,District Judge 12 Judicial District 1st Division,12,,Under Votes,82,12,60,9,1
+Trimble,A102,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,A102,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,138,21,110,6,1
+Trimble,A102,District Judge 12 Judicial District 2nd Division,12,,Under Votes,91,16,66,8,1
+Trimble,A102,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,A102,Soil and Water Conservation District Supervisors,,,Under Votes,687,111,528,42,6
+Trimble,A102,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,A102,Member Board OF Education 1st Educational District (unexpired Term),,,Amanda J. WRIGHT,128,22,101,5,0
+Trimble,A102,Member Board OF Education 1st Educational District (unexpired Term),,,Karly A. CODE,28,5,19,3,1
+Trimble,A102,Member Board OF Education 1st Educational District (unexpired Term),,,Under Votes,73,10,56,6,1
+Trimble,A102,Member Board OF Education 1st Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Trimble,A102,Mayor City OF Milton,,,Troy E. ALEXANDER,81,6,70,4,1
+Trimble,A102,Mayor City OF Milton,,,Under Votes,48,9,32,7,0
+Trimble,A102,Mayor City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,A102,City Commissioners City OF Milton,,,Leah R. CARSON,48,5,39,3,1
+Trimble,A102,City Commissioners City OF Milton,,,Denny C. JACKSON,60,4,51,4,1
+Trimble,A102,City Commissioners City OF Milton,,,Rick CULL,50,4,43,2,1
+Trimble,A102,City Commissioners City OF Milton,,,Lynn Jones COMEAUX,43,2,37,3,1
+Trimble,A102,City Commissioners City OF Milton,,,Under Votes,315,45,238,32,0
+Trimble,A102,City Commissioners City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,A103,Straight Party,,REP,Republican Party,74,13,57,3,1
+Trimble,A103,Straight Party,,DEM,Democratic Party,36,11,22,3,0
+Trimble,A103,Straight Party,,KY,Kentucky Party,4,1,3,0,0
+Trimble,A103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Trimble,A103,Straight Party,,,Under Votes,267,59,202,5,1
+Trimble,A103,Straight Party,,,Over Votes,1,0,1,0,0
+Trimble,A103,U.S. Senate,,REP,Andy BARR,265,49,208,6,2
+Trimble,A103,U.S. Senate,,DEM,Charles BOOKER,92,30,57,5,0
+Trimble,A103,U.S. Senate,,KY,Christopher CAMPBELL,18,4,14,0,0
+Trimble,A103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,A103,U.S. Senate,,,Under Votes,7,1,6,0,0
+Trimble,A103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,A103,Ballots Cast,,,,382,,,,
+Trimble,A103,U.S. House,4,REP,Ed GALLREIN,256,50,198,6,2
+Trimble,A103,U.S. House,4,DEM,Melissa Claire STRANGE,109,33,71,5,0
+Trimble,A103,U.S. House,4,LIB,Jeremy TODD,10,0,10,0,0
+Trimble,A103,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,A103,U.S. House,4,,Under Votes,7,1,6,0,0
+Trimble,A103,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,A103,State Senate,6,REP,Lindsey TICHENOR,251,45,199,5,2
+Trimble,A103,State Senate,6,DEM,Christian FURMAN,126,39,81,6,0
+Trimble,A103,State Senate,6,,Under Votes,5,0,5,0,0
+Trimble,A103,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,A103,State Representative,47,REP,Felicia RABOURN,286,54,222,8,2
+Trimble,A103,State Representative,47,,Under Votes,96,30,63,3,0
+Trimble,A103,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,A103,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,291,57,224,8,2
+Trimble,A103,Property Valuation Administrator,,,Under Votes,91,27,61,3,0
+Trimble,A103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,A103,County Judge/Executive,,REP,John D. OGBURN JR.,229,48,173,6,2
+Trimble,A103,County Judge/Executive,,DEM,Kenny GREEN,146,35,106,5,0
+Trimble,A103,County Judge/Executive,,,Under Votes,6,1,5,0,0
+Trimble,A103,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Trimble,A103,County Attorney,,REP,Crystal L. HEINZ,296,57,229,8,2
+Trimble,A103,County Attorney,,,Under Votes,86,27,56,3,0
+Trimble,A103,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,A103,County Clerk,,REP,Sarah A. CULL,300,64,227,7,2
+Trimble,A103,County Clerk,,,Under Votes,82,20,58,4,0
+Trimble,A103,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,A103,Sheriff,,REP,Lonnie GULLION,207,40,161,5,1
+Trimble,A103,Sheriff,,DEM,Bob G. TEMPLE,170,44,119,6,1
+Trimble,A103,Sheriff,,,Under Votes,4,0,4,0,0
+Trimble,A103,Sheriff,,,Over Votes,1,0,1,0,0
+Trimble,A103,Jailer,,REP,Will McCOY,182,36,139,5,2
+Trimble,A103,Jailer,,DEM,Travis WEBSTER,194,48,140,6,0
+Trimble,A103,Jailer,,,Under Votes,6,0,6,0,0
+Trimble,A103,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,A103,Coroner,,REP,"Samantha ""Sam"" KIMBLER",285,58,217,8,2
+Trimble,A103,Coroner,,,Under Votes,97,26,68,3,0
+Trimble,A103,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,A103,County Surveyor,,,Under Votes,382,84,285,11,2
+Trimble,A103,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,A103,Magistrate,,REP,Justin OST,170,32,133,3,2
+Trimble,A103,Magistrate,,DEM,Chris LITER,210,52,150,8,0
+Trimble,A103,Magistrate,,,Under Votes,2,0,2,0,0
+Trimble,A103,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,A103,Constable,,REP,Chris WRIGHT,274,53,211,8,2
+Trimble,A103,Constable,,,Under Votes,108,31,74,3,0
+Trimble,A103,Constable,,,Over Votes,0,0,0,0,0
+Trimble,A103,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,236,49,179,6,2
+Trimble,A103,District Judge 12 Judicial District 1st Division,12,,Under Votes,146,35,106,5,0
+Trimble,A103,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,A103,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,231,44,182,4,1
+Trimble,A103,District Judge 12 Judicial District 2nd Division,12,,Under Votes,150,40,102,7,1
+Trimble,A103,District Judge 12 Judicial District 2nd Division,12,,Over Votes,1,0,1,0,0
+Trimble,A103,Soil and Water Conservation District Supervisors,,,Under Votes,1146,252,855,33,6
+Trimble,A103,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,A103,Member Board OF Education 1st Educational District (unexpired Term),,,Amanda J. WRIGHT,213,40,169,3,1
+Trimble,A103,Member Board OF Education 1st Educational District (unexpired Term),,,Karly A. CODE,80,24,55,1,0
+Trimble,A103,Member Board OF Education 1st Educational District (unexpired Term),,,Under Votes,89,20,61,7,1
+Trimble,A103,Member Board OF Education 1st Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Trimble,A103,Mayor City OF Milton,,,Troy E. ALEXANDER,30,6,21,3,0
+Trimble,A103,Mayor City OF Milton,,,Under Votes,3,1,2,0,0
+Trimble,A103,Mayor City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,A103,City Commissioners City OF Milton,,,Leah R. CARSON,18,4,12,2,0
+Trimble,A103,City Commissioners City OF Milton,,,Denny C. JACKSON,25,6,16,3,0
+Trimble,A103,City Commissioners City OF Milton,,,Rick CULL,18,3,13,2,0
+Trimble,A103,City Commissioners City OF Milton,,,Lynn Jones COMEAUX,17,3,12,2,0
+Trimble,A103,City Commissioners City OF Milton,,,Under Votes,54,12,39,3,0
+Trimble,A103,City Commissioners City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,B101,Straight Party,,REP,Republican Party,57,10,47,0,0
+Trimble,B101,Straight Party,,DEM,Democratic Party,25,11,13,1,0
+Trimble,B101,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Trimble,B101,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Trimble,B101,Straight Party,,,Under Votes,157,40,113,3,1
+Trimble,B101,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,B101,U.S. Senate,,REP,Andy BARR,159,37,121,1,0
+Trimble,B101,U.S. Senate,,DEM,Charles BOOKER,61,22,35,3,1
+Trimble,B101,U.S. Senate,,KY,Christopher CAMPBELL,10,0,10,0,0
+Trimble,B101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,B101,U.S. Senate,,,Under Votes,11,2,9,0,0
+Trimble,B101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,B101,Ballots Cast,,,,241,,,,
+Trimble,B101,U.S. House,4,REP,Ed GALLREIN,153,36,115,1,1
+Trimble,B101,U.S. House,4,DEM,Melissa Claire STRANGE,68,22,43,3,0
+Trimble,B101,U.S. House,4,LIB,Jeremy TODD,10,1,9,0,0
+Trimble,B101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,B101,U.S. House,4,,Under Votes,10,2,8,0,0
+Trimble,B101,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,B101,State Senate,6,REP,Lindsey TICHENOR,160,35,124,1,0
+Trimble,B101,State Senate,6,DEM,Christian FURMAN,75,25,46,3,1
+Trimble,B101,State Senate,6,,Under Votes,6,1,5,0,0
+Trimble,B101,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,B101,State Representative,47,REP,Felicia RABOURN,185,40,142,2,1
+Trimble,B101,State Representative,47,,Under Votes,56,21,33,2,0
+Trimble,B101,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,B101,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,187,41,143,2,1
+Trimble,B101,Property Valuation Administrator,,,Under Votes,54,20,32,2,0
+Trimble,B101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,B101,County Judge/Executive,,REP,John D. OGBURN JR.,140,32,107,1,0
+Trimble,B101,County Judge/Executive,,DEM,Kenny GREEN,95,28,63,3,1
+Trimble,B101,County Judge/Executive,,,Under Votes,6,1,5,0,0
+Trimble,B101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,B101,County Attorney,,REP,Crystal L. HEINZ,185,41,142,2,0
+Trimble,B101,County Attorney,,,Under Votes,56,20,33,2,1
+Trimble,B101,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,B101,County Clerk,,REP,Sarah A. CULL,192,41,148,2,1
+Trimble,B101,County Clerk,,,Under Votes,49,20,27,2,0
+Trimble,B101,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,B101,Sheriff,,REP,Lonnie GULLION,153,31,120,1,1
+Trimble,B101,Sheriff,,DEM,Bob G. TEMPLE,83,27,53,3,0
+Trimble,B101,Sheriff,,,Under Votes,5,3,2,0,0
+Trimble,B101,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,B101,Jailer,,REP,Will McCOY,142,30,110,1,1
+Trimble,B101,Jailer,,DEM,Travis WEBSTER,94,28,63,3,0
+Trimble,B101,Jailer,,,Under Votes,5,3,2,0,0
+Trimble,B101,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,B101,Coroner,,REP,"Samantha ""Sam"" KIMBLER",186,38,145,2,1
+Trimble,B101,Coroner,,,Under Votes,55,23,30,2,0
+Trimble,B101,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,B101,County Surveyor,,,Under Votes,241,61,175,4,1
+Trimble,B101,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,B101,Magistrate,,REP,Matt GOSSOM,186,42,141,2,1
+Trimble,B101,Magistrate,,,Under Votes,55,19,34,2,0
+Trimble,B101,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,B101,Constable,,DEM,Travis PRICE,119,33,82,3,1
+Trimble,B101,Constable,,,Under Votes,122,28,93,1,0
+Trimble,B101,Constable,,,Over Votes,0,0,0,0,0
+Trimble,B101,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,127,34,89,3,1
+Trimble,B101,District Judge 12 Judicial District 1st Division,12,,Under Votes,114,27,86,1,0
+Trimble,B101,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,B101,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,130,27,99,3,1
+Trimble,B101,District Judge 12 Judicial District 2nd Division,12,,Under Votes,111,34,76,1,0
+Trimble,B101,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,B101,Soil and Water Conservation District Supervisors,,,Under Votes,723,183,525,12,3
+Trimble,B101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,B101,Member Board OF Education 3rd Educational District,,,Allie WRIGHT,144,34,106,3,1
+Trimble,B101,Member Board OF Education 3rd Educational District,,,Under Votes,97,27,69,1,0
+Trimble,B101,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Trimble,B101,Mayor City OF Bedford,,,Joe ROBINSON,0,0,0,0,0
+Trimble,B101,Mayor City OF Bedford,,,Under Votes,0,0,0,0,0
+Trimble,B101,Mayor City OF Bedford,,,Over Votes,0,0,0,0,0
+Trimble,B101,City Commissioners City OF Bedford,,,Tony LEMBERGER,0,0,0,0,0
+Trimble,B101,City Commissioners City OF Bedford,,,Hilda S. PARRISH,0,0,0,0,0
+Trimble,B101,City Commissioners City OF Bedford,,,Angie ROBINSON,0,0,0,0,0
+Trimble,B101,City Commissioners City OF Bedford,,,Under Votes,0,0,0,0,0
+Trimble,B101,City Commissioners City OF Bedford,,,Over Votes,0,0,0,0,0
+Trimble,B103,Straight Party,,REP,Republican Party,113,36,74,2,1
+Trimble,B103,Straight Party,,DEM,Democratic Party,49,15,23,10,1
+Trimble,B103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Trimble,B103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Trimble,B103,Straight Party,,,Under Votes,204,69,118,11,6
+Trimble,B103,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,B103,U.S. Senate,,REP,Andy BARR,254,85,160,8,1
+Trimble,B103,U.S. Senate,,DEM,Charles BOOKER,105,34,49,15,7
+Trimble,B103,U.S. Senate,,KY,Christopher CAMPBELL,4,1,3,0,0
+Trimble,B103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,B103,U.S. Senate,,,Under Votes,4,0,4,0,0
+Trimble,B103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,B103,Ballots Cast,,,,367,,,,
+Trimble,B103,U.S. House,4,REP,Ed GALLREIN,246,80,158,7,1
+Trimble,B103,U.S. House,4,DEM,Melissa Claire STRANGE,112,38,51,16,7
+Trimble,B103,U.S. House,4,LIB,Jeremy TODD,5,0,5,0,0
+Trimble,B103,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,B103,U.S. House,4,,Under Votes,4,2,2,0,0
+Trimble,B103,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,B103,State Senate,6,REP,Lindsey TICHENOR,253,87,156,7,3
+Trimble,B103,State Senate,6,DEM,Christian FURMAN,110,33,56,16,5
+Trimble,B103,State Senate,6,,Under Votes,3,0,3,0,0
+Trimble,B103,State Senate,6,,Over Votes,1,0,1,0,0
+Trimble,B103,State Representative,47,REP,Felicia RABOURN,281,88,179,9,5
+Trimble,B103,State Representative,47,,Under Votes,86,32,37,14,3
+Trimble,B103,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,B103,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,287,90,183,9,5
+Trimble,B103,Property Valuation Administrator,,,Under Votes,80,30,33,14,3
+Trimble,B103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,B103,County Judge/Executive,,REP,John D. OGBURN JR.,225,67,145,8,5
+Trimble,B103,County Judge/Executive,,DEM,Kenny GREEN,140,53,69,15,3
+Trimble,B103,County Judge/Executive,,,Under Votes,2,0,2,0,0
+Trimble,B103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,B103,County Attorney,,REP,Crystal L. HEINZ,290,93,183,9,5
+Trimble,B103,County Attorney,,,Under Votes,77,27,33,14,3
+Trimble,B103,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,B103,County Clerk,,REP,Sarah A. CULL,294,93,186,10,5
+Trimble,B103,County Clerk,,,Under Votes,73,27,30,13,3
+Trimble,B103,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,B103,Sheriff,,REP,Lonnie GULLION,222,71,145,2,4
+Trimble,B103,Sheriff,,DEM,Bob G. TEMPLE,141,46,70,21,4
+Trimble,B103,Sheriff,,,Under Votes,4,3,1,0,0
+Trimble,B103,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,B103,Jailer,,REP,Will McCOY,204,70,126,5,3
+Trimble,B103,Jailer,,DEM,Travis WEBSTER,161,49,89,18,5
+Trimble,B103,Jailer,,,Under Votes,2,1,1,0,0
+Trimble,B103,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,B103,Coroner,,REP,"Samantha ""Sam"" KIMBLER",288,88,185,9,6
+Trimble,B103,Coroner,,,Under Votes,79,32,31,14,2
+Trimble,B103,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,B103,County Surveyor,,,Under Votes,367,120,216,23,8
+Trimble,B103,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,B103,Magistrate,,REP,Matt GOSSOM,295,94,187,9,5
+Trimble,B103,Magistrate,,,Under Votes,72,26,29,14,3
+Trimble,B103,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,B103,Constable,,DEM,Travis PRICE,195,55,116,18,6
+Trimble,B103,Constable,,,Under Votes,172,65,100,5,2
+Trimble,B103,Constable,,,Over Votes,0,0,0,0,0
+Trimble,B103,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,199,62,120,11,6
+Trimble,B103,District Judge 12 Judicial District 1st Division,12,,Under Votes,168,58,96,12,2
+Trimble,B103,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,B103,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,208,61,131,10,6
+Trimble,B103,District Judge 12 Judicial District 2nd Division,12,,Under Votes,159,59,85,13,2
+Trimble,B103,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,B103,Soil and Water Conservation District Supervisors,,,Under Votes,1101,360,648,69,24
+Trimble,B103,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,B104,Straight Party,,REP,Republican Party,48,11,36,1,0
+Trimble,B104,Straight Party,,DEM,Democratic Party,14,6,8,0,0
+Trimble,B104,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Trimble,B104,Straight Party,,LIB,Libertarian Party,4,0,4,0,0
+Trimble,B104,Straight Party,,,Under Votes,122,37,78,6,1
+Trimble,B104,Straight Party,,,Over Votes,1,1,0,0,0
+Trimble,B104,U.S. Senate,,REP,Andy BARR,115,27,84,3,1
+Trimble,B104,U.S. Senate,,DEM,Charles BOOKER,66,28,35,3,0
+Trimble,B104,U.S. Senate,,KY,Christopher CAMPBELL,7,0,7,0,0
+Trimble,B104,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,B104,U.S. Senate,,,Under Votes,1,0,0,1,0
+Trimble,B104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,B104,Ballots Cast,,,,189,,,,
+Trimble,B104,U.S. House,4,REP,Ed GALLREIN,108,25,79,3,1
+Trimble,B104,U.S. House,4,DEM,Melissa Claire STRANGE,71,28,39,4,0
+Trimble,B104,U.S. House,4,LIB,Jeremy TODD,7,1,6,0,0
+Trimble,B104,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,B104,U.S. House,4,,Under Votes,3,1,2,0,0
+Trimble,B104,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,B104,State Senate,6,REP,Lindsey TICHENOR,104,22,79,2,1
+Trimble,B104,State Senate,6,DEM,Christian FURMAN,80,32,44,4,0
+Trimble,B104,State Senate,6,,Under Votes,5,1,3,1,0
+Trimble,B104,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,B104,State Representative,47,REP,Felicia RABOURN,137,33,100,3,1
+Trimble,B104,State Representative,47,,Under Votes,52,22,26,4,0
+Trimble,B104,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,B104,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,146,39,103,3,1
+Trimble,B104,Property Valuation Administrator,,,Under Votes,43,16,23,4,0
+Trimble,B104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,B104,County Judge/Executive,,REP,John D. OGBURN JR.,109,21,86,2,0
+Trimble,B104,County Judge/Executive,,DEM,Kenny GREEN,79,34,39,5,1
+Trimble,B104,County Judge/Executive,,,Under Votes,1,0,1,0,0
+Trimble,B104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,B104,County Attorney,,REP,Crystal L. HEINZ,147,41,102,3,1
+Trimble,B104,County Attorney,,,Under Votes,42,14,24,4,0
+Trimble,B104,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,B104,County Clerk,,REP,Sarah A. CULL,149,38,107,3,1
+Trimble,B104,County Clerk,,,Under Votes,40,17,19,4,0
+Trimble,B104,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,B104,Sheriff,,REP,Lonnie GULLION,114,29,82,2,1
+Trimble,B104,Sheriff,,DEM,Bob G. TEMPLE,73,25,43,5,0
+Trimble,B104,Sheriff,,,Under Votes,2,1,1,0,0
+Trimble,B104,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,B104,Jailer,,REP,Will McCOY,103,21,80,1,1
+Trimble,B104,Jailer,,DEM,Travis WEBSTER,85,33,46,6,0
+Trimble,B104,Jailer,,,Under Votes,0,0,0,0,0
+Trimble,B104,Jailer,,,Over Votes,1,1,0,0,0
+Trimble,B104,Coroner,,REP,"Samantha ""Sam"" KIMBLER",139,36,99,3,1
+Trimble,B104,Coroner,,,Under Votes,50,19,27,4,0
+Trimble,B104,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,B104,County Surveyor,,,Under Votes,189,55,126,7,1
+Trimble,B104,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,B104,Magistrate,,REP,Matt GOSSOM,142,39,98,4,1
+Trimble,B104,Magistrate,,,Under Votes,47,16,28,3,0
+Trimble,B104,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,B104,Constable,,DEM,Travis PRICE,112,37,69,5,1
+Trimble,B104,Constable,,,Under Votes,77,18,57,2,0
+Trimble,B104,Constable,,,Over Votes,0,0,0,0,0
+Trimble,B104,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,114,32,76,5,1
+Trimble,B104,District Judge 12 Judicial District 1st Division,12,,Under Votes,75,23,50,2,0
+Trimble,B104,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,B104,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,114,27,81,5,1
+Trimble,B104,District Judge 12 Judicial District 2nd Division,12,,Under Votes,75,28,45,2,0
+Trimble,B104,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,B104,Soil and Water Conservation District Supervisors,,,Under Votes,567,165,378,21,3
+Trimble,B104,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,B104,Member Board OF Education 3rd Educational District,,,Allie WRIGHT,127,34,86,6,1
+Trimble,B104,Member Board OF Education 3rd Educational District,,,Under Votes,62,21,40,1,0
+Trimble,B104,Member Board OF Education 3rd Educational District,,,Over Votes,0,0,0,0,0
+Trimble,B104,Mayor City OF Bedford,,,Joe ROBINSON,43,14,29,0,0
+Trimble,B104,Mayor City OF Bedford,,,Under Votes,13,3,10,0,0
+Trimble,B104,Mayor City OF Bedford,,,Over Votes,0,0,0,0,0
+Trimble,B104,City Commissioners City OF Bedford,,,Tony LEMBERGER,25,7,18,0,0
+Trimble,B104,City Commissioners City OF Bedford,,,Hilda S. PARRISH,34,12,22,0,0
+Trimble,B104,City Commissioners City OF Bedford,,,Angie ROBINSON,25,7,18,0,0
+Trimble,B104,City Commissioners City OF Bedford,,,Under Votes,140,42,98,0,0
+Trimble,B104,City Commissioners City OF Bedford,,,Over Votes,0,0,0,0,0
+Trimble,C101,Straight Party,,REP,Republican Party,29,4,25,0,0
+Trimble,C101,Straight Party,,DEM,Democratic Party,22,10,12,0,0
+Trimble,C101,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Trimble,C101,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Trimble,C101,Straight Party,,,Under Votes,124,34,90,0,0
+Trimble,C101,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,C101,U.S. Senate,,REP,Andy BARR,105,21,84,0,0
+Trimble,C101,U.S. Senate,,DEM,Charles BOOKER,65,27,38,0,0
+Trimble,C101,U.S. Senate,,KY,Christopher CAMPBELL,4,0,4,0,0
+Trimble,C101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,C101,U.S. Senate,,,Under Votes,3,0,3,0,0
+Trimble,C101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,C101,Ballots Cast,,,,177,,,,
+Trimble,C101,U.S. House,4,REP,Ed GALLREIN,99,17,82,0,0
+Trimble,C101,U.S. House,4,DEM,Melissa Claire STRANGE,69,30,39,0,0
+Trimble,C101,U.S. House,4,LIB,Jeremy TODD,3,0,3,0,0
+Trimble,C101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,C101,U.S. House,4,,Under Votes,6,1,5,0,0
+Trimble,C101,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,C101,State Senate,6,REP,Lindsey TICHENOR,103,17,86,0,0
+Trimble,C101,State Senate,6,DEM,Christian FURMAN,72,31,41,0,0
+Trimble,C101,State Senate,6,,Under Votes,2,0,2,0,0
+Trimble,C101,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,C101,State Representative,47,REP,Felicia RABOURN,124,26,98,0,0
+Trimble,C101,State Representative,47,,Under Votes,53,22,31,0,0
+Trimble,C101,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,C101,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,128,26,102,0,0
+Trimble,C101,Property Valuation Administrator,,,Under Votes,49,22,27,0,0
+Trimble,C101,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,C101,County Judge/Executive,,REP,John D. OGBURN JR.,96,15,81,0,0
+Trimble,C101,County Judge/Executive,,DEM,Kenny GREEN,77,32,45,0,0
+Trimble,C101,County Judge/Executive,,,Under Votes,4,1,3,0,0
+Trimble,C101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,C101,County Attorney,,REP,Crystal L. HEINZ,130,26,104,0,0
+Trimble,C101,County Attorney,,,Under Votes,47,22,25,0,0
+Trimble,C101,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,C101,County Clerk,,REP,Sarah A. CULL,133,28,105,0,0
+Trimble,C101,County Clerk,,,Under Votes,44,20,24,0,0
+Trimble,C101,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,C101,Sheriff,,REP,Lonnie GULLION,98,19,79,0,0
+Trimble,C101,Sheriff,,DEM,Bob G. TEMPLE,78,28,50,0,0
+Trimble,C101,Sheriff,,,Under Votes,1,1,0,0,0
+Trimble,C101,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,C101,Jailer,,REP,Will McCOY,88,14,74,0,0
+Trimble,C101,Jailer,,DEM,Travis WEBSTER,88,33,55,0,0
+Trimble,C101,Jailer,,,Under Votes,1,1,0,0,0
+Trimble,C101,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,C101,Coroner,,REP,"Samantha ""Sam"" KIMBLER",120,23,97,0,0
+Trimble,C101,Coroner,,,Under Votes,57,25,32,0,0
+Trimble,C101,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,C101,County Surveyor,,,Under Votes,177,48,129,0,0
+Trimble,C101,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,C101,Magistrate,,REP,J. D. JONES,112,25,87,0,0
+Trimble,C101,Magistrate,,,Under Votes,65,23,42,0,0
+Trimble,C101,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,C101,Constable,,,Jason DeMint MELVIN (W),3,0,3,0,0
+Trimble,C101,Constable,,,Under Votes,174,48,126,0,0
+Trimble,C101,Constable,,,Over Votes,0,0,0,0,0
+Trimble,C101,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,95,21,74,0,0
+Trimble,C101,District Judge 12 Judicial District 1st Division,12,,Under Votes,81,26,55,0,0
+Trimble,C101,District Judge 12 Judicial District 1st Division,12,,Over Votes,1,1,0,0,0
+Trimble,C101,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,91,18,73,0,0
+Trimble,C101,District Judge 12 Judicial District 2nd Division,12,,Under Votes,86,30,56,0,0
+Trimble,C101,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,C101,Soil and Water Conservation District Supervisors,,,Under Votes,531,144,387,0,0
+Trimble,C101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,C101,Member Board OF Education 4th Educational District (unexpired Term),,,Kim PERKINSON,105,20,85,0,0
+Trimble,C101,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,72,28,44,0,0
+Trimble,C101,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Trimble,C101,Mayor City OF Bedford,,,Joe ROBINSON,8,2,6,0,0
+Trimble,C101,Mayor City OF Bedford,,,Under Votes,9,3,6,0,0
+Trimble,C101,Mayor City OF Bedford,,,Over Votes,0,0,0,0,0
+Trimble,C101,City Commissioners City OF Bedford,,,Tony LEMBERGER,4,0,4,0,0
+Trimble,C101,City Commissioners City OF Bedford,,,Hilda S. PARRISH,4,0,4,0,0
+Trimble,C101,City Commissioners City OF Bedford,,,Angie ROBINSON,3,1,2,0,0
+Trimble,C101,City Commissioners City OF Bedford,,,Under Votes,57,19,38,0,0
+Trimble,C101,City Commissioners City OF Bedford,,,Over Votes,0,0,0,0,0
+Trimble,C103,Straight Party,,REP,Republican Party,64,15,45,4,0
+Trimble,C103,Straight Party,,DEM,Democratic Party,16,3,11,1,1
+Trimble,C103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Trimble,C103,Straight Party,,LIB,Libertarian Party,0,0,0,0,0
+Trimble,C103,Straight Party,,,Under Votes,122,27,91,2,2
+Trimble,C103,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,C103,U.S. Senate,,REP,Andy BARR,152,33,113,5,1
+Trimble,C103,U.S. Senate,,DEM,Charles BOOKER,44,12,28,2,2
+Trimble,C103,U.S. Senate,,KY,Christopher CAMPBELL,6,0,6,0,0
+Trimble,C103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,C103,U.S. Senate,,,Under Votes,1,0,1,0,0
+Trimble,C103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,C103,Ballots Cast,,,,203,,,,
+Trimble,C103,U.S. House,4,REP,Ed GALLREIN,139,32,101,5,1
+Trimble,C103,U.S. House,4,DEM,Melissa Claire STRANGE,47,10,33,2,2
+Trimble,C103,U.S. House,4,LIB,Jeremy TODD,5,1,4,0,0
+Trimble,C103,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,C103,U.S. House,4,,Under Votes,12,2,10,0,0
+Trimble,C103,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,C103,State Senate,6,REP,Lindsey TICHENOR,153,32,115,5,1
+Trimble,C103,State Senate,6,DEM,Christian FURMAN,48,11,33,2,2
+Trimble,C103,State Senate,6,,Under Votes,2,2,0,0,0
+Trimble,C103,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,C103,State Representative,47,REP,Felicia RABOURN,170,34,129,5,2
+Trimble,C103,State Representative,47,,Under Votes,33,11,19,2,1
+Trimble,C103,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,C103,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,169,34,126,6,3
+Trimble,C103,Property Valuation Administrator,,,Under Votes,34,11,22,1,0
+Trimble,C103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,C103,County Judge/Executive,,REP,John D. OGBURN JR.,151,35,111,5,0
+Trimble,C103,County Judge/Executive,,DEM,Kenny GREEN,45,10,31,2,2
+Trimble,C103,County Judge/Executive,,,Under Votes,7,0,6,0,1
+Trimble,C103,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,C103,County Attorney,,REP,Crystal L. HEINZ,166,33,124,6,3
+Trimble,C103,County Attorney,,,Under Votes,37,12,24,1,0
+Trimble,C103,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,C103,County Clerk,,REP,Sarah A. CULL,167,34,125,5,3
+Trimble,C103,County Clerk,,,Under Votes,36,11,23,2,0
+Trimble,C103,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,C103,Sheriff,,REP,Lonnie GULLION,116,26,84,5,1
+Trimble,C103,Sheriff,,DEM,Bob G. TEMPLE,83,18,61,2,2
+Trimble,C103,Sheriff,,,Under Votes,4,1,3,0,0
+Trimble,C103,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,C103,Jailer,,REP,Will McCOY,118,27,86,5,0
+Trimble,C103,Jailer,,DEM,Travis WEBSTER,83,17,61,2,3
+Trimble,C103,Jailer,,,Under Votes,2,1,1,0,0
+Trimble,C103,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,C103,Coroner,,REP,"Samantha ""Sam"" KIMBLER",164,30,126,6,2
+Trimble,C103,Coroner,,,Under Votes,39,15,22,1,1
+Trimble,C103,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,C103,County Surveyor,,,Under Votes,203,45,148,7,3
+Trimble,C103,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,C103,Magistrate,,REP,J. D. JONES,164,33,123,5,3
+Trimble,C103,Magistrate,,,Under Votes,39,12,25,2,0
+Trimble,C103,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,C103,Constable,,,Jason DeMint MELVIN (W),2,0,2,0,0
+Trimble,C103,Constable,,,Under Votes,201,45,146,7,3
+Trimble,C103,Constable,,,Over Votes,0,0,0,0,0
+Trimble,C103,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,106,21,82,1,2
+Trimble,C103,District Judge 12 Judicial District 1st Division,12,,Under Votes,96,24,65,6,1
+Trimble,C103,District Judge 12 Judicial District 1st Division,12,,Over Votes,1,0,1,0,0
+Trimble,C103,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,110,21,86,1,2
+Trimble,C103,District Judge 12 Judicial District 2nd Division,12,,Under Votes,93,24,62,6,1
+Trimble,C103,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,C103,Soil and Water Conservation District Supervisors,,,Under Votes,609,135,444,21,9
+Trimble,C103,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,C103,Member Board OF Education 2nd Educational District,,,Angela ANDERSON,102,19,80,1,2
+Trimble,C103,Member Board OF Education 2nd Educational District,,,Under Votes,101,26,68,6,1
+Trimble,C103,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Trimble,C103,Mayor City OF Milton,,,Troy E. ALEXANDER,9,1,8,0,0
+Trimble,C103,Mayor City OF Milton,,,Under Votes,3,0,3,0,0
+Trimble,C103,Mayor City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,C103,City Commissioners City OF Milton,,,Leah R. CARSON,4,1,3,0,0
+Trimble,C103,City Commissioners City OF Milton,,,Denny C. JACKSON,6,1,5,0,0
+Trimble,C103,City Commissioners City OF Milton,,,Rick CULL,3,1,2,0,0
+Trimble,C103,City Commissioners City OF Milton,,,Lynn Jones COMEAUX,2,1,1,0,0
+Trimble,C103,City Commissioners City OF Milton,,,Under Votes,33,0,33,0,0
+Trimble,C103,City Commissioners City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,C104,Straight Party,,REP,Republican Party,84,13,68,0,3
+Trimble,C104,Straight Party,,DEM,Democratic Party,33,9,19,3,2
+Trimble,C104,Straight Party,,KY,Kentucky Party,2,0,2,0,0
+Trimble,C104,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Trimble,C104,Straight Party,,,Under Votes,207,44,155,5,3
+Trimble,C104,Straight Party,,,Over Votes,1,0,1,0,0
+Trimble,C104,U.S. Senate,,REP,Andy BARR,234,44,183,2,5
+Trimble,C104,U.S. Senate,,DEM,Charles BOOKER,81,19,53,6,3
+Trimble,C104,U.S. Senate,,KY,Christopher CAMPBELL,7,2,5,0,0
+Trimble,C104,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,C104,U.S. Senate,,,Under Votes,6,1,5,0,0
+Trimble,C104,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,C104,Ballots Cast,,,,328,,,,
+Trimble,C104,U.S. House,4,REP,Ed GALLREIN,216,40,169,2,5
+Trimble,C104,U.S. House,4,DEM,Melissa Claire STRANGE,84,21,54,6,3
+Trimble,C104,U.S. House,4,LIB,Jeremy TODD,18,4,14,0,0
+Trimble,C104,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,C104,U.S. House,4,,Under Votes,10,1,9,0,0
+Trimble,C104,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,C104,State Senate,6,REP,Lindsey TICHENOR,221,41,173,2,5
+Trimble,C104,State Senate,6,DEM,Christian FURMAN,96,24,63,6,3
+Trimble,C104,State Senate,6,,Under Votes,10,1,9,0,0
+Trimble,C104,State Senate,6,,Over Votes,1,0,1,0,0
+Trimble,C104,State Representative,47,REP,Felicia RABOURN,255,49,199,2,5
+Trimble,C104,State Representative,47,,Under Votes,73,17,47,6,3
+Trimble,C104,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,C104,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,259,48,202,4,5
+Trimble,C104,Property Valuation Administrator,,,Under Votes,69,18,44,4,3
+Trimble,C104,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,C104,County Judge/Executive,,REP,John D. OGBURN JR.,202,40,153,3,6
+Trimble,C104,County Judge/Executive,,DEM,Kenny GREEN,119,25,87,5,2
+Trimble,C104,County Judge/Executive,,,Under Votes,7,1,6,0,0
+Trimble,C104,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,C104,County Attorney,,REP,Crystal L. HEINZ,259,46,204,4,5
+Trimble,C104,County Attorney,,,Under Votes,69,20,42,4,3
+Trimble,C104,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,C104,County Clerk,,REP,Sarah A. CULL,263,51,203,4,5
+Trimble,C104,County Clerk,,,Under Votes,65,15,43,4,3
+Trimble,C104,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,C104,Sheriff,,REP,Lonnie GULLION,171,35,131,2,3
+Trimble,C104,Sheriff,,DEM,Bob G. TEMPLE,152,29,112,6,5
+Trimble,C104,Sheriff,,,Under Votes,5,2,3,0,0
+Trimble,C104,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,C104,Jailer,,REP,Will McCOY,190,40,145,1,4
+Trimble,C104,Jailer,,DEM,Travis WEBSTER,132,25,96,7,4
+Trimble,C104,Jailer,,,Under Votes,6,1,5,0,0
+Trimble,C104,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,C104,Coroner,,REP,"Samantha ""Sam"" KIMBLER",253,46,198,4,5
+Trimble,C104,Coroner,,,Under Votes,75,20,48,4,3
+Trimble,C104,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,C104,County Surveyor,,,Under Votes,328,66,246,8,8
+Trimble,C104,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,C104,Magistrate,,REP,J. D. JONES,245,45,192,4,4
+Trimble,C104,Magistrate,,,Under Votes,82,21,53,4,4
+Trimble,C104,Magistrate,,,Over Votes,1,0,1,0,0
+Trimble,C104,Constable,,,Jason DeMint MELVIN (W),2,2,0,0,0
+Trimble,C104,Constable,,,Under Votes,326,64,246,8,8
+Trimble,C104,Constable,,,Over Votes,0,0,0,0,0
+Trimble,C104,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,190,32,152,3,3
+Trimble,C104,District Judge 12 Judicial District 1st Division,12,,Under Votes,138,34,94,5,5
+Trimble,C104,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,C104,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,185,31,148,3,3
+Trimble,C104,District Judge 12 Judicial District 2nd Division,12,,Under Votes,143,35,98,5,5
+Trimble,C104,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,C104,Soil and Water Conservation District Supervisors,,,Under Votes,984,198,738,24,24
+Trimble,C104,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,C104,Member Board OF Education 2nd Educational District,,,Angela ANDERSON,191,38,146,3,4
+Trimble,C104,Member Board OF Education 2nd Educational District,,,Under Votes,137,28,100,5,4
+Trimble,C104,Member Board OF Education 2nd Educational District,,,Over Votes,0,0,0,0,0
+Trimble,C104,Mayor City OF Milton,,,Troy E. ALEXANDER,15,2,11,2,0
+Trimble,C104,Mayor City OF Milton,,,Under Votes,3,1,2,0,0
+Trimble,C104,Mayor City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,C104,City Commissioners City OF Milton,,,Leah R. CARSON,9,1,6,2,0
+Trimble,C104,City Commissioners City OF Milton,,,Denny C. JACKSON,13,3,8,2,0
+Trimble,C104,City Commissioners City OF Milton,,,Rick CULL,12,1,9,2,0
+Trimble,C104,City Commissioners City OF Milton,,,Lynn Jones COMEAUX,13,2,9,2,0
+Trimble,C104,City Commissioners City OF Milton,,,Under Votes,25,5,20,0,0
+Trimble,C104,City Commissioners City OF Milton,,,Over Votes,0,0,0,0,0
+Trimble,D101,Straight Party,,REP,Republican Party,52,12,38,2,0
+Trimble,D101,Straight Party,,DEM,Democratic Party,28,13,14,0,1
+Trimble,D101,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Trimble,D101,Straight Party,,LIB,Libertarian Party,1,1,0,0,0
+Trimble,D101,Straight Party,,,Under Votes,113,44,68,1,0
+Trimble,D101,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,D101,U.S. Senate,,REP,Andy BARR,128,39,87,2,0
+Trimble,D101,U.S. Senate,,DEM,Charles BOOKER,54,23,29,1,1
+Trimble,D101,U.S. Senate,,KY,Christopher CAMPBELL,8,5,3,0,0
+Trimble,D101,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,D101,U.S. Senate,,,Under Votes,4,3,1,0,0
+Trimble,D101,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,D101,Ballots Cast,,,,194,,,,
+Trimble,D101,U.S. House,4,REP,Ed GALLREIN,119,39,78,2,0
+Trimble,D101,U.S. House,4,DEM,Melissa Claire STRANGE,63,25,36,1,1
+Trimble,D101,U.S. House,4,LIB,Jeremy TODD,8,4,4,0,0
+Trimble,D101,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,D101,U.S. House,4,,Under Votes,4,2,2,0,0
+Trimble,D101,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,D101,State Senate,6,REP,Lindsey TICHENOR,122,40,80,2,0
+Trimble,D101,State Senate,6,DEM,Christian FURMAN,68,28,38,1,1
+Trimble,D101,State Senate,6,,Under Votes,4,2,2,0,0
+Trimble,D101,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,D101,State Representative,47,REP,Felicia RABOURN,154,54,97,3,0
+Trimble,D101,State Representative,47,,Under Votes,39,16,22,0,1
+Trimble,D101,State Representative,47,,Over Votes,1,0,1,0,0
+Trimble,D101,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,156,53,101,2,0
+Trimble,D101,Property Valuation Administrator,,,Under Votes,37,16,19,1,1
+Trimble,D101,Property Valuation Administrator,,,Over Votes,1,1,0,0,0
+Trimble,D101,County Judge/Executive,,REP,John D. OGBURN JR.,123,41,80,2,0
+Trimble,D101,County Judge/Executive,,DEM,Kenny GREEN,68,29,37,1,1
+Trimble,D101,County Judge/Executive,,,Under Votes,3,0,3,0,0
+Trimble,D101,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,D101,County Attorney,,REP,Crystal L. HEINZ,158,55,101,2,0
+Trimble,D101,County Attorney,,,Under Votes,36,15,19,1,1
+Trimble,D101,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,D101,County Clerk,,REP,Sarah A. CULL,157,56,99,2,0
+Trimble,D101,County Clerk,,,Under Votes,37,14,21,1,1
+Trimble,D101,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,D101,Sheriff,,REP,Lonnie GULLION,115,35,78,2,0
+Trimble,D101,Sheriff,,DEM,Bob G. TEMPLE,76,34,40,1,1
+Trimble,D101,Sheriff,,,Under Votes,3,1,2,0,0
+Trimble,D101,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,D101,Jailer,,REP,Will McCOY,111,31,78,2,0
+Trimble,D101,Jailer,,DEM,Travis WEBSTER,79,38,39,1,1
+Trimble,D101,Jailer,,,Under Votes,4,1,3,0,0
+Trimble,D101,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,D101,Coroner,,REP,"Samantha ""Sam"" KIMBLER",155,54,99,2,0
+Trimble,D101,Coroner,,,Under Votes,39,16,21,1,1
+Trimble,D101,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,D101,County Surveyor,,,Under Votes,194,70,120,3,1
+Trimble,D101,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,D101,Magistrate,,REP,Crystal WHITICE,106,31,73,2,0
+Trimble,D101,Magistrate,,DEM,Jason L. SMITH,83,38,43,1,1
+Trimble,D101,Magistrate,,,Under Votes,5,1,4,0,0
+Trimble,D101,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,D101,Constable,,,Timothy POYNTER (W),2,1,1,0,0
+Trimble,D101,Constable,,,Under Votes,192,69,119,3,1
+Trimble,D101,Constable,,,Over Votes,0,0,0,0,0
+Trimble,D101,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,119,42,76,1,0
+Trimble,D101,District Judge 12 Judicial District 1st Division,12,,Under Votes,75,28,44,2,1
+Trimble,D101,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,D101,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,127,44,82,1,0
+Trimble,D101,District Judge 12 Judicial District 2nd Division,12,,Under Votes,67,26,38,2,1
+Trimble,D101,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,D101,Soil and Water Conservation District Supervisors,,,Under Votes,582,210,360,9,3
+Trimble,D101,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Kim PERKINSON,118,40,77,1,0
+Trimble,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,76,30,43,2,1
+Trimble,D101,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Trimble,D102,Straight Party,,REP,Republican Party,66,18,44,3,1
+Trimble,D102,Straight Party,,DEM,Democratic Party,20,12,6,2,0
+Trimble,D102,Straight Party,,KY,Kentucky Party,0,0,0,0,0
+Trimble,D102,Straight Party,,LIB,Libertarian Party,1,0,1,0,0
+Trimble,D102,Straight Party,,,Under Votes,143,41,96,6,0
+Trimble,D102,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,D102,U.S. Senate,,REP,Andy BARR,175,51,115,8,1
+Trimble,D102,U.S. Senate,,DEM,Charles BOOKER,43,20,20,3,0
+Trimble,D102,U.S. Senate,,KY,Christopher CAMPBELL,11,0,11,0,0
+Trimble,D102,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,D102,U.S. Senate,,,Under Votes,1,0,1,0,0
+Trimble,D102,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,D102,Ballots Cast,,,,230,,,,
+Trimble,D102,U.S. House,4,REP,Ed GALLREIN,165,48,108,8,1
+Trimble,D102,U.S. House,4,DEM,Melissa Claire STRANGE,42,20,20,2,0
+Trimble,D102,U.S. House,4,LIB,Jeremy TODD,17,0,17,0,0
+Trimble,D102,U.S. House,4,,Peter Harmon WILLIAMS (W),1,0,0,1,0
+Trimble,D102,U.S. House,4,,Under Votes,5,3,2,0,0
+Trimble,D102,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,D102,State Senate,6,REP,Lindsey TICHENOR,173,46,118,8,1
+Trimble,D102,State Senate,6,DEM,Christian FURMAN,53,25,25,3,0
+Trimble,D102,State Senate,6,,Under Votes,4,0,4,0,0
+Trimble,D102,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,D102,State Representative,47,REP,Felicia RABOURN,182,47,126,8,1
+Trimble,D102,State Representative,47,,Under Votes,48,24,21,3,0
+Trimble,D102,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,D102,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,186,51,125,9,1
+Trimble,D102,Property Valuation Administrator,,,Under Votes,44,20,22,2,0
+Trimble,D102,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,D102,County Judge/Executive,,REP,John D. OGBURN JR.,151,40,103,7,1
+Trimble,D102,County Judge/Executive,,DEM,Kenny GREEN,69,25,42,2,0
+Trimble,D102,County Judge/Executive,,,Under Votes,10,6,2,2,0
+Trimble,D102,County Judge/Executive,,,Over Votes,0,0,0,0,0
+Trimble,D102,County Attorney,,REP,Crystal L. HEINZ,187,48,128,10,1
+Trimble,D102,County Attorney,,,Under Votes,43,23,19,1,0
+Trimble,D102,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,D102,County Clerk,,REP,Sarah A. CULL,189,51,128,9,1
+Trimble,D102,County Clerk,,,Under Votes,41,20,19,2,0
+Trimble,D102,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,D102,Sheriff,,REP,Lonnie GULLION,153,44,106,2,1
+Trimble,D102,Sheriff,,DEM,Bob G. TEMPLE,75,26,40,9,0
+Trimble,D102,Sheriff,,,Under Votes,2,1,1,0,0
+Trimble,D102,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,D102,Jailer,,REP,Will McCOY,145,38,103,3,1
+Trimble,D102,Jailer,,DEM,Travis WEBSTER,75,30,39,6,0
+Trimble,D102,Jailer,,,Under Votes,10,3,5,2,0
+Trimble,D102,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,D102,Coroner,,REP,"Samantha ""Sam"" KIMBLER",180,49,123,7,1
+Trimble,D102,Coroner,,,Under Votes,50,22,24,4,0
+Trimble,D102,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,D102,County Surveyor,,,Under Votes,230,71,147,11,1
+Trimble,D102,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,D102,Magistrate,,REP,Crystal WHITICE,145,40,99,5,1
+Trimble,D102,Magistrate,,DEM,Jason L. SMITH,76,29,43,4,0
+Trimble,D102,Magistrate,,,Under Votes,9,2,5,2,0
+Trimble,D102,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,D102,Constable,,,Timothy POYNTER (W),0,0,0,0,0
+Trimble,D102,Constable,,,Under Votes,230,71,147,11,1
+Trimble,D102,Constable,,,Over Votes,0,0,0,0,0
+Trimble,D102,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,109,28,77,3,1
+Trimble,D102,District Judge 12 Judicial District 1st Division,12,,Under Votes,121,43,70,8,0
+Trimble,D102,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,D102,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,110,27,80,2,1
+Trimble,D102,District Judge 12 Judicial District 2nd Division,12,,Under Votes,120,44,67,9,0
+Trimble,D102,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,D102,Soil and Water Conservation District Supervisors,,,Under Votes,690,213,441,33,3
+Trimble,D102,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Kim PERKINSON,126,31,87,7,1
+Trimble,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Under Votes,104,40,60,4,0
+Trimble,D102,Member Board OF Education 4th Educational District (unexpired Term),,,Over Votes,0,0,0,0,0
+Trimble,D103,Straight Party,,REP,Republican Party,68,22,46,0,0
+Trimble,D103,Straight Party,,DEM,Democratic Party,32,8,21,3,0
+Trimble,D103,Straight Party,,KY,Kentucky Party,1,0,1,0,0
+Trimble,D103,Straight Party,,LIB,Libertarian Party,2,1,1,0,0
+Trimble,D103,Straight Party,,,Under Votes,196,69,115,11,1
+Trimble,D103,Straight Party,,,Over Votes,0,0,0,0,0
+Trimble,D103,U.S. Senate,,REP,Andy BARR,199,72,123,4,0
+Trimble,D103,U.S. Senate,,DEM,Charles BOOKER,88,25,52,10,1
+Trimble,D103,U.S. Senate,,KY,Christopher CAMPBELL,9,3,6,0,0
+Trimble,D103,U.S. Senate,,,Thomas Michael MURPHY (W),0,0,0,0,0
+Trimble,D103,U.S. Senate,,,Under Votes,3,0,3,0,0
+Trimble,D103,U.S. Senate,,,Over Votes,0,0,0,0,0
+Trimble,D103,Ballots Cast,,,,299,,,,
+Trimble,D103,U.S. House,4,REP,Ed GALLREIN,177,62,113,2,0
+Trimble,D103,U.S. House,4,DEM,Melissa Claire STRANGE,100,32,56,11,1
+Trimble,D103,U.S. House,4,LIB,Jeremy TODD,14,4,10,0,0
+Trimble,D103,U.S. House,4,,Peter Harmon WILLIAMS (W),0,0,0,0,0
+Trimble,D103,U.S. House,4,,Under Votes,8,2,5,1,0
+Trimble,D103,U.S. House,4,,Over Votes,0,0,0,0,0
+Trimble,D103,State Senate,6,REP,Lindsey TICHENOR,186,64,119,3,0
+Trimble,D103,State Senate,6,DEM,Christian FURMAN,105,34,59,11,1
+Trimble,D103,State Senate,6,,Under Votes,8,2,6,0,0
+Trimble,D103,State Senate,6,,Over Votes,0,0,0,0,0
+Trimble,D103,State Representative,47,REP,Felicia RABOURN,232,79,144,8,1
+Trimble,D103,State Representative,47,,Under Votes,67,21,40,6,0
+Trimble,D103,State Representative,47,,Over Votes,0,0,0,0,0
+Trimble,D103,Property Valuation Administrator,,REP,Jill Hudson MAHONEY,239,80,149,9,1
+Trimble,D103,Property Valuation Administrator,,,Under Votes,60,20,35,5,0
+Trimble,D103,Property Valuation Administrator,,,Over Votes,0,0,0,0,0
+Trimble,D103,County Judge/Executive,,REP,John D. OGBURN JR.,186,59,119,7,1
+Trimble,D103,County Judge/Executive,,DEM,Kenny GREEN,110,40,63,7,0
+Trimble,D103,County Judge/Executive,,,Under Votes,2,1,1,0,0
+Trimble,D103,County Judge/Executive,,,Over Votes,1,0,1,0,0
+Trimble,D103,County Attorney,,REP,Crystal L. HEINZ,234,74,151,8,1
+Trimble,D103,County Attorney,,,Under Votes,65,26,33,6,0
+Trimble,D103,County Attorney,,,Over Votes,0,0,0,0,0
+Trimble,D103,County Clerk,,REP,Sarah A. CULL,239,79,151,8,1
+Trimble,D103,County Clerk,,,Under Votes,60,21,33,6,0
+Trimble,D103,County Clerk,,,Over Votes,0,0,0,0,0
+Trimble,D103,Sheriff,,REP,Lonnie GULLION,162,49,109,3,1
+Trimble,D103,Sheriff,,DEM,Bob G. TEMPLE,132,48,74,10,0
+Trimble,D103,Sheriff,,,Under Votes,5,3,1,1,0
+Trimble,D103,Sheriff,,,Over Votes,0,0,0,0,0
+Trimble,D103,Jailer,,REP,Will McCOY,159,56,101,2,0
+Trimble,D103,Jailer,,DEM,Travis WEBSTER,136,42,81,12,1
+Trimble,D103,Jailer,,,Under Votes,4,2,2,0,0
+Trimble,D103,Jailer,,,Over Votes,0,0,0,0,0
+Trimble,D103,Coroner,,REP,"Samantha ""Sam"" KIMBLER",232,74,151,6,1
+Trimble,D103,Coroner,,,Under Votes,67,26,33,8,0
+Trimble,D103,Coroner,,,Over Votes,0,0,0,0,0
+Trimble,D103,County Surveyor,,,Under Votes,299,100,184,14,1
+Trimble,D103,County Surveyor,,,Over Votes,0,0,0,0,0
+Trimble,D103,Magistrate,,REP,Crystal WHITICE,148,41,103,3,1
+Trimble,D103,Magistrate,,DEM,Jason L. SMITH,146,57,78,11,0
+Trimble,D103,Magistrate,,,Under Votes,5,2,3,0,0
+Trimble,D103,Magistrate,,,Over Votes,0,0,0,0,0
+Trimble,D103,Constable,,,Timothy POYNTER (W),0,0,0,0,0
+Trimble,D103,Constable,,,Under Votes,299,100,184,14,1
+Trimble,D103,Constable,,,Over Votes,0,0,0,0,0
+Trimble,D103,District Judge 12 Judicial District 1st Division,12,,Daniel FENDLEY,181,59,113,8,1
+Trimble,D103,District Judge 12 Judicial District 1st Division,12,,Under Votes,118,41,71,6,0
+Trimble,D103,District Judge 12 Judicial District 1st Division,12,,Over Votes,0,0,0,0,0
+Trimble,D103,District Judge 12 Judicial District 2nd Division,12,,Jessica N. BEARD,185,61,115,8,1
+Trimble,D103,District Judge 12 Judicial District 2nd Division,12,,Under Votes,114,39,69,6,0
+Trimble,D103,District Judge 12 Judicial District 2nd Division,12,,Over Votes,0,0,0,0,0
+Trimble,D103,Soil and Water Conservation District Supervisors,,,Under Votes,897,300,552,42,3
+Trimble,D103,Soil and Water Conservation District Supervisors,,,Over Votes,0,0,0,0,0
+Trimble,D103,Mayor City OF Bedford,,,Joe ROBINSON,53,14,34,5,0
+Trimble,D103,Mayor City OF Bedford,,,Under Votes,12,2,10,0,0
+Trimble,D103,Mayor City OF Bedford,,,Over Votes,0,0,0,0,0
+Trimble,D103,City Commissioners City OF Bedford,,,Tony LEMBERGER,34,7,23,4,0
+Trimble,D103,City Commissioners City OF Bedford,,,Hilda S. PARRISH,39,11,24,4,0
+Trimble,D103,City Commissioners City OF Bedford,,,Angie ROBINSON,39,9,26,4,0
+Trimble,D103,City Commissioners City OF Bedford,,,Under Votes,148,37,103,8,0
+Trimble,D103,City Commissioners City OF Bedford,,,Over Votes,0,0,0,0,0
