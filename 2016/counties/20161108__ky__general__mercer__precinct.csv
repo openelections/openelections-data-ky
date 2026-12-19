@@ -10,7 +10,7 @@ Mercer,Bohon,President,,REP,Donald J. Trump,,,117,347,464
 Mercer,Duncan,President,,REP,Donald J. Trump,,,0,152,152
 Mercer,McAfee,President,,REP,Donald J. Trump,,,24,627,651
 Mercer,Stringtown,President,,REP,Donald J. Trump,,,0,562,562
-Mercer,Total,President,,REP,Donald J. Trump,,,142,3874,4461
+Mercer,Subtotal,President,,REP,Donald J. Trump,,,142,3874,4461
 Mercer,Absentee,President,,DEM,Hillary Clinton,51,101,,,152
 Mercer,Perryville Toll Gate,President,,DEM,Hillary Clinton,,,1,205,206
 Mercer,Dixville,President,,DEM,Hillary Clinton,,,0,33,33
@@ -22,7 +22,7 @@ Mercer,Bohon,President,,DEM,Hillary Clinton,,,21,80,101
 Mercer,Duncan,President,,DEM,Hillary Clinton,,,0,38,38
 Mercer,McAfee,President,,DEM,Hillary Clinton,,,5,113,118
 Mercer,Stringtown,President,,DEM,Hillary Clinton,,,0,112,112
-Mercer,Total,President,,DEM,Hillary Clinton,,,27,891,1070
+Mercer,Subtotal,President,,DEM,Hillary Clinton,,,27,891,1070
 Mercer,Absentee,President,,LIB,Gary Johnson,3,6,,,9
 Mercer,Perryville Toll Gate,President,,LIB,Gary Johnson,,,0,16,16
 Mercer,Dixville,President,,LIB,Gary Johnson,,,0,4,4
@@ -34,7 +34,7 @@ Mercer,Bohon,President,,LIB,Gary Johnson,,,4,14,18
 Mercer,Duncan,President,,LIB,Gary Johnson,,,0,3,3
 Mercer,McAfee,President,,LIB,Gary Johnson,,,0,21,21
 Mercer,Stringtown,President,,LIB,Gary Johnson,,,0,17,17
-Mercer,Total,President,,LIB,Gary Johnson,,,4,123,136
+Mercer,Subtotal,President,,LIB,Gary Johnson,,,4,123,136
 Mercer,Absentee,President,,ADP,Rocky De La Fuente,0,0,,,0
 Mercer,Perryville Toll Gate,President,,ADP,Rocky De La Fuente,,,0,0,0
 Mercer,Dixville,President,,ADP,Rocky De La Fuente,,,0,0,0
@@ -46,7 +46,7 @@ Mercer,Bohon,President,,ADP,Rocky De La Fuente,,,0,0,0
 Mercer,Duncan,President,,ADP,Rocky De La Fuente,,,0,0,0
 Mercer,McAfee,President,,ADP,Rocky De La Fuente,,,0,1,1
 Mercer,Stringtown,President,,ADP,Rocky De La Fuente,,,0,0,0
-Mercer,Total,President,,ADP,Rocky De La Fuente,,,0,1,1
+Mercer,Subtotal,President,,ADP,Rocky De La Fuente,,,0,1,1
 Mercer,Absentee,President,,GRN,Jill Stein,1,1,0,2,2
 Mercer,Perryville Toll Gate,President,,GRN,Jill Stein,,,0,6,6
 Mercer,Dixville,President,,GRN,Jill Stein,,,0,0,0
@@ -58,7 +58,7 @@ Mercer,Bohon,President,,GRN,Jill Stein,,,3,3,6
 Mercer,Duncan,President,,GRN,Jill Stein,,,0,0,0
 Mercer,McAfee,President,,GRN,Jill Stein,,,0,9,9
 Mercer,Stringtown,President,,GRN,Jill Stein,,,0,3,3
-Mercer,Total,President,,GRN,Jill Stein,,,3,31,36
+Mercer,Subtotal,President,,GRN,Jill Stein,,,3,31,36
 Mercer,Absentee,President,,,Evan McMullin,0,4,,,4
 Mercer,Perryville Toll Gate,President,,,Evan McMullin,,,0,12,12
 Mercer,Dixville,President,,,Evan McMullin,,,0,1,1
@@ -70,7 +70,7 @@ Mercer,Bohon,President,,,Evan McMullin,,,1,2,3
 Mercer,Duncan,President,,,Evan McMullin,,,0,2,2
 Mercer,McAfee,President,,,Evan McMullin,,,2,3,5
 Mercer,Stringtown,President,,,Evan McMullin,,,0,16,16
-Mercer,Total,President,,,Evan McMullin,,,3,56,63
+Mercer,Subtotal,President,,,Evan McMullin,,,3,56,63
 Mercer,Absentee,U.S. Senate,,REP,Rand Paul,92,298,,,390
 Mercer,Perryville Toll Gate,U.S. Senate,,REP,Rand Paul,,,1,629,630
 Mercer,Dixville,U.S. Senate,,REP,Rand Paul,,,0,108,108
@@ -82,7 +82,7 @@ Mercer,Bohon,U.S. Senate,,REP,Rand Paul,,,96,298,394
 Mercer,Duncan,U.S. Senate,,REP,Rand Paul,,,0,137,137
 Mercer,McAfee,U.S. Senate,,REP,Rand Paul,,,20,533,553
 Mercer,Stringtown,U.S. Senate,,REP,Rand Paul,,,0,461,461
-Mercer,Total,U.S. Senate,,REP,Rand Paul,,,,,3721
+Mercer,Subtotal,U.S. Senate,,REP,Rand Paul,,,,,3721
 Mercer,Absentee,U.S. Senate,,DEM,Jim Gray,69,148,,,217
 Mercer,Perryville Toll Gate,U.S. Senate,,DEM,Jim Gray,,,1,355,356
 Mercer,Dixville,U.S. Senate,,DEM,Jim Gray,,,0,61,61
@@ -94,7 +94,7 @@ Mercer,Bohon,U.S. Senate,,DEM,Jim Gray,,,50,143,193
 Mercer,Duncan,U.S. Senate,,DEM,Jim Gray,,,0,55,55
 Mercer,McAfee,U.S. Senate,,DEM,Jim Gray,,,11,240,251
 Mercer,Stringtown,U.S. Senate,,DEM,Jim Gray,,,0,241,241
-Mercer,Total,U.S. Senate,,DEM,Jim Gray,,,62,1706,1985
+Mercer,Subtotal,U.S. Senate,,DEM,Jim Gray,,,62,1706,1985
 Mercer,Absentee,U.S. House,2,REP,S. Brett Guthrie,110,338,,,448
 Mercer,Perryville Toll Gate,U.S. House,2,REP,S. Brett Guthrie,,,1,722,723
 Mercer,Dixville,U.S. House,2,REP,S. Brett Guthrie,,,0,133,133
@@ -106,7 +106,7 @@ Mercer,Bohon,U.S. House,2,REP,S. Brett Guthrie,,,121,335,456
 Mercer,Duncan,U.S. House,2,REP,S. Brett Guthrie,,,0,140,140
 Mercer,McAfee,U.S. House,2,REP,S. Brett Guthrie,,,24,615,639
 Mercer,Stringtown,U.S. House,2,REP,S. Brett Guthrie,,,0,557,557
-Mercer,Total,U.S. House,2,REP,S. Brett Guthrie,,,146,3753,4347
+Mercer,Subtotal,U.S. House,2,REP,S. Brett Guthrie,,,146,3753,4347
 Mercer,Absentee,State House,55,REP,Kim King,116,348,,,464
 Mercer,Perryville Toll Gate,State House,55,REP,Kim King,,,1,756,757
 Mercer,Dixville,State House,55,REP,Kim King,,,0,132,132
@@ -118,7 +118,7 @@ Mercer,Bohon,State House,55,REP,Kim King,,,104,341,445
 Mercer,Duncan,State House,55,REP,Kim King,,,0,153,153
 Mercer,McAfee,State House,55,REP,Kim King,,,25,585,610
 Mercer,Stringtown,State House,55,REP,Kim King,,,0,580,580
-Mercer,Total,State House,55,REP,Kim King,,,130,3808,4402
+Mercer,Subtotal,State House,55,REP,Kim King,,,130,3808,4402
 Mercer,Absentee,State House,55,DEM,Tobie C. Brown,44,97,,,141
 Mercer,Perryville Toll Gate,State House,55,DEM,Tobie C. Brown,,,1,230,231
 Mercer,Dixville,State House,55,DEM,Tobie C. Brown,,,0,39,39
@@ -130,7 +130,7 @@ Mercer,Bohon,State House,55,DEM,Tobie C. Brown,,,43,102,145
 Mercer,Duncan,State House,55,DEM,Tobie C. Brown,,,0,35,35
 Mercer,McAfee,State House,55,DEM,Tobie C. Brown,,,6,182,188
 Mercer,Stringtown,State House,55,DEM,Tobie C. Brown,,,0,128,128
-Mercer,Total,State House,55,DEM,Tobie C. Brown,,,50,1120,1311
+Mercer,Subtotal,State House,55,DEM,Tobie C. Brown,,,50,1120,1311
 Mercer,Robinson-House,President,,REP,Donald J. Trump,,,105,179,284
 Mercer,North Burgin,President,,REP,Donald J. Trump,,,125,685,810
 Mercer,South Burgin,President,,REP,Donald J. Trump,,,20,438,458
