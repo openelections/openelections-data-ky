@@ -64,7 +64,7 @@ Mason,A103,State Treasurer,,,Robert Perry,0,0,0,0
 Mason,A103,State Treasurer,,,Total Votes,320,97,212,11
 Mason,A103,State Treasurer,,,Under Votes,6,0,6,0
 Mason,A103,State Treasurer,,,Over Votes,0,0,0,0
-Mason,A103,Commissioner of Agriculture,,REP,Jonathan SHELL,152,37,110,6
+Mason,A103,Commissioner of Agriculture,,REP,Jonathan SHELL,152,37,110,5
 Mason,A103,Commissioner of Agriculture,,DEM,Sierra J. ENLOW,165,59,100,6
 Mason,A103,Commissioner of Agriculture,,,Total Votes,317,96,210,11
 Mason,A103,Commissioner of Agriculture,,,Under Votes,9,1,8,0
@@ -140,11 +140,11 @@ Mason,A105,Commissioner of Agriculture,,,Total Votes,258,41,212,5
 Mason,A105,Commissioner of Agriculture,,,Under Votes,6,2,4,0
 Mason,A105,Commissioner of Agriculture,,,Over Votes,0,0,0,0
 Mason,B102,STRAIGHT PARTY,,,Republican,108,15,92,1
-Mason,B102,STRAIGHT PARTY,,,Democratic,31,4,23,5
-Mason,B102,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",150,23,125,150
-Mason,B102,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,85,10,70,85
+Mason,B102,STRAIGHT PARTY,,,Democratic,31,4,23,4
+Mason,B102,Governor,,REP,"Daniel CAMERON / Robert M. ""Robby"" MILLS",150,23,125,2
+Mason,B102,Governor,,DEM,Andy BESHEAR / Jacqueline COLEMAN,85,10,70,5
 Mason,B102,Governor,,,Brian Fishback / William Fishback,0,0,0,0
-Mason,B102,Governor,,,Total Votes,235,33,195,235
+Mason,B102,Governor,,,Total Votes,235,33,195,7
 Mason,B102,Governor,,,Under Votes,0,0,0,0
 Mason,B102,Governor,,,Over Votes,0,0,0,0
 Mason,B102,Secretary of State,,REP,Michael ADAMS,167,24,140,3
@@ -169,10 +169,10 @@ Mason,B102,State Treasurer,,,Robert Perry,0,0,0,0
 Mason,B102,State Treasurer,,,Total Votes,225,32,186,7
 Mason,B102,State Treasurer,,,Under Votes,10,1,9,0
 Mason,B102,State Treasurer,,,Over Votes,0,0,0,0
-Mason,B102,Commissioner of Agriculture,,REP,Jonathan SHELL,172,25,172,3
-Mason,B102,Commissioner of Agriculture,,DEM,Sierra J. ENLOW,54,7,54,4
-Mason,B102,Commissioner of Agriculture,,,Total Votes,226,32,226,7
-Mason,B102,Commissioner of Agriculture,,,Under Votes,9,1,9,0
+Mason,B102,Commissioner of Agriculture,,REP,Jonathan SHELL,172,25,144,3
+Mason,B102,Commissioner of Agriculture,,DEM,Sierra J. ENLOW,54,7,43,4
+Mason,B102,Commissioner of Agriculture,,,Total Votes,226,32,187,7
+Mason,B102,Commissioner of Agriculture,,,Under Votes,9,1,8,0
 Mason,B102,Commissioner of Agriculture,,,Over Votes,0,0,0,0
 Mason,B104,STRAIGHT PARTY,,,Republican,102,3,99,0
 Mason,B104,STRAIGHT PARTY,,,Democratic,31,2,26,3
@@ -258,17 +258,17 @@ Mason,B107,Secretary of State,,,Kenneth C. Moellman Jr.,0,0,0,0
 Mason,B107,Secretary of State,,,Total Votes,560,109,432,19
 Mason,B107,Secretary of State,,,Under Votes,15,2,13,0
 Mason,B107,Secretary of State,,,Over Votes,0,0,0,0
-Mason,B107,Attorney General,,REP,Russell COLEMAN,160,57,299,4
+Mason,B107,Attorney General,,REP,Russell COLEMAN,360,57,299,4
 Mason,B107,Attorney General,,DEM,Pamela STEVENSON,196,51,131,14
 Mason,B107,Attorney General,,,Total Votes,556,108,430,18
-Mason,B107,Attorney General,,,Under Votes,1,3,15,1
+Mason,B107,Attorney General,,,Under Votes,19,3,15,1
 Mason,B107,Attorney General,,,Over Votes,0,0,0,0
 Mason,B107,Auditor of Public Accounts,,REP,Allison BALL,364,52,305,7
 Mason,B107,Auditor of Public Accounts,,DEM,"Kimberley ""Kim"" REEDER",187,54,122,11
 Mason,B107,Auditor of Public Accounts,,,Total Votes,551,106,427,18
 Mason,B107,Auditor of Public Accounts,,,Under Votes,24,5,18,1
 Mason,B107,Auditor of Public Accounts,,,Over Votes,0,0,0,0
-Mason,B107,State Treasurer,,REP,Mark H. METCALF,301,48,289,4
+Mason,B107,State Treasurer,,REP,Mark H. METCALF,341,48,289,4
 Mason,B107,State Treasurer,,DEM,Michael BOWMAN,204,56,134,14
 Mason,B107,State Treasurer,,,Robert Perry,0,0,0,0
 Mason,B107,State Treasurer,,,Total Votes,545,104,423,18
@@ -300,10 +300,10 @@ Mason,B108,Attorney General,,,Under Votes,30,11,17,2
 Mason,B108,Attorney General,,,Over Votes,0,0,0,0
 Mason,B108,Auditor of Public Accounts,,REP,Allison BALL,397,70,303,24
 Mason,B108,Auditor of Public Accounts,,DEM,"Kimberley ""Kim"" REEDER",217,50,139,25
-Mason,B108,Auditor of Public Accounts,,,Total Votes,610,120,442,49
-Mason,B108,Auditor of Public Accounts,,,Under Votes,30,11,15,3
+Mason,B108,Auditor of Public Accounts,,,Total Votes,611,120,442,49
+Mason,B108,Auditor of Public Accounts,,,Under Votes,29,11,15,3
 Mason,B108,Auditor of Public Accounts,,,Over Votes,0,0,0,0
-Mason,B108,State Treasurer,,REP,Mark H. METCALF,382,71,287,26
+Mason,B108,State Treasurer,,REP,Mark H. METCALF,382,71,287,24
 Mason,B108,State Treasurer,,DEM,Michael BOWMAN,225,49,151,25
 Mason,B108,State Treasurer,,,Robert Perry,0,0,0,0
 Mason,B108,State Treasurer,,,Total Votes,607,120,438,49
